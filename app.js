@@ -48,10 +48,10 @@
     return { image: small || safeImage(o.source), backup: "", size: t.width ? t : o };
   }
   function safeLink(u) { return typeof u === "string" && /^https:\/\/[a-z-]+\.wikipedia\.org\//.test(u) ? u : ""; }
-  // Keep whole sentences, up to about 260 characters.
+  // Keep whole sentences, up to about 200 characters, so the text box stays small over the photo.
   function shorten(text) {
-    if (text.length <= 260) return text;
-    const cut = text.slice(0, 260), end = Math.max(cut.lastIndexOf(". "), cut.lastIndexOf(".) "));
+    if (text.length <= 200) return text;
+    const cut = text.slice(0, 200), end = Math.max(cut.lastIndexOf(". "), cut.lastIndexOf(".) "));
     return end > 90 ? cut.slice(0, end + 1) : cut.slice(0, cut.lastIndexOf(" ")) + "…";
   }
 
@@ -122,7 +122,7 @@
     slides.setAttribute("aria-label", t.title + ", " + t.cards.length + " photos. Use left and right arrow keys.");
     // cover
     const cover = slide(); cover.root.classList.add("cover");
-    cover.text.append(el("h2", "", t.title), el("p", "desc", (t.era === "Across the ages" ? t.theme : t.era) + ", " + t.cards.length + " photographs. Swipe sideways to see them, or keep scrolling."));
+    cover.text.append(el("h2", "", t.title), el("p", "desc", (t.era === "Across the ages" ? t.theme : t.era) + ", " + t.cards.length + " photographs. Swipe to see them."));
     slides.append(cover.root);
     t.cards.forEach((title) => { const s = slide(); s.root.dataset.card = title; s.text.append(el("h3", "", title.replace(/ \(.*\)$/, ""))); slides.append(s.root); });
     // bar: pager, arrows, save
