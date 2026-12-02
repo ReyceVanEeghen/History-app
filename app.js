@@ -1,0 +1,212 @@
+// Backstory: a scroll-and-swipe history feed.
+// Scroll down for a new topic, swipe sideways for the photos inside it.
+(() => {
+  const TOPICS = window.TOPICS || [];
+  const $ = (id) => document.getElementById(id);
+  const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
+
+  // ---------- saved choices (kept in this browser only) ----------
+  const store = {
+    get(key, fallback) { try { const v = JSON.parse(localStorage.getItem("bs-" + key)); return v == null ? fallback : v; } catch (e) { return fallback; } },
+    set(key, value) { try { localStorage.setItem("bs-" + key, JSON.stringify(value)); } catch (e) {} }
+  };
+  let prefs = store.get("prefs", null);            // { eras: [], themes: [] } or null before onboarding
+  let saved = new Set(store.get("saved", []));
+
+  document.querySelectorAll("[data-app-name]").forEach((n) => (n.textContent = window.APP_NAME || "Backstory"));
+  document.title = window.APP_NAME || "Backstory";
+
+  // ---------- Wikipedia: photo, description and source for one article ----------
+  const cache = new Map();
+  function summary(title) {
+    if (cache.has(title)) return cache.get(title);
+    const url = "https://en.wikipedia.org/api/rest_v1/page/summary/" + encodeURIComponent(title.replace(/ /g, "_"));
+    const p = fetch(url, { headers: { Accept: "application/json" } })
+      .then((r) => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+      .then((d) => ({
+        title: String(d.title || title),
+        text: shorten(String(d.extract || "")),
+        image: safeImage(d.originalimage && d.originalimage.width <= 2400 ? d.originalimage.source : d.thumbnail && d.thumbnail.source),
+        thumb: safeImage(d.thumbnail && d.thumbnail.source),
+        link: safeLink(d.content_urls && d.content_urls.desktop && d.content_urls.desktop.page)
+      }));
+    cache.set(title, p);
+    p.catch(() => cache.delete(title)); // let a failed card be tried again
+    return p;
+  }
+  function safeImage(u) { return typeof u === "string" && /^https:\/\/upload\.wikimedia\.org\//.test(u) ? u : ""; }
+  function safeLink(u) { return typeof u === "string" && /^https:\/\/[a-z-]+\.wikipedia\.org\//.test(u) ? u : ""; }
+  // Keep whole sentences, up to about 260 characters.
+  function shorten(text) {
+    if (text.length <= 260) return text;
+    const cut = text.slice(0, 260), end = Math.max(cut.lastIndexOf(". "), cut.lastIndexOf(".) "));
+    return end > 90 ? cut.slice(0, end + 1) : cut.slice(0, cut.lastIndexOf(" ")) + "…";
+  }
+
+  // ---------- onboarding ----------
+  const uniq = (key) => [...new Set(TOPICS.map((t) => t[key]))];
+  let step = 0, picks = { eras: new Set(), themes: new Set() };
+  function showOnboard() {
+    step = 0; picks = { eras: new Set(prefs ? prefs.eras : []), themes: new Set(prefs ? prefs.themes : []) };
+    renderStep(); show("onboard");
+  }
+  function renderStep() {
+    const eras = step === 0, set = eras ? picks.eras : picks.themes;
+    $("onboard-title").textContent = eras ? "Which eras pull you in?" : "And what kind of story?";
+    $("onboard-lede").textContent = eras ? "Pick any that interest you. Your feed starts with these." : "Pick any. You can change these later from Saved.";
+    $("onboard-next").textContent = eras ? "Next" : "Start scrolling";
+    const box = $("choices"); box.replaceChildren();
+    uniq(eras ? "era" : "theme").forEach((name) => {
+      const b = el("button", "choice", name); b.type = "button";
+      b.setAttribute("aria-pressed", String(set.has(name)));
+      b.onclick = () => { set.has(name) ? set.delete(name) : set.add(name); b.setAttribute("aria-pressed", String(set.has(name))); };
+      box.append(b);
+    });
+  }
+  function finishOnboard(skip) {
+    prefs = skip ? { eras: [], themes: [] } : { eras: [...picks.eras], themes: [...picks.themes] };
+    store.set("prefs", prefs); built = false; location.hash = "#feed"; route();
+  }
+  $("onboard-next").onclick = () => { if (step === 0) { step = 1; renderStep(); $("onboard").scrollTop = 0; } else finishOnboard(false); };
+  $("onboard-skip").onclick = () => finishOnboard(true);
+  $("reset").onclick = showOnboard;
+
+  // ---------- feed ----------
+  // Topics matching the chosen eras and themes come first; everything else follows.
+  function ordered() {
+    if (!prefs) return TOPICS;
+    const score = (t) => (prefs.eras.includes(t.era) ? 2 : 0) + (prefs.themes.includes(t.theme) ? 1 : 0);
+    return TOPICS.map((t, i) => ({ t, i, s: score(t) })).sort((a, b) => b.s - a.s || a.i - b.i).map((x) => x.t);
+  }
+  let built = false, watcher = null;
+  function buildFeed() {
+    const feed = $("feed"); feed.replaceChildren();
+    if (watcher) watcher.disconnect();
+    watcher = new IntersectionObserver((entries) => entries.forEach((e) => { if (e.isIntersecting) { loadTopic(e.target); watcher.unobserve(e.target); } }), { root: feed, rootMargin: "100% 0px" });
+    ordered().forEach((t) => { const s = topicSection(t); feed.append(s); watcher.observe(s); });
+    built = true;
+  }
+  function topicSection(t) {
+    const sec = el("section", "topic"); sec.id = "t-" + t.id; sec.dataset.id = t.id;
+    sec.setAttribute("aria-label", t.title);
+    const slides = el("div", "slides"); slides.tabIndex = 0;
+    slides.setAttribute("aria-label", t.title + ", " + t.cards.length + " photos. Use left and right arrow keys.");
+    // cover
+    const cover = slide(); cover.root.classList.add("cover");
+    cover.text.append(el("p", "kicker", t.era === "Across the ages" ? t.theme : t.era), el("h2", "", t.title), el("p", "desc", "Swipe sideways to see " + t.cards.length + " photographs, or keep scrolling."));
+    slides.append(cover.root);
+    t.cards.forEach((title) => { const s = slide(); s.root.dataset.card = title; s.text.append(el("h3", "", title.replace(/ \(.*\)$/, ""))); slides.append(s.root); });
+    // bar: pager, arrows, save
+    const bar = el("div", "bar"), pager = el("div", "pager"), dots = el("span", "dots"), count = el("span", "", "");
+    for (let i = 0; i <= t.cards.length; i++) dots.append(el("i", i === 0 ? "on" : ""));
+    pager.append(dots, count);
+    const actions = el("div", "bar-actions");
+    const prev = el("button", "step", "‹"), next = el("button", "step", "›"), save = el("button", "save", "Save");
+    prev.type = next.type = save.type = "button";
+    prev.setAttribute("aria-label", "Previous photo"); next.setAttribute("aria-label", "Next photo");
+    const go = (d) => slides.scrollBy({ left: d * slides.clientWidth, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+    prev.onclick = () => go(-1); next.onclick = () => go(1);
+    slides.addEventListener("keydown", (e) => { if (e.key === "ArrowRight") { go(1); e.preventDefault(); } if (e.key === "ArrowLeft") { go(-1); e.preventDefault(); } });
+    const paintSave = () => { const on = saved.has(t.id); save.textContent = on ? "Saved" : "Save"; save.setAttribute("aria-pressed", String(on)); };
+    save.onclick = () => { saved.has(t.id) ? saved.delete(t.id) : saved.add(t.id); store.set("saved", [...saved]); paintSave(); };
+    paintSave();
+    const paintPager = () => {
+      const i = Math.round(slides.scrollLeft / Math.max(1, slides.clientWidth));
+      [...dots.children].forEach((d, k) => d.classList.toggle("on", k === i));
+      count.textContent = i === 0 ? "" : i + " of " + t.cards.length;
+      prev.disabled = i === 0; next.disabled = i === t.cards.length;
+    };
+    slides.addEventListener("scroll", () => requestAnimationFrame(paintPager), { passive: true });
+    paintPager();
+    actions.append(prev, next, save); bar.append(pager, actions);
+    sec.append(slides, bar);
+    return sec;
+  }
+  function slide() {
+    const root = el("article", "slide"), photo = el("figure", "photo"), text = el("div", "text");
+    photo.append(el("div", "status", "Loading photograph"));
+    root.append(photo, text);
+    return { root, photo, text };
+  }
+  // Fill a topic's slides from Wikipedia the first time it comes near the screen.
+  function loadTopic(sec) {
+    const cards = [...sec.querySelectorAll(".slide[data-card]")], cover = sec.querySelector(".cover");
+    cards.forEach((node, i) => fillCard(node, i === 0 ? cover : null));
+  }
+  function fillCard(node, cover) {
+    const photo = node.querySelector(".photo"), text = node.querySelector(".text"), title = node.dataset.card;
+    summary(title).then((d) => {
+      setPhoto(photo, d.image, d.title);
+      if (cover) setPhoto(cover.querySelector(".photo"), d.image, "");
+      text.replaceChildren(el("h3", "", d.title), el("p", "desc", d.text || "No description is available for this one."));
+      if (d.link) { const a = el("a", "source", "Read more on Wikipedia"); a.href = d.link; a.target = "_blank"; a.rel = "noopener"; text.append(a); }
+    }).catch(() => {
+      const status = photo.querySelector(".status") || photo.appendChild(el("div", "status"));
+      status.replaceChildren(el("span", "", "This photograph didn't load. Check your connection. "));
+      const retry = el("button", "btn", "Try again"); retry.type = "button"; retry.style.cssText = "color:#F3EEE6;border-color:#F3EEE6;margin-top:12px";
+      retry.onclick = () => { status.textContent = "Loading photograph"; fillCard(node, cover); };
+      status.append(retry);
+      if (cover) { const cs = cover.querySelector(".status"); if (cs) cs.textContent = ""; }
+    });
+  }
+  function setPhoto(fig, src, alt) {
+    const status = fig.querySelector(".status");
+    if (!src) { if (status) status.textContent = "No photograph for this one"; return; }
+    let img = fig.querySelector("img");
+    if (!img) { img = el("img"); img.decoding = "async"; fig.prepend(img); }
+    img.alt = alt;
+    img.onload = () => { img.classList.add("ready"); if (status) status.remove(); };
+    img.onerror = () => { if (status) status.textContent = "This photograph didn't load"; };
+    img.src = src;
+  }
+  function openTopic(id) {
+    location.hash = "#feed"; route();
+    requestAnimationFrame(() => { const s = $("t-" + id); if (s) { s.scrollIntoView(); s.querySelector(".slides").scrollLeft = 0; } });
+  }
+
+  // ---------- explore and saved ----------
+  let eraFilter = "";
+  function row(t) {
+    const li = el("li"), b = el("button", "row"), thumb = el("span", "thumb"), body = el("span");
+    b.type = "button";
+    body.append(el("span", "row-title", t.title), el("br"), el("span", "row-meta", t.era + ", " + t.cards.length + " photographs"));
+    b.append(thumb, body); b.onclick = () => openTopic(t.id); li.append(b);
+    summary(t.cards[0]).then((d) => { if (d.thumb) { const img = el("img"); img.alt = ""; img.loading = "lazy"; img.src = d.thumb; thumb.append(img); } }).catch(() => {});
+    return li;
+  }
+  function renderExplore() {
+    const chips = $("era-chips");
+    if (!chips.children.length) ["", ...uniq("era")].forEach((era) => {
+      const c = el("button", "chip", era || "All eras"); c.type = "button"; c.dataset.era = era;
+      c.onclick = () => { eraFilter = era; renderExplore(); };
+      chips.append(c);
+    });
+    [...chips.children].forEach((c) => c.setAttribute("aria-pressed", String(c.dataset.era === eraFilter)));
+    const q = $("search").value.trim().toLowerCase();
+    const hits = TOPICS.filter((t) => (!eraFilter || t.era === eraFilter) && (!q || [t.title, t.era, t.theme, ...t.cards].join(" ").toLowerCase().includes(q)));
+    $("explore-list").replaceChildren(...hits.map(row));
+    $("explore-empty").hidden = hits.length > 0;
+  }
+  $("search").addEventListener("input", renderExplore);
+  function renderSaved() {
+    const list = TOPICS.filter((t) => saved.has(t.id));
+    $("saved-list").replaceChildren(...list.map(row));
+    $("saved-empty").hidden = list.length > 0;
+  }
+
+  // ---------- views ----------
+  function show(name) {
+    ["onboard", "feed", "explore", "saved"].forEach((v) => ($(v).hidden = v !== name));
+    $("tabs").hidden = name === "onboard";
+    document.querySelectorAll(".tabs a").forEach((a) => (a.dataset.tab === name ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current")));
+  }
+  function route() {
+    if (!prefs) return showOnboard();
+    const name = (location.hash || "#feed").slice(1);
+    if (name === "explore") { show("explore"); renderExplore(); }
+    else if (name === "saved") { show("saved"); renderSaved(); }
+    else { show("feed"); if (!built) buildFeed(); }
+  }
+  addEventListener("hashchange", route);
+  route();
+})();
