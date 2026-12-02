@@ -6,6 +6,7 @@
 <meta name="theme-color" content="#F3EEE6">
 <meta name="description" content="Scroll through history one photograph at a time.">
 <title>Backstory</title>
+<link rel="preconnect" href="https://upload.wikimedia.org">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
@@ -13,10 +14,11 @@
 </head>
 <body>
 <div id="app">
+  <a class="skip" href="#feed">Skip to the feed</a>
   <!-- First run: pick eras, then topics -->
   <section id="onboard" class="view" hidden>
     <div class="onboard-inner">
-      <p class="brand" data-app-name>Backstory</p>
+      <p class="brand" data-app-name translate="no">Backstory</p>
       <h1 id="onboard-title">Which eras pull you in?</h1>
       <p class="lede" id="onboard-lede">Pick any that interest you. Your feed starts with these.</p>
       <div class="choices" id="choices"></div>
@@ -33,7 +35,7 @@
   <section id="explore" class="view page" hidden>
     <h1>Explore</h1>
     <label class="field"><span>Search topics</span>
-      <input id="search" type="search" placeholder="Rome, shipwrecks, Enigma" autocomplete="off">
+      <input id="search" name="search" type="search" placeholder="Rome, shipwrecks, Enigma…" autocomplete="off" spellcheck="false">
     </label>
     <div class="chips" id="era-chips"></div>
     <ul class="rows" id="explore-list"></ul>
@@ -53,7 +55,8 @@
     <a href="#saved" data-tab="saved">Saved</a>
   </nav>
 </div>
-<script src="topics.js"></script>
-<script src="app.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+<script src="topics.js" defer></script>
+<script src="app.js" defer></script>
 </body>
 </html>
