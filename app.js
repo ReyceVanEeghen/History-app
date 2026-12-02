@@ -26,8 +26,7 @@
       .then((d) => ({
         title: String(d.title || title),
         text: shorten(String(d.extract || "")),
-        image: safeImage(d.originalimage && d.originalimage.width <= 2400 ? d.originalimage.source : d.thumbnail && d.thumbnail.source),
-        size: d.originalimage && d.originalimage.width <= 2400 ? d.originalimage : d.thumbnail || {},
+        ...photoOf(d),
         thumb: safeImage(d.thumbnail && d.thumbnail.source),
         link: safeLink(d.content_urls && d.content_urls.desktop && d.content_urls.desktop.page)
       }));
@@ -35,7 +34,19 @@
     p.catch(() => cache.delete(title)); // let a failed card be tried again
     return p;
   }
-  function safeImage(u) { return typeof u === "string" && /^https:\/\/upload\.wikimedia\.org\//.test(u) ? u : ""; }
+  function safeImage(u) { return typeof u === "string" && /^https:\/\/(upload|thumb)\.wikimedia\.org\//.test(u) ? u : ""; }
+  // Wikipedia gives a small thumbnail and the full original. Small originals are used as they are;
+  // for big ones, ask Wikimedia for a 960px-wide version so phones don't download a huge file.
+  function photoOf(d) {
+    const o = d.originalimage || {}, t = d.thumbnail || {};
+    const small = safeImage(t.source);
+    if (o.source && o.width <= 1400) return { image: safeImage(o.source), backup: small, size: o };
+    if (small && /\/\d+px-/.test(small)) {
+      const big = small.split("?")[0].replace(/\/\d+px-/, "/960px-");
+      return { image: big, backup: small, size: { width: 960, height: Math.round(960 * (o.height || t.height || 1) / (o.width || t.width || 1)) } };
+    }
+    return { image: small || safeImage(o.source), backup: "", size: t.width ? t : o };
+  }
   function safeLink(u) { return typeof u === "string" && /^https:\/\/[a-z-]+\.wikipedia\.org\//.test(u) ? u : ""; }
   // Keep whole sentences, up to about 260 characters.
   function shorten(text) {
@@ -155,8 +166,8 @@
   function fillCard(node, cover) {
     const photo = node.querySelector(".photo"), text = node.querySelector(".text"), title = node.dataset.card;
     summary(title).then((d) => {
-      setPhoto(photo, d.image, d.title, d.size);
-      if (cover) setPhoto(cover.querySelector(".photo"), d.image, "", d.size, true);
+      setPhoto(photo, d.image, d.title, d.size, false, d.backup);
+      if (cover) setPhoto(cover.querySelector(".photo"), d.image, "", d.size, true, d.backup);
       text.replaceChildren(el("h3", "", d.title), el("p", "desc", d.text || "No description is available for this one."));
       if (d.link) { const a = el("a", "source", "Read more on Wikipedia"); a.href = d.link; a.target = "_blank"; a.rel = "noopener"; text.append(a); }
     }).catch(() => {
@@ -168,7 +179,7 @@
       if (cover) { const cs = cover.querySelector(".status"); if (cs) cs.textContent = ""; }
     });
   }
-  function setPhoto(fig, src, alt, size, first) {
+  function setPhoto(fig, src, alt, size, first, backup) {
     const status = fig.querySelector(".status");
     if (!src) { if (status) status.textContent = "No photograph for this one"; return; }
     let img = fig.querySelector("img");
@@ -177,7 +188,10 @@
     if (first) img.fetchPriority = "high"; else img.loading = "lazy";
     img.alt = alt;
     img.onload = () => { img.classList.add("ready"); if (status) status.remove(); };
-    img.onerror = () => { if (status) status.textContent = "This photograph didn't load"; };
+    img.onerror = () => {
+      if (backup && img.src !== backup) { const b = backup; backup = ""; img.src = b; return; } // fall back to the small version
+      if (status) status.textContent = "This photograph didn't load";
+    };
     img.src = src;
   }
   function openTopic(id) {
