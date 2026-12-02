@@ -56,6 +56,7 @@
   }
 
   // ---------- onboarding ----------
+  const wikiOf = (card) => (typeof card === "string" ? card : card.wiki);
   const uniq = (key) => [...new Set(TOPICS.map((t) => t[key]))];
   let step = 0, picks = { eras: new Set(), themes: new Set() };
   function showOnboard() {
@@ -122,9 +123,17 @@
     slides.setAttribute("aria-label", t.title + ", " + t.cards.length + " photos. Use left and right arrow keys.");
     // cover
     const cover = slide(); cover.root.classList.add("cover");
-    cover.text.append(el("h2", "", t.title), el("p", "desc", (t.era === "Across the ages" ? t.theme : t.era) + ", " + t.cards.length + " photographs. Swipe to see them."));
+    cover.text.append(el("h2", "", t.title), el("p", "desc", t.intro || ((t.era === "Across the ages" ? t.theme : t.era) + ", " + t.cards.length + " photographs. Swipe to see them.")));
     slides.append(cover.root);
-    t.cards.forEach((title) => { const s = slide(); s.root.dataset.card = title; s.text.append(el("h3", "", title.replace(/ \(.*\)$/, ""))); slides.append(s.root); });
+    t.cards.forEach((card) => {
+      const s = slide(), title = wikiOf(card); s.root.dataset.card = title; s.root.card = card;
+      if (typeof card === "string") s.text.append(el("h3", "", title.replace(/ \(.*\)$/, "")));
+      else { // written card: the words are ready before Wikipedia answers
+        s.text.append(el("h3", "", card.title), el("p", "desc", card.top));
+        if (card.bottom) { const more = el("div", "more"); more.append(el("p", "", card.bottom)); s.root.append(more); }
+      }
+      slides.append(s.root);
+    });
     // bar: pager, arrows, save
     const bar = el("div", "bar"), pager = el("div", "pager"), dots = el("span", "dots"), count = el("span", "", "");
     for (let i = 0; i <= t.cards.length; i++) dots.append(el("i", i === 0 ? "on" : ""));
@@ -168,8 +177,12 @@
     summary(title).then((d) => {
       setPhoto(photo, d.image, d.title, d.size, false, d.backup);
       if (cover) setPhoto(cover.querySelector(".photo"), d.image, "", d.size, true, d.backup);
-      text.replaceChildren(el("h3", "", d.title), el("p", "desc", d.text || "No description is available for this one."));
-      if (d.link) { const a = el("a", "source", "Read more on Wikipedia"); a.href = d.link; a.target = "_blank"; a.rel = "noopener"; text.append(a); }
+      const written = typeof node.card === "object";
+      if (!written) text.replaceChildren(el("h3", "", d.title), el("p", "desc", d.text || "No description is available for this one."));
+      if (d.link && !node.querySelector(".source")) {
+        const a = el("a", "source", "Read more on Wikipedia"); a.href = d.link; a.target = "_blank"; a.rel = "noopener";
+        (written && node.querySelector(".more") || text).append(a);
+      }
     }).catch(() => {
       const status = photo.querySelector(".status") || photo.appendChild(el("div", "status"));
       status.replaceChildren(el("span", "", "This photograph didn't load. Check your connection. "));
@@ -206,7 +219,7 @@
     b.href = "#t-" + t.id;
     body.append(el("span", "row-title", t.title), el("br"), el("span", "row-meta", t.era + ", " + t.cards.length + " photographs"));
     b.append(thumb, body); li.append(b);
-    summary(t.cards[0]).then((d) => { if (d.thumb) { const img = el("img"); img.alt = ""; img.loading = "lazy"; img.width = 72; img.height = 72; img.src = d.thumb; thumb.append(img); } }).catch(() => {});
+    summary(wikiOf(t.cards[0])).then((d) => { if (d.thumb) { const img = el("img"); img.alt = ""; img.loading = "lazy"; img.width = 72; img.height = 72; img.src = d.thumb; thumb.append(img); } }).catch(() => {});
     return li;
   }
   function renderExplore() {
@@ -218,7 +231,7 @@
     });
     [...chips.children].forEach((c) => c.setAttribute("aria-pressed", String(c.dataset.era === eraFilter)));
     const q = $("search").value.trim().toLowerCase();
-    const hits = TOPICS.filter((t) => (!eraFilter || t.era === eraFilter) && (!q || [t.title, t.era, t.theme, ...t.cards].join(" ").toLowerCase().includes(q)));
+    const hits = TOPICS.filter((t) => (!eraFilter || t.era === eraFilter) && (!q || [t.title, t.era, t.theme, ...t.cards.map((c) => (typeof c === "string" ? c : c.wiki + " " + c.title))].join(" ").toLowerCase().includes(q)));
     $("explore-list").replaceChildren(...hits.map(row));
     $("explore-empty").hidden = hits.length > 0;
   }
