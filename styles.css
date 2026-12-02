@@ -25,6 +25,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 @media (hover: hover) {
   .btn:hover, .choice:hover, .chip:hover { border-color: var(--ink); }
   .save:hover, .step:not(:disabled):hover { background: rgba(23, 20, 15, 0.85); }
+  .hint:hover { background: rgba(243, 238, 230, 0.16); }
   .btn.primary:hover { background: #6E1A1A; border-color: #6E1A1A; }
   .row:hover .row-title, .tabs a:hover { color: var(--accent); }
   .source:hover { color: var(--page); }
@@ -65,14 +66,16 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .text h3 { font-size: 21px; line-height: 1.12; font-weight: 600; text-wrap: balance; }
 .desc { font-size: 17px; line-height: 1.38; text-wrap: pretty; display: -webkit-box; -webkit-line-clamp: 7; -webkit-box-orient: vertical; overflow: hidden; }
 .cover .desc { color: #E4DBCD; font-size: 16px; }
+.hint { min-height: 44px; margin-top: 8px; padding: 0 16px; border-radius: 999px; border: 1.5px solid rgba(243, 238, 230, 0.7); background: transparent; color: var(--page); font-size: 16px; font-weight: 500; display: inline-flex; align-items: center; gap: 6px; }
+.hint svg { width: 18px; height: 18px; }
 .source { font-size: 14px; color: #E4DBCD; text-underline-offset: 3px; padding: 4px 0 0; }
 .bar { position: absolute; left: 12px; right: 12px; bottom: 12px; display: flex; align-items: center; justify-content: space-between; gap: 12px; pointer-events: none; }
 .bar > * { pointer-events: auto; }
-.pager { display: flex; align-items: center; gap: 10px; min-height: 36px; padding: 0 14px; border-radius: 999px; background: rgba(23, 20, 15, 0.62); font-size: 15px; color: var(--page); font-variant-numeric: tabular-nums; }
+.pager { flex: none; white-space: nowrap; display: flex; align-items: center; gap: 10px; min-height: 36px; padding: 0 14px; border-radius: 999px; background: rgba(23, 20, 15, 0.62); font-size: 15px; color: var(--page); font-variant-numeric: tabular-nums; }
 .dots { display: flex; gap: 5px; }
 .dots i { width: 6px; height: 6px; border-radius: 50%; background: rgba(243, 238, 230, 0.4); }
 .dots i.on { background: var(--page); }
-.bar-actions { display: flex; align-items: center; gap: 8px; }
+.bar-actions { flex: none; display: flex; align-items: center; gap: 8px; }
 .step { width: 44px; height: 44px; border: 0; border-radius: 50%; background: rgba(23, 20, 15, 0.62); color: var(--page); display: grid; place-items: center; }
 .step svg { width: 20px; height: 20px; }
 .step:disabled { color: rgba(243, 238, 230, 0.35); cursor: default; }

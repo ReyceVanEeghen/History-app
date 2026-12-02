@@ -98,12 +98,15 @@
     const img = sec.querySelector(".cover .photo img"), lines = sec.querySelectorAll(".cover .text > *");
     if (img) gsap.fromTo(img, { scale: 1.07 }, { scale: 1, duration: 1.1, ease: "expo.out", overwrite: "auto" });
     gsap.fromTo(lines, { y: 14, autoAlpha: 0 }, { y: 0, autoAlpha: 1, duration: 0.7, ease: "expo.out", stagger: 0.07, clearProps: "all" });
+    // nudge the swipe hint sideways a few times so people see there is more to the right
+    const arrow = sec.querySelector(".hint svg");
+    if (arrow) gsap.to(arrow, { x: 6, duration: 0.5, ease: "sine.inOut", repeat: 7, yoyo: true, delay: 0.8 });
   }
   const NS = "http://www.w3.org/2000/svg";
   function chevron(dir) {
     const svg = document.createElementNS(NS, "svg"), p = document.createElementNS(NS, "path");
     svg.setAttribute("viewBox", "0 0 20 20"); svg.setAttribute("aria-hidden", "true"); svg.setAttribute("fill", "none");
-    p.setAttribute("d", dir < 0 ? "M12.5 4 6.5 10l6 6" : "M7.5 4l6 6-6 6");
+    p.setAttribute("d", dir === "down" ? "M4 7.5l6 6 6-6" : dir < 0 ? "M12.5 4 6.5 10l6 6" : "M7.5 4l6 6-6 6");
     p.setAttribute("stroke", "currentColor"); p.setAttribute("stroke-width", "1.8"); p.setAttribute("stroke-linecap", "round"); p.setAttribute("stroke-linejoin", "round");
     svg.append(p); return svg;
   }
@@ -124,6 +127,8 @@
     // cover
     const cover = slide(); cover.root.classList.add("cover");
     cover.text.append(el("h2", "", t.title), el("p", "desc", t.intro || ((t.era === "Across the ages" ? t.theme : t.era) + ", " + t.cards.length + " photographs. Swipe to see them.")));
+    const hint = el("button", "hint", "Swipe for the story"); hint.type = "button"; hint.append(chevron(1));
+    cover.text.append(hint);
     slides.append(cover.root);
     t.cards.forEach((card) => {
       const s = slide(), title = wikiOf(card); s.root.dataset.card = title; s.root.card = card;
@@ -135,29 +140,29 @@
       slides.append(s.root);
     });
     // bar: pager, arrows, save
-    const bar = el("div", "bar"), pager = el("div", "pager"), dots = el("span", "dots"), count = el("span", "", "");
-    for (let i = 0; i <= t.cards.length; i++) dots.append(el("i", i === 0 ? "on" : ""));
-    pager.append(dots, count);
+    const bar = el("div", "bar"), pager = el("div", "pager"), count = el("span", "", "");
+    pager.append(count);
     const actions = el("div", "bar-actions");
     const prev = el("button", "step"), next = el("button", "step"), save = el("button", "save", "Save");
     prev.append(chevron(-1)); next.append(chevron(1)); count.setAttribute("aria-live", "polite");
     prev.type = next.type = save.type = "button";
     prev.setAttribute("aria-label", "Previous photo"); next.setAttribute("aria-label", "Next photo");
     const go = (d) => slides.scrollBy({ left: d * slides.clientWidth, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
-    prev.onclick = () => go(-1); next.onclick = () => go(1);
+    prev.onclick = () => go(-1); next.onclick = () => go(1); hint.onclick = () => go(1);
+    const down = el("button", "step down"); down.type = "button"; down.setAttribute("aria-label", "Next topic"); down.append(chevron("down"));
+    down.onclick = () => { const f = $("feed"); f.scrollBy({ top: f.clientHeight, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); };
     slides.addEventListener("keydown", (e) => { if (e.key === "ArrowRight") { go(1); e.preventDefault(); } if (e.key === "ArrowLeft") { go(-1); e.preventDefault(); } });
     const paintSave = () => { const on = saved.has(t.id); save.textContent = on ? "Saved" : "Save"; save.setAttribute("aria-pressed", String(on)); };
     save.onclick = () => { saved.has(t.id) ? saved.delete(t.id) : saved.add(t.id); store.set("saved", [...saved]); paintSave(); };
     paintSave();
     const paintPager = () => {
       const i = Math.round(slides.scrollLeft / Math.max(1, slides.clientWidth));
-      [...dots.children].forEach((d, k) => d.classList.toggle("on", k === i));
-      count.textContent = i === 0 ? "" : i + " of " + t.cards.length;
+      count.textContent = i === 0 ? t.cards.length + " photos" : i + " of " + t.cards.length;
       prev.disabled = i === 0; next.disabled = i === t.cards.length;
     };
     slides.addEventListener("scroll", () => requestAnimationFrame(paintPager), { passive: true });
     paintPager();
-    actions.append(prev, next, save); bar.append(pager, actions);
+    actions.append(prev, next, save); bar.append(pager, down, actions);
     sec.append(slides, bar);
     return sec;
   }
