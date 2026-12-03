@@ -5,6 +5,8 @@
 //   title   the card's headline
 //   top     the fact, shown in the box at the top of the photo
 //   bottom  why it matters, or what happened next, shown in the box at the bottom
+// A card's photograph normally comes from its own article. Where that article has no picture, or only a
+// map or a logo, PHOTOS below names another article to take the picture from.
 // "intro" is the line on a topic's cover. Keep a topic's cards in story order.
 // (A card can also be just a Wikipedia title in quotes; it then shows Wikipedia's own first lines.)
 window.APP_NAME = "History Lane";
@@ -56,6 +58,29 @@ window.TOPICS = [
       card("The Crystal Palace", "A palace with trees inside",
         "For the Great Exhibition of 1851, London built a hall from nearly 300,000 panes of glass. It was so tall that full-grown elm trees were simply left standing inside.",
         "It burned down in a single night in 1936. The glow could be seen across eight counties.")
+    ] },
+
+  { id: "heists", title: "Heists and cons that actually worked", era: "1800s and 1900s", theme: "Heists and cons",
+    intro: "A man who sold the Eiffel Tower, a forger who fooled the Nazis, and a hijacker who jumped and was never seen again.",
+    cards: [
+      card("Victor Lustig", "The man who sold the Eiffel Tower",
+        "In 1925 the con man Victor Lustig posed as a government official and told a group of scrap dealers that Paris was secretly selling off the Eiffel Tower.",
+        "One of them paid him a large bribe to win the deal. The victim was too ashamed to go to the police, so Lustig came back later that year and tried the same trick again."),
+      card("Vincenzo Peruggia", "He walked out with the Mona Lisa",
+        "In 1911 Vincenzo Peruggia, who had once worked at the Louvre fitting glass to its paintings, lifted the Mona Lisa off the wall and left with it through a service door.",
+        "He kept it hidden in his Paris apartment for about two years. The theft was news around the world, and it is a big part of why the painting is so famous today."),
+      card("Han van Meegeren", "The forger who had to prove he was a fake",
+        "In 1945 the Dutch painter Han van Meegeren was arrested for aiding the enemy. He had sold a painting by Vermeer to the Nazi leader Hermann Göring.",
+        "His defence was that it was not a Vermeer. He had painted it himself. To prove it, he painted another one in front of witnesses."),
+      card("D. B. Cooper", "He jumped, and was never seen again",
+        "In 1971 a man in a suit hijacked a passenger jet over the north-western United States, collected 200,000 dollars in ransom, and parachuted out of the back of the plane.",
+        "He was never found or identified. It is the only unsolved hijacking in the history of commercial flight."),
+      card("Charles Ponzi", "The original Ponzi scheme",
+        "In 1920 Charles Ponzi promised investors in Boston a 50 per cent profit in 45 days. Money poured in.",
+        "There was no real business. He paid early investors with the money of later ones, until it collapsed. The trick has carried his name ever since."),
+      card("Great Train Robbery (1963)", "A glove and a battery",
+        "In 1963 a gang stopped a British mail train in the middle of the night by tampering with a signal, and stole 2.6 million pounds in used banknotes.",
+        "They covered the green light and wired up the red one with a battery. Most of the money was never recovered.")
     ] },
 
   { id: "last-of-kind", title: "The last of their kind", era: "Across the ages", theme: "Last of their kind",
@@ -150,6 +175,29 @@ window.TOPICS = [
         "The crosses lined the Appian Way, the main road south from Rome, for nearly 200 kilometres. You can still walk stretches of its original paving.")
     ] },
 
+  { id: "animals", title: "Animals that made history", era: "1800s and 1900s", theme: "Animals",
+    intro: "An army beaten by birds, a horse that could count, and pigeons that took photographs.",
+    cards: [
+      card("Emu War", "Australia lost a war to birds",
+        "In 1932 the Australian army sent soldiers with machine guns to deal with about 20,000 emus that were ruining crops in Western Australia.",
+        "The birds split into small groups and ran. The soldiers fired 9,860 rounds for 986 confirmed kills, then withdrew. The emus stayed."),
+      card("Sergeant Stubby", "The most decorated dog of the war",
+        "Stubby was a stray who was smuggled to France by an American soldier in the First World War. He served in 17 battles.",
+        "He learned to warn his unit of gas attacks and incoming shells, and is said to have once caught a German soldier by the seat of his trousers."),
+      card("Togo (dog)", "The sled dog who did not get the statue",
+        "In 1925 teams of sled dogs carried medicine nearly 700 miles across Alaska to a town cut off by a deadly outbreak of diphtheria.",
+        "A dog named Balto ran the last leg and became famous. Togo led his team about 260 miles, far further than any other dog, over some of the most dangerous parts of the trail."),
+      card("Hachikō", "He waited nine years",
+        "Hachikō was a dog in Tokyo who met his owner at Shibuya Station every evening. In 1925 the owner died suddenly at work and never came home.",
+        "Hachikō went back to the station to wait for him every day for more than nine years, until his own death. A statue of him stands there now."),
+      card("Clever Hans", "The horse that could do sums",
+        "Around 1900 a German horse named Hans amazed crowds by answering arithmetic questions, tapping out the answers with his hoof.",
+        "An investigation found the truth in 1907. Hans could not count. He was reading tiny, unconscious signals from the people asking, and stopped tapping when they relaxed."),
+      card("Pigeon photography", "Pigeons with cameras",
+        "In 1907 a German pharmacist, Julius Neubronner, strapped tiny automatic cameras to homing pigeons. They took photographs from the air as they flew home.",
+        "Armies took an interest, and it was tested on the battlefield in the First World War, until the rapid rise of aircraft made them lose interest.")
+    ] },
+
   { id: "voyages", title: "Voyages that went wrong", era: "Across the ages", theme: "Gone wrong",
     intro: "Six ships that left port, and what happened to the people on them.",
     cards: [
@@ -240,6 +288,29 @@ window.TOPICS = [
       card("Tomb of Genghis Khan", "The grave nobody can find",
         "Genghis Khan died in 1227. By legend he asked to be buried with no marker of any kind. The site has never been found.",
         "Legend says the funeral escort killed anyone they met on the road, and that horses were driven over the grave to hide it.")
+    ] },
+
+  { id: "medicine", title: "Medicine before it knew better", era: "Across the ages", theme: "Medicine",
+    intro: "A man who lived with a hole through his head, a tonic made of radium, and the doctor who was mocked for washing his hands.",
+    cards: [
+      card("Phineas Gage", "An iron bar through the head",
+        "In 1848 an explosion drove an iron rod more than a metre long straight through the skull of a railway foreman named Phineas Gage.",
+        "He survived, and was talking within minutes. He lived another 12 years. Friends said his personality had changed, and his case reshaped what doctors knew about the brain."),
+      card("Ignaz Semmelweis", "Mocked for washing his hands",
+        "In 1847 the Hungarian doctor Ignaz Semmelweis found that deaths on his maternity ward fell from 18 per cent to under 2 when doctors washed their hands before treating patients.",
+        "Other doctors were offended by the idea that they were the problem, and rejected it. He died in an asylum in 1865, years before he was proved right."),
+      card("Bloodletting", "Bled to cure almost anything",
+        "For more than 2,000 years doctors treated illness by draining blood from the patient. It was the standard remedy for fevers, headaches and much else.",
+        "It was generally useless and cost patients a great deal of blood. A leading medical textbook was still recommending it in 1923."),
+      card("Radithor", "The tonic made of radium",
+        "In the 1920s you could buy Radithor, a health drink made of radium dissolved in water. It was sold as a cure for all sorts of ills.",
+        "A wealthy American, Eben Byers, drank about 1,400 bottles. He died in 1932 of the cancers it caused, and was buried in a lead-lined coffin."),
+      card("Lobotomy", "A Nobel Prize for the lobotomy",
+        "The lobotomy cut connections in the front of the brain to treat mental illness. Its inventor was awarded the Nobel Prize in 1949.",
+        "About 40,000 people were operated on in the United States alone, and many were left severely disabled. The practice had largely stopped by the late 1970s."),
+      card("Trepanning", "The oldest operation there is",
+        "Trepanning means cutting a hole in the skull of a living person. It may be the oldest surgical operation for which there is physical evidence.",
+        "More than 1,500 Stone Age skulls with such holes have been found. On about 70 per cent of them the bone has healed, which means the patient survived.")
     ] },
 
   { id: "unsolved", title: "Still unsolved", era: "Across the ages", theme: "Mysteries",
@@ -564,3 +635,45 @@ window.TOPICS = [
         "Oil still seeps from the wreck every day. Survivors of her crew were allowed to have their ashes placed inside the ship.")
     ] }
 ];
+
+// The pick screen shows eras in these groups. An era not listed here appears under "More".
+window.ERA_GROUPS = [
+  { name: "Ancient world", eras: ["Ancient Egypt", "Ancient Greece", "Ancient Rome", "The ancient Americas"] },
+  { name: "Middle Ages", eras: ["The Vikings", "The Crusades", "The Middle Ages", "The Mongol Empire", "Samurai Japan"] },
+  { name: "1500s to 1900s", eras: ["The age of pirates", "1800s and 1900s"] },
+  { name: "The 20th century", eras: ["World War I", "World War II", "The Cold War", "The Space Race", "Vietnam War"] },
+  { name: "All of history", eras: ["Across the ages"] }
+];
+
+// Card article -> article to take the photograph from.
+const PHOTOS = {
+  "University of Oxford": "Radcliffe Camera",
+  "Nintendo": "Hanafuda",
+  "Harrison Ruffin Tyler": "John Tyler",
+  "Helen Viola Jackson": "American Civil War",
+  "Ostracism": "Ostracon",
+  "Centralia, Pennsylvania": "Centralia mine fire",
+  "Franklin's lost expedition": "HMS Erebus (1826)",
+  "Operation Mincemeat": "Ewen Montagu",
+  "Yam (route)": "Military of the Mongol Empire",
+  "The Just Judges": "Ghent Altarpiece",
+  "Tsutomu Yamaguchi": "Atomic bombings of Hiroshima and Nagasaki",
+  "Voskhod 2": "Alexei Leonov",
+  "Third Imperial Egg": "Fabergé egg",
+  "Mines in the Battle of Messines (1917)": "Spanbroekmolen",
+  "Ghost Army": "Dummy tank",
+  "Black Death": "Plague doctor costume",
+  "Knights Templar": "Temple Church",
+  "Penicillin": "Alexander Fleming",
+  "Third Crusade": "Saladin",
+  "Khaemweset": "Pyramid of Djoser",
+  "Operation Wandering Soul": "Bell UH-1 Iroquois",
+  "Glass delusion": "Charles VI of France",
+  "War of the Bucket": "Ghirlandina",
+  "Tutankhamun's meteoric iron dagger": "Tutankhamun",
+  "Tsar Bomba": "Tupolev Tu-95",
+  "Althing": "Þingvellir",
+  "1983 Soviet nuclear false alarm incident": "Stanislav Petrov",
+  "Emu War": "Emu"
+};
+window.TOPICS.forEach((t) => t.cards.forEach((c) => { if (PHOTOS[c.wiki]) c.photo = PHOTOS[c.wiki]; }));

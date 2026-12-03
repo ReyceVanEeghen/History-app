@@ -181,6 +181,7 @@
 
   // ---------- onboarding ----------
   const wikiOf = (card) => (typeof card === "string" ? card : card.wiki);
+  const picOf = (card) => (typeof card === "object" && card.photo) || wikiOf(card); // the article the picture comes from
   const uniq = (key) => [...new Set(TOPICS.map((t) => t[key]))];
   let step = 0, picks = { eras: new Set(), themes: new Set() }, pending = null;
   function showOnboard() {
@@ -194,15 +195,25 @@
     $("onboard-lede").textContent = eras ? "Pick any that interest you. Your feed starts with these." : "Pick any. You can change these later from the You tab.";
     $("onboard-next").textContent = eras ? "Next" : "Start scrolling";
     const box = $("choices"); box.replaceChildren();
-    uniq(eras ? "era" : "theme").forEach((name) => {
+    box.className = eras ? "groups" : "choices";
+    // eras are shown in a few named groups so a long list is easy to scan; themes are one short list
+    const all = uniq(eras ? "era" : "theme"), groups = [];
+    if (eras) {
+      const left = new Set(all);
+      (window.ERA_GROUPS || []).forEach((g) => { const names = g.eras.filter((e) => left.delete(e)); if (names.length) groups.push({ name: g.name, names }); });
+      if (left.size) groups.push({ name: "More", names: [...left] });
+    } else groups.push({ name: "", names: all });
+    groups.forEach((g) => { const into = eras ? el("div", "choices") : box;
+    if (eras) { const wrap = el("section", "group"); wrap.append(el("h2", "group-name", g.name), into); box.append(wrap); }
+    g.names.forEach((name) => {
       const b = el("button", "choice", name); b.type = "button";
       b.setAttribute("aria-pressed", String(set.has(name)));
       b.onclick = () => {
         set.has(name) ? set.delete(name) : set.add(name); b.setAttribute("aria-pressed", String(set.has(name)));
         if (moves()) gsap.fromTo(b, { scale: 0.95 }, { scale: 1, duration: 0.3, ease: "expo.out", clearProps: "transform" });
       };
-      box.append(b);
-    });
+      into.append(b);
+    }); });
     if (moves()) gsap.fromTo(box.children, { autoAlpha: 0, y: 8 }, { autoAlpha: 1, y: 0, duration: 0.4, ease: "expo.out", stagger: 0.02, clearProps: "all" });
   }
   function finishOnboard(skip) {
@@ -329,9 +340,11 @@
   }
   function fillCard(node, cover) {
     const photo = node.querySelector(".photo"), text = node.querySelector(".text"), title = node.dataset.card;
-    summary(title).then((d) => {
-      setPhoto(photo, d.image, d.title, d.size, false, d.backup);
-      if (cover) setPhoto(cover.querySelector(".photo"), d.image, "", d.size, true, d.backup);
+    const other = typeof node.card === "object" && node.card.photo;
+    Promise.all([summary(title), other ? summary(other).catch(() => null) : null]).then(([d, p]) => {
+      const pic = p && p.image ? p : d; // the picture may come from another article; the words and link never do
+      setPhoto(photo, pic.image, d.title, pic.size, false, pic.backup);
+      if (cover) setPhoto(cover.querySelector(".photo"), pic.image, "", pic.size, true, pic.backup);
       const written = typeof node.card === "object";
       if (!written) text.replaceChildren(el("h3", "", d.title), el("p", "desc", d.text || "No description is available for this one."));
       if (d.link && !node.querySelector(".source")) {
@@ -374,7 +387,7 @@
     b.href = "#t-" + t.id;
     body.append(el("span", "row-title", t.title), el("br"), el("span", "row-meta", t.era + ", " + t.cards.length + " photographs"));
     b.append(thumb, body); li.append(b);
-    summary(wikiOf(t.cards[0])).then((d) => { if (d.thumb) { const img = el("img"); img.alt = ""; img.loading = "lazy"; img.width = 72; img.height = 72; img.src = d.thumb; thumb.append(img); } }).catch(() => {});
+    summary(picOf(t.cards[0])).then((d) => { if (d.thumb) { const img = el("img"); img.alt = ""; img.loading = "lazy"; img.width = 72; img.height = 72; img.src = d.thumb; thumb.append(img); } }).catch(() => {});
     return li;
   }
   function renderExplore() {
@@ -396,7 +409,7 @@
     a.href = "#t-" + t.id;
     body.append(el("span", "tile-title", t.title), el("br"), el("span", "tile-meta", t.era === "Across the ages" ? t.theme : t.era));
     a.append(photo, body); li.append(a);
-    summary(wikiOf(t.cards[0])).then((d) => { if (d.thumb) { const img = el("img"); img.alt = ""; img.loading = "lazy"; img.src = d.thumb; photo.append(img); } }).catch(() => {});
+    summary(picOf(t.cards[0])).then((d) => { if (d.thumb) { const img = el("img"); img.alt = ""; img.loading = "lazy"; img.src = d.thumb; photo.append(img); } }).catch(() => {});
     return li;
   }
   function leafMark() {

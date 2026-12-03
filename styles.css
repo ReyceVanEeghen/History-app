@@ -91,6 +91,9 @@ a.btn { display: inline-flex; align-items: center; text-decoration: none; }
 #onboard h1 { font-size: 34px; line-height: 1.08; font-weight: 500; letter-spacing: -0.01em; margin-top: 14px; text-wrap: balance; outline: none; }
 .lede { color: var(--muted); max-width: 34ch; }
 .choices { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.groups { display: grid; gap: 20px; margin-top: 10px; }
+.groups .choices { margin-top: 8px; }
+.group-name { font-size: 15px; font-weight: 500; color: var(--muted); line-height: 1.2; }
 .choice { min-height: 46px; padding: 0 16px; border-radius: 6px; border: 1.5px solid var(--line); background: transparent; font-size: 17px; }
 .choice[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--page); }
 /* Next stays in reach however many choices there are */
