@@ -63,6 +63,14 @@ a.btn { display: inline-flex; align-items: center; text-decoration: none; }
 /* The app is revealed through a round opening that grows from where the crest sat */
 #splash.iris { -webkit-mask-image: radial-gradient(circle at 50% 44%, transparent var(--hole), #000 calc(var(--hole) + 1.5px)); mask-image: radial-gradient(circle at 50% 44%, transparent var(--hole), #000 calc(var(--hole) + 1.5px)); pointer-events: none; }
 
+/* Coming back: the greeting under the crest, and the swipe that lifts the screen away */
+#splash.greeting { animation: none; touch-action: none; user-select: none; -webkit-user-select: none; cursor: pointer; will-change: transform; }
+.greet { margin-top: min(6dvh, 44px); display: grid; gap: 12px; justify-items: center; text-align: center; }
+.greet h1 { font-size: 34px; line-height: 1.1; font-weight: 500; letter-spacing: -0.01em; text-wrap: balance; }
+.greet p { color: var(--on-accent); font-size: 19px; line-height: 1.35; max-width: 26ch; text-wrap: pretty; }
+.swipe-up { margin-top: auto; min-height: 64px; padding: 8px 24px; border: 0; border-radius: 6px; background: transparent; color: var(--page); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 16px; font-weight: 500; }
+.swipe-up svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+
 /* Welcome */
 .welcome-body { margin-top: min(6dvh, 44px); display: grid; gap: 22px; justify-items: center; }
 .welcome-body h1 { font-size: 30px; line-height: 1.12; font-weight: 500; letter-spacing: -0.01em; text-align: center; text-wrap: balance; max-width: 15ch; }
@@ -188,7 +196,10 @@ a.btn { display: inline-flex; align-items: center; text-decoration: none; }
   .crest { margin-top: 2dvh; gap: 10px; }
   .emblem { width: 116px; height: 116px; }
   .wordmark { font-size: 18px; }
-  .welcome-body { margin-top: 3dvh; gap: 14px; }
+  .welcome-body, .greet { margin-top: 3dvh; gap: 14px; }
+  .greet { gap: 8px; }
+  .greet h1 { font-size: 28px; }
+  .greet p { font-size: 17px; }
   .welcome-body h1 { font-size: 25px; max-width: 20ch; }
   .gestures { gap: 8px; font-size: 16px; }
 }

@@ -24,6 +24,13 @@
   const days = new Set(store.get("days", []));
   days.add(dayKey(new Date()));
   store.set("days", [...days].sort().slice(-60));
+  const streak = () => { let run = 0; const back = new Date(); while (days.has(dayKey(back))) { run++; back.setDate(back.getDate() - 1); } return run; };
+
+  // Topics added since this browser last opened the app. They go to the front of the feed and the greeting mentions them.
+  const known = store.get("known", null);
+  const fresh = known ? TOPICS.filter((t) => !known.includes(t.id)) : [];
+  const isFresh = new Set(fresh.map((t) => t.id));
+  store.set("known", TOPICS.map((t) => t.id));
 
   // ---------- the crest: a laurel wreath around HL, drawn leaf by leaf ----------
   function buildEmblem(svg) {
@@ -57,18 +64,21 @@
   // ---------- opening ----------
   // The wreath grows from the bottom up, the letters arrive, then the app is revealed.
   // On a first visit the crest stays where it is and the welcome screen forms around it.
+  // On a return visit to the feed a greeting forms under the crest, and a swipe up lifts the screen away.
   let opened = false, waiting = null;
   function openApp() { opened = true; if (waiting) { arrive(waiting); waiting = null; } }
   function opening() {
-    const node = $("splash"), first = !prefs;
-    if (!first) node.classList.add("returning");
+    const node = $("splash"), first = !prefs, greet = !first && /^(#feed)?$/.test(location.hash);
+    if (greet) node.classList.add("greeting"); else if (!first) node.classList.add("returning");
     const parts = buildEmblem(node.querySelector("svg")), crest = node.querySelector(".crest"), word = node.querySelector(".wordmark");
-    const lines = first ? [...document.querySelectorAll("#welcome .welcome-body > *, #welcome .onboard-actions > *")] : [];
+    const lines = first ? [...document.querySelectorAll("#welcome .welcome-body > *, #welcome .onboard-actions > *")] : greet ? [...node.querySelectorAll(".greet > *, .swipe-up")] : [];
     const finish = () => { node.remove(); openApp(); };
-    if (!moves()) { setTimeout(finish, window.gsap ? 500 : 0); return; }
+    if (greet) greeting(node, () => tl && tl.progress(1));
+    let tl = null;
+    if (!moves()) { if (!greet) setTimeout(finish, window.gsap ? 500 : 0); return; }
     gsap.set(parts.stems, { strokeDasharray: 1, strokeDashoffset: 1 });
     gsap.set(lines, { autoAlpha: 0, y: 16 });
-    const tl = gsap.timeline({ defaults: { ease: "expo.out" }, onComplete: finish });
+    tl = gsap.timeline({ defaults: { ease: "expo.out" }, onComplete: greet ? null : finish });
     tl.to(parts.stems, { strokeDashoffset: 0, duration: 0.8, ease: "power2.out" }, 0)
       .from(parts.leaves, { scale: 0, duration: 0.55, svgOrigin: (i, t) => t.dataset.o, stagger: (i, t) => 0.08 + t.dataset.i * 0.05 }, 0)
       .from(parts.letters, { autoAlpha: 0, scale: 0.88, svgOrigin: "60 60", duration: 0.7 }, 0.5)
@@ -77,6 +87,10 @@
     if (first) {
       tl.to(node, { autoAlpha: 0, duration: 0.3, ease: "power1.out" }, "out")
         .to(lines, { autoAlpha: 1, y: 0, duration: 0.7, stagger: 0.07, clearProps: "all" }, "out+=0.05");
+    } else if (greet) {
+      const arrow = node.querySelector(".swipe-up svg");
+      tl.to(lines, { autoAlpha: 1, y: 0, duration: 0.7, stagger: 0.09, clearProps: "all" }, "out-=0.3")
+        .call(() => gsap.to(arrow, { y: -5, duration: 0.7, ease: "sine.inOut", repeat: -1, yoyo: true }));
     } else {
       tl.call(openApp, null, "out")
         .to(crest, { scale: 0.9, autoAlpha: 0, duration: 0.25, ease: "power2.in" }, "out-=0.15")
@@ -84,7 +98,46 @@
         .call(() => node.classList.add("iris"), null, "out")
         .to(node, { "--hole": Math.ceil(Math.hypot(node.clientWidth, node.clientHeight)) + "px", duration: 0.6, ease: "power2.inOut" }, "out");
     }
-    node.addEventListener("pointerdown", () => tl.progress(1), { once: true }); // tap to skip
+    if (!greet) node.addEventListener("pointerdown", () => tl.progress(1), { once: true }); // tap to skip
+  }
+  // The greeting: says hello, says what is new, and waits for a swipe up (or a tap, a scroll or a key).
+  function greeting(node, skipIntro) {
+    const hour = new Date().getHours(), run = streak();
+    $("greet-title").textContent = hour < 5 ? "Welcome back." : hour < 12 ? "Good morning." : hour < 18 ? "Good afternoon." : "Good evening.";
+    $("greet-line").textContent = fresh.length === 1 ? "New since your last visit: " + fresh[0].title + "."
+      : fresh.length ? fresh.length + " new topics since your last visit. They are first in your feed."
+      : run > 1 ? run + " days in a row. Start swiping and keep learning."
+      : "History is waiting. Swipe to start learning.";
+    node.querySelectorAll("[hidden]").forEach((n) => (n.hidden = false));
+    node.removeAttribute("aria-hidden");
+    const under = [$("feed"), $("tabs")]; under.forEach((n) => (n.inert = true));
+    themeColor("#5A1414");
+    let startY = null, dy = 0, gone = false;
+    const onKey = (e) => { if (["Enter", " ", "ArrowDown", "ArrowUp", "Escape"].includes(e.key)) { e.preventDefault(); leave(); } };
+    function leave() {
+      if (gone) return; gone = true;
+      skipIntro(); removeEventListener("keydown", onKey);
+      under.forEach((n) => (n.inert = false));
+      themeColor("#1B1814"); openApp();
+      const done = () => { if (window.gsap) gsap.killTweensOf(node.querySelectorAll("*")); node.remove(); };
+      if (reduced()) return done();
+      node.style.pointerEvents = "none";
+      node.style.transition = "transform .5s cubic-bezier(.65, 0, .35, 1)";
+      node.style.transform = "translateY(-100%)";
+      setTimeout(done, 540);
+    }
+    node.addEventListener("pointerdown", (e) => { startY = e.clientY; dy = 0; node.style.transition = "none"; });
+    node.addEventListener("pointermove", (e) => { if (startY == null) return; dy = Math.min(0, e.clientY - startY); if (!reduced()) node.style.transform = "translateY(" + dy + "px)"; });
+    const release = () => {
+      if (startY == null) return; startY = null;
+      if (dy < -50 || dy > -8) return leave(); // a real swipe up, or a plain tap
+      node.style.transition = "transform .3s cubic-bezier(.2, .8, .2, 1)"; node.style.transform = "";
+    };
+    node.addEventListener("pointerup", release);
+    node.addEventListener("pointercancel", () => { startY = null; node.style.transition = "transform .3s cubic-bezier(.2, .8, .2, 1)"; node.style.transform = ""; });
+    $("greet-go").onclick = leave;
+    node.addEventListener("wheel", (e) => { if (e.deltaY > 0) leave(); }, { passive: true });
+    addEventListener("keydown", onKey);
   }
 
   // ---------- Wikipedia: photo, description and source for one article ----------
@@ -170,7 +223,7 @@
   // Topics matching the chosen eras and themes come first; everything else follows.
   function ordered() {
     if (!prefs) return TOPICS;
-    const score = (t) => (prefs.eras.includes(t.era) ? 2 : 0) + (prefs.themes.includes(t.theme) ? 1 : 0);
+    const score = (t) => (isFresh.has(t.id) ? 4 : 0) + (prefs.eras.includes(t.era) ? 2 : 0) + (prefs.themes.includes(t.theme) ? 1 : 0);
     return TOPICS.map((t, i) => ({ t, i, s: score(t) })).sort((a, b) => b.s - a.s || a.i - b.i).map((x) => x.t);
   }
   let built = false, watcher = null, arrival = null;
@@ -361,8 +414,7 @@
       const label = el("span", "", name); label.setAttribute("aria-label", name + (on ? ", opened" : key > today ? "" : ", not opened"));
       li.append(leafMark(), label); return li;
     }));
-    let run = 0; const back = new Date(now);
-    while (days.has(dayKey(back))) { run++; back.setDate(back.getDate() - 1); }
+    const run = streak();
     $("streak-line").textContent = run > 1 ? run + " days in a row. One leaf for each day you open " + APP + "." : "Day one. Open " + APP + " tomorrow and the next leaf fills in.";
     const list = TOPICS.filter((t) => saved.has(t.id));
     $("saved-list").replaceChildren(...list.map(tile));
