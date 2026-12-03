@@ -32,6 +32,14 @@
   const isFresh = new Set(fresh.map((t) => t.id));
   store.set("known", TOPICS.map((t) => t.id));
 
+  // Today's topic: one a day, in the order of topics.js, the same for everyone on the same date.
+  // It leads the feed, the greeting names it, and reading it to the last card marks the day as read.
+  const dayNumber = Math.round((new Date().setHours(12, 0, 0, 0) - new Date(2026, 0, 1, 12).getTime()) / 864e5);
+  const daily = TOPICS.length ? TOPICS[((dayNumber % TOPICS.length) + TOPICS.length) % TOPICS.length] : null;
+  const todayKey = dayKey(new Date());
+  const readToday = () => store.get("read", "") === todayKey;
+  const markRead = () => { if (!readToday()) { store.set("read", todayKey); if (current === "you") renderYou(); } };
+
   // ---------- the crest: a laurel wreath around HL, drawn leaf by leaf ----------
   function buildEmblem(svg) {
     svg.setAttribute("viewBox", "0 0 120 120");
@@ -104,11 +112,15 @@
   function greeting(node, skipIntro) {
     const hour = new Date().getHours(), run = streak();
     $("greet-title").textContent = hour < 5 ? "Welcome back." : hour < 12 ? "Good morning." : hour < 18 ? "Good afternoon." : "Good evening.";
-    $("greet-line").textContent = fresh.length === 1 ? "New since your last visit: " + fresh[0].title + "."
-      : fresh.length ? fresh.length + " new topics since your last visit. They are first in your feed."
-      : run > 1 ? run + " days in a row. Start swiping and keep learning."
-      : "History is waiting. Swipe to start learning.";
+    $("greet-line").textContent = !daily ? "History is waiting. Swipe to start learning."
+      : readToday() ? "You have read today's topic. A new one arrives tomorrow."
+      : "Today: " + daily.title + ".";
+    const note = fresh.length === 1 ? "New since your last visit: " + fresh[0].title + "."
+      : fresh.length ? fresh.length + " new topics since your last visit."
+      : run > 1 ? run + " days in a row." : "";
+    $("greet-note").textContent = note;
     node.querySelectorAll("[hidden]").forEach((n) => (n.hidden = false));
+    $("greet-note").hidden = !note;
     node.removeAttribute("aria-hidden");
     const under = [$("feed"), $("tabs")]; under.forEach((n) => (n.inert = true));
     themeColor("#5A1414");
@@ -223,7 +235,7 @@
   // Topics matching the chosen eras and themes come first; everything else follows.
   function ordered() {
     if (!prefs) return TOPICS;
-    const score = (t) => (isFresh.has(t.id) ? 4 : 0) + (prefs.eras.includes(t.era) ? 2 : 0) + (prefs.themes.includes(t.theme) ? 1 : 0);
+    const score = (t) => (t === daily ? 8 : 0) + (isFresh.has(t.id) ? 4 : 0) + (prefs.eras.includes(t.era) ? 2 : 0) + (prefs.themes.includes(t.theme) ? 1 : 0);
     return TOPICS.map((t, i) => ({ t, i, s: score(t) })).sort((a, b) => b.s - a.s || a.i - b.i).map((x) => x.t);
   }
   let built = false, watcher = null, arrival = null;
@@ -309,6 +321,7 @@
       const i = Math.round(slides.scrollLeft / Math.max(1, slides.clientWidth));
       count.textContent = i === 0 ? t.cards.length + " photos" : i + " of " + t.cards.length;
       prev.disabled = i === 0; next.disabled = i === t.cards.length;
+      if (t === daily && i === t.cards.length && slides.clientWidth) markRead();
     };
     slides.addEventListener("scroll", () => requestAnimationFrame(paintPager), { passive: true });
     paintPager();
@@ -416,6 +429,11 @@
     }));
     const run = streak();
     $("streak-line").textContent = run > 1 ? run + " days in a row. One leaf for each day you open " + APP + "." : "Day one. Open " + APP + " tomorrow and the next leaf fills in.";
+    const line = $("today-line"); line.replaceChildren();
+    if (daily) {
+      const a = el("a", "", daily.title); a.href = "#t-" + daily.id;
+      line.append(readToday() ? "You have read today's topic, " : "Today's topic is ", a, readToday() ? ". A new one arrives tomorrow." : ". Swipe to its last card to finish it.");
+    }
     const list = TOPICS.filter((t) => saved.has(t.id));
     $("saved-list").replaceChildren(...list.map(tile));
     $("saved-list").hidden = !list.length; $("saved-empty").hidden = list.length > 0;
@@ -447,4 +465,6 @@
   buildEmblem(document.querySelector("#welcome .emblem"));
   route();
   opening();
+  // Keep a copy of the app, and of the cards already seen, so it opens without a connection.
+  if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
 })();
