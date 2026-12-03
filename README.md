@@ -10,6 +10,7 @@ The name lives in `topics.js` (`APP_NAME`), the `<title>` of `index.html` and `m
 - `styles.css`: the whole look. The six colours and the font at the top are the design system.
 - `topics.js`: the content. Each topic lists Wikipedia article titles; add a topic by copying a block.
 - `app.js`: the app logic.
+- `sw.js`: the offline copy. Keeps the app, and the cards and photographs already seen, so it opens without a connection.
 
 ## Where the photos and text come from
 
