@@ -93,6 +93,14 @@
       <ol class="week" id="week" aria-label="Days you opened History Lane this week"></ol>
       <p class="today-line" id="today-line"></p>
     </div>
+    <div class="block" id="badges-block">
+      <h2>Badges</h2>
+      <p class="interests" id="badge-count"></p>
+      <ul class="badges" id="badge-list"></ul>
+      <h3 class="sub">Collections</h3>
+      <p class="interests">Finish every topic in a group to earn its badge.</p>
+      <ul class="badges" id="collection-list"></ul>
+    </div>
     <div class="block">
       <h2>Saved topics</h2>
       <ul class="grid" id="saved-list"></ul>
@@ -105,6 +113,20 @@
       <h2>Your interests</h2>
       <p class="interests" id="interests"></p>
       <button class="btn" id="reset" type="button">Change eras and topics</button>
+    </div>
+  </section>
+
+  <!-- A badge was earned: shown over the feed a moment after a topic's last card is reached -->
+  <section id="award" class="crest-screen award" hidden role="dialog" aria-modal="true" aria-labelledby="award-title">
+    <div class="badge-art" id="award-art"></div>
+    <div class="greet">
+      <h1 id="award-title">Congratulations.</h1>
+      <p id="award-line"></p>
+      <p class="greet-note" id="award-extra"></p>
+    </div>
+    <div class="onboard-actions">
+      <button class="btn light" id="award-see" type="button">See all your badges</button>
+      <button class="btn quiet" id="award-close" type="button">Keep going</button>
     </div>
   </section>
 

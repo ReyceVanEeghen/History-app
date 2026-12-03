@@ -177,6 +177,22 @@ a.btn { display: inline-flex; align-items: center; text-decoration: none; }
 .tile-meta { font-size: 15px; color: var(--muted); }
 .interests { color: var(--muted); max-width: 40ch; text-wrap: pretty; }
 
+/* Badges: a laurel wreath around the topic's photograph, or around the number of topics in a collection */
+.badges { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px 10px; }
+.badge { display: grid; justify-items: center; align-content: start; gap: 6px; text-align: center; text-decoration: none; color: inherit; font-size: 14px; line-height: 1.2; text-wrap: balance; }
+.badge small { display: block; font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.badge-art { position: relative; width: 84px; height: 84px; color: var(--accent); }
+.badge-art svg { width: 100%; height: 100%; display: block; overflow: visible; }
+.badge-art .hl { font-family: var(--display); font-weight: 700; font-size: 31px; }
+.badge-photo { position: absolute; left: 50%; top: 50%; width: 47%; height: 47%; margin: -23.5% 0 0 -23.5%; border-radius: 50%; overflow: hidden; background: var(--dark); }
+.badge-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; display: block; }
+.badge.locked { color: var(--muted); }
+.badge.locked .badge-art { color: #B9AE9F; }
+.sub { font-size: 18px; line-height: 1.2; font-weight: 500; margin-top: 10px; }
+#award { z-index: 30; }
+.award .badge-art { width: 184px; height: 184px; color: var(--page); margin-top: min(9dvh, 72px); flex: none; }
+.award .greet { margin-top: min(4dvh, 32px); }
+
 /* Tab bar */
 .tabs { position: absolute; left: 0; right: 0; bottom: 0; height: var(--tabs); padding-bottom: env(safe-area-inset-bottom, 0px); display: grid; grid-template-columns: repeat(3, 1fr); background: var(--page); border-top: 1px solid var(--line); }
 .tabs a { display: grid; align-content: center; justify-items: center; gap: 2px; text-decoration: none; font-size: 13px; line-height: 1.2; color: var(--muted); }
@@ -207,6 +223,7 @@ a.btn { display: inline-flex; align-items: center; text-decoration: none; }
   .greet h1 { font-size: 28px; }
   .greet p { font-size: 17px; }
   .greet .greet-note { font-size: 15px; margin-top: 0; }
+  .award .badge-art { width: 120px; height: 120px; margin-top: 2dvh; }
   .welcome-body h1 { font-size: 25px; max-width: 20ch; }
   .gestures { gap: 8px; font-size: 16px; }
 }

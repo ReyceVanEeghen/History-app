@@ -41,7 +41,7 @@
   const markRead = () => { if (!readToday()) { store.set("read", todayKey); if (current === "you") renderYou(); } };
 
   // ---------- the crest: a laurel wreath around HL, drawn leaf by leaf ----------
-  function buildEmblem(svg) {
+  function buildEmblem(svg, mark = "HL") {
     svg.setAttribute("viewBox", "0 0 120 120");
     const mk = (tag, attrs) => { const n = document.createElementNS(NS, tag); for (const k in attrs) n.setAttribute(k, attrs[k]); svg.append(n); return n; };
     const stems = ["M64.3 100.8A41 41 0 0 1 47.3 21", "M55.7 100.8A41 41 0 0 0 72.7 21"].map((d) =>
@@ -63,8 +63,8 @@
         else { leaf(B, lean(1), 15, 3.3, i, flip); leaf(B, lean(-1), 12.5, 3, i, flip); }
       });
     }
-    const letters = mk("text", { x: 60, y: 71, "text-anchor": "middle", fill: "currentColor", class: "hl" });
-    letters.textContent = "HL";
+    const letters = mark ? mk("text", { x: 60, y: 71, "text-anchor": "middle", fill: "currentColor", class: "hl" }) : null;
+    if (letters) letters.textContent = mark;
     return { stems, leaves, letters };
   }
   const themeColor = (c) => { const m = document.querySelector('meta[name="theme-color"]'); if (m) m.content = c; };
@@ -253,6 +253,7 @@
   // The one piece of motion: when a topic lands, its photo settles and its title rises once.
   function arrive(sec) {
     if (!opened) { waiting = waiting || sec; return; } // hold the first topic's entrance until the opening has finished
+    if (pendingAward && pendingAward.t.id !== sec.dataset.id) celebrate(); // moved on from a topic just finished
     if (!moves()) return;
     const img = sec.querySelector(".cover .photo img"), lines = sec.querySelectorAll(".cover .text > *");
     if (img) gsap.fromTo(img, { scale: 1.07 }, { scale: 1, duration: 1.1, ease: "expo.out", overwrite: "auto" });
@@ -333,6 +334,8 @@
       count.textContent = i === 0 ? t.cards.length + " photos" : i + " of " + t.cards.length;
       prev.disabled = i === 0; next.disabled = i === t.cards.length;
       if (t === daily && i === t.cards.length && slides.clientWidth) markRead();
+      if (i === t.cards.length && slides.clientWidth) complete(t);
+      else if (pendingAward && pendingAward.t === t) celebrate();
     };
     slides.addEventListener("scroll", () => requestAnimationFrame(paintPager), { passive: true });
     paintPager();
@@ -393,6 +396,79 @@
     requestAnimationFrame(() => { const s = $("t-" + id); if (s) { s.scrollIntoView(); s.querySelector(".slides").scrollLeft = 0; } });
   }
 
+  // ---------- badges ----------
+  // Reading a topic to its last card earns that topic's badge. Finishing every topic in an era or a theme
+  // that has more than one earns a collection badge. Kept in this browser, like saved topics.
+  const done = new Set(store.get("done", []));
+  const badgeName = (t) => (t.era !== "Across the ages" && TOPICS.filter((x) => x.era === t.era).length === 1 ? t.era : t.title);
+  const COLLECTIONS = [...uniq("era").filter((n) => n !== "Across the ages").map((name) => ({ key: "era", name })), ...uniq("theme").map((name) => ({ key: "theme", name }))]
+    .map((c) => ({ name: c.name, topics: TOPICS.filter((t) => t[c.key] === c.name) })).filter((c) => c.topics.length > 1);
+  const whole = (c) => c.topics.every((t) => done.has(t.id));
+  // The badge itself: the wreath, with the topic's photograph inside once it is earned.
+  function badgeArt(box, item, earned) {
+    const svg = document.createElementNS(NS, "svg"); svg.setAttribute("aria-hidden", "true"); box.append(svg);
+    const parts = buildEmblem(svg, item.topics ? String(item.topics.length) : "");
+    if (!item.topics && earned) {
+      const photo = el("span", "badge-photo"); box.append(photo); parts.photo = photo;
+      // the first card that has a photograph
+      const tryCard = (i) => { if (i < item.cards.length) summary(wikiOf(item.cards[i])).then((d) => {
+        const src = d.thumb || d.backup || d.image; if (!src) return tryCard(i + 1);
+        const img = el("img"); img.alt = ""; img.onerror = () => { img.remove(); tryCard(i + 1); }; img.src = src; photo.append(img);
+      }).catch(() => tryCard(i + 1)); };
+      tryCard(0);
+    }
+    return parts;
+  }
+  let pendingAward = null, awardTimer = 0;
+  function complete(t) {
+    if (done.has(t.id)) return;
+    const before = COLLECTIONS.filter(whole);
+    done.add(t.id); store.set("done", [...done]);
+    pendingAward = { t, won: COLLECTIONS.filter((c) => whole(c) && !before.includes(c)) };
+    // leave time to read the last card; moving on sooner shows it at once
+    clearTimeout(awardTimer); awardTimer = setTimeout(celebrate, 4000);
+  }
+  function celebrate() {
+    clearTimeout(awardTimer);
+    const a = pendingAward, node = $("award"); if (!a) return; pendingAward = null;
+    const art = $("award-art"); art.replaceChildren();
+    const parts = badgeArt(art, a.t, true), name = badgeName(a.t), earned = TOPICS.filter((t) => done.has(t.id)).length;
+    $("award-line").textContent = "You completed " + name + " and earned its badge.";
+    $("award-extra").textContent = a.won.length ? "That also finishes the " + listOf(a.won.map((c) => c.name)) + (a.won.length > 1 ? " collections." : " collection.")
+      : earned + " of " + TOPICS.length + " badges earned.";
+    const under = ["feed", "explore", "you", "tabs"].map($); under.forEach((n) => (n.inert = true));
+    node.hidden = false; themeColor("#5A1414");
+    if (navigator.vibrate) navigator.vibrate([12, 60, 12]);
+    const close = (toBadges) => {
+      node.hidden = true; under.forEach((n) => (n.inert = false)); removeEventListener("keydown", onKey);
+      themeColor(current === "feed" ? "#1B1814" : "#F3EEE6");
+      if (toBadges) { location.hash = "#you"; show("you"); renderYou(); $("badges-block").scrollIntoView(); }
+    };
+    const onKey = (e) => { if (e.key === "Escape") close(false); };
+    addEventListener("keydown", onKey);
+    $("award-see").onclick = () => close(true); $("award-close").onclick = () => close(false);
+    $("award-see").focus({ preventScroll: true });
+    if (!moves()) return;
+    const lines = node.querySelectorAll(".greet > *, .onboard-actions > *");
+    gsap.set(parts.stems, { strokeDasharray: 1, strokeDashoffset: 1 });
+    gsap.timeline({ defaults: { ease: "expo.out" } })
+      .fromTo(node, { autoAlpha: 0 }, { autoAlpha: 1, duration: 0.25, ease: "power1.out", clearProps: "opacity,visibility" }, 0)
+      .to(parts.stems, { strokeDashoffset: 0, duration: 0.8, ease: "power2.out" }, 0.1)
+      .from(parts.leaves, { scale: 0, duration: 0.55, svgOrigin: (i, n) => n.dataset.o, stagger: (i, n) => 0.18 + n.dataset.i * 0.05 }, 0)
+      .fromTo(parts.photo, { scale: 0.6, autoAlpha: 0 }, { scale: 1, autoAlpha: 1, duration: 0.7, ease: "back.out(1.6)", clearProps: "all" }, 0.45)
+      .fromTo(lines, { autoAlpha: 0, y: 16 }, { autoAlpha: 1, y: 0, duration: 0.7, stagger: 0.08, clearProps: "all" }, 0.7);
+  }
+  function badgeItem(item) {
+    const group = !!item.topics, got = group ? whole(item) : done.has(item.id);
+    const li = el("li"), box = el(group ? "div" : "a", "badge" + (got ? "" : " locked")), art = el("span", "badge-art");
+    if (!group) box.href = "#t-" + item.id;
+    badgeArt(art, item, got);
+    const label = el("span", "", group ? item.name : badgeName(item));
+    if (group) label.append(el("small", "", got ? "Complete" : item.topics.filter((t) => done.has(t.id)).length + " of " + item.topics.length));
+    else if (!got) { const hid = el("span", "", ", not earned yet"); hid.style.cssText = "position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)"; label.append(hid); }
+    box.append(art, label); li.append(box); return li;
+  }
+
   // ---------- explore and you ----------
   let eraFilter = "";
   function row(t) {
@@ -447,6 +523,10 @@
       const a = el("a", "", daily.title); a.href = "#t-" + daily.id;
       line.append(readToday() ? "You have read today's topic, " : "Today's topic is ", a, readToday() ? ". A new one arrives tomorrow." : ". Swipe to its last card to finish it.");
     }
+    const earned = TOPICS.filter((t) => done.has(t.id)), byGot = (got) => (a, b) => got(b) - got(a);
+    $("badge-count").textContent = earned.length ? earned.length + " of " + TOPICS.length + " earned. Read a topic to its last card to earn its badge." : "Read any topic to its last card to earn its badge.";
+    $("badge-list").replaceChildren(...[...TOPICS].sort(byGot((t) => done.has(t.id))).map(badgeItem));
+    $("collection-list").replaceChildren(...[...COLLECTIONS].sort(byGot(whole)).map(badgeItem));
     const list = TOPICS.filter((t) => saved.has(t.id));
     $("saved-list").replaceChildren(...list.map(tile));
     $("saved-list").hidden = !list.length; $("saved-empty").hidden = list.length > 0;
