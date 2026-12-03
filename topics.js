@@ -129,6 +129,29 @@ window.TOPICS = [
         "The paint wore off over two thousand years. Researchers now study the faint traces that remain and rebuild what the statues looked like.")
     ] },
 
+  { id: "alexander", title: "Alexander never lost a battle", era: "Ancient Greece", theme: "Conquerors",
+    intro: "A king at 20, ruler of the known world by 30, dead at 32. Nobody knows where he is buried.",
+    cards: [
+      card("Alexander the Great", "King at 20, dead at 32",
+        "Alexander became king of Macedon in 336 BC, aged 20. As a boy he had been taught by the philosopher Aristotle.",
+        "In the next twelve years he conquered an empire that ran from Greece to India. He is not known to have lost a single battle."),
+      card("Gordian Knot", "He cut the knot",
+        "In the city of Gordium stood an old wagon tied to a post with a knot nobody could undo. A prophecy said whoever loosened it would rule Asia.",
+        "Alexander came through in 333 BC. In the best-known version he drew his sword and sliced it in half. People still speak of cutting the Gordian knot when someone solves a hard problem by force."),
+      card("Siege of Tyre (332 BC)", "He turned an island into a peninsula",
+        "The city of Tyre stood on an island about a kilometre off the coast, behind high walls. Alexander had no way to reach it, so he built a road through the sea.",
+        "The siege took seven months. Sand has piled up against his causeway ever since, and Tyre has been joined to the mainland for more than two thousand years."),
+      card("Alexandria", "He named cities after himself",
+        "Alexander founded or renamed about twenty cities on his march and called most of them Alexandria.",
+        "The one in Egypt, founded in 331 BC, grew into one of the greatest cities of the ancient world, home to a famous library and a lighthouse counted among the seven wonders."),
+      card("Bucephalus", "A city for his horse",
+        "Alexander rode the same horse, Bucephalus, through most of his campaigns. It died after his last great battle, in what is now Pakistan, in 326 BC.",
+        "He founded a city on the spot and named it Bucephala. The ancient writer Plutarch says he also named a city after his dog, Peritas."),
+      card("Tomb of Alexander the Great", "The most famous lost tomb",
+        "Alexander died in Babylon in 323 BC after about twelve days of fever. He was 32. One of his generals, Ptolemy, seized the body on its way home and took it to Egypt.",
+        "The tomb in Alexandria drew visitors for centuries, Julius Caesar among them. Then the records stop. Nobody knows where it is, and more than a hundred searches have failed to find it.")
+    ] },
+
   { id: "pirates", title: "Pirates, the real story", era: "The age of pirates", theme: "Strange but true",
     intro: "The most successful pirate in history was a woman, pirates had injury insurance, and almost nobody walked the plank.",
     cards: [
@@ -173,6 +196,29 @@ window.TOPICS = [
       card("Appian Way", "Six thousand crosses",
         "When the slave revolt led by Spartacus was crushed in 71 BC, Rome crucified about 6,000 captured rebels.",
         "The crosses lined the Appian Way, the main road south from Rome, for nearly 200 kilometres. You can still walk stretches of its original paving.")
+    ] },
+
+  { id: "punic-wars", title: "Rome against Carthage", era: "Ancient Rome", theme: "Great wars",
+    intro: "Three wars over 118 years, elephants in the Alps, and a city wiped off the map.",
+    cards: [
+      card("First Punic War", "Rome copied a shipwreck",
+        "When Rome went to war with Carthage in 264 BC, Carthage ruled the sea and Rome had almost no warships. The historian Polybius says the Romans copied an enemy ship that had run aground.",
+        "By his account they built 120 ships in two months, while the crews practised rowing on benches set up on dry land. The war lasted 23 years."),
+      card("Corvus (boarding device)", "A bridge with a spike",
+        "The Romans were better soldiers than sailors, so they fitted their ships with a boarding bridge about 11 metres long, with a heavy iron spike under the far end.",
+        "It was dropped onto an enemy deck and stuck fast, and the soldiers marched across. Rome won its first big sea battle with it, at Mylae in 260 BC."),
+      card("Hannibal's crossing of the Alps", "Elephants over the Alps",
+        "In 218 BC the Carthaginian general Hannibal marched from Spain into Italy the way nobody expected: over the Alps, in autumn, with 37 war elephants.",
+        "The crossing took about two weeks and cost him a large part of his army. Nearly all of the elephants were dead by the end of that winter."),
+      card("Battle of Cannae", "Rome's worst day",
+        "At Cannae in 216 BC Hannibal faced a Roman army far larger than his own. He let his centre fall back, then closed in from both sides and behind.",
+        "Ancient writers put the Roman dead at 50,000 or more in one afternoon. Army officers still study the battle. Rome refused to make peace."),
+      card("Quintus Fabius Maximus Verrucosus", "The general who would not fight",
+        "The Roman commander Fabius refused to meet Hannibal in open battle. He shadowed him, cut off his supplies and waited.",
+        "Romans mocked him as the Delayer. After Cannae the nickname became a title of honour. Wearing an enemy down while avoiding battle is still called a Fabian strategy."),
+      card("Siege of Carthage (Third Punic War)", "Carthage must be destroyed",
+        "The Roman senator Cato is said to have ended every speech, whatever the subject, by saying Carthage must be destroyed. In 146 BC, after a three-year siege, it was.",
+        "The city was burned and about 50,000 survivors were sold into slavery. The story that Rome ploughed salt into the ground is a modern invention. No ancient writer mentions it.")
     ] },
 
   { id: "animals", title: "Animals that made history", era: "1800s and 1900s", theme: "Animals",
@@ -290,6 +336,29 @@ window.TOPICS = [
         "Legend says the funeral escort killed anyone they met on the road, and that horses were driven over the grave to hide it.")
     ] },
 
+  { id: "caesar", title: "Julius Caesar, the real story", era: "Ancient Rome", theme: "Conquerors",
+    intro: "Kidnapped by pirates, 23 stab wounds, and a calendar you are still using.",
+    cards: [
+      card("Cilician pirates", "He told his kidnappers to ask for more",
+        "In 75 BC pirates captured Caesar, then about 25, and set a ransom of 20 talents of silver. Ancient writers say he laughed and told them he was worth 50.",
+        "He spent 38 days as their prisoner and joked that he would come back and crucify them. Once the ransom was paid he raised a fleet, caught them, and did."),
+      card("Siege of Alesia", "A wall around a wall",
+        "In 52 BC Caesar trapped the Gallic leader Vercingetorix in the hill fort of Alesia and ringed it with about 16 kilometres of ditches and towers.",
+        "When a relief army arrived, he built a second ring facing outwards, about 21 kilometres long, and fought off both sides from in between. Gaul stayed Roman for 500 years."),
+      card("Crossing the Rubicon", "The point of no return",
+        "In January 49 BC Caesar led a legion across the Rubicon, a small river in northern Italy. Bringing an army over it towards Rome was against the law, and it meant civil war.",
+        "He is said to have quoted a line from a Greek play: let the die be cast. Crossing the Rubicon still means going past the point of no return."),
+      card("Julian calendar", "He fixed the calendar",
+        "By Caesar's time the Roman calendar had drifted about three months out of step with the seasons. To reset it, he made the year 46 BC last 445 days.",
+        "His new calendar had 365 days and a leap day every four years. The month of July is named after him. With one small correction made in 1582, it is the calendar in use today."),
+      card("Assassination of Julius Caesar", "Twenty-three wounds, one fatal",
+        "On 15 March 44 BC a group of about 60 senators surrounded Caesar at a meeting of the Senate and stabbed him 23 times.",
+        "A doctor who examined the body judged that only one wound, to the chest, had killed him. It is one of the earliest post-mortem reports on record."),
+      card("Caesar (title)", "His name became a job",
+        "Caesar was a family name. After his death Rome's emperors took it as a title, and it spread far beyond Rome.",
+        "The German word Kaiser and the Russian word tsar both come from it. The last tsar to reign was Simeon II of Bulgaria, who lost his throne in 1946, almost 2,000 years after Caesar died.")
+    ] },
+
   { id: "medicine", title: "Medicine before it knew better", era: "Across the ages", theme: "Medicine",
     intro: "A man who lived with a hole through his head, a tonic made of radium, and the doctor who was mocked for washing his hands.",
     cards: [
@@ -334,6 +403,29 @@ window.TOPICS = [
       card("Wow! signal", "72 seconds from space",
         "In 1977 a radio telescope in Ohio picked up a powerful signal from deep space that lasted 72 seconds. The astronomer who saw the printout circled it and wrote \"Wow!\"",
         "It had the hallmarks expected of a signal from another world, and it has never been heard again. In 2024 researchers proposed a natural cause: a hydrogen cloud suddenly lit up by a star.")
+    ] },
+
+  { id: "napoleon", title: "Napoleon was not who you think", era: "The age of Napoleon", theme: "Conquerors",
+    intro: "He was not short, he was not born French, and he lies inside six coffins.",
+    cards: [
+      card("Maison Bonaparte", "He was barely born French",
+        "Napoleon was born in 1769 on the island of Corsica, which France had acquired from the Italian city of Genoa only the year before.",
+        "His name at birth was Napoleone Buonaparte. He grew up speaking Corsican and Italian, and spoke French with an accent all his life."),
+      card("Napoleon", "He was not short",
+        "Napoleon stood about 1.69 metres, or five foot six and a half. That was average or a little above for a Frenchman of his day.",
+        "His height was recorded in French units, which were longer than English ones, so it sounded smaller in English. British cartoonists, who drew him as a tiny man having tantrums, did the rest."),
+      card("Rosetta Stone", "His soldiers found the Rosetta Stone",
+        "When Napoleon invaded Egypt in 1798 he took more than 150 scholars and scientists with him. The next year his soldiers dug up a slab of stone carved in three scripts.",
+        "It became the key to reading Egyptian hieroglyphs. The British took it when they beat the French in Egypt, and it has been in the British Museum since 1802."),
+      card("Coronation of Napoleon", "He crowned himself",
+        "On 2 December 1804, in Notre-Dame in Paris, Napoleon became Emperor of the French. The Pope had come from Rome for the ceremony. Napoleon put the crown on his own head.",
+        "The official painting of the day is almost ten metres wide. It shows his mother looking on from a balcony. She was not there."),
+      card("Napoleonic Code", "The laws outlasted the empire",
+        "In 1804 Napoleon replaced France's patchwork of local laws with a single book of law, written in plain language. He sat in on many of the sessions that drafted it.",
+        "It is still the basis of French civil law, and it shaped the law of dozens of other countries. In exile he said it would be remembered longer than his battles."),
+      card("Napoleon's tomb", "Six coffins, one inside the other",
+        "Napoleon died in 1821, aged 51, a British prisoner on Saint Helena, an island in the South Atlantic nearly 2,000 kilometres from the nearest mainland.",
+        "His body was brought back to Paris in 1840. It lies under the dome of Les Invalides inside six coffins, one within another, in a tomb of red stone.")
     ] },
 
   { id: "ww2-machines", title: "The war that was stranger than fiction", era: "World War II", theme: "Strange but true",
@@ -403,6 +495,29 @@ window.TOPICS = [
       card("Battle of Shiroyama", "Swords against an army",
         "In 1877 the last samurai rebels made their stand on a hill called Shiroyama. About 500 of them faced an imperial army of 30,000 with modern guns.",
         "On 24 September the survivors drew their swords and charged downhill. They were wiped out. The age of the samurai ended that morning.")
+    ] },
+
+  { id: "napoleonic-wars", title: "The wars of Napoleon", era: "The age of Napoleon", theme: "Great wars",
+    intro: "Half a continent sold to pay for it, an admiral shipped home in brandy, and how the tin can began.",
+    cards: [
+      card("Louisiana Purchase", "He sold the middle of America",
+        "In 1803 Napoleon needed money for war with Britain. He sold France's land in North America to the United States for 15 million dollars.",
+        "The deal roughly doubled the size of the United States. It worked out at about three cents an acre."),
+      card("Battle of Trafalgar", "An admiral in a barrel of brandy",
+        "On 21 October 1805 a British fleet of 27 ships under Horatio Nelson met 33 French and Spanish ships off Cape Trafalgar. It took or destroyed more than half of them and lost none.",
+        "Nelson was shot by a French marksman and died three hours later. His body was sent home preserved in a cask of brandy. Britain ruled the seas for the next hundred years."),
+      card("Battle of Austerlitz", "The trap at Austerlitz",
+        "Six weeks after Trafalgar, Napoleon faced the armies of Russia and Austria. He gave up the high ground and made his right flank look weak, to tempt them into attacking it.",
+        "They did, and he broke through their centre. It was 2 December 1805, a year to the day after his coronation. The Holy Roman Empire, about a thousand years old, was dissolved months later."),
+      card("Nicolas Appert", "The war that invented tinned food",
+        "Napoleon's armies were hard to feed, and the French government offered 12,000 francs to anyone who could keep food from spoiling. A Paris confectioner, Nicolas Appert, won it in 1810.",
+        "He sealed food in glass jars and boiled them. Nobody knew why it worked until Louis Pasteur, half a century later. The same year an Englishman patented the tin can."),
+      card("French invasion of Russia", "The march to Moscow",
+        "In June 1812 Napoleon led an army of around half a million men into Russia. He reached Moscow in September and found it almost empty. Then it burned.",
+        "No surrender came, and he turned back as winter set in. Hunger, cold, disease and Russian attacks destroyed the army. Perhaps one man in five came back."),
+      card("Battle of Waterloo", "A hundred days",
+        "In 1814 Napoleon was beaten and sent to rule the small island of Elba. He escaped after ten months, landed in France, and won the country back without firing a shot.",
+        "His return lasted about a hundred days. It ended on 18 June 1815 at Waterloo, in what is now Belgium. Teeth pulled from the dead were sold to denture makers, and were known as Waterloo teeth.")
     ] },
 
   { id: "medieval", title: "The Middle Ages were wild", era: "The Middle Ages", theme: "Strange but true",
@@ -640,7 +755,7 @@ window.TOPICS = [
 window.ERA_GROUPS = [
   { name: "Ancient world", eras: ["Ancient Egypt", "Ancient Greece", "Ancient Rome", "The ancient Americas"] },
   { name: "Middle Ages", eras: ["The Vikings", "The Crusades", "The Middle Ages", "The Mongol Empire", "Samurai Japan"] },
-  { name: "1500s to 1900s", eras: ["The age of pirates", "1800s and 1900s"] },
+  { name: "1500s to 1900s", eras: ["The age of pirates", "The age of Napoleon", "1800s and 1900s"] },
   { name: "The 20th century", eras: ["World War I", "World War II", "The Cold War", "The Space Race", "Vietnam War"] },
   { name: "All of history", eras: ["Across the ages"] }
 ];
@@ -674,6 +789,11 @@ const PHOTOS = {
   "Tsar Bomba": "Tupolev Tu-95",
   "Althing": "Þingvellir",
   "1983 Soviet nuclear false alarm incident": "Stanislav Petrov",
-  "Emu War": "Emu"
+  "Emu War": "Emu",
+  "First Punic War": "Olympias (trireme)",
+  "Siege of Tyre (332 BC)": "Tyre, Lebanon",
+  "Alexandria": "Lighthouse of Alexandria",
+  "Caesar (title)": "Nicholas II",
+  "Louisiana Purchase": "Thomas Jefferson"
 };
 window.TOPICS.forEach((t) => t.cards.forEach((c) => { if (PHOTOS[c.wiki]) c.photo = PHOTOS[c.wiki]; }));
