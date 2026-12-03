@@ -58,7 +58,7 @@
   // ---------- onboarding ----------
   const wikiOf = (card) => (typeof card === "string" ? card : card.wiki);
   const uniq = (key) => [...new Set(TOPICS.map((t) => t[key]))];
-  let step = 0, picks = { eras: new Set(), themes: new Set() };
+  let step = 0, picks = { eras: new Set(), themes: new Set() }, pending = null;
   function showOnboard() {
     step = 0; picks = { eras: new Set(prefs ? prefs.eras : []), themes: new Set(prefs ? prefs.themes : []) };
     renderStep(); show("onboard");
@@ -78,7 +78,9 @@
   }
   function finishOnboard(skip) {
     prefs = skip ? { eras: [], themes: [] } : { eras: [...picks.eras], themes: [...picks.themes] };
-    store.set("prefs", prefs); built = false; location.hash = "#feed"; route();
+    store.set("prefs", prefs); built = false;
+    // a shared link to one topic still opens that topic after the first-run questions
+    location.hash = pending || "#feed"; pending = null; route();
   }
   $("onboard-next").onclick = () => { if (step === 0) { step = 1; renderStep(); $("onboard").scrollTop = 0; } else finishOnboard(false); };
   $("onboard-skip").onclick = () => finishOnboard(true);
@@ -122,7 +124,7 @@
   function topicSection(t) {
     const sec = el("section", "topic"); sec.id = "t-" + t.id; sec.dataset.id = t.id;
     sec.setAttribute("aria-label", t.title);
-    const slides = el("div", "slides"); slides.tabIndex = 0;
+    const slides = el("div", "slides"); slides.tabIndex = 0; slides.setAttribute("role", "group");
     slides.setAttribute("aria-label", t.title + ", " + t.cards.length + " photos. Use left and right arrow keys.");
     // cover
     const cover = slide(); cover.root.classList.add("cover");
@@ -254,7 +256,7 @@
     document.querySelectorAll(".tabs a").forEach((a) => (a.dataset.tab === name ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current")));
   }
   function route() {
-    if (!prefs) return showOnboard();
+    if (!prefs) { if (/^#t-/.test(location.hash)) pending = location.hash; return showOnboard(); }
     const name = (location.hash || "#feed").slice(1);
     if (name.startsWith("t-") && TOPICS.some((t) => "t-" + t.id === name)) return openTopic(name.slice(2));
     if (name === "explore") { show("explore"); renderExplore(); }
