@@ -123,30 +123,34 @@
       <h2>Account</h2>
       <p class="interests" id="account-line"></p>
       <button class="btn" id="account-action" type="button">Sign in</button>
+      <button class="btn quiet" id="account-delete" type="button" hidden>Delete my account</button>
     </div>
   </section>
 
-  <!-- Sign in: slides up when someone taps Save while signed out. Step 1 asks for an email, step 2 for the code sent to it. -->
+  <!-- Account sheet: slides up when someone taps Save while signed out. One form creates an account or signs in;
+       a second confirms deleting the account. -->
   <dialog id="signin" class="sheet" aria-labelledby="signin-title">
-    <form id="signin-email" novalidate>
-      <h2 id="signin-title">Sign in to save this</h2>
+    <form id="signin-form" novalidate>
+      <h2 id="signin-title">Create an account to save this</h2>
       <p class="sheet-lede">Your saved topics, badges and reading log stay with your account, on any phone.</p>
       <label class="field"><span>Email</span>
         <input id="signin-address" name="email" type="email" autocomplete="email" inputmode="email" spellcheck="false" autocapitalize="none" required>
       </label>
-      <p class="sheet-error" id="signin-email-error" role="alert" hidden></p>
-      <button class="btn primary" type="submit" id="signin-send">Email me a code</button>
+      <label class="field"><span id="signin-pass-label">Choose a password (8 characters or more)</span>
+        <input id="signin-pass" name="password" type="password" autocomplete="new-password" minlength="8" required>
+      </label>
+      <label class="check"><input id="signin-show" type="checkbox"> Show password</label>
+      <p class="sheet-error" id="signin-error" role="alert" hidden></p>
+      <button class="btn primary" type="submit" id="signin-go">Create account</button>
+      <button class="btn quiet" type="button" id="signin-switch">I already have an account</button>
       <button class="btn quiet" type="button" id="signin-close">Not now</button>
     </form>
-    <form id="signin-code" novalidate hidden>
-      <h2 id="signin-code-title" tabindex="-1">Check your email</h2>
-      <p class="sheet-lede" id="signin-sent"></p>
-      <label class="field"><span>6-digit code</span>
-        <input id="signin-digits" name="code" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="6" pattern="[0-9]*" required>
-      </label>
-      <p class="sheet-error" id="signin-code-error" role="alert" hidden></p>
-      <button class="btn primary" type="submit" id="signin-verify">Sign in</button>
-      <button class="btn quiet" type="button" id="signin-back">Use a different email</button>
+    <form id="delete-form" novalidate hidden>
+      <h2 id="delete-title" tabindex="-1">Delete your account?</h2>
+      <p class="sheet-lede">This removes your account and everything kept with it: saved topics, badges and reading log. It cannot be undone.</p>
+      <p class="sheet-error" id="delete-error" role="alert" hidden></p>
+      <button class="btn danger" type="submit" id="delete-go">Delete my account</button>
+      <button class="btn" type="button" id="delete-cancel">Keep my account</button>
     </form>
   </dialog>
 

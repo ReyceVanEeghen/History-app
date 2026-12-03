@@ -243,4 +243,9 @@ a.btn { display: inline-flex; align-items: center; text-decoration: none; }
 .sheet-error { color: #8A1C1C; }
 .sheet .btn { width: 100%; justify-content: center; }
 .sheet .btn[disabled] { opacity: 0.6; }
-#signin-digits { letter-spacing: 0.3em; font-variant-numeric: tabular-nums; }
+.check { display: flex; align-items: center; gap: 10px; min-height: 44px; font-size: 16px; color: var(--muted); }
+.check input { width: 20px; height: 20px; accent-color: var(--accent); }
+.btn.danger { background: #8A1C1C; border-color: #8A1C1C; color: #FFFFFF; font-weight: 600; }
+@media (hover: hover) { .btn.danger:hover { background: #701515; border-color: #701515; } }
+.sheet .check { margin: -6px 0; }
+#account-delete { justify-self: start; padding-left: 0; }

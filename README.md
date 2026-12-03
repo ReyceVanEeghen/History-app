@@ -30,9 +30,11 @@ To turn them on:
 
 1. Create a project at supabase.com.
 2. In the SQL editor, run `supabase/schema.sql`. It creates one table, `progress`, where each person can only read and write their own row.
-3. In Authentication > Email Templates > Magic Link, put `{{ .Token }}` in the message so the email shows the 6-digit code, for example: `Your History Lane code is {{ .Token }}`.
+3. In Authentication > Sign In / Providers > Email, turn off "Confirm email". People then sign up and sign in with an email and password and no email is sent.
 4. In Project Settings > API, copy the project URL and the `anon` (publishable) key into `config.js`. Never use the `service_role` key.
 
-With accounts on, tapping Save while signed out opens the sign-in sheet. After signing in, saved topics, badges and the reading log are combined with the account's copy and kept in step from then on.
+With accounts on, tapping Save while signed out opens the account sheet (create an account, or sign in). After signing in, saved topics, badges and the reading log are combined with the account's copy and kept in step from then on.
 
-Still to do before an App Store release: a way for people to delete their account from inside the app (Apple requires it), and a custom email sender, since Supabase's built-in one only sends a few emails an hour.
+People can delete their account from the You page; that calls the `delete_my_account` function in `supabase/schema.sql`.
+
+Still to do: "Forgot password". It needs an email, so it waits until a custom sender address is connected in Supabase (Authentication > Emails > SMTP Settings).

@@ -318,7 +318,7 @@
       if (on) { const c = document.createElementNS(NS, "svg"), p = document.createElementNS(NS, "path"); c.setAttribute("viewBox", "0 0 16 16"); c.setAttribute("aria-hidden", "true"); p.setAttribute("d", "M3 8.5l3.2 3.2L13 4.8"); p.setAttribute("pathLength", "1"); c.append(p); label.prepend(c); }
     };
     painters.push(paintSave);
-    save.onclick = () => (accountsOn && !session && !saved.has(t.id) ? askSignIn("Sign in to save this", toggleSave) : toggleSave());
+    save.onclick = () => (accountsOn && !session && !saved.has(t.id) ? askSignIn("save this", toggleSave) : toggleSave());
     const toggleSave = () => {
       saved.has(t.id) ? saved.delete(t.id) : saved.add(t.id); store.set("saved", [...saved]); changed();
       const on = saved.has(t.id);
@@ -536,7 +536,8 @@
     $("log-list").hidden = !partway.length;
     $("account-block").hidden = !accountsOn;
     $("account-line").textContent = session ? "Signed in as " + session.email + ". Your saved topics, badges and reading log are kept with your account." : "Sign in to keep your saved topics, badges and reading log on any phone.";
-    $("account-action").textContent = session ? "Sign out" : "Sign in";
+    $("account-action").textContent = session ? "Sign out" : "Sign in or create an account";
+    $("account-delete").hidden = !session;
     const earned = TOPICS.filter((t) => done.has(t.id)), byGot = (got) => (a, b) => got(b) - got(a);
     $("badge-count").textContent = earned.length ? earned.length + " of " + TOPICS.length + " earned. Read a topic to its last card to earn its badge." : "Read any topic to its last card to earn its badge.";
     $("badge-list").replaceChildren(...[...TOPICS].sort(byGot((t) => done.has(t.id))).map(badgeItem));
@@ -549,8 +550,8 @@
   }
 
   // ---------- account ----------
-  // Off until config.js names a Supabase project. Then tapping Save asks people to sign in with a code sent
-  // to their email, and what they save, finish and read is kept in one row of the "progress" table.
+  // Off until config.js names a Supabase project. Then tapping Save asks people to create an account or sign in
+  // with an email and a password, and what they save, finish and read is kept in one row of the "progress" table.
   const CFG = window.HL_CONFIG || {}, API = String(CFG.supabaseUrl || "").replace(/\/+$/, ""), KEY = String(CFG.supabaseKey || "");
   const accountsOn = /^https:\/\//.test(API) && KEY.length > 0;
   let session = accountsOn ? store.get("session", null) : null; // { access, refresh, until, email, id }
@@ -560,7 +561,7 @@
     const res = await fetch(API + path, { method: opts.method || "GET", body: opts.body ? JSON.stringify(opts.body) : undefined,
       headers: Object.assign({ apikey: KEY, "Content-Type": "application/json" }, bearer ? { Authorization: "Bearer " + bearer } : {}, opts.headers) });
     const text = await res.text(); let data = null; try { data = text ? JSON.parse(text) : null; } catch (e) {}
-    if (!res.ok) { const err = new Error((data && (data.msg || data.error_description || data.message)) || "Request failed"); err.status = res.status; throw err; }
+    if (!res.ok) { const err = new Error((data && (data.msg || data.error_description || data.message)) || "Request failed"); err.status = res.status; err.body = data; throw err; }
     return data;
   }
   function keepSession(d) {
@@ -600,57 +601,78 @@
   let pushTimer = 0;
   function changed() { if (!session) return; store.set("dirty", true); clearTimeout(pushTimer); pushTimer = setTimeout(() => push().catch(() => {}), 1200); }
 
-  // the sign-in sheet
-  const sheet = $("signin"), emailForm = $("signin-email"), codeForm = $("signin-code");
-  let afterSignIn = null, sentTo = "";
+  // the account sheet: create an account or sign in with an email and a password
+  const sheet = $("signin"), form = $("signin-form"), delForm = $("delete-form");
+  let afterSignIn = null, creating = true, reason = "";
   const say = (id, text) => { const n = $(id); n.textContent = text || ""; n.hidden = !text; };
-  const problem = (e, wrongCode) => e.status === 429 ? "Too many tries. Wait a minute, then ask for a new code."
-    : !e.status ? "Could not reach the server. Check your connection and try again."
-    : wrongCode ? "That code did not work. Check the email, or go back and ask for a new one."
-    : "The code could not be sent. Check the address and try again.";
+  const problem = (e) => {
+    const code = (e.body && (e.body.error_code || e.body.code)) || "", msg = String(e.message || "").toLowerCase();
+    if (!e.status) return "Could not reach the server. Check your connection and try again.";
+    if (e.status === 429) return "Too many tries. Wait a minute, then try again.";
+    if (code === "user_already_exists" || msg.includes("already registered")) return "There is already an account with this email. Choose “I already have an account” to sign in.";
+    if (code === "weak_password" || msg.includes("password should")) return "That password is too easy to guess. Use 8 characters or more.";
+    if (code === "invalid_credentials" || msg.includes("invalid login")) return "That email and password do not match an account. Check both and try again.";
+    return creating ? "The account could not be created. Check the email address and try again." : "Sign-in did not work. Check your email and password and try again.";
+  };
   const busy = (btn, on, label) => { btn.disabled = on; btn.textContent = label; };
-  function toEmailStep() { codeForm.hidden = true; emailForm.hidden = false; say("signin-email-error"); say("signin-code-error"); $("signin-digits").value = ""; }
-  function askSignIn(reason, then) {
-    afterSignIn = then || null; $("signin-title").textContent = reason || "Sign in"; toEmailStep();
-    // The slide-up is done in CSS. GSAP re-attaches an element to measure it, which would drop a dialog out of its modal state.
-    if (sheet.showModal) sheet.showModal(); else sheet.setAttribute("open", "");
+  function paintSheet() {
+    form.hidden = false; delForm.hidden = true; say("signin-error");
+    $("signin-title").textContent = creating ? (reason ? "Create an account to " + reason : "Create an account") : (reason ? "Sign in to " + reason : "Sign in");
+    $("signin-pass-label").textContent = creating ? "Choose a password (8 characters or more)" : "Password";
+    $("signin-pass").autocomplete = creating ? "new-password" : "current-password";
+    $("signin-go").textContent = creating ? "Create account" : "Sign in";
+    $("signin-switch").textContent = creating ? "I already have an account" : "I need to create an account";
   }
+  // The slide-up is done in CSS. GSAP re-attaches an element to measure it, which would drop a dialog out of its modal state.
+  const openSheet = () => { if (!sheet.open) { if (sheet.showModal) sheet.showModal(); else sheet.setAttribute("open", ""); } };
+  function askSignIn(why, then) { afterSignIn = then || null; reason = why || ""; creating = !store.get("had-account", false); $("signin-pass").value = ""; paintSheet(); openSheet(); }
   const closeSheet = () => { if (sheet.close) sheet.close(); else sheet.removeAttribute("open"); };
   sheet.addEventListener("close", () => { afterSignIn = null; });
   sheet.addEventListener("click", (e) => { if (e.target === sheet) closeSheet(); }); // a tap on the dimmed area
   $("signin-close").onclick = closeSheet;
-  $("signin-back").onclick = () => { toEmailStep(); $("signin-address").focus(); };
-  emailForm.addEventListener("submit", async (e) => {
+  $("signin-switch").onclick = () => { creating = !creating; paintSheet(); $("signin-address").focus(); };
+  $("signin-show").onchange = (e) => { $("signin-pass").type = e.target.checked ? "text" : "password"; };
+  form.addEventListener("submit", async (e) => {
     e.preventDefault();
-    const address = $("signin-address").value.trim(), btn = $("signin-send");
-    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(address)) { say("signin-email-error", "That does not look like an email address. Check it and try again."); return $("signin-address").focus(); }
-    say("signin-email-error"); busy(btn, true, "Sending…");
+    const address = $("signin-address").value.trim(), pass = $("signin-pass").value, btn = $("signin-go"), label = btn.textContent;
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(address)) { say("signin-error", "That does not look like an email address. Check it and try again."); return $("signin-address").focus(); }
+    if (creating && pass.length < 8) { say("signin-error", "Use a password of 8 characters or more."); return $("signin-pass").focus(); }
+    if (!pass) { say("signin-error", "Enter your password."); return $("signin-pass").focus(); }
+    say("signin-error"); busy(btn, true, creating ? "Creating account…" : "Signing in…");
     try {
-      await call("/auth/v1/otp", { method: "POST", body: { email: address, create_user: true } });
-      sentTo = address; $("signin-sent").textContent = "We sent a 6-digit code to " + address + ". It can take a minute to arrive.";
-      emailForm.hidden = true; codeForm.hidden = false; $("signin-digits").focus();
-    } catch (err) { say("signin-email-error", problem(err, false)); }
-    busy(btn, false, "Email me a code");
-  });
-  codeForm.addEventListener("submit", async (e) => {
-    e.preventDefault();
-    const code = $("signin-digits").value.replace(/\D/g, ""), btn = $("signin-verify");
-    if (code.length !== 6) { say("signin-code-error", "Enter all 6 digits of the code."); return $("signin-digits").focus(); }
-    say("signin-code-error"); busy(btn, true, "Signing in…");
-    try {
-      keepSession(await call("/auth/v1/verify", { method: "POST", body: { type: "email", email: sentTo, token: code } }));
-      const then = afterSignIn; closeSheet();
+      const d = await call(creating ? "/auth/v1/signup" : "/auth/v1/token?grant_type=password", { method: "POST", body: { email: address, password: pass } });
+      if (!d || !d.access_token) throw Object.assign(new Error("confirm"), { status: 200, confirm: true });
+      keepSession(d); store.set("had-account", true);
+      const then = afterSignIn; closeSheet(); $("signin-pass").value = "";
       await pull(true).catch(() => {});
       if (then) then();
       repaint();
-    } catch (err) { say("signin-code-error", problem(err, true)); $("signin-digits").focus(); }
-    busy(btn, false, "Sign in");
+    } catch (err) {
+      say("signin-error", err.confirm ? "Your account was created, but it needs confirming by email before you can sign in. Check your inbox." : problem(err));
+    }
+    busy(btn, false, label);
   });
   $("account-action").onclick = () => {
-    if (!session) return askSignIn("Sign in", null);
+    if (!session) return askSignIn("", null);
     const t = session.access; call("/auth/v1/logout", { method: "POST" }, t).catch(() => {});
     dropSession();
   };
+  // deleting the account: asks first, then removes the account and its data on the server
+  $("account-delete").onclick = () => { form.hidden = true; delForm.hidden = false; say("delete-error"); openSheet(); $("delete-title").focus(); };
+  $("delete-cancel").onclick = closeSheet;
+  delForm.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const btn = $("delete-go"); say("delete-error"); busy(btn, true, "Deleting…");
+    try {
+      const t = await token(); if (!t) throw new Error("signed out");
+      await call("/rest/v1/rpc/delete_my_account", { method: "POST", body: {} }, t);
+      // what was kept with the account is cleared from this device too
+      saved.clear(); done.clear(); Object.keys(seen).forEach((k) => delete seen[k]);
+      store.set("saved", []); store.set("done", []); store.set("seen", {}); store.set("dirty", false); store.set("had-account", false);
+      closeSheet(); dropSession();
+    } catch (err) { say("delete-error", err.status ? "The account could not be deleted. Try again in a moment." : "Could not reach the server. Check your connection and try again."); }
+    busy(btn, false, "Delete my account");
+  });
   // On opening the app while signed in: send anything not yet sent, otherwise fetch the account's copy.
   function startAccount() { if (session) (store.get("dirty", false) ? push() : pull(false)).catch(() => {}); }
 
