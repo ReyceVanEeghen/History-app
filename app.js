@@ -127,7 +127,7 @@
   // ---------- onboarding ----------
   const wikiOf = (card) => (typeof card === "string" ? card : card.wiki);
   const uniq = (key) => [...new Set(TOPICS.map((t) => t[key]))];
-  let step = 0, picks = { eras: new Set(), themes: new Set() };
+  let step = 0, picks = { eras: new Set(), themes: new Set() }, pending = null;
   function showOnboard() {
     step = 0; picks = { eras: new Set(prefs ? prefs.eras : []), themes: new Set(prefs ? prefs.themes : []) };
     renderStep(); show("onboard");
@@ -149,7 +149,9 @@
   }
   function finishOnboard(skip) {
     prefs = skip ? { eras: [], themes: [] } : { eras: [...picks.eras], themes: [...picks.themes] };
-    store.set("prefs", prefs); built = false; location.hash = "#feed"; route();
+    store.set("prefs", prefs); built = false;
+    // a shared link to one topic still opens that topic after the first-run questions
+    location.hash = pending || "#feed"; pending = null; route();
   }
   const toStep = (n) => { step = n; renderStep(); $("onboard").scrollTop = 0; $("onboard-title").focus(); };
   $("onboard-next").onclick = () => (step === 0 ? toStep(1) : finishOnboard(false));
@@ -197,7 +199,7 @@
   function topicSection(t) {
     const sec = el("section", "topic"); sec.id = "t-" + t.id; sec.dataset.id = t.id;
     sec.setAttribute("aria-label", t.title);
-    const slides = el("div", "slides"); slides.tabIndex = 0;
+    const slides = el("div", "slides"); slides.tabIndex = 0; slides.setAttribute("role", "group");
     slides.setAttribute("aria-label", t.title + ", " + t.cards.length + " photos. Use left and right arrow keys.");
     // cover
     const cover = slide(); cover.root.classList.add("cover");
@@ -366,7 +368,7 @@
     current = name;
   }
   function route() {
-    if (!prefs) return show("welcome");
+    if (!prefs) { if (/^#t-/.test(location.hash)) pending = location.hash; return show("welcome"); }
     const name = (location.hash || "#feed").slice(1);
     if (name.startsWith("t-") && TOPICS.some((t) => "t-" + t.id === name)) return openTopic(name.slice(2));
     if (name === "explore") { show("explore"); renderExplore(); }
