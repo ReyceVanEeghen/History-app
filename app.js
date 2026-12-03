@@ -12,6 +12,7 @@
   };
   let prefs = store.get("prefs", null);            // { eras: [], themes: [] } or null before onboarding
   let saved = new Set(store.get("saved", []));
+  const seen = store.get("seen", {});               // the reading log: topic id -> { n: cards read, at: when }
 
   const APP = window.APP_NAME || "History Lane";
   document.title = APP;
@@ -316,8 +317,10 @@
       const on = saved.has(t.id); label.textContent = on ? "Saved" : "Save"; save.setAttribute("aria-pressed", String(on));
       if (on) { const c = document.createElementNS(NS, "svg"), p = document.createElementNS(NS, "path"); c.setAttribute("viewBox", "0 0 16 16"); c.setAttribute("aria-hidden", "true"); p.setAttribute("d", "M3 8.5l3.2 3.2L13 4.8"); p.setAttribute("pathLength", "1"); c.append(p); label.prepend(c); }
     };
-    save.onclick = () => {
-      saved.has(t.id) ? saved.delete(t.id) : saved.add(t.id); store.set("saved", [...saved]);
+    painters.push(paintSave);
+    save.onclick = () => (accountsOn && !session && !saved.has(t.id) ? askSignIn("Sign in to save this", toggleSave) : toggleSave());
+    const toggleSave = () => {
+      saved.has(t.id) ? saved.delete(t.id) : saved.add(t.id); store.set("saved", [...saved]); changed();
       const on = saved.has(t.id);
       if (on && navigator.vibrate) navigator.vibrate(10);
       if (!moves()) return paintSave();
@@ -333,6 +336,7 @@
       const i = Math.round(slides.scrollLeft / Math.max(1, slides.clientWidth));
       count.textContent = i === 0 ? t.cards.length + " photos" : i + " of " + t.cards.length;
       prev.disabled = i === 0; next.disabled = i === t.cards.length;
+      if (i > 0 && slides.clientWidth && !(seen[t.id] && seen[t.id].n >= i)) { seen[t.id] = { n: i, at: Date.now() }; store.set("seen", seen); changed(); }
       if (t === daily && i === t.cards.length && slides.clientWidth) markRead();
       if (i === t.cards.length && slides.clientWidth) complete(t);
       else if (pendingAward && pendingAward.t === t) celebrate();
@@ -423,7 +427,7 @@
   function complete(t) {
     if (done.has(t.id)) return;
     const before = COLLECTIONS.filter(whole);
-    done.add(t.id); store.set("done", [...done]);
+    done.add(t.id); store.set("done", [...done]); changed();
     pendingAward = { t, won: COLLECTIONS.filter((c) => whole(c) && !before.includes(c)) };
     // leave time to read the last card; moving on sooner shows it at once
     clearTimeout(awardTimer); awardTimer = setTimeout(celebrate, 4000);
@@ -471,10 +475,10 @@
 
   // ---------- explore and you ----------
   let eraFilter = "";
-  function row(t) {
+  function row(t, meta) {
     const li = el("li"), b = el("a", "row"), thumb = el("span", "thumb"), body = el("span");
     b.href = "#t-" + t.id;
-    body.append(el("span", "row-title", t.title), el("br"), el("span", "row-meta", t.era + ", " + t.cards.length + " photographs"));
+    body.append(el("span", "row-title", t.title), el("br"), el("span", "row-meta", meta || t.era + ", " + t.cards.length + " photographs"));
     b.append(thumb, body); li.append(b);
     summary(picOf(t.cards[0])).then((d) => { if (d.thumb) { const img = el("img"); img.alt = ""; img.loading = "lazy"; img.width = 72; img.height = 72; img.src = d.thumb; thumb.append(img); } }).catch(() => {});
     return li;
@@ -523,6 +527,16 @@
       const a = el("a", "", daily.title); a.href = "#t-" + daily.id;
       line.append(readToday() ? "You have read today's topic, " : "Today's topic is ", a, readToday() ? ". A new one arrives tomorrow." : ". Swipe to its last card to finish it.");
     }
+    // the reading log: how many facts have been read, and the topics that are part-way through
+    const read = (t) => Math.min(t.cards.length, done.has(t.id) ? t.cards.length : (seen[t.id] || { n: 0 }).n);
+    const facts = TOPICS.reduce((n, t) => n + read(t), 0), total = TOPICS.reduce((n, t) => n + t.cards.length, 0), begun = TOPICS.filter((t) => read(t) > 0);
+    $("log-line").textContent = facts ? "You have read " + facts + " of " + total + " facts, across " + begun.length + (begun.length === 1 ? " topic." : " topics.") : "Nothing read yet. Every fact you swipe to is counted here.";
+    const partway = begun.filter((t) => read(t) < t.cards.length).sort((a, b) => (seen[b.id] || {}).at - (seen[a.id] || {}).at).slice(0, 5);
+    $("log-list").replaceChildren(...partway.map((t) => row(t, read(t) + " of " + t.cards.length + " read. Tap to carry on.")));
+    $("log-list").hidden = !partway.length;
+    $("account-block").hidden = !accountsOn;
+    $("account-line").textContent = session ? "Signed in as " + session.email + ". Your saved topics, badges and reading log are kept with your account." : "Sign in to keep your saved topics, badges and reading log on any phone.";
+    $("account-action").textContent = session ? "Sign out" : "Sign in";
     const earned = TOPICS.filter((t) => done.has(t.id)), byGot = (got) => (a, b) => got(b) - got(a);
     $("badge-count").textContent = earned.length ? earned.length + " of " + TOPICS.length + " earned. Read a topic to its last card to earn its badge." : "Read any topic to its last card to earn its badge.";
     $("badge-list").replaceChildren(...[...TOPICS].sort(byGot((t) => done.has(t.id))).map(badgeItem));
@@ -533,6 +547,112 @@
     const mine = prefs ? [...prefs.eras, ...prefs.themes] : [];
     $("interests").textContent = mine.length ? "Your feed starts with " + listOf(mine) + "." : "You are seeing every era and every kind of story.";
   }
+
+  // ---------- account ----------
+  // Off until config.js names a Supabase project. Then tapping Save asks people to sign in with a code sent
+  // to their email, and what they save, finish and read is kept in one row of the "progress" table.
+  const CFG = window.HL_CONFIG || {}, API = String(CFG.supabaseUrl || "").replace(/\/+$/, ""), KEY = String(CFG.supabaseKey || "");
+  const accountsOn = /^https:\/\//.test(API) && KEY.length > 0;
+  let session = accountsOn ? store.get("session", null) : null; // { access, refresh, until, email, id }
+  const painters = [];                                           // repaint every Save button after a sync
+  const repaint = () => { painters.forEach((f) => f()); if (current === "you") renderYou(); };
+  async function call(path, opts = {}, bearer) {
+    const res = await fetch(API + path, { method: opts.method || "GET", body: opts.body ? JSON.stringify(opts.body) : undefined,
+      headers: Object.assign({ apikey: KEY, "Content-Type": "application/json" }, bearer ? { Authorization: "Bearer " + bearer } : {}, opts.headers) });
+    const text = await res.text(); let data = null; try { data = text ? JSON.parse(text) : null; } catch (e) {}
+    if (!res.ok) { const err = new Error((data && (data.msg || data.error_description || data.message)) || "Request failed"); err.status = res.status; throw err; }
+    return data;
+  }
+  function keepSession(d) {
+    const u = d.user || {};
+    session = { access: d.access_token, refresh: d.refresh_token, until: Date.now() + (d.expires_in || 3600) * 1000, email: u.email || (session && session.email), id: u.id || (session && session.id) };
+    store.set("session", session);
+  }
+  function dropSession() { session = null; store.set("session", null); repaint(); }
+  // a working access token, renewed when it is about to run out
+  async function token() {
+    if (!session) return null;
+    if (Date.now() < session.until - 60000) return session.access;
+    try { keepSession(await call("/auth/v1/token?grant_type=refresh_token", { method: "POST", body: { refresh_token: session.refresh } })); return session.access; }
+    catch (e) { if (e.status >= 400 && e.status < 500) dropSession(); return null; }
+  }
+  // Send this device's copy to the account.
+  async function push() {
+    const t = await token(); if (!t) return;
+    await call("/rest/v1/progress?on_conflict=user_id", { method: "POST", headers: { Prefer: "resolution=merge-duplicates,return=minimal" },
+      body: { user_id: session.id, saved: [...saved], done: [...done], seen, updated_at: new Date().toISOString() } }, t);
+    store.set("dirty", false);
+  }
+  // Fetch the account's copy. On sign-in the two are combined, so nothing saved before signing in is lost;
+  // after that the account's copy replaces this device's.
+  async function pull(combine) {
+    const t = await token(); if (!t) return;
+    const rows = await call("/rest/v1/progress?select=saved,done,seen&user_id=eq." + encodeURIComponent(session.id), {}, t), mine = rows && rows[0];
+    if (mine) {
+      if (!combine) { saved.clear(); done.clear(); Object.keys(seen).forEach((k) => delete seen[k]); }
+      (mine.saved || []).forEach((id) => saved.add(id)); (mine.done || []).forEach((id) => done.add(id));
+      Object.entries(mine.seen || {}).forEach(([id, v]) => { if (v && typeof v.n === "number" && !(seen[id] && seen[id].n >= v.n)) seen[id] = { n: v.n, at: v.at || 0 }; });
+      store.set("saved", [...saved]); store.set("done", [...done]); store.set("seen", seen);
+    }
+    if (combine || !mine) await push();
+    repaint();
+  }
+  let pushTimer = 0;
+  function changed() { if (!session) return; store.set("dirty", true); clearTimeout(pushTimer); pushTimer = setTimeout(() => push().catch(() => {}), 1200); }
+
+  // the sign-in sheet
+  const sheet = $("signin"), emailForm = $("signin-email"), codeForm = $("signin-code");
+  let afterSignIn = null, sentTo = "";
+  const say = (id, text) => { const n = $(id); n.textContent = text || ""; n.hidden = !text; };
+  const problem = (e, wrongCode) => e.status === 429 ? "Too many tries. Wait a minute, then ask for a new code."
+    : !e.status ? "Could not reach the server. Check your connection and try again."
+    : wrongCode ? "That code did not work. Check the email, or go back and ask for a new one."
+    : "The code could not be sent. Check the address and try again.";
+  const busy = (btn, on, label) => { btn.disabled = on; btn.textContent = label; };
+  function toEmailStep() { codeForm.hidden = true; emailForm.hidden = false; say("signin-email-error"); say("signin-code-error"); $("signin-digits").value = ""; }
+  function askSignIn(reason, then) {
+    afterSignIn = then || null; $("signin-title").textContent = reason || "Sign in"; toEmailStep();
+    // The slide-up is done in CSS. GSAP re-attaches an element to measure it, which would drop a dialog out of its modal state.
+    if (sheet.showModal) sheet.showModal(); else sheet.setAttribute("open", "");
+  }
+  const closeSheet = () => { if (sheet.close) sheet.close(); else sheet.removeAttribute("open"); };
+  sheet.addEventListener("close", () => { afterSignIn = null; });
+  sheet.addEventListener("click", (e) => { if (e.target === sheet) closeSheet(); }); // a tap on the dimmed area
+  $("signin-close").onclick = closeSheet;
+  $("signin-back").onclick = () => { toEmailStep(); $("signin-address").focus(); };
+  emailForm.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const address = $("signin-address").value.trim(), btn = $("signin-send");
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(address)) { say("signin-email-error", "That does not look like an email address. Check it and try again."); return $("signin-address").focus(); }
+    say("signin-email-error"); busy(btn, true, "Sending…");
+    try {
+      await call("/auth/v1/otp", { method: "POST", body: { email: address, create_user: true } });
+      sentTo = address; $("signin-sent").textContent = "We sent a 6-digit code to " + address + ". It can take a minute to arrive.";
+      emailForm.hidden = true; codeForm.hidden = false; $("signin-digits").focus();
+    } catch (err) { say("signin-email-error", problem(err, false)); }
+    busy(btn, false, "Email me a code");
+  });
+  codeForm.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const code = $("signin-digits").value.replace(/\D/g, ""), btn = $("signin-verify");
+    if (code.length !== 6) { say("signin-code-error", "Enter all 6 digits of the code."); return $("signin-digits").focus(); }
+    say("signin-code-error"); busy(btn, true, "Signing in…");
+    try {
+      keepSession(await call("/auth/v1/verify", { method: "POST", body: { type: "email", email: sentTo, token: code } }));
+      const then = afterSignIn; closeSheet();
+      await pull(true).catch(() => {});
+      if (then) then();
+      repaint();
+    } catch (err) { say("signin-code-error", problem(err, true)); $("signin-digits").focus(); }
+    busy(btn, false, "Sign in");
+  });
+  $("account-action").onclick = () => {
+    if (!session) return askSignIn("Sign in", null);
+    const t = session.access; call("/auth/v1/logout", { method: "POST" }, t).catch(() => {});
+    dropSession();
+  };
+  // On opening the app while signed in: send anything not yet sent, otherwise fetch the account's copy.
+  function startAccount() { if (session) (store.get("dirty", false) ? push() : pull(false)).catch(() => {}); }
 
   // ---------- views ----------
   let current = "";
@@ -558,6 +678,7 @@
   buildEmblem(document.querySelector("#welcome .emblem"));
   route();
   opening();
+  startAccount();
   // Keep a copy of the app, and of the cards already seen, so it opens without a connection.
   if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
 })();

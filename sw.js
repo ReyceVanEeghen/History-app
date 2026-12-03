@@ -2,7 +2,7 @@
 // The app's own files are fetched fresh when there is a connection and served from the copy when there is not.
 // Wikipedia text and photographs already seen are kept, so topics you have opened still work offline.
 const SHELL = "hl-shell-v1", DATA = "hl-data-v1", PHOTOS = "hl-photos-v1", PHOTO_LIMIT = 180;
-const FILES = ["./", "styles.css", "app.js", "topics.js", "manifest.webmanifest", "assets/fonts/cinzel-700.woff2", "assets/icon-192.png",
+const FILES = ["./", "styles.css", "app.js", "config.js", "topics.js", "manifest.webmanifest", "assets/fonts/cinzel-700.woff2", "assets/icon-192.png",
   "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"];
 
 self.addEventListener("install", (e) => {
