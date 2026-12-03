@@ -26,6 +26,12 @@
       <svg class="emblem" data-emblem></svg>
       <p class="wordmark" translate="no">History Lane</p>
     </div>
+    <!-- Coming back: a greeting under the crest, then swipe up to lift the screen off the feed. Filled in by app.js. -->
+    <div class="greet" hidden>
+      <h1 id="greet-title"></h1>
+      <p id="greet-line"></p>
+    </div>
+    <button class="swipe-up" id="greet-go" type="button" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 14l6-6 6 6"/></svg><span>Swipe up to start</span></button>
   </div>
 
   <a class="skip" href="#feed">Skip to the feed</a>
