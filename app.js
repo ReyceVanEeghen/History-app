@@ -1,4 +1,4 @@
-// Backstory: a scroll-and-swipe history feed.
+// History Lane: a scroll-and-swipe history feed.
 // Scroll down for a new topic, swipe sideways for the photos inside it.
 (() => {
   const TOPICS = window.TOPICS || [];
@@ -13,8 +13,77 @@
   let prefs = store.get("prefs", null);            // { eras: [], themes: [] } or null before onboarding
   let saved = new Set(store.get("saved", []));
 
-  document.querySelectorAll("[data-app-name]").forEach((n) => (n.textContent = window.APP_NAME || "Backstory"));
-  document.title = window.APP_NAME || "Backstory";
+  const APP = window.APP_NAME || "History Lane";
+  document.title = APP;
+  const reduced = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const moves = () => window.gsap && !reduced();
+  const NS = "http://www.w3.org/2000/svg";
+
+  // The days the app was opened, newest last, for the week row on the You page.
+  const dayKey = (d) => d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+  const days = new Set(store.get("days", []));
+  days.add(dayKey(new Date()));
+  store.set("days", [...days].sort().slice(-60));
+
+  // ---------- the crest: a laurel wreath around HL, drawn leaf by leaf ----------
+  function buildEmblem(svg) {
+    svg.setAttribute("viewBox", "0 0 120 120");
+    const mk = (tag, attrs) => { const n = document.createElementNS(NS, tag); for (const k in attrs) n.setAttribute(k, attrs[k]); svg.append(n); return n; };
+    const stems = ["M64.3 100.8A41 41 0 0 1 47.3 21", "M55.7 100.8A41 41 0 0 0 72.7 21"].map((d) =>
+      mk("path", { d, fill: "none", stroke: "currentColor", "stroke-width": 1.4, "stroke-linecap": "round", pathLength: 1 }));
+    const leaves = [];
+    // one leaf: a pointed oval from its base B along direction u; "flip" mirrors it onto the right branch
+    const leaf = (B, u, len, wide, i, flip) => {
+      const n = [-u[1], u[0]];
+      const P = (a, b) => { const x = B[0] + a * len * u[0] + b * wide * n[0], y = B[1] + a * len * u[1] + b * wide * n[1]; return (flip ? 120 - x : x).toFixed(1) + " " + y.toFixed(1); };
+      const node = mk("path", { d: "M" + P(0, 0) + "C" + P(.25, 1) + " " + P(.7, 1) + " " + P(1, 0) + "C" + P(.7, -1) + " " + P(.25, -1) + " " + P(0, 0) + "z", fill: "currentColor" });
+      node.dataset.i = i; node.dataset.o = P(0, 0); leaves.push(node);
+    };
+    for (let i = 0; i <= 10; i++) {
+      const tip = i === 10, th = (tip ? 252 : 102 + i * 146 / 9) * Math.PI / 180;
+      const r = [Math.cos(th), Math.sin(th)], t = [-r[1], r[0]], B = [60 + 41 * r[0], 60 + 41 * r[1]];
+      const lean = (sign) => [0.848 * t[0] + sign * 0.53 * r[0], 0.848 * t[1] + sign * 0.53 * r[1]];
+      [false, true].forEach((flip) => {
+        if (tip) leaf(B, t, 13, 3, i, flip);
+        else { leaf(B, lean(1), 15, 3.3, i, flip); leaf(B, lean(-1), 12.5, 3, i, flip); }
+      });
+    }
+    const letters = mk("text", { x: 60, y: 71, "text-anchor": "middle", fill: "currentColor", class: "hl" });
+    letters.textContent = "HL";
+    return { stems, leaves, letters };
+  }
+  const themeColor = (c) => { const m = document.querySelector('meta[name="theme-color"]'); if (m) m.content = c; };
+
+  // ---------- opening ----------
+  // The wreath grows from the bottom up, the letters arrive, then the app is revealed.
+  // On a first visit the crest stays where it is and the welcome screen forms around it.
+  let opened = false, waiting = null;
+  function openApp() { opened = true; if (waiting) { arrive(waiting); waiting = null; } }
+  function opening() {
+    const node = $("splash"), first = !prefs;
+    if (!first) node.classList.add("returning");
+    const parts = buildEmblem(node.querySelector("svg")), crest = node.querySelector(".crest"), word = node.querySelector(".wordmark");
+    const lines = first ? [...document.querySelectorAll("#welcome .welcome-body > *, #welcome .onboard-actions > *")] : [];
+    const finish = () => { node.remove(); openApp(); };
+    if (!moves()) { setTimeout(finish, window.gsap ? 500 : 0); return; }
+    gsap.set(parts.stems, { strokeDasharray: 1, strokeDashoffset: 1 });
+    gsap.set(lines, { autoAlpha: 0, y: 16 });
+    const tl = gsap.timeline({ defaults: { ease: "expo.out" }, onComplete: finish });
+    tl.to(parts.stems, { strokeDashoffset: 0, duration: 0.8, ease: "power2.out" }, 0)
+      .from(parts.leaves, { scale: 0, duration: 0.55, svgOrigin: (i, t) => t.dataset.o, stagger: (i, t) => 0.08 + t.dataset.i * 0.05 }, 0)
+      .from(parts.letters, { autoAlpha: 0, scale: 0.88, svgOrigin: "60 60", duration: 0.7 }, 0.5)
+      .from(word, { autoAlpha: 0, y: 8, duration: 0.6 }, 0.75)
+      .addLabel("out", 1.45);
+    if (first) {
+      tl.to(node, { autoAlpha: 0, duration: 0.3, ease: "power1.out" }, "out")
+        .to(lines, { autoAlpha: 1, y: 0, duration: 0.7, stagger: 0.07, clearProps: "all" }, "out+=0.05");
+    } else {
+      tl.call(openApp, null, "out")
+        .to(crest, { scale: 1.05, autoAlpha: 0, duration: 0.3, ease: "power2.in" }, "out-=0.1")
+        .to(node, { autoAlpha: 0, duration: 0.35, ease: "power1.out" }, "out");
+    }
+    node.addEventListener("pointerdown", () => tl.progress(1), { once: true }); // tap to skip
+  }
 
   // ---------- Wikipedia: photo, description and source for one article ----------
   const cache = new Map();
@@ -65,8 +134,9 @@
   }
   function renderStep() {
     const eras = step === 0, set = eras ? picks.eras : picks.themes;
+    $("onboard-count").textContent = "Step " + (step + 1) + " of 2";
     $("onboard-title").textContent = eras ? "Which eras pull you in?" : "And what kind of story?";
-    $("onboard-lede").textContent = eras ? "Pick any that interest you. Your feed starts with these." : "Pick any. You can change these later from Saved.";
+    $("onboard-lede").textContent = eras ? "Pick any that interest you. Your feed starts with these." : "Pick any. You can change these later from the You tab.";
     $("onboard-next").textContent = eras ? "Next" : "Start scrolling";
     const box = $("choices"); box.replaceChildren();
     uniq(eras ? "era" : "theme").forEach((name) => {
@@ -75,13 +145,18 @@
       b.onclick = () => { set.has(name) ? set.delete(name) : set.add(name); b.setAttribute("aria-pressed", String(set.has(name))); };
       box.append(b);
     });
+    if (moves()) gsap.fromTo(box.children, { autoAlpha: 0, y: 8 }, { autoAlpha: 1, y: 0, duration: 0.4, ease: "expo.out", stagger: 0.02, clearProps: "all" });
   }
   function finishOnboard(skip) {
     prefs = skip ? { eras: [], themes: [] } : { eras: [...picks.eras], themes: [...picks.themes] };
     store.set("prefs", prefs); built = false; location.hash = "#feed"; route();
   }
-  $("onboard-next").onclick = () => { if (step === 0) { step = 1; renderStep(); $("onboard").scrollTop = 0; } else finishOnboard(false); };
+  const toStep = (n) => { step = n; renderStep(); $("onboard").scrollTop = 0; $("onboard-title").focus(); };
+  $("onboard-next").onclick = () => (step === 0 ? toStep(1) : finishOnboard(false));
+  $("onboard-back").onclick = () => { if (step === 1) toStep(0); else if (prefs) route(); else show("welcome"); };
   $("onboard-skip").onclick = () => finishOnboard(true);
+  $("welcome-go").onclick = () => { showOnboard(); $("onboard-title").focus(); };
+  $("welcome-skip").onclick = () => finishOnboard(true);
   $("reset").onclick = showOnboard;
 
   // ---------- feed ----------
@@ -94,7 +169,8 @@
   let built = false, watcher = null, arrival = null;
   // The one piece of motion: when a topic lands, its photo settles and its title rises once.
   function arrive(sec) {
-    if (!window.gsap || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    if (!opened) { waiting = waiting || sec; return; } // hold the first topic's entrance until the opening has finished
+    if (!moves()) return;
     const img = sec.querySelector(".cover .photo img"), lines = sec.querySelectorAll(".cover .text > *");
     if (img) gsap.fromTo(img, { scale: 1.07 }, { scale: 1, duration: 1.1, ease: "expo.out", overwrite: "auto" });
     gsap.fromTo(lines, { y: 14, autoAlpha: 0 }, { y: 0, autoAlpha: 1, duration: 0.7, ease: "expo.out", stagger: 0.07, clearProps: "all" });
@@ -102,7 +178,6 @@
     const arrow = sec.querySelector(".hint svg");
     if (arrow) gsap.to(arrow, { x: 6, duration: 0.5, ease: "sine.inOut", repeat: 7, yoyo: true, delay: 0.8 });
   }
-  const NS = "http://www.w3.org/2000/svg";
   function chevron(dir) {
     const svg = document.createElementNS(NS, "svg"), p = document.createElementNS(NS, "path");
     svg.setAttribute("viewBox", "0 0 20 20"); svg.setAttribute("aria-hidden", "true"); svg.setAttribute("fill", "none");
@@ -153,7 +228,11 @@
     down.onclick = () => { const f = $("feed"); f.scrollBy({ top: f.clientHeight, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); };
     slides.addEventListener("keydown", (e) => { if (e.key === "ArrowRight") { go(1); e.preventDefault(); } if (e.key === "ArrowLeft") { go(-1); e.preventDefault(); } });
     const paintSave = () => { const on = saved.has(t.id); save.textContent = on ? "Saved" : "Save"; save.setAttribute("aria-pressed", String(on)); };
-    save.onclick = () => { saved.has(t.id) ? saved.delete(t.id) : saved.add(t.id); store.set("saved", [...saved]); paintSave(); };
+    save.onclick = () => {
+      saved.has(t.id) ? saved.delete(t.id) : saved.add(t.id); store.set("saved", [...saved]); paintSave();
+      if (saved.has(t.id) && navigator.vibrate) navigator.vibrate(10);
+      if (moves()) gsap.fromTo(save, { scale: 0.92 }, { scale: 1, duration: 0.35, ease: "expo.out", clearProps: "transform" });
+    };
     paintSave();
     const paintPager = () => {
       const i = Math.round(slides.scrollLeft / Math.max(1, slides.clientWidth));
@@ -217,7 +296,7 @@
     requestAnimationFrame(() => { const s = $("t-" + id); if (s) { s.scrollIntoView(); s.querySelector(".slides").scrollLeft = 0; } });
   }
 
-  // ---------- explore and saved ----------
+  // ---------- explore and you ----------
   let eraFilter = "";
   function row(t) {
     const li = el("li"), b = el("a", "row"), thumb = el("span", "thumb"), body = el("span");
@@ -241,26 +320,61 @@
     $("explore-empty").hidden = hits.length > 0;
   }
   $("search").addEventListener("input", renderExplore);
-  function renderSaved() {
+  function tile(t) {
+    const li = el("li"), a = el("a", "tile"), photo = el("span", "tile-photo"), body = el("span");
+    a.href = "#t-" + t.id;
+    body.append(el("span", "tile-title", t.title), el("br"), el("span", "tile-meta", t.era === "Across the ages" ? t.theme : t.era));
+    a.append(photo, body); li.append(a);
+    summary(wikiOf(t.cards[0])).then((d) => { if (d.thumb) { const img = el("img"); img.alt = ""; img.loading = "lazy"; img.src = d.thumb; photo.append(img); } }).catch(() => {});
+    return li;
+  }
+  function leafMark() {
+    const svg = document.createElementNS(NS, "svg"), p = document.createElementNS(NS, "path");
+    svg.setAttribute("viewBox", "0 0 16 26"); svg.setAttribute("aria-hidden", "true");
+    p.setAttribute("d", "M8 25C2.2 18.5 2.2 7.5 8 1C13.8 7.5 13.8 18.5 8 25z"); svg.append(p); return svg;
+  }
+  const listOf = (a) => (a.length < 2 ? a.join("") : a.slice(0, -1).join(", ") + " and " + a[a.length - 1]);
+  function renderYou() {
+    // the week, Monday to Sunday: a filled leaf for each day the app was opened
+    const now = new Date(), today = dayKey(now), monday = new Date(now); monday.setDate(now.getDate() - ((now.getDay() + 6) % 7));
+    $("week").replaceChildren(...["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"].map((name, i) => {
+      const d = new Date(monday); d.setDate(monday.getDate() + i);
+      const key = dayKey(d), on = days.has(key), li = el("li", (on ? "on" : "") + (key === today ? " today" : ""));
+      const label = el("span", "", name); label.setAttribute("aria-label", name + (on ? ", opened" : key > today ? "" : ", not opened"));
+      li.append(leafMark(), label); return li;
+    }));
+    let run = 0; const back = new Date(now);
+    while (days.has(dayKey(back))) { run++; back.setDate(back.getDate() - 1); }
+    $("streak-line").textContent = run > 1 ? run + " days in a row. One leaf for each day you open " + APP + "." : "Day one. Open " + APP + " tomorrow and the next leaf fills in.";
     const list = TOPICS.filter((t) => saved.has(t.id));
-    $("saved-list").replaceChildren(...list.map(row));
-    $("saved-empty").hidden = list.length > 0;
+    $("saved-list").replaceChildren(...list.map(tile));
+    $("saved-list").hidden = !list.length; $("saved-empty").hidden = list.length > 0;
+    const mine = prefs ? [...prefs.eras, ...prefs.themes] : [];
+    $("interests").textContent = mine.length ? "Your feed starts with " + listOf(mine) + "." : "You are seeing every era and every kind of story.";
   }
 
   // ---------- views ----------
+  let current = "";
   function show(name) {
-    ["onboard", "feed", "explore", "saved"].forEach((v) => ($(v).hidden = v !== name));
-    $("tabs").hidden = name === "onboard";
+    ["welcome", "onboard", "feed", "explore", "you"].forEach((v) => ($(v).hidden = v !== name));
+    const setup = name === "welcome" || name === "onboard";
+    $("tabs").hidden = setup;
+    themeColor(name === "welcome" ? "#5A1414" : name === "feed" ? "#1B1814" : "#F3EEE6");
     document.querySelectorAll(".tabs a").forEach((a) => (a.dataset.tab === name ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current")));
+    // a quick fade when changing screens, so the change reads as a move and not a jump
+    if (current && current !== name && opened && window.gsap) gsap.fromTo($(name), { autoAlpha: 0 }, { autoAlpha: 1, duration: 0.2, ease: "power1.out", clearProps: "opacity,visibility" });
+    current = name;
   }
   function route() {
-    if (!prefs) return showOnboard();
+    if (!prefs) return show("welcome");
     const name = (location.hash || "#feed").slice(1);
     if (name.startsWith("t-") && TOPICS.some((t) => "t-" + t.id === name)) return openTopic(name.slice(2));
     if (name === "explore") { show("explore"); renderExplore(); }
-    else if (name === "saved") { show("saved"); renderSaved(); }
+    else if (name === "you" || name === "saved") { show("you"); renderYou(); }
     else { show("feed"); if (!built) buildFeed(); }
   }
   addEventListener("hashchange", route);
+  buildEmblem(document.querySelector("#welcome .emblem"));
   route();
+  opening();
 })();

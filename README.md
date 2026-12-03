@@ -1,8 +1,8 @@
-# Backstory
+# History Lane
 
 A scroll-and-swipe history feed. Scroll down for a new topic, swipe sideways for the photographs inside it, save the ones you like.
 
-The name is a working title. Change it in `topics.js` (`APP_NAME`) and in the `<title>` of `index.html`.
+The name lives in `topics.js` (`APP_NAME`), the `<title>` of `index.html` and `manifest.webmanifest`. The logo is drawn in code by `buildEmblem` in `app.js`.
 
 ## Files
 

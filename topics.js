@@ -7,7 +7,7 @@
 //   bottom  why it matters, or what happened next, shown in the box at the bottom
 // "intro" is the line on a topic's cover. Keep a topic's cards in story order.
 // (A card can also be just a Wikipedia title in quotes; it then shows Wikipedia's own first lines.)
-window.APP_NAME = "Backstory";
+window.APP_NAME = "History Lane";
 
 const card = (wiki, title, top, bottom) => ({ wiki, title, top, bottom });
 
@@ -56,6 +56,29 @@ window.TOPICS = [
       card("Lonesome George", "The loneliest animal in the world",
         "Lonesome George was the last Pinta Island tortoise, found alone on his Galapagos island in 1971.",
         "Decades of attempts to breed him failed. He died on 24 June 2012, and his subspecies died with him.")
+    ] },
+
+  { id: "greece", title: "Greece, in marble and bronze", era: "Ancient Greece", theme: "Lost relics",
+    intro: "Six things the ancient Greeks made, and the strange routes by which they reached us.",
+    cards: [
+      card("Parthenon", "A temple that became a powder store",
+        "The Parthenon was built on the Acropolis of Athens between 447 and 432 BC as a temple to the goddess Athena.",
+        "It stood almost whole for two thousand years. In 1687 a Venetian shell hit gunpowder the Ottomans had stored inside, and the middle of the building blew out."),
+      card("Antikythera mechanism", "A computer from a shipwreck",
+        "In 1901 sponge divers working a Roman-era wreck off the island of Antikythera brought up a lump of corroded bronze full of gear wheels.",
+        "It was a hand-cranked machine, about two thousand years old, that showed the positions of the sun and moon and predicted eclipses. Nothing as complex is known for more than a thousand years after it."),
+      card("Ancient Theatre of Epidaurus", "Fourteen thousand seats, no microphone",
+        "The theatre at Epidaurus was built in the late 300s BC and holds about 14,000 people on its stone benches.",
+        "It is famous for its acoustics: a voice from the stage carries to the back row. Plays are still performed there every summer."),
+      card("Mask of Agamemnon", "The wrong king",
+        "Heinrich Schliemann dug this gold funeral mask out of a royal grave at Mycenae in 1876 and linked it to Agamemnon, the king who led the Greeks at Troy.",
+        "The name stuck, but the mask is from about 1550 to 1500 BC, some three centuries too early for any Trojan War. Nobody knows whose face it covered."),
+      card("Riace bronzes", "Two warriors on the sea floor",
+        "In 1972 a man snorkelling off Riace, in southern Italy, saw a bronze arm sticking out of the sand. It belonged to one of two full-size Greek warriors.",
+        "They were cast around 460 to 450 BC. Almost all Greek bronze statues were melted down for the metal; these survived because they were lost at sea."),
+      card("Delphi", "The centre of the world",
+        "Greeks believed Delphi was the centre of the world. Cities and kings sent here to ask the oracle, a priestess of Apollo, before wars and other great decisions.",
+        "The sanctuary was consulted for about a thousand years. It closed in the late 300s AD, when the Christian emperor Theodosius banned the old worship.")
     ] },
 
   { id: "rome-built", title: "What Rome built to last", era: "Ancient Rome", theme: "Lost places",
@@ -127,6 +150,29 @@ window.TOPICS = [
         "It disappeared from the royal treasury around 1948. Part of it turned up in a London second-hand shop in 1998 with the big stones missing.")
     ] },
 
+  { id: "space-race", title: "The race to the Moon", era: "The Space Race", theme: "Inventions",
+    intro: "Twelve years from the first satellite to footprints on the Moon, in six steps.",
+    cards: [
+      card("Sputnik 1", "A beeping ball starts a race",
+        "On 4 October 1957 the Soviet Union launched Sputnik 1, the first artificial satellite: a polished metal sphere 58 centimetres across.",
+        "Its radio beeps could be picked up around the world for three weeks. The shock in the United States led to the founding of NASA the following year."),
+      card("Laika", "The first traveller in orbit",
+        "A month after Sputnik, on 3 November 1957, a stray dog from Moscow named Laika became the first animal to orbit the Earth.",
+        "There was never a plan to bring her back. She died within hours when the cabin overheated, a fact that was only made public in 2002."),
+      card("Vostok 1", "108 minutes",
+        "On 12 April 1961 Yuri Gagarin circled the Earth once in Vostok 1 and became the first human in space. The whole flight took 108 minutes.",
+        "The capsule had no soft landing. Gagarin ejected about seven kilometres up and came down by parachute in a field."),
+      card("Earthrise", "The picture nobody planned",
+        "On 24 December 1968 the crew of Apollo 8, the first people to orbit the Moon, saw the Earth rising over the lunar horizon. Bill Anders grabbed a camera.",
+        "The photograph, known as Earthrise, became one of the most reproduced images ever taken."),
+      card("Apollo 11", "Footprints",
+        "On 20 July 1969 Neil Armstrong and Buzz Aldrin landed on the Moon while Michael Collins stayed in orbit above them.",
+        "They spent about two and a half hours walking on the surface. Hundreds of millions of people watched it live on television."),
+      card("Apollo–Soyuz", "A handshake in orbit",
+        "In July 1975 an American Apollo spacecraft and a Soviet Soyuz docked in orbit, and their commanders shook hands through the open hatch.",
+        "It was the first joint mission between the two rivals, and it is often treated as the end of the Space Race.")
+    ] },
+
   { id: "unsolved", title: "Still unsolved", era: "Across the ages", theme: "Mysteries",
     intro: "Six puzzles from history that still have no agreed answer.",
     cards: [
@@ -196,6 +242,29 @@ window.TOPICS = [
         "It took effect at 11 a.m. Men were still being killed in the hours between.")
     ] },
 
+  { id: "samurai", title: "The age of the samurai", era: "Samurai Japan", theme: "Last of their kind",
+    intro: "From the battle that settled Japan to the last stand of its warrior class.",
+    cards: [
+      card("Battle of Sekigahara", "One day decides 250 years",
+        "On 21 October 1600 two great alliances of Japanese lords met at Sekigahara. It was among the largest battles ever fought between samurai.",
+        "Tokugawa Ieyasu won. Three years later he became shogun, and his family ruled a mostly peaceful Japan for more than 250 years."),
+      card("Himeji Castle", "The castle that was never taken",
+        "Himeji Castle took its present form in 1609. With its white walls and stacked roofs it is the largest surviving castle in Japan.",
+        "It has come through four centuries without being destroyed by siege, fire or earthquake. It survived the bombing of Himeji in 1945, when the city around it burned."),
+      card("Katana", "The sword as a badge",
+        "The katana is the long, curved, single-edged sword of the samurai, worn with the cutting edge facing up.",
+        "Under the shoguns only samurai could wear it paired with a shorter sword. In 1876 the new government banned carrying swords in public, and the badge was gone."),
+      card("Forty-seven rōnin", "The forty-seven",
+        "In January 1703 forty-seven samurai left without a master avenged their dead lord by killing the official they blamed for his death.",
+        "They had waited and planned for nearly two years. The shogun's government sentenced them to death, and their story became the best-known tale of loyalty in Japan."),
+      card("Perry Expedition", "The black ships",
+        "In July 1853 four American warships under Commodore Matthew Perry steamed into Edo Bay. Japan had kept most foreigners out for over two hundred years.",
+        "Perry returned the next year and Japan signed a treaty opening two ports. Within fifteen years the rule of the shoguns had collapsed."),
+      card("Satsuma Rebellion", "The last stand",
+        "In 1877 Saigō Takamori led samurai from Satsuma in revolt against the new government, which had ended their privileges and built an army of conscripts.",
+        "The rebellion was crushed at the Battle of Shiroyama on 24 September 1877. The samurai as a class ended with it.")
+    ] },
+
   { id: "crusades", title: "The Crusades in six stops", era: "The Crusades", theme: "Gone wrong",
     intro: "How Jerusalem was taken, held and lost, 1099 to 1291.",
     cards: [
@@ -263,6 +332,29 @@ window.TOPICS = [
       card("ENIAC", "The room-sized calculator",
         "ENIAC, finished in 1945, used about 18,000 vacuum tubes and filled a large room at the University of Pennsylvania.",
         "It could do in seconds what took a person hours. Every computer since is a descendant.")
+    ] },
+
+  { id: "ancient-americas", title: "Cities of the ancient Americas", era: "The ancient Americas", theme: "Lost places",
+    intro: "Six places built by the Maya, the Aztecs, the Inca and peoples whose names we have lost.",
+    cards: [
+      card("Teotihuacan", "The city with no name",
+        "Around AD 400 Teotihuacan, near modern Mexico City, held more than 100,000 people. Its Pyramid of the Sun rises about 65 metres.",
+        "Nobody knows what its builders called it. The Aztecs found it in ruins centuries later and gave it the name we use."),
+      card("Tikal", "Temples above the trees",
+        "Tikal, in the rainforest of Guatemala, was one of the great cities of the Maya. Its tallest temple stands well over 60 metres high.",
+        "The city was abandoned by about AD 900 and the forest closed over it. Its temples were hidden from the outside world for most of a thousand years."),
+      card("Chichen Itza", "A calendar you can climb",
+        "The pyramid called El Castillo at Chichen Itza has four stairways that, with the top platform, add up to 365 steps, one for each day of the year.",
+        "At the spring and autumn equinoxes the afternoon sun casts a shadow down the north stairway that looks like a serpent sliding to the ground."),
+      card("Nazca lines", "Drawings for the sky",
+        "Between about 500 BC and AD 500 people in the desert of southern Peru cleared away dark stones to draw lines, shapes and animals in the pale ground beneath.",
+        "Some figures are hundreds of metres across. They have lasted because the plain gets almost no rain and very little wind."),
+      card("Tenochtitlan", "The city on the lake",
+        "The Aztecs founded Tenochtitlan on an island in Lake Texcoco in 1325. By 1519 it was one of the largest cities in the world.",
+        "It fell to Hernán Cortés and his local allies on 13 August 1521. Mexico City was built on top of it, and the lake was drained."),
+      card("Machu Picchu", "The city the conquerors missed",
+        "Machu Picchu was built around 1450 for the Inca emperor Pachacuti, on a ridge about 2,400 metres up in the Andes.",
+        "It was abandoned about a century later. The Spanish never found it, and it was little known outside the region until 1911.")
     ] },
 
   { id: "egypt", title: "Egypt, carved and buried", era: "Ancient Egypt", theme: "Lost relics",

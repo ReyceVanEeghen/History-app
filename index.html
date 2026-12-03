@@ -3,9 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#F3EEE6">
-<meta name="description" content="Scroll through history one photograph at a time.">
-<title>Backstory</title>
+<meta name="theme-color" content="#5A1414">
+<meta name="description" content="History, one photograph at a time. Scroll for a new topic, swipe for the story.">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="History Lane">
+<title>History Lane</title>
+<link rel="icon" type="image/png" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preload" href="assets/fonts/cinzel-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preconnect" href="https://thumb.wikimedia.org">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,17 +20,48 @@
 </head>
 <body>
 <div id="app">
+  <!-- Opening: the wreath grows, then the app appears. Removed by app.js when it finishes. -->
+  <div id="splash" class="crest-screen" aria-hidden="true">
+    <div class="crest">
+      <svg class="emblem" data-emblem></svg>
+      <p class="wordmark" translate="no">History Lane</p>
+    </div>
+  </div>
+
   <a class="skip" href="#feed">Skip to the feed</a>
-  <!-- First run: pick eras, then topics -->
+
+  <!-- First open, step 1: what this is -->
+  <section id="welcome" class="view crest-screen" hidden>
+    <div class="crest">
+      <svg class="emblem" data-emblem role="img" aria-label="History Lane"></svg>
+      <p class="wordmark" translate="no">History Lane</p>
+    </div>
+    <div class="welcome-body">
+      <h1>History, one photograph at a time.</h1>
+      <ul class="gestures">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15M6 13l6 6 6-6"/></svg><span>Scroll down for a new topic.</span></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg><span>Swipe sideways for the six photographs that tell it.</span></li>
+      </ul>
+    </div>
+    <div class="onboard-actions">
+      <button class="btn light" id="welcome-go" type="button">Choose what interests me</button>
+      <button class="btn quiet" id="welcome-skip" type="button">Skip, show me everything</button>
+    </div>
+  </section>
+
+  <!-- First open, steps 2 and 3: pick eras, then kinds of story -->
   <section id="onboard" class="view" hidden>
     <div class="onboard-inner">
-      <p class="brand" data-app-name translate="no">Backstory</p>
-      <h1 id="onboard-title">Which eras pull you in?</h1>
+      <div class="onboard-top">
+        <button class="back" id="onboard-back" type="button"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 4 6.5 10l6 6"/></svg>Back</button>
+        <p class="step-count" id="onboard-count">Step 1 of 2</p>
+      </div>
+      <h1 id="onboard-title" tabindex="-1">Which eras pull you in?</h1>
       <p class="lede" id="onboard-lede">Pick any that interest you. Your feed starts with these.</p>
       <div class="choices" id="choices"></div>
       <div class="onboard-actions">
-        <button class="btn primary" id="onboard-next">Next</button>
-        <button class="btn quiet" id="onboard-skip">Skip, show me everything</button>
+        <button class="btn primary" id="onboard-next" type="button">Next</button>
+        <button class="btn quiet" id="onboard-skip" type="button">Skip, show me everything</button>
       </div>
     </div>
   </section>
@@ -42,17 +79,31 @@
     <p class="empty" id="explore-empty" hidden>Nothing matches that search. Try a shorter word.</p>
   </section>
 
-  <section id="saved" class="view page" hidden>
-    <h1>Saved</h1>
-    <ul class="rows" id="saved-list"></ul>
-    <p class="empty" id="saved-empty" hidden>Nothing saved yet. Tap Save on any topic in the feed and it shows up here.</p>
-    <button class="btn quiet" id="reset">Change my eras and topics</button>
+  <section id="you" class="view page" hidden>
+    <h1>Your collection</h1>
+    <div class="week-block">
+      <p class="streak" id="streak-line"></p>
+      <ol class="week" id="week" aria-label="Days you opened History Lane this week"></ol>
+    </div>
+    <div class="block">
+      <h2>Saved topics</h2>
+      <ul class="grid" id="saved-list"></ul>
+      <div class="empty" id="saved-empty" hidden>
+        <p>Nothing saved yet. Tap Save on any topic in the feed and it is kept here.</p>
+        <a class="btn" href="#feed">Go to the feed</a>
+      </div>
+    </div>
+    <div class="block">
+      <h2>Your interests</h2>
+      <p class="interests" id="interests"></p>
+      <button class="btn" id="reset" type="button">Change eras and topics</button>
+    </div>
   </section>
 
   <nav class="tabs" id="tabs" hidden aria-label="Main">
-    <a href="#feed" data-tab="feed">Feed</a>
-    <a href="#explore" data-tab="explore">Explore</a>
-    <a href="#saved" data-tab="saved">Saved</a>
+    <a href="#feed" data-tab="feed"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3.5" width="14" height="12" rx="1.5"/><path d="M7 19h10M9.5 22h5"/></svg>Feed</a>
+    <a href="#explore" data-tab="explore"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>Explore</a>
+    <a href="#you" data-tab="you"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3.5h11v17l-5.5-4-5.5 4z"/></svg>You</a>
   </nav>
 </div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
