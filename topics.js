@@ -12,6 +12,29 @@ window.APP_NAME = "History Lane";
 const card = (wiki, title, top, bottom) => ({ wiki, title, top, bottom });
 
 window.TOPICS = [
+  { id: "time-collisions", title: "Time is closer than you think", era: "Across the ages", theme: "Strange but true",
+    intro: "Things that feel centuries apart and were not, and things that feel ancient and are not.",
+    cards: [
+      card("University of Oxford", "Oxford is older than the Aztecs",
+        "People were teaching at Oxford by 1096. The Aztec capital, Tenochtitlan, was not founded until 1325.",
+        "By the time the Aztec empire began, Oxford had already been a university for more than two hundred years."),
+      card("Nintendo", "Nintendo is as old as the Eiffel Tower",
+        "Nintendo was founded in Kyoto in 1889. It made hand-painted playing cards.",
+        "That is the same year the Eiffel Tower opened. The company sold cards for decades, then toys, and did not make a video game until the 1970s."),
+      card("Tyrannosaurus", "T. rex is closer to you than to Stegosaurus",
+        "Tyrannosaurus rex lived between about 69 and 66 million years ago. Stegosaurus lived about 150 million years ago.",
+        "More time separates those two dinosaurs than separates T. rex from us. They never met, whatever the films show."),
+      card("Guillotine", "The guillotine was still in use in 1977",
+        "France last used the guillotine in 1977. It remained the country's official method of execution until the death penalty was abolished in 1981.",
+        "The first Star Wars film came out the same year as that last execution."),
+      card("Harrison Ruffin Tyler", "A president born in 1790, a grandson alive in 2025",
+        "John Tyler, the tenth president of the United States, was born in 1790, when George Washington was president.",
+        "His grandson Harrison Ruffin Tyler died in May 2025, aged 96. From the grandfather's birth to the grandson's death was 235 years."),
+      card("Helen Viola Jackson", "The last Civil War widow died in 2020",
+        "In 1936 a 17-year-old named Helen Jackson married a 93-year-old veteran of the American Civil War, so that she could inherit his pension. She never claimed it.",
+        "She died in December 2020, the last surviving widow of a soldier in a war that ended in 1865.")
+    ] },
+
   { id: "lost-landmarks", title: "Places wiped off the map", era: "1800s and 1900s", theme: "Lost places",
     intro: "A city with no laws, a town that has been on fire since 1962, and a sea that turned into a desert.",
     cards: [
@@ -79,6 +102,29 @@ window.TOPICS = [
       card("Gods in Color", "The statues were never meant to be white",
         "The white marble statues of Greece were originally painted in bright colours: skin tones, patterned clothes, red lips.",
         "The paint wore off over two thousand years. Researchers now study the faint traces that remain and rebuild what the statues looked like.")
+    ] },
+
+  { id: "pirates", title: "Pirates, the real story", era: "The age of pirates", theme: "Strange but true",
+    intro: "The most successful pirate in history was a woman, pirates had injury insurance, and almost nobody walked the plank.",
+    cards: [
+      card("Zheng Yi Sao", "The most successful pirate was a woman",
+        "In the early 1800s Zheng Yi Sao commanded a pirate confederation off the coast of China with about 400 ships and at least 40,000 pirates.",
+        "In 1810 she negotiated her own surrender, escaped punishment and was allowed to keep two dozen ships. She died in 1844, aged 68 or 69."),
+      card("Blackbeard", "A whole city held to ransom for medicine",
+        "In 1718 the pirate Blackbeard blockaded the port of Charleston with his fleet and took hostages from the ships he captured.",
+        "His demand was not gold. He wanted medical supplies. The town delivered them, and he released the ships and prisoners."),
+      card("Pirate code", "Pirates had injury insurance",
+        "Many pirate crews signed written articles before a voyage. They set each man's share of the loot and the rules on board.",
+        "They also set compensation for injuries. One code promised 600 pieces of eight for a lost right arm, and less for a finger or an eye."),
+      card("Henry Every", "The biggest heist, and he got away",
+        "In 1695 Henry Every captured a treasure ship belonging to the Mughal emperor of India. It was one of the most profitable pirate raids in history.",
+        "It triggered the first worldwide manhunt in recorded history. Every vanished in 1696 and was never caught."),
+      card("Stede Bonnet", "The gentleman who paid to be a pirate",
+        "Stede Bonnet was a wealthy landowner in Barbados with no experience at sea. In 1717 he abandoned his family and decided to become a pirate.",
+        "Unlike other pirates, he paid to have his ship built and paid his crew wages instead of a share of the loot. He sailed for a time with Blackbeard and was hanged in 1718."),
+      card("Walking the plank", "Almost nobody walked the plank",
+        "Walking the plank is the most famous pirate punishment of all. There is very little evidence that it happened.",
+        "Only a few cases were ever recorded, all long after the great age of piracy. The image comes from later stories such as Treasure Island and Peter Pan.")
     ] },
 
   { id: "rome-built", title: "Rome was stranger than you think", era: "Ancient Rome", theme: "Strange but true",
@@ -173,6 +219,29 @@ window.TOPICS = [
         "It was never needed, but it was close. Neil Armstrong landed with under a minute of fuel left.")
     ] },
 
+  { id: "mongols", title: "The Mongols changed everything", era: "The Mongol Empire", theme: "Strange but true",
+    intro: "The largest land empire in history, mail that covered 200 kilometres a day, and a tomb nobody can find.",
+    cards: [
+      card("Mongol Empire", "The biggest land empire there has ever been",
+        "At its height in the late 1200s the Mongol Empire stretched from the Sea of Japan to Eastern Europe. It is the largest connected land empire in history.",
+        "Genghis Khan founded it in 1206. His whole army is thought to have numbered no more than about 75,000."),
+      card("Genghis Khan", "One in 200 men",
+        "A genetic study in 2003 found that almost 8 per cent of men living across the former Mongol Empire carry nearly identical Y chromosomes.",
+        "That points to about 16 million descendants of one male line, around one person in every 200 on Earth. The line is widely attributed to Genghis Khan and his family."),
+      card("Yam (route)", "Mail at 200 kilometres a day",
+        "The Mongols ran a relay system called the Yam. Riders swapped to fresh horses at stations set every 30 to 60 kilometres.",
+        "A messenger could cover 200 to 300 kilometres in a day, across an empire that spanned a continent."),
+      card("Siege of Caffa", "The siege blamed for the plague",
+        "In 1346 a Mongol army besieging the Black Sea port of Caffa was struck by plague. One writer claimed they catapulted their dead over the walls, and that this is how the Black Death reached Europe.",
+        "He was not there, and historians doubt it. The plague more likely travelled with grain ships once trade started again."),
+      card("Mongol invasions of Japan", "The storms that gave us the word kamikaze",
+        "Kublai Khan sent huge fleets to invade Japan in 1274 and again in 1281. Both times storms wrecked his ships.",
+        "The Japanese called the storms kamikaze, the divine wind. Old accounts speak of thousands of ships in 1281, though historians think the numbers were exaggerated."),
+      card("Tomb of Genghis Khan", "The grave nobody can find",
+        "Genghis Khan died in 1227. By legend he asked to be buried with no marker of any kind. The site has never been found.",
+        "Legend says the funeral escort killed anyone they met on the road, and that horses were driven over the grave to hide it.")
+    ] },
+
   { id: "unsolved", title: "Still unsolved", era: "Across the ages", theme: "Mysteries",
     intro: "Six real cases with the evidence on the table and still no answer.",
     cards: [
@@ -263,6 +332,29 @@ window.TOPICS = [
       card("Battle of Shiroyama", "Swords against an army",
         "In 1877 the last samurai rebels made their stand on a hill called Shiroyama. About 500 of them faced an imperial army of 30,000 with modern guns.",
         "On 24 September the survivors drew their swords and charged downhill. They were wiped out. The age of the samurai ended that morning.")
+    ] },
+
+  { id: "medieval", title: "The Middle Ages were wild", era: "The Middle Ages", theme: "Strange but true",
+    intro: "A dead pope on trial, a pig in court, and a war named after a bucket.",
+    cards: [
+      card("Cadaver Synod", "The pope who put a corpse on trial",
+        "In 897 Pope Stephen VI had the body of an earlier pope, Formosus, dug up and propped on a throne to stand trial.",
+        "The corpse was found guilty. It was stripped of its papal robes, the three fingers it had used for blessings were cut off, and it was thrown in the River Tiber."),
+      card("Animal trial", "Pigs in the dock",
+        "In medieval Europe animals could be put on trial for crimes. They were given lawyers, tried in court and, if convicted, executed.",
+        "Pigs were often the accused. Rats and insects were tried in church courts. One lawyer argued that his clients, some rats, had missed their hearing because they feared for their lives."),
+      card("Erfurt latrine disaster", "The floor gave way",
+        "In 1184 the German king gathered nobles in an upper room in the city of Erfurt to settle a dispute. The wooden floor collapsed under their weight.",
+        "Dozens of them fell through into the cesspit below the building, and about 60 died. The king survived because he was sitting in a stone window alcove."),
+      card("War of the Bucket", "The war named after a bucket",
+        "In 1325 the Italian cities of Modena and Bologna fought a battle that left about 2,000 dead. The story goes that it all began with a bucket stolen from a well.",
+        "That part is a myth. The bucket was a trophy, carried off by the winners after the fighting. The name stuck anyway."),
+      card("Glass delusion", "The king who thought he was made of glass",
+        "King Charles VI of France came to believe that his body was made of glass and might shatter if anyone touched him.",
+        "He is said to have had iron rods sewn into his clothes for protection. The same strange belief was reported across Europe, mostly between the 1400s and the 1600s."),
+      card("Black Death", "Up to six in every ten",
+        "The plague known as the Black Death reached Europe in 1347. By 1353 it had killed somewhere between a quarter and 60 per cent of the people living there.",
+        "Europe's population did not recover until the 1500s. Wages soared, because so few workers were left.")
     ] },
 
   { id: "crusades", title: "The Crusades did not go to plan", era: "The Crusades", theme: "Gone wrong",
