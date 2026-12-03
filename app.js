@@ -79,8 +79,10 @@
         .to(lines, { autoAlpha: 1, y: 0, duration: 0.7, stagger: 0.07, clearProps: "all" }, "out+=0.05");
     } else {
       tl.call(openApp, null, "out")
-        .to(crest, { scale: 1.05, autoAlpha: 0, duration: 0.3, ease: "power2.in" }, "out-=0.1")
-        .to(node, { autoAlpha: 0, duration: 0.35, ease: "power1.out" }, "out");
+        .to(crest, { scale: 0.9, autoAlpha: 0, duration: 0.25, ease: "power2.in" }, "out-=0.15")
+        .set(node, { "--hole": "0px" }, "out")
+        .call(() => node.classList.add("iris"), null, "out")
+        .to(node, { "--hole": Math.ceil(Math.hypot(node.clientWidth, node.clientHeight)) + "px", duration: 0.6, ease: "power2.inOut" }, "out");
     }
     node.addEventListener("pointerdown", () => tl.progress(1), { once: true }); // tap to skip
   }
@@ -142,7 +144,10 @@
     uniq(eras ? "era" : "theme").forEach((name) => {
       const b = el("button", "choice", name); b.type = "button";
       b.setAttribute("aria-pressed", String(set.has(name)));
-      b.onclick = () => { set.has(name) ? set.delete(name) : set.add(name); b.setAttribute("aria-pressed", String(set.has(name))); };
+      b.onclick = () => {
+        set.has(name) ? set.delete(name) : set.add(name); b.setAttribute("aria-pressed", String(set.has(name)));
+        if (moves()) gsap.fromTo(b, { scale: 0.95 }, { scale: 1, duration: 0.3, ease: "expo.out", clearProps: "transform" });
+      };
       box.append(b);
     });
     if (moves()) gsap.fromTo(box.children, { autoAlpha: 0, y: 8 }, { autoAlpha: 1, y: 0, duration: 0.4, ease: "expo.out", stagger: 0.02, clearProps: "all" });
@@ -229,11 +234,22 @@
     const down = el("button", "step down"); down.type = "button"; down.setAttribute("aria-label", "Next topic"); down.append(chevron("down"));
     down.onclick = () => { const f = $("feed"); f.scrollBy({ top: f.clientHeight, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); };
     slides.addEventListener("keydown", (e) => { if (e.key === "ArrowRight") { go(1); e.preventDefault(); } if (e.key === "ArrowLeft") { go(-1); e.preventDefault(); } });
-    const paintSave = () => { const on = saved.has(t.id); save.textContent = on ? "Saved" : "Save"; save.setAttribute("aria-pressed", String(on)); };
+    const label = el("span", "save-label"); save.textContent = ""; save.append(label);
+    const paintSave = () => {
+      const on = saved.has(t.id); label.textContent = on ? "Saved" : "Save"; save.setAttribute("aria-pressed", String(on));
+      if (on) { const c = document.createElementNS(NS, "svg"), p = document.createElementNS(NS, "path"); c.setAttribute("viewBox", "0 0 16 16"); c.setAttribute("aria-hidden", "true"); p.setAttribute("d", "M3 8.5l3.2 3.2L13 4.8"); p.setAttribute("pathLength", "1"); c.append(p); label.prepend(c); }
+    };
     save.onclick = () => {
-      saved.has(t.id) ? saved.delete(t.id) : saved.add(t.id); store.set("saved", [...saved]); paintSave();
-      if (saved.has(t.id) && navigator.vibrate) navigator.vibrate(10);
-      if (moves()) gsap.fromTo(save, { scale: 0.92 }, { scale: 1, duration: 0.35, ease: "expo.out", clearProps: "transform" });
+      saved.has(t.id) ? saved.delete(t.id) : saved.add(t.id); store.set("saved", [...saved]);
+      const on = saved.has(t.id);
+      if (on && navigator.vibrate) navigator.vibrate(10);
+      if (!moves()) return paintSave();
+      // the old label blurs out, the new one blurs in, and the button pulses once to confirm
+      gsap.timeline()
+        .to(label, { autoAlpha: 0, scale: 0.9, filter: "blur(4px)", duration: 0.1, ease: "power1.in" })
+        .call(() => { paintSave(); const tick = label.querySelector("path"); if (tick) gsap.fromTo(tick, { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.3, delay: 0.08, ease: "power2.out" }); })
+        .to(label, { autoAlpha: 1, scale: 1, filter: "blur(0px)", duration: 0.25, ease: "power2.out", clearProps: "all" })
+        .fromTo(save, { scale: 1 }, { scale: on ? 1.08 : 0.96, duration: 0.12, ease: "power2.out", yoyo: true, repeat: 1, clearProps: "all" }, 0.1);
     };
     paintSave();
     const paintPager = () => {

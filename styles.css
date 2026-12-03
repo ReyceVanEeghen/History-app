@@ -60,6 +60,8 @@ a.btn { display: inline-flex; align-items: center; text-decoration: none; }
 #splash.returning { justify-content: center; padding-bottom: 12dvh; }
 #splash.returning .crest { margin-top: 0; }
 @keyframes splash-failsafe { to { visibility: hidden; } }
+/* The app is revealed through a round opening that grows from where the crest sat */
+#splash.iris { -webkit-mask-image: radial-gradient(circle at 50% 44%, transparent var(--hole), #000 calc(var(--hole) + 1.5px)); mask-image: radial-gradient(circle at 50% 44%, transparent var(--hole), #000 calc(var(--hole) + 1.5px)); pointer-events: none; }
 
 /* Welcome */
 .welcome-body { margin-top: min(6dvh, 44px); display: grid; gap: 22px; justify-items: center; }
@@ -106,7 +108,8 @@ a.btn { display: inline-flex; align-items: center; text-decoration: none; }
 .cover .desc { color: #E4DBCD; font-size: 16px; }
 .hint { min-height: 44px; margin-top: 8px; padding: 0 16px; border-radius: 999px; border: 1.5px solid rgba(243, 238, 230, 0.7); background: transparent; color: var(--page); font-size: 16px; font-weight: 500; display: inline-flex; align-items: center; gap: 6px; }
 .hint svg { width: 18px; height: 18px; }
-.source { font-size: 14px; color: #E4DBCD; text-underline-offset: 3px; padding: 4px 0 0; }
+/* a full 44px tap target, pulled back so it does not make the box taller */
+.source { font-size: 14px; color: #E4DBCD; text-underline-offset: 3px; display: inline-flex; align-items: center; min-height: 44px; padding: 0 12px; margin: -4px 0 -12px; }
 .bar { position: absolute; left: 12px; right: 12px; bottom: 12px; display: flex; align-items: center; justify-content: space-between; gap: 12px; pointer-events: none; }
 .bar > * { pointer-events: auto; }
 .pager { flex: none; white-space: nowrap; display: flex; align-items: center; gap: 10px; min-height: 36px; padding: 0 14px; border-radius: 999px; background: rgba(23, 20, 15, 0.62); font-size: 15px; color: var(--page); font-variant-numeric: tabular-nums; }
@@ -119,6 +122,8 @@ a.btn { display: inline-flex; align-items: center; text-decoration: none; }
 .step:disabled { color: rgba(243, 238, 230, 0.35); cursor: default; }
 .save { min-height: 44px; min-width: 76px; padding: 0 18px; border-radius: 999px; border: 0; background: rgba(23, 20, 15, 0.62); color: var(--page); font-size: 16px; font-weight: 500; }
 .save[aria-pressed="true"] { background: var(--page); color: var(--ink); }
+.save-label { display: inline-flex; align-items: center; gap: 5px; }
+.save-label svg { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1; }
 
 /* Explore and Saved */
 .page { height: calc(100dvh - var(--tabs)); overflow-y: auto; padding: max(24px, env(safe-area-inset-top)) 20px 28px; display: flex; flex-direction: column; gap: 16px; }
