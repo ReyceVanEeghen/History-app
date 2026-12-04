@@ -1,0 +1,12 @@
+{
+  "appId": "co.vaneeghen.historylane",
+  "appName": "History Lane",
+  "webDir": "www",
+  "backgroundColor": "#5A1414",
+  "ios": { "contentInset": "never", "backgroundColor": "#5A1414" },
+  "android": { "backgroundColor": "#5A1414" },
+  "plugins": {
+    "SplashScreen": { "launchAutoHide": true, "launchShowDuration": 300, "backgroundColor": "#5A1414", "showSpinner": false },
+    "LocalNotifications": { "iconColor": "#5A1414" }
+  }
+}

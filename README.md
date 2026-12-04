@@ -53,3 +53,18 @@ With accounts on, tapping Save while signed out opens the account sheet (create 
 People can delete their account from the You page; that calls the `delete_my_account` function in `supabase/schema.sql`.
 
 Still to do: "Forgot password". It needs an email, so it waits until a custom sender address is connected in Supabase (Authentication > Emails > SMTP Settings). Before an App Store release it also needs `contactEmail` in `config.js` and a native shell (Capacitor) around the site.
+
+## The phone app
+
+The `native/` folder is the Capacitor shell: an Xcode project for iPhone that packs this same app. The website does not use it and Vercel ignores it (`.vercelignore`).
+
+Inside the shell the app gets a tap you can feel on Save and on earning a badge, the phone's own share sheet, a real daily notification, the crest as its icon and launch screen, and every file packed in, so it opens with no connection (photographs still need one the first time). It is set to iPhone, portrait only. The typeface and GSAP are served from `assets/`, so the app talks to nobody but Wikimedia and, when signed in, Supabase.
+
+To build it you need a Mac with Xcode 26 or later, Node 24 or later, and a paid Apple Developer account.
+
+1. Set `contactEmail` in `config.js`. It appears on the privacy, terms and help pages, which Apple checks.
+2. `cd native && npm install && npm run ios`. This copies the app into `native/www`, updates the Xcode project and opens it.
+3. In Xcode, pick your team under Signing & Capabilities, then run it on your own phone and try Save, Share and the reminder.
+4. Product > Archive, then upload to App Store Connect. Use `privacy.html` as the privacy policy URL and `support.html` as the support URL.
+
+Run `npm run sync` in `native/` after any change to the app's files. The bundle id is `co.vaneeghen.historylane` (`native/capacitor.config.json` and the Xcode project); change it before the first upload if you want another, because it cannot be changed afterwards.

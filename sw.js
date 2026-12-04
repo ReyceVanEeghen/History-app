@@ -1,9 +1,9 @@
 // History Lane, offline copy.
 // The app's own files are fetched fresh when there is a connection and served from the copy when there is not.
 // Wikipedia text and photographs already seen are kept, so topics you have opened still work offline.
-const SHELL = "hl-shell-v1", DATA = "hl-data-v1", PHOTOS = "hl-photos-v1", PHOTO_LIMIT = 180, DATA_LIMIT = 60;
-const FILES = ["./", "styles.css", "app.js", "config.js", "topics.js", "photos.js", "privacy.html", "terms.html", "legal.js", "manifest.webmanifest", "assets/fonts/cinzel-700.woff2", "assets/icon-192.png",
-  "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"];
+const SHELL = "hl-shell-v2", DATA = "hl-data-v1", PHOTOS = "hl-photos-v1", PHOTO_LIMIT = 180, DATA_LIMIT = 60;
+const FILES = ["./", "styles.css", "app.js", "config.js", "topics.js", "photos.js", "privacy.html", "terms.html", "legal.js", "manifest.webmanifest", "assets/fonts/cinzel-700.woff2", "assets/fonts/newsreader.woff2", "assets/icon-192.png",
+  "support.html", "assets/gsap.min.js"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(SHELL).then((c) => Promise.allSettled(FILES.map((f) => c.add(f)))).then(() => self.skipWaiting()));

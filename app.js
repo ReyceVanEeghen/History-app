@@ -329,7 +329,7 @@
     const toggleSave = () => {
       saved.has(t.id) ? saved.delete(t.id) : saved.add(t.id); store.set("saved", [...saved]); changed();
       const on = saved.has(t.id);
-      if (on && navigator.vibrate) navigator.vibrate(10);
+      if (on) buzz();
       if (!moves()) return paintSave();
       // the old label blurs out, the new one blurs in, and the button pulses once to confirm
       gsap.timeline()
@@ -468,7 +468,7 @@
       : earned + " of " + COLLECTIONS.length + " badges earned.";
     const under = ["feed", "explore", "you", "tabs"].map($); under.forEach((n) => (n.inert = true));
     node.hidden = false; themeColor("#5A1414");
-    if (navigator.vibrate) navigator.vibrate([12, 60, 12]);
+    buzz(true);
     const close = (toBadges) => {
       node.hidden = true; under.forEach((n) => (n.inert = false)); removeEventListener("keydown", onKey);
       themeColor(current === "feed" ? "#1B1814" : "#F3EEE6");
@@ -510,6 +510,18 @@
     if (moves()) gsap.fromTo(n, { autoAlpha: 0, y: 8 }, { autoAlpha: 1, y: 0, duration: 0.3, ease: "power2.out", clearProps: "all" });
   }
 
+  // ---------- the phone's own features ----------
+  // Inside the iPhone or Android app these come from Capacitor; on the website they are missing and the browser's own are used.
+  const phone = (name) => (window.Capacitor && window.Capacitor.Plugins && window.Capacitor.Plugins[name]) || null;
+  // A tap you can feel: a light one on saving, a stronger one when a badge is earned.
+  function buzz(done) {
+    const h = phone("Haptics");
+    try {
+      if (h) (done ? h.notification({ type: "SUCCESS" }) : h.impact({ style: "LIGHT" })).catch(() => {});
+      else if (navigator.vibrate) navigator.vibrate(done ? [12, 60, 12] : 10);
+    } catch (e) {}
+  }
+
   // ---------- share ----------
   // The message says what is being shared, then gives a link that opens it and a link to get the app.
   async function shareTopic(t, card) {
@@ -520,6 +532,8 @@
       : "\u201C" + t.title + "\u201D on " + APP + ". " + (t.intro || "");
     const text = what + "\n\n" + (get ? "Read it here: " + link + "\nGet " + APP + ": " + get : "Get " + APP + " and read the rest:");
     const data = get ? { title: t.title, text } : { title: t.title, text, url: link };
+    const sheet = phone("Share"); // the app's share sheet
+    if (sheet) { try { await sheet.share(data); } catch (e) {} return; }
     if (navigator.share) { try { await navigator.share(data); return; } catch (e) { if (e && e.name === "AbortError") return; } }
     try { await navigator.clipboard.writeText(get ? text : text + " " + link); toast("Copied. Paste it into a message to share it."); }
     catch (e) { toast("Sharing is not available in this browser."); }

@@ -12,7 +12,7 @@
 window.HL_CONFIG = {
   supabaseUrl: "",
   supabaseKey: "",
-  siteUrl: "",
+  siteUrl: "https://historyapp-three.vercel.app/",
   downloadUrl: "",
   contactEmail: ""
 };
