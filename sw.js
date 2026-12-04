@@ -1,8 +1,8 @@
 // History Lane, offline copy.
 // The app's own files are fetched fresh when there is a connection and served from the copy when there is not.
 // Wikipedia text and photographs already seen are kept, so topics you have opened still work offline.
-const SHELL = "hl-shell-v1", DATA = "hl-data-v1", PHOTOS = "hl-photos-v1", PHOTO_LIMIT = 180;
-const FILES = ["./", "styles.css", "app.js", "config.js", "topics.js", "manifest.webmanifest", "assets/fonts/cinzel-700.woff2", "assets/icon-192.png",
+const SHELL = "hl-shell-v1", DATA = "hl-data-v1", PHOTOS = "hl-photos-v1", PHOTO_LIMIT = 180, DATA_LIMIT = 60;
+const FILES = ["./", "styles.css", "app.js", "config.js", "topics.js", "photos.js", "privacy.html", "terms.html", "legal.js", "manifest.webmanifest", "assets/fonts/cinzel-700.woff2", "assets/icon-192.png",
   "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"];
 
 self.addEventListener("install", (e) => {
@@ -29,9 +29,9 @@ async function freshFirst(req) {
   return Promise.race([net.catch(() => copy), slow]);
 }
 // The copy at once if there is one, refreshed quietly for next time.
-async function copyThenRefresh(req, name) {
+async function copyThenRefresh(req, name, limit) {
   const copy = await caches.match(req.url, { ignoreVary: true });
-  const net = ask(req).then((res) => keep(name, req, res));
+  const net = ask(req).then((res) => { const kept = keep(name, req, res); if (limit) trim(name, limit); return kept; });
   if (copy) { net.catch(() => {}); return copy; }
   return net.catch(() => fetch(req));
 }
@@ -48,7 +48,7 @@ self.addEventListener("fetch", (e) => {
   if (req.method !== "GET") return;
   const url = new URL(req.url), host = url.hostname;
   if (url.origin === self.location.origin) e.respondWith(freshFirst(req));
-  else if (/(^|\.)wikipedia\.org$/.test(host)) e.respondWith(copyThenRefresh(req, DATA));
+  else if (/(^|\.)wikipedia\.org$/.test(host)) e.respondWith(copyThenRefresh(req, DATA, DATA_LIMIT)); // includes articles opened with Read more
   else if (/^(upload|thumb)\.wikimedia\.org$/.test(host)) e.respondWith(copyFirst(req, PHOTOS, PHOTO_LIMIT));
   else if (host === "fonts.gstatic.com" || host === "cdnjs.cloudflare.com") e.respondWith(copyFirst(req, SHELL));
   else if (host === "fonts.googleapis.com") e.respondWith(copyThenRefresh(req, SHELL));

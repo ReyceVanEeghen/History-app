@@ -154,8 +154,14 @@
   }
 
   // ---------- Wikipedia: photo, description and source for one article ----------
-  const cache = new Map();
-  function summary(title) {
+  // photos.js already holds each card's photograph, its author and its licence, so nothing has to be fetched to show a card.
+  // An article that is not in it (or a card with no words of its own) is looked up from Wikipedia as before.
+  const cache = new Map(), BAKED = window.PHOTO_DATA || {};
+  const wikiLink = (t) => "https://en.wikipedia.org/wiki/" + encodeURIComponent(t.replace(/ /g, "_"));
+  function summary(title, words) {
+    const b = BAKED[title];
+    if (b && !words) return Promise.resolve({ title: b.t || title, text: "", image: b.src || "", backup: b.sm && b.sm !== b.src ? b.sm : "", size: { width: b.w, height: b.h },
+      thumb: b.sm || "", link: wikiLink(b.t || title), credit: b.src ? { by: b.by, lic: b.lic, page: b.page } : null });
     if (cache.has(title)) return cache.get(title);
     const url = "https://en.wikipedia.org/api/rest_v1/page/summary/" + encodeURIComponent(title.replace(/ /g, "_"));
     const p = fetch(url, { headers: { Accept: "application/json" } })
@@ -288,10 +294,11 @@
     const cover = slide(); cover.root.classList.add("cover");
     cover.text.append(el("h2", "", t.title), el("p", "desc", t.intro || ((t.era === "Across the ages" ? t.theme : t.era) + ", " + t.cards.length + " photographs. Swipe to see them.")));
     const hint = el("button", "hint", "Swipe for the story"); hint.type = "button"; hint.append(chevron(1));
-    cover.text.append(hint);
+    const shareAll = el("button", "source", "Share this topic"); shareAll.type = "button"; shareAll.onclick = () => shareTopic(t, null);
+    cover.text.append(hint, shareAll);
     slides.append(cover.root);
     t.cards.forEach((card) => {
-      const s = slide(), title = wikiOf(card); s.root.dataset.card = title; s.root.card = card;
+      const s = slide(), title = wikiOf(card); s.root.dataset.card = title; s.root.card = card; s.root.topic = t;
       if (typeof card === "string") s.text.append(el("h3", "", title.replace(/ \(.*\)$/, "")));
       else { // written card: the words are ready before Wikipedia answers
         s.text.append(el("h3", "", card.title), el("p", "desc", card.top));
@@ -361,15 +368,25 @@
   function fillCard(node, cover) {
     const photo = node.querySelector(".photo"), text = node.querySelector(".text"), title = node.dataset.card;
     const other = typeof node.card === "object" && node.card.photo;
-    Promise.all([summary(title), other ? summary(other).catch(() => null) : null]).then(([d, p]) => {
+    const written = typeof node.card === "object";
+    Promise.all([summary(title, !written), other ? summary(other).catch(() => null) : null]).then(([d, p]) => {
       const pic = p && p.image ? p : d; // the picture may come from another article; the words and link never do
       setPhoto(photo, pic.image, d.title, pic.size, false, pic.backup);
       if (cover) setPhoto(cover.querySelector(".photo"), pic.image, "", pic.size, true, pic.backup);
-      const written = typeof node.card === "object";
       if (!written) text.replaceChildren(el("h3", "", d.title), el("p", "desc", d.text || "No description is available for this one."));
+      const box = written && node.querySelector(".more") || text;
       if (d.link && !node.querySelector(".source")) {
-        const a = el("a", "source", "Read more on Wikipedia"); a.href = d.link; a.target = "_blank"; a.rel = "noopener";
-        (written && node.querySelector(".more") || text).append(a);
+        // "Read more" opens the article inside the app. The link is still a real one, for anyone who opens it in a new tab.
+        const links = el("p", "links"), a = el("a", "source", "Read more"); a.href = d.link; a.target = "_blank"; a.rel = "noopener";
+        a.onclick = (e) => { e.preventDefault(); openReader(d.title); };
+        const sh = el("button", "source", "Share"); sh.type = "button"; sh.onclick = () => shareTopic(node.topic, node.card);
+        links.append(a, sh); box.append(links);
+      }
+      if (pic.credit && !node.querySelector(".credit")) {
+        // who took the photograph, and the licence it is shared under
+        const c = el("a", "credit", "Photo: " + (pic.credit.by ? pic.credit.by + ", " : "") + pic.credit.lic); c.href = pic.credit.page; c.target = "_blank"; c.rel = "noopener";
+        c.onclick = (e) => { e.preventDefault(); openReader("", pic.credit.page, "About this photograph"); };
+        box.append(c);
       }
     }).catch(() => {
       const status = photo.querySelector(".status") || photo.appendChild(el("div", "status"));
@@ -401,21 +418,22 @@
   }
 
   // ---------- badges ----------
-  // Reading a topic to its last card earns that topic's badge. Finishing every topic in an era or a theme
-  // that has more than one earns a collection badge. Kept in this browser, like saved topics.
+  // A badge is earned by finishing every topic in an era, or every topic of one kind of story. Reading one topic
+  // to its last card counts towards its badges; it does not earn one by itself. Kept in this browser, like saved topics.
   const done = new Set(store.get("done", []));
-  const badgeName = (t) => (t.era !== "Across the ages" && TOPICS.filter((x) => x.era === t.era).length === 1 ? t.era : t.title);
-  const COLLECTIONS = [...uniq("era").filter((n) => n !== "Across the ages").map((name) => ({ key: "era", name })), ...uniq("theme").map((name) => ({ key: "theme", name }))]
-    .map((c) => ({ name: c.name, topics: TOPICS.filter((t) => t[c.key] === c.name) })).filter((c) => c.topics.length > 1);
-  const whole = (c) => c.topics.every((t) => done.has(t.id));
-  // The badge itself: the wreath, with the topic's photograph inside once it is earned.
+  const COLLECTIONS = [...uniq("era").map((name) => ({ key: "era", name })), ...uniq("theme").map((name) => ({ key: "theme", name }))]
+    .map((c) => ({ key: c.key, name: c.name, topics: TOPICS.filter((t) => t[c.key] === c.name) })).filter((c) => c.topics.length > 1);
+  const have = (c) => c.topics.filter((t) => done.has(t.id)).length;
+  const whole = (c) => have(c) === c.topics.length;
+  // The badge itself: the wreath around the number of topics it takes, or around a photograph once it is earned.
   function badgeArt(box, item, earned) {
     const svg = document.createElementNS(NS, "svg"); svg.setAttribute("aria-hidden", "true"); box.append(svg);
-    const parts = buildEmblem(svg, item.topics ? String(item.topics.length) : "");
-    if (!item.topics && earned) {
+    const parts = buildEmblem(svg, earned ? "" : String(item.topics.length));
+    if (earned) {
       const photo = el("span", "badge-photo"); box.append(photo); parts.photo = photo;
-      // the first card that has a photograph
-      const tryCard = (i) => { if (i < item.cards.length) summary(wikiOf(item.cards[i])).then((d) => {
+      // the first card in the collection that has a photograph
+      const cards = item.topics.flatMap((t) => t.cards);
+      const tryCard = (i) => { if (i < cards.length) summary(picOf(cards[i])).then((d) => {
         const src = d.thumb || d.backup || d.image; if (!src) return tryCard(i + 1);
         const img = el("img"); img.alt = ""; img.onerror = () => { img.remove(); tryCard(i + 1); }; img.src = src; photo.append(img);
       }).catch(() => tryCard(i + 1)); };
@@ -428,18 +446,26 @@
     if (done.has(t.id)) return;
     const before = COLLECTIONS.filter(whole);
     done.add(t.id); store.set("done", [...done]); changed();
-    pendingAward = { t, won: COLLECTIONS.filter((c) => whole(c) && !before.includes(c)) };
+    const won = COLLECTIONS.filter((c) => whole(c) && !before.includes(c));
+    if (!won.length) return progressNote(t);
+    pendingAward = { t, won };
     // leave time to read the last card; moving on sooner shows it at once
     clearTimeout(awardTimer); awardTimer = setTimeout(celebrate, 4000);
+  }
+  // A topic was finished but no badge yet: say how far along its era is.
+  function progressNote(t) {
+    const c = COLLECTIONS.find((x) => x.key === "era" && x.name === t.era); if (!c) return;
+    const left = c.topics.length - have(c);
+    toast("Topic finished. " + have(c) + " of " + c.topics.length + " in " + c.name + ": " + left + " more to earn the badge.");
   }
   function celebrate() {
     clearTimeout(awardTimer);
     const a = pendingAward, node = $("award"); if (!a) return; pendingAward = null;
     const art = $("award-art"); art.replaceChildren();
-    const parts = badgeArt(art, a.t, true), name = badgeName(a.t), earned = TOPICS.filter((t) => done.has(t.id)).length;
-    $("award-line").textContent = "You completed " + name + " and earned its badge.";
-    $("award-extra").textContent = a.won.length ? "That also finishes the " + listOf(a.won.map((c) => c.name)) + (a.won.length > 1 ? " collections." : " collection.")
-      : earned + " of " + TOPICS.length + " badges earned.";
+    const first = a.won[0], rest = a.won.slice(1), parts = badgeArt(art, first, true), earned = COLLECTIONS.filter(whole).length;
+    $("award-line").textContent = "You finished all " + first.topics.length + " topics in " + first.name + " and earned its badge.";
+    $("award-extra").textContent = rest.length ? "That also earns the " + listOf(rest.map((c) => c.name)) + (rest.length > 1 ? " badges." : " badge.")
+      : earned + " of " + COLLECTIONS.length + " badges earned.";
     const under = ["feed", "explore", "you", "tabs"].map($); under.forEach((n) => (n.inert = true));
     node.hidden = false; themeColor("#5A1414");
     if (navigator.vibrate) navigator.vibrate([12, 60, 12]);
@@ -462,23 +488,165 @@
       .fromTo(parts.photo, { scale: 0.6, autoAlpha: 0 }, { scale: 1, autoAlpha: 1, duration: 0.7, ease: "back.out(1.6)", clearProps: "all" }, 0.45)
       .fromTo(lines, { autoAlpha: 0, y: 16 }, { autoAlpha: 1, y: 0, duration: 0.7, stagger: 0.08, clearProps: "all" }, 0.7);
   }
+  // A badge in the list. Tapping it opens Explore on the topics it needs.
   function badgeItem(item) {
-    const group = !!item.topics, got = group ? whole(item) : done.has(item.id);
-    const li = el("li"), box = el(group ? "div" : "a", "badge" + (got ? "" : " locked")), art = el("span", "badge-art");
-    if (!group) box.href = "#t-" + item.id;
+    const got = whole(item), li = el("li"), box = el("button", "badge" + (got ? "" : " locked")), art = el("span", "badge-art");
+    box.type = "button";
+    box.onclick = () => {
+      if (item.key === "era") { eraFilter = item.name; $("search").value = ""; } else { eraFilter = ""; $("search").value = item.name; }
+      location.hash = "#explore";
+    };
     badgeArt(art, item, got);
-    const label = el("span", "", group ? item.name : badgeName(item));
-    if (group) label.append(el("small", "", got ? "Complete" : item.topics.filter((t) => done.has(t.id)).length + " of " + item.topics.length));
-    else if (!got) { const hid = el("span", "", ", not earned yet"); hid.style.cssText = "position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)"; label.append(hid); }
+    const label = el("span", "", item.name);
+    label.append(el("small", "", got ? "Earned" : have(item) + " of " + item.topics.length + " read"));
     box.append(art, label); li.append(box); return li;
   }
+
+  // ---------- small messages ----------
+  let toastTimer = 0;
+  function toast(text) {
+    const n = $("toast"); n.textContent = text; n.hidden = false;
+    clearTimeout(toastTimer); toastTimer = setTimeout(() => (n.hidden = true), 4500);
+    if (moves()) gsap.fromTo(n, { autoAlpha: 0, y: 8 }, { autoAlpha: 1, y: 0, duration: 0.3, ease: "power2.out", clearProps: "all" });
+  }
+
+  // ---------- share ----------
+  // The message says what is being shared, then gives a link that opens it and a link to get the app.
+  async function shareTopic(t, card) {
+    const cfg = window.HL_CONFIG || {};
+    const site = String(cfg.siteUrl || location.origin + location.pathname).replace(/index\.html$/, ""), get = String(cfg.downloadUrl || "");
+    const link = site + "#t-" + t.id;
+    const what = card && typeof card === "object" ? "\u201C" + card.title + "\u201D, from \u201C" + t.title + "\u201D on " + APP + ". " + card.top
+      : "\u201C" + t.title + "\u201D on " + APP + ". " + (t.intro || "");
+    const text = what + "\n\n" + (get ? "Read it here: " + link + "\nGet " + APP + ": " + get : "Get " + APP + " and read the rest:");
+    const data = get ? { title: t.title, text } : { title: t.title, text, url: link };
+    if (navigator.share) { try { await navigator.share(data); return; } catch (e) { if (e && e.name === "AbortError") return; } }
+    try { await navigator.clipboard.writeText(get ? text : text + " " + link); toast("Copied. Paste it into a message to share it."); }
+    catch (e) { toast("Sharing is not available in this browser."); }
+  }
+
+  // ---------- reader ----------
+  // "Read more" opens the Wikipedia article in a sheet inside the app. The article is fetched as plain HTML and shown
+  // in a frame that cannot run scripts. Links to other articles open in the same sheet; anything else opens outside.
+  const reader = $("reader"), frame = $("reader-frame");
+  let trail = [];
+  const READER_CSS = "html{-webkit-text-size-adjust:100%}body{margin:0;padding:16px 18px 48px;font:17px/1.55 Georgia,'Times New Roman',serif;color:#17140F;background:#F3EEE6;overflow-wrap:anywhere}" +
+    "img,video{max-width:100%;height:auto}table{display:block;max-width:100%;overflow-x:auto}figure,.infobox,.thumb,.tright,.tleft,.floatright,.floatleft{float:none!important;width:auto!important;max-width:100%!important;margin:12px 0!important}" +
+    "a{color:#5A1414}h1,h2,h3{line-height:1.2}.mw-editsection,.navbox,.navbox-styles,.ambox,.sidebar,.noprint,.mw-empty-elt,.sistersitebox,.portalbox{display:none!important}";
+  function openReader(title, url, label) {
+    trail = [];
+    if (!reader.open) { if (reader.showModal) reader.showModal(); else reader.setAttribute("open", ""); }
+    readerGo({ title, url, label });
+  }
+  function closeReader() { if (reader.close) reader.close(); else reader.removeAttribute("open"); frame.removeAttribute("srcdoc"); frame.removeAttribute("src"); trail = []; }
+  async function readerGo(item, back) {
+    if (!back) trail.push(item);
+    $("reader-back").hidden = trail.length < 2;
+    $("reader-title").textContent = item.label || item.title;
+    const status = $("reader-status");
+    status.hidden = false; status.textContent = "Loading\u2026"; frame.hidden = true;
+    const reveal = () => { if (trail[trail.length - 1] === item) { status.hidden = true; frame.hidden = false; } };
+    const direct = (address) => { frame.removeAttribute("srcdoc"); frame.onload = reveal; frame.src = address; };
+    if (item.url) return direct(item.url);
+    try {
+      const res = await fetch("https://en.wikipedia.org/api/rest_v1/page/html/" + encodeURIComponent(item.title.replace(/ /g, "_")) + "?redirect=true");
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      const doc = new DOMParser().parseFromString(await res.text(), "text/html");
+      if (trail[trail.length - 1] !== item) return; // moved on while it was loading
+      doc.querySelectorAll("script, base").forEach((n) => n.remove());
+      doc.querySelectorAll("img").forEach((n) => n.setAttribute("loading", "lazy"));
+      const base = doc.createElement("base"); base.setAttribute("href", "https://en.wikipedia.org/wiki/"); doc.head.prepend(base);
+      const style = doc.createElement("style"); style.textContent = READER_CSS; doc.head.append(style);
+      const h1 = doc.createElement("h1"); h1.textContent = item.title; doc.body.prepend(h1);
+      frame.removeAttribute("src");
+      frame.onload = () => {
+        reveal();
+        const inside = frame.contentDocument; if (!inside) return;
+        inside.addEventListener("click", (e) => {
+          const a = e.target.closest ? e.target.closest("a[href]") : null; if (!a) return;
+          e.preventDefault();
+          const jump = (id) => { const n = id && inside.getElementById(decodeURIComponent(id)); if (n) n.scrollIntoView(); };
+          const raw = a.getAttribute("href") || "";
+          if (raw.startsWith("#")) return jump(raw.slice(1));
+          let u; try { u = new URL(a.href); } catch (err) { return; }
+          if (u.hostname === "en.wikipedia.org") {
+            const m = u.pathname.match(/^\/wiki\/([^:]+)$/); if (!m) return; // pictures and help pages stay shut
+            const next = decodeURIComponent(m[1]).replace(/_/g, " ");
+            if (next === item.title.replace(/_/g, " ") && u.hash) return jump(u.hash.slice(1));
+            readerGo({ title: next });
+          } else if (/^https?:$/.test(u.protocol)) window.open(u.href, "_blank", "noopener");
+        });
+      };
+      frame.srcdoc = "<!doctype html>" + doc.documentElement.outerHTML;
+    } catch (e) {
+      if (trail[trail.length - 1] !== item) return;
+      if (navigator.onLine === false) { status.textContent = "This article needs a connection. Try again when you are back online."; return; }
+      direct(wikiLink(item.title)); // the plain page, if the tidy copy could not be fetched
+    }
+  }
+  $("reader-close").onclick = closeReader;
+  $("reader-back").onclick = () => { if (trail.length > 1) { trail.pop(); readerGo(trail[trail.length - 1], true); } };
+  reader.addEventListener("click", (e) => { if (e.target === reader) closeReader(); });
+  reader.addEventListener("close", () => { frame.removeAttribute("srcdoc"); frame.removeAttribute("src"); trail = []; });
+
+  // ---------- daily reminder ----------
+  // Inside the phone app this is a real notification, repeated every day at the chosen time. A web page cannot
+  // schedule one without a server, so in a browser the reminder is a repeating event with an alert in the phone's own calendar.
+  const notifier = () => window.Capacitor && window.Capacitor.Plugins && window.Capacitor.Plugins.LocalNotifications;
+  let reminder = store.get("reminder", null); // { time: "09:00", how: "app" or "calendar" }
+  function paintReminder() {
+    const app = !!notifier();
+    $("reminder-time").value = (reminder && reminder.time) || "09:00";
+    $("reminder-line").textContent = reminder
+      ? "Your reminder is set for " + reminder.time + " every day." + (reminder.how === "calendar" ? " It lives in your calendar as \u201C" + APP + ": today\u2019s topic\u201D." : "")
+      : app ? "Pick a time and " + APP + " will tell you each day when the new topic is ready."
+      : "Pick a time. We add a repeating reminder to your calendar, with a link to the day\u2019s topic.";
+    $("reminder-set").textContent = reminder ? "Change the time" : "Remind me every day";
+    $("reminder-off").hidden = !reminder;
+  }
+  function calendarFile(h, m) {
+    const two = (n) => String(n).padStart(2, "0"), now = new Date(), cfg = window.HL_CONFIG || {};
+    const site = String(cfg.siteUrl || location.origin + location.pathname).replace(/index\.html$/, "");
+    const day = "" + now.getFullYear() + two(now.getMonth() + 1) + two(now.getDate());
+    const stamp = now.toISOString().replace(/[-:]/g, "").replace(/\.\d+/, "");
+    const ics = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//" + APP + "//Daily reminder//EN", "BEGIN:VEVENT", "UID:daily-reminder@" + APP.toLowerCase().replace(/\W+/g, "-"),
+      "DTSTAMP:" + stamp, "DTSTART:" + day + "T" + two(h) + two(m) + "00", "DURATION:PT5M", "RRULE:FREQ=DAILY", "SUMMARY:" + APP + ": today\u2019s topic",
+      "DESCRIPTION:A new topic is ready. Open " + APP + ": " + site, "URL:" + site, "BEGIN:VALARM", "ACTION:DISPLAY", "DESCRIPTION:" + APP + ": today\u2019s topic is ready", "TRIGGER:PT0M", "END:VALARM",
+      "END:VEVENT", "END:VCALENDAR"].join("\r\n");
+    const a = el("a"); a.href = URL.createObjectURL(new Blob([ics], { type: "text/calendar" })); a.download = "history-lane-reminder.ics";
+    document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 10000);
+  }
+  async function setReminder() {
+    const time = /^\d\d:\d\d$/.test($("reminder-time").value) ? $("reminder-time").value : "09:00", [h, m] = time.split(":").map(Number), plugin = notifier();
+    if (plugin) {
+      try {
+        const ok = await plugin.requestPermissions();
+        if (ok.display !== "granted") return toast("Notifications are turned off for " + APP + ". Turn them on in your phone\u2019s settings.");
+        await plugin.cancel({ notifications: [{ id: 1 }] }).catch(() => {});
+        await plugin.schedule({ notifications: [{ id: 1, title: APP, body: "Today\u2019s topic is ready.", schedule: { on: { hour: h, minute: m }, allowWhileIdle: true } }] });
+        reminder = { time, how: "app" };
+      } catch (e) { return toast("The reminder could not be set. Try again."); }
+    } else {
+      calendarFile(h, m); reminder = { time, how: "calendar" };
+      toast("Open the downloaded file to add the reminder to your calendar.");
+    }
+    store.set("reminder", reminder); paintReminder();
+  }
+  async function stopReminder() {
+    const plugin = notifier(), was = reminder;
+    if (plugin) await plugin.cancel({ notifications: [{ id: 1 }] }).catch(() => {});
+    reminder = null; store.set("reminder", null); paintReminder();
+    if (was && was.how === "calendar") toast("To stop the alerts, delete the " + APP + " event from your calendar.");
+  }
+  $("reminder-set").onclick = setReminder;
+  $("reminder-off").onclick = stopReminder;
 
   // ---------- explore and you ----------
   let eraFilter = "";
   function row(t, meta) {
     const li = el("li"), b = el("a", "row"), thumb = el("span", "thumb"), body = el("span");
     b.href = "#t-" + t.id;
-    body.append(el("span", "row-title", t.title), el("br"), el("span", "row-meta", meta || t.era + ", " + t.cards.length + " photographs"));
+    body.append(el("span", "row-title", t.title), el("br"), el("span", "row-meta", meta || t.era + ", " + t.cards.length + " photographs" + (done.has(t.id) ? ". Finished" : "")));
     b.append(thumb, body); li.append(b);
     summary(picOf(t.cards[0])).then((d) => { if (d.thumb) { const img = el("img"); img.alt = ""; img.loading = "lazy"; img.width = 72; img.height = 72; img.src = d.thumb; thumb.append(img); } }).catch(() => {});
     return li;
@@ -537,11 +705,13 @@
     $("account-block").hidden = !accountsOn;
     $("account-line").textContent = session ? "Signed in as " + session.email + ". Your saved topics, badges and reading log are kept with your account." : "Sign in to keep your saved topics, badges and reading log on any phone.";
     $("account-action").textContent = session ? "Sign out" : "Sign in or create an account";
+    // badges: earned first, then the ones closest to being earned
+    const earned = COLLECTIONS.filter(whole).length, near = (a, b) => have(b) / b.topics.length - have(a) / a.topics.length;
+    $("badge-count").textContent = (earned ? earned + " of " + COLLECTIONS.length + " earned. " : "") + "Finish every topic in an era to earn its badge. Tap a badge to see what is left.";
+    $("badge-list").replaceChildren(...COLLECTIONS.filter((c) => c.key === "era").sort(near).map(badgeItem));
+    $("collection-list").replaceChildren(...COLLECTIONS.filter((c) => c.key === "theme").sort(near).map(badgeItem));
+    paintReminder();
     $("account-delete").hidden = !session;
-    const earned = TOPICS.filter((t) => done.has(t.id)), byGot = (got) => (a, b) => got(b) - got(a);
-    $("badge-count").textContent = earned.length ? earned.length + " of " + TOPICS.length + " earned. Read a topic to its last card to earn its badge." : "Read any topic to its last card to earn its badge.";
-    $("badge-list").replaceChildren(...[...TOPICS].sort(byGot((t) => done.has(t.id))).map(badgeItem));
-    $("collection-list").replaceChildren(...[...COLLECTIONS].sort(byGot(whole)).map(badgeItem));
     const list = TOPICS.filter((t) => saved.has(t.id));
     $("saved-list").replaceChildren(...list.map(tile));
     $("saved-list").hidden = !list.length; $("saved-empty").hidden = list.length > 0;
