@@ -297,7 +297,9 @@
     const shareAll = el("button", "source", "Share this topic"); shareAll.type = "button"; shareAll.onclick = () => shareTopic(t, null);
     cover.text.append(hint, shareAll);
     slides.append(cover.root);
-    t.cards.forEach((card) => {
+    // Without a subscription, a topic shows its first card and then a card that offers the rest. Today's topic is always whole.
+    const locked = !unlocked(t) && t.cards.length > FREE_CARDS, shown = locked ? FREE_CARDS : t.cards.length, last = locked ? shown + 1 : shown;
+    (locked ? t.cards.slice(0, FREE_CARDS) : t.cards).forEach((card) => {
       const s = slide(), title = wikiOf(card); s.root.dataset.card = title; s.root.card = card; s.root.topic = t;
       if (typeof card === "string") s.text.append(el("h3", "", title.replace(/ \(.*\)$/, "")));
       else { // written card: the words are ready before Wikipedia answers
@@ -306,6 +308,13 @@
       }
       slides.append(s.root);
     });
+    if (locked) {
+      const g = slide(), left = t.cards.length - shown; g.root.classList.add("gate"); g.photo.replaceChildren();
+      const mark = document.createElementNS(NS, "svg"); mark.setAttribute("class", "emblem"); mark.setAttribute("aria-hidden", "true"); buildEmblem(mark); g.photo.append(mark);
+      const see = el("button", "btn", "See the subscription"); see.type = "button"; see.onclick = () => openPaywall();
+      g.text.append(el("h3", "", left + " more " + (left === 1 ? "card" : "cards") + " in this topic"), el("p", "desc", "Subscribers read every topic to the end. Today\u2019s topic is free for everyone."), see);
+      slides.append(g.root);
+    }
     // bar: pager, arrows, save
     const bar = el("div", "bar"), pager = el("div", "pager"), count = el("span", "", "");
     pager.append(count);
@@ -341,11 +350,12 @@
     paintSave();
     const paintPager = () => {
       const i = Math.round(slides.scrollLeft / Math.max(1, slides.clientWidth));
-      count.textContent = i === 0 ? t.cards.length + " photos" : i + " of " + t.cards.length;
-      prev.disabled = i === 0; next.disabled = i === t.cards.length;
-      if (i > 0 && slides.clientWidth && !(seen[t.id] && seen[t.id].n >= i)) { seen[t.id] = { n: i, at: Date.now() }; store.set("seen", seen); changed(); }
+      count.textContent = i === 0 ? t.cards.length + " photos" : i > shown ? "For subscribers" : i + " of " + t.cards.length;
+      prev.disabled = i === 0; next.disabled = i === last;
+      const read = Math.min(i, shown);
+      if (read > 0 && slides.clientWidth && !(seen[t.id] && seen[t.id].n >= read)) { seen[t.id] = { n: read, at: Date.now() }; store.set("seen", seen); changed(); }
       if (t === daily && i === t.cards.length && slides.clientWidth) markRead();
-      if (i === t.cards.length && slides.clientWidth) complete(t);
+      if (!locked && i === t.cards.length && slides.clientWidth) complete(t);
       else if (pendingAward && pendingAward.t === t) celebrate();
     };
     slides.addEventListener("scroll", () => requestAnimationFrame(paintPager), { passive: true });
@@ -860,6 +870,98 @@
   // On opening the app while signed in: send anything not yet sent, otherwise fetch the account's copy.
   function startAccount() { if (session) (store.get("dirty", false) ? push() : pull(false)).catch(() => {}); }
 
+  // ---------- subscription ----------
+  // Off until config.js holds a RevenueCat key, and only inside the phone app: Apple and Google take the payment,
+  // RevenueCat tells the app whether this person is subscribed. Prices and trial lengths always come from the store.
+  const RC_KEY = String(CFG.revenueCatKey || ""), PLAN = String(CFG.entitlement || "member"), FREE_CARDS = 1;
+  const payPreview = CFG.paywallPreview === true; // shows the lock and the sheet in a browser with a sample price, to check the design
+  const shop = () => (RC_KEY ? phone("Purchases") : null);
+  const subsOn = !!shop() || payPreview;
+  let member = subsOn && !payPreview && store.get("member", false) === true; // last known answer, checked again with the store on every start
+  let offer = payPreview ? { price: "$3.99", every: "a month", trial: "" } : null, paying = false;
+  function unlocked(t) { return !subsOn || member || t === daily; }
+  const storeName = () => (window.Capacitor && Capacitor.getPlatform && Capacitor.getPlatform() === "android" ? "Google Play" : "Apple account");
+  function relock() { // the answer changed: rebuild the feed where the reader is
+    if (!built) return;
+    const feed = $("feed"), at = [...feed.children].find((s) => s.offsetTop + s.offsetHeight / 2 > feed.scrollTop);
+    painters.length = 0; buildFeed();
+    const back = at && document.getElementById(at.id); if (back) feed.scrollTop = back.offsetTop;
+  }
+  function setMember(info) {
+    const now = !!(info && info.entitlements && info.entitlements.active && info.entitlements.active[PLAN]);
+    if (now !== member) { member = now; store.set("member", now); relock(); }
+    paintPlan();
+  }
+  const SPAN = { D: "day", W: "week", M: "month", Y: "year", DAY: "day", WEEK: "week", MONTH: "month", YEAR: "year" };
+  const span = (n, unit) => (n === 1 ? "" : n + " ") + unit + (n === 1 ? "" : "s");
+  async function loadOffer() {
+    const s = shop(); if (!s || offer) return;
+    try {
+      const all = await s.getOfferings(), cur = all && all.current, pack = cur && (cur.monthly || cur.annual || (cur.availablePackages || [])[0]);
+      if (!pack || !pack.product) return;
+      const p = pack.product, m = /^P(\d+)([DWMY])$/.exec(p.subscriptionPeriod || ""), intro = p.introPrice;
+      offer = { pack, price: p.priceString, every: m ? (m[1] === "1" ? "a " + SPAN[m[2]] : "every " + m[1] + " " + SPAN[m[2]] + "s") : "",
+        trial: intro && intro.price === 0 && SPAN[intro.periodUnit] ? span(intro.periodNumberOfUnits, SPAN[intro.periodUnit]) : "" };
+    } catch (e) {}
+  }
+  function paintPaywall(problem) {
+    const n = TOPICS.length, buy = $("paywall-buy"), err = $("paywall-error");
+    $("paywall-lede").textContent = "Today\u2019s topic is free for everyone. A subscription opens the other " + (n - 1) + ", and each new one as it is added.";
+    $("paywall-all").textContent = "All " + n + " topics, every card";
+    buy.disabled = !offer || paying;
+    buy.textContent = paying ? "One moment\u2026" : !offer ? "Subscribe" : offer.trial ? "Try it free for " + offer.trial : "Subscribe for " + offer.price + (offer.every ? " " + offer.every : "");
+    $("paywall-terms").textContent = offer
+      ? (offer.trial ? "Free for " + offer.trial + ", then " : "") + offer.price + (offer.every ? " " + offer.every : "") + ". It renews until you cancel, and you can cancel at any time in your " + storeName() + " settings."
+      : "";
+    const text = problem || (!offer ? "The subscription could not be loaded. Check your connection and try again." : "");
+    err.textContent = text; err.hidden = !text;
+  }
+  async function openPaywall() {
+    if (!subsOn) return;
+    const sheet = $("paywall");
+    paintPaywall(offer ? "" : " "); $("paywall-error").hidden = true;
+    if (!sheet.open) { if (sheet.showModal) sheet.showModal(); else sheet.setAttribute("open", ""); }
+    $("paywall-title").focus();
+    await loadOffer(); paintPaywall();
+  }
+  function closePaywall() { const sheet = $("paywall"); if (sheet.close) sheet.close(); else sheet.removeAttribute("open"); }
+  async function pay(restoring) {
+    const s = shop();
+    if (!s) return paintPaywall("Subscribing works in the " + APP + " app, not in a browser.");
+    if (paying || (!restoring && !offer)) return;
+    paying = true; paintPaywall(); paintPlan();
+    let problem = "";
+    try {
+      const r = restoring ? await s.restorePurchases() : await s.purchasePackage({ aPackage: offer.pack });
+      setMember(r && r.customerInfo);
+      if (member) { closePaywall(); buzz(true); toast(restoring ? "Your subscription is back. Every topic is open." : "You are subscribed. Every topic is open."); }
+      else if (restoring) problem = "No subscription was found for this " + storeName() + ".";
+    } catch (e) {
+      if (!(e && (e.userCancelled || (e.data && e.data.userCancelled)))) problem = restoring ? "Your purchases could not be checked. Try again." : "The purchase did not go through. You have not been charged. Try again.";
+    }
+    paying = false; paintPaywall(problem); paintPlan();
+    if (problem && !$("paywall").open) toast(problem);
+  }
+  function paintPlan() {
+    $("plan-block").hidden = !subsOn;
+    $("plan-line").textContent = member ? "You are subscribed, and every topic is open. To change or cancel it, go to your " + storeName() + " settings."
+      : "Today\u2019s topic is free. A subscription opens every topic to the end.";
+    $("plan-open").hidden = member; $("plan-restore").hidden = member; $("plan-restore").disabled = paying;
+    $("delete-plan").hidden = !member;
+    $("delete-plan").textContent = "Deleting your account does not cancel your subscription. Cancel that in your " + storeName() + " settings.";
+  }
+  $("paywall-buy").onclick = () => pay(false);
+  $("paywall-restore").onclick = () => pay(true);
+  $("plan-restore").onclick = () => pay(true);
+  $("plan-open").onclick = () => openPaywall();
+  $("paywall-close").onclick = closePaywall;
+  $("paywall").addEventListener("click", (e) => { if (e.target === $("paywall")) closePaywall(); });
+  async function startShop() {
+    paintPlan();
+    const s = shop(); if (!s) return;
+    try { await s.configure({ apiKey: RC_KEY }); setMember((await s.getCustomerInfo()).customerInfo); loadOffer(); } catch (e) {} // no connection: keep the last known answer
+  }
+
   // ---------- views ----------
   let current = "";
   function show(name) {
@@ -885,6 +987,7 @@
   route();
   opening();
   startAccount();
+  startShop();
   // Keep a copy of the app, and of the cards already seen, so it opens without a connection.
   if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
 })();

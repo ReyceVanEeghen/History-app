@@ -68,3 +68,16 @@ To build it you need a Mac with Xcode 26 or later, Node 24 or later, and a paid 
 4. Product > Archive, then upload to App Store Connect. Use `privacy.html` as the privacy policy URL and `support.html` as the support URL.
 
 Run `npm run sync` in `native/` after any change to the app's files. The bundle id is `co.vaneeghen.historylane` (`native/capacitor.config.json` and the Xcode project); change it before the first upload if you want another, because it cannot be changed afterwards.
+
+## Subscription
+
+Off until `revenueCatKey` is set in `config.js`, and it only ever runs inside the phone app. With it on, today's topic is whole for everyone; every other topic shows its first card and then a card offering the subscription. The sheet takes its price, period and any free trial from the store, never from this code. Restore purchases is on the sheet and on the You page.
+
+To switch it on:
+
+1. In App Store Connect, sign the Paid Apps agreement and add bank and tax details, then create an auto-renewable subscription (one group, one monthly product) with its price and, if you want one, a free trial.
+2. In RevenueCat, create a project, add the iOS app with its bundle id and App Store Connect key, create an entitlement called `member`, attach the product to it, and put the product in the default offering as the Monthly package.
+3. Copy RevenueCat's public Apple key (starts `appl_`) into `revenueCatKey`. Never the secret key (`sk_`).
+4. `cd native && npm run sync`, then test a purchase on a real iPhone with a sandbox Apple account before submitting. Submit the subscription product for review together with the app version.
+
+Set `paywallPreview: true` to see the lock and the sheet in a browser with a sample price. Keep it false on the live site.

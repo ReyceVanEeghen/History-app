@@ -14,5 +14,13 @@ window.HL_CONFIG = {
   supabaseKey: "",
   siteUrl: "https://historyapp-three.vercel.app/",
   downloadUrl: "",
-  contactEmail: ""
+  contactEmail: "",
+  // Subscription. Leave revenueCatKey empty and every topic is open to everyone. Put RevenueCat's PUBLIC Apple key
+  // here (it starts with "appl_") and, inside the phone app, topics other than today's show one card and then offer
+  // the subscription. Never put a RevenueCat secret key (it starts with "sk_") in this file.
+  // entitlement is the name you gave the entitlement in RevenueCat. paywallPreview: true shows the lock and the
+  // sheet in a browser with a sample price, to check the design; keep it false on the live site.
+  revenueCatKey: "",
+  entitlement: "member",
+  paywallPreview: false
 };

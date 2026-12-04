@@ -293,3 +293,17 @@ button.badge { width: 100%; padding: 0; border: 0; background: none; font: inher
 .doc ul { margin: 8px 0 0; padding-left: 22px; }
 .doc .updated { color: var(--muted); font-size: 15px; }
 .doc a { color: var(--accent); text-underline-offset: 3px; }
+
+/* Subscription: the card that ends a locked topic, and the sheet that offers the subscription */
+.slide.gate { background: var(--accent); }
+.slide.gate .photo { display: grid; place-items: center; background: var(--accent); }
+.slide.gate .photo .emblem { width: min(46vw, 190px); height: auto; color: var(--page); margin-bottom: 30vh; opacity: 0.9; }
+.slide.gate .text .btn { margin-top: 14px; background: var(--page); color: var(--accent); }
+.pay { display: grid; gap: 14px; }
+.pay-list { list-style: none; padding: 0; display: grid; gap: 8px; }
+.pay-list li { padding-left: 26px; background: no-repeat left 0.42em / 15px 11px url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 15 11' fill='none' stroke='%235A1414' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1.5 5.8l3.8 3.7 8.2-8'/%3E%3C/svg%3E"); }
+.sheet-note { font-size: 14px; line-height: 1.4; color: var(--muted); text-wrap: pretty; }
+.sheet-note:empty { display: none; }
+.pay .legal { justify-content: center; }
+.pay #paywall-buy { background: var(--accent); border-color: var(--accent); color: var(--page); }
+.slide.gate .photo .emblem { margin-bottom: 8vh; }

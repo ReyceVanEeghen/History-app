@@ -132,6 +132,12 @@
       <button class="btn" id="reminder-set" type="button">Remind me every day</button>
       <button class="btn quiet" id="reminder-off" type="button" hidden>Turn the reminder off</button>
     </div>
+    <div class="block" id="plan-block" hidden>
+      <h2>Subscription</h2>
+      <p class="interests" id="plan-line"></p>
+      <button class="btn" id="plan-open" type="button">See the subscription</button>
+      <button class="btn quiet" id="plan-restore" type="button">Restore purchases</button>
+    </div>
     <div class="block" id="account-block" hidden>
       <h2>Account</h2>
       <p class="interests" id="account-line"></p>
@@ -147,6 +153,23 @@
 
   <!-- Account sheet: slides up when someone taps Save while signed out. One form creates an account or signs in;
        a second confirms deleting the account. -->
+  <dialog id="paywall" class="sheet" aria-labelledby="paywall-title">
+    <div class="pay">
+      <h2 id="paywall-title" tabindex="-1">Read every topic to the end</h2>
+      <p class="sheet-lede" id="paywall-lede"></p>
+      <ul class="pay-list">
+        <li id="paywall-all"></li>
+        <li>Every badge within reach</li>
+        <li>No adverts</li>
+      </ul>
+      <p class="sheet-error" id="paywall-error" role="alert" hidden></p>
+      <button class="btn" id="paywall-buy" type="button">Subscribe</button>
+      <p class="sheet-note" id="paywall-terms"></p>
+      <button class="btn quiet" id="paywall-restore" type="button">Restore purchases</button>
+      <p class="legal"><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a></p>
+      <button class="btn quiet" id="paywall-close" type="button">Not now</button>
+    </div>
+  </dialog>
   <dialog id="signin" class="sheet" aria-labelledby="signin-title">
     <form id="signin-form" novalidate>
       <h2 id="signin-title">Create an account to save this</h2>
@@ -166,6 +189,7 @@
     <form id="delete-form" novalidate hidden>
       <h2 id="delete-title" tabindex="-1">Delete your account?</h2>
       <p class="sheet-lede">This removes your account and everything kept with it: saved topics, badges and reading log. It cannot be undone.</p>
+      <p class="sheet-note" id="delete-plan" hidden></p>
       <p class="sheet-error" id="delete-error" role="alert" hidden></p>
       <button class="btn danger" type="submit" id="delete-go">Delete my account</button>
       <button class="btn" type="button" id="delete-cancel">Keep my account</button>
