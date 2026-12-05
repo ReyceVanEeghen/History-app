@@ -319,24 +319,39 @@
       slides.append(g.root);
     }
     if (ask) {
-      const q = slide(); q.root.classList.add("ask"); q.photo.replaceChildren();
+      const q = slide(); q.root.classList.add("ask"); q.photo.replaceChildren(); // the topic's first photograph goes behind it, see fillCard
+      // a seal on the panel's top edge: the wreath around a question mark, which becomes a tick once answered
+      const seal = el("div", "ask-seal"), crest = document.createElementNS(NS, "svg"); crest.setAttribute("class", "emblem"); crest.setAttribute("aria-hidden", "true");
+      buildEmblem(crest, "?");
+      const tick = document.createElementNS(NS, "path"); tick.setAttribute("class", "ask-tick"); tick.setAttribute("d", "M48 61l8.5 8.5L73 52"); tick.setAttribute("pathLength", "1"); crest.append(tick);
+      seal.append(crest);
       const note = el("p", "ask-note"); note.setAttribute("aria-live", "polite");
       // the three answers in an order that is mixed, but the same every time for this topic
       let h = 0; for (const ch of t.id) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
       const answers = [1, 2, 3].map((i) => ({ text: ask[i], right: i === 1 })), order = [[0, 1, 2], [1, 0, 2], [2, 1, 0], [0, 2, 1], [1, 2, 0], [2, 0, 1]][h % 6].map((i) => answers[i]);
       let tries = 0;
-      const buttons = order.map((a) => {
-        const b = el("button", "answer", a.text); b.type = "button";
+      const buttons = order.map((a, i) => {
+        const b = el("button", "answer"), num = el("span", "numeral", ["I", "II", "III"][i]); b.type = "button"; num.setAttribute("aria-hidden", "true");
+        b.append(num, el("span", "answer-text", a.text));
         b.onclick = () => {
           tries++;
-          if (!a.right) { b.disabled = true; b.classList.add("wrong"); note.textContent = "Not that one. Have another go."; buzz(); return; }
+          if (!a.right) {
+            b.disabled = true; b.classList.add("wrong"); note.textContent = "Not that one. Have another go."; buzz();
+            if (moves()) gsap.fromTo(b, { x: 0 }, { keyframes: { x: [0, -7, 6, -4, 2, 0] }, duration: 0.36, ease: "power1.out", clearProps: "transform" });
+            return;
+          }
           settle(tries === 1 ? "Right, first time." : "Right.");
+          if (moves()) {
+            gsap.fromTo(tick, { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.45, delay: 0.1, ease: "power2.out" });
+            gsap.fromTo(seal, { scale: 1 }, { scale: 1.14, duration: 0.16, ease: "power2.out", yoyo: true, repeat: 1, clearProps: "transform" });
+            gsap.fromTo(b, { scale: 0.97 }, { scale: 1, duration: 0.35, ease: "back.out(2.2)", clearProps: "transform" });
+          }
           complete(t);
         };
         return b;
       });
-      const settle = (words) => { buttons.forEach((b, i) => { b.disabled = true; if (order[i].right) b.classList.add("right"); }); note.textContent = words; };
-      q.text.append(el("p", "ask-lead", "One question to finish"), el("h3", "", ask[0]), ...buttons, note);
+      const settle = (words) => { buttons.forEach((b, i) => { b.disabled = true; if (order[i].right) b.classList.add("right"); }); seal.classList.add("won"); note.textContent = words; };
+      q.text.append(seal, el("p", "ask-lead", "One question to finish"), el("h3", "", ask[0]), ...buttons, note);
       if (done.has(t.id)) settle("You have answered this one.");
       slides.append(q.root);
     }
@@ -408,6 +423,8 @@
       const pic = p && p.image ? p : d; // the picture may come from another article; the words and link never do
       setPhoto(photo, pic.image, d.title, pic.size, false, pic.backup);
       if (cover) setPhoto(cover.querySelector(".photo"), pic.image, "", pic.size, true, pic.backup);
+      const behind = cover && cover.parentNode.querySelector(".ask .photo"); // the same photograph, dimmed, behind the question
+      if (behind) setPhoto(behind, pic.backup || pic.image, "", null, false, "");
       if (!written) text.replaceChildren(el("h3", "", d.title), el("p", "desc", d.text || "No description is available for this one."));
       const box = written && node.querySelector(".more") || text;
       if (d.link && !node.querySelector(".source")) {
