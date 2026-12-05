@@ -963,9 +963,9 @@
   }
 
   // ---------- music ----------
-  // A quiet track plays while the feed is on screen. The corner button turns it off and the choice is remembered.
+  // Off until asked for. The corner button turns a quiet track on while the feed is on screen, and the choice is remembered.
   const music = window.HLMusic && HLMusic.supported ? HLMusic : null;
-  let soundOn = store.get("sound", true) !== false;
+  let soundOn = store.get("sound", false) === true;
   function tune() {
     const b = $("sound");
     b.hidden = !music || current !== "feed";
