@@ -962,6 +962,20 @@
     try { await s.configure({ apiKey: RC_KEY }); setMember((await s.getCustomerInfo()).customerInfo); loadOffer(); } catch (e) {} // no connection: keep the last known answer
   }
 
+  // ---------- music ----------
+  // A quiet track plays while the feed is on screen. The corner button turns it off and the choice is remembered.
+  const music = window.HLMusic && HLMusic.supported ? HLMusic : null;
+  let soundOn = store.get("sound", true) !== false;
+  function tune() {
+    const b = $("sound");
+    b.hidden = !music || current !== "feed";
+    b.setAttribute("aria-pressed", String(soundOn));
+    if (!music) return;
+    if (soundOn && current === "feed" && !document.hidden) music.play(); else music.pause();
+  }
+  $("sound").onclick = () => { soundOn = !soundOn; store.set("sound", soundOn); tune(); toast(soundOn ? "Music on" : "Music off"); };
+  document.addEventListener("visibilitychange", tune);
+
   // ---------- views ----------
   let current = "";
   function show(name) {
@@ -973,6 +987,7 @@
     // a quick fade when changing screens, so the change reads as a move and not a jump
     if (current && current !== name && opened && window.gsap) gsap.fromTo($(name), { autoAlpha: 0 }, { autoAlpha: 1, duration: 0.2, ease: "power1.out", clearProps: "opacity,visibility" });
     current = name;
+    tune();
   }
   function route() {
     if (!prefs) { if (/^#t-/.test(location.hash)) pending = location.hash; return show("welcome"); }

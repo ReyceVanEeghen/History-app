@@ -79,6 +79,10 @@
 
   <!-- Feed: scroll down for topics, swipe sideways inside a topic -->
   <main id="feed" class="view feed" hidden tabindex="-1" aria-label="Feed"></main>
+  <!-- Music on or off, in the corner of the feed -->
+  <button id="sound" class="sound" type="button" aria-label="Music" aria-pressed="true" hidden>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.2L12 18.5v-13L7.2 9.5H4Z"/><path class="on" d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a7.8 7.8 0 0 1 0 11"/><path class="off" d="M15.5 9.5l5 5M20.5 9.5l-5 5"/></svg>
+  </button>
 
   <section id="explore" class="view page" hidden>
     <h1>Explore</h1>
@@ -235,6 +239,7 @@
 <script src="config.js" defer></script>
 <script src="topics.js" defer></script>
 <script src="photos.js" defer></script>
+<script src="music.js" defer></script>
 <script src="app.js" defer></script>
 </body>
 </html>

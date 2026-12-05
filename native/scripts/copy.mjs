@@ -5,7 +5,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const here = dirname(fileURLToPath(import.meta.url)), root = join(here, "..", ".."), out = join(here, "..", "www");
-const files = ["index.html", "styles.css", "app.js", "topics.js", "photos.js", "config.js", "legal.js", "privacy.html", "terms.html", "support.html"];
+const files = ["index.html", "styles.css", "app.js", "music.js", "topics.js", "photos.js", "config.js", "legal.js", "privacy.html", "terms.html", "support.html"];
 
 rmSync(out, { recursive: true, force: true });
 mkdirSync(out, { recursive: true });

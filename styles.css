@@ -307,3 +307,11 @@ button.badge { width: 100%; padding: 0; border: 0; background: none; font: inher
 .pay .legal { justify-content: center; }
 .pay #paywall-buy { background: var(--accent); border-color: var(--accent); color: var(--page); }
 .slide.gate .photo .emblem { margin-bottom: 8vh; }
+
+/* Music on/off, top corner of the feed. Card titles keep clear of it. */
+.sound { position: fixed; z-index: 6; top: calc(max(14px, env(safe-area-inset-top)) + 2px); right: 16px; width: 44px; height: 44px; padding: 0; border: 0; border-radius: 50%; display: grid; place-items: center; background: rgba(23, 20, 15, 0.62); color: var(--page); }
+.sound[hidden] { display: none; }
+.sound svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.sound[aria-pressed="true"] .off, .sound[aria-pressed="false"] .on { display: none; }
+.sound[aria-pressed="false"] { color: #CFC6B8; }
+.slide:not(.cover) .text h3 { padding: 0 38px; }
