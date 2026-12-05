@@ -2,6 +2,7 @@
 // Scroll down for a new topic, swipe sideways for the photos inside it.
 (() => {
   const TOPICS = window.TOPICS || [];
+  const QUIZ = window.QUIZ || {};
   const $ = (id) => document.getElementById(id);
   const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
 
@@ -298,7 +299,9 @@
     cover.text.append(hint, shareAll);
     slides.append(cover.root);
     // Without a subscription, a topic shows its first card and then a card that offers the rest. Today's topic is always whole.
-    const locked = !unlocked(t) && t.cards.length > FREE_CARDS, shown = locked ? FREE_CARDS : t.cards.length, last = locked ? shown + 1 : shown;
+    const locked = !unlocked(t) && t.cards.length > FREE_CARDS, shown = locked ? FREE_CARDS : t.cards.length;
+    // A whole topic ends with one question. Answering it right is what finishes the topic.
+    const ask = !locked && Array.isArray(QUIZ[t.id]) && QUIZ[t.id].length === 4 ? QUIZ[t.id] : null, last = shown + (locked || ask ? 1 : 0);
     (locked ? t.cards.slice(0, FREE_CARDS) : t.cards).forEach((card) => {
       const s = slide(), title = wikiOf(card); s.root.dataset.card = title; s.root.card = card; s.root.topic = t;
       if (typeof card === "string") s.text.append(el("h3", "", title.replace(/ \(.*\)$/, "")));
@@ -314,6 +317,28 @@
       const see = el("button", "btn", "See the subscription"); see.type = "button"; see.onclick = () => openPaywall();
       g.text.append(el("h3", "", left + " more " + (left === 1 ? "card" : "cards") + " in this topic"), el("p", "desc", "Subscribers read every topic to the end. Today\u2019s topic is free for everyone."), see);
       slides.append(g.root);
+    }
+    if (ask) {
+      const q = slide(); q.root.classList.add("ask"); q.photo.replaceChildren();
+      const note = el("p", "ask-note"); note.setAttribute("aria-live", "polite");
+      // the three answers in an order that is mixed, but the same every time for this topic
+      let h = 0; for (const ch of t.id) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
+      const answers = [1, 2, 3].map((i) => ({ text: ask[i], right: i === 1 })), order = [[0, 1, 2], [1, 0, 2], [2, 1, 0], [0, 2, 1], [1, 2, 0], [2, 0, 1]][h % 6].map((i) => answers[i]);
+      let tries = 0;
+      const buttons = order.map((a) => {
+        const b = el("button", "answer", a.text); b.type = "button";
+        b.onclick = () => {
+          tries++;
+          if (!a.right) { b.disabled = true; b.classList.add("wrong"); note.textContent = "Not that one. Have another go."; buzz(); return; }
+          settle(tries === 1 ? "Right, first time." : "Right.");
+          complete(t);
+        };
+        return b;
+      });
+      const settle = (words) => { buttons.forEach((b, i) => { b.disabled = true; if (order[i].right) b.classList.add("right"); }); note.textContent = words; };
+      q.text.append(el("p", "ask-lead", "One question to finish"), el("h3", "", ask[0]), ...buttons, note);
+      if (done.has(t.id)) settle("You have answered this one.");
+      slides.append(q.root);
     }
     // bar: pager, arrows, save
     const bar = el("div", "bar"), pager = el("div", "pager"), count = el("span", "", "");
@@ -350,12 +375,12 @@
     paintSave();
     const paintPager = () => {
       const i = Math.round(slides.scrollLeft / Math.max(1, slides.clientWidth));
-      count.textContent = i === 0 ? t.cards.length + " photos" : i > shown ? "For subscribers" : i + " of " + t.cards.length;
+      count.textContent = i === 0 ? t.cards.length + " photos" : i > shown ? (locked ? "For subscribers" : "One question") : i + " of " + t.cards.length;
       prev.disabled = i === 0; next.disabled = i === last;
       const read = Math.min(i, shown);
       if (read > 0 && slides.clientWidth && !(seen[t.id] && seen[t.id].n >= read)) { seen[t.id] = { n: read, at: Date.now() }; store.set("seen", seen); changed(); }
       if (t === daily && i === t.cards.length && slides.clientWidth) markRead();
-      if (!locked && i === t.cards.length && slides.clientWidth) complete(t);
+      if (!locked && !ask && i === t.cards.length && slides.clientWidth) complete(t);
       else if (pendingAward && pendingAward.t === t) celebrate();
     };
     slides.addEventListener("scroll", () => requestAnimationFrame(paintPager), { passive: true });
@@ -516,6 +541,9 @@
   let toastTimer = 0;
   function toast(text) {
     const n = $("toast"); n.textContent = text; n.hidden = false;
+    // on a question card the answers sit in the middle, so the note goes up top where that card is empty
+    const mid = document.elementFromPoint(innerWidth / 2, innerHeight / 2);
+    n.classList.toggle("high", current === "feed" && !!(mid && mid.closest(".slide.ask")));
     clearTimeout(toastTimer); toastTimer = setTimeout(() => (n.hidden = true), 4500);
     if (moves()) gsap.fromTo(n, { autoAlpha: 0, y: 8 }, { autoAlpha: 1, y: 0, duration: 0.3, ease: "power2.out", clearProps: "all" });
   }

@@ -315,3 +315,22 @@ button.badge { width: 100%; padding: 0; border: 0; background: none; font: inher
 .sound[aria-pressed="true"] .off, .sound[aria-pressed="false"] .on { display: none; }
 .sound[aria-pressed="false"] { color: #CFC6B8; }
 .slide:not(.cover) .text h3 { padding: 0 38px; }
+
+/* The question that ends a topic */
+.slide.ask { background: var(--ink); }
+.slide.ask .photo { background: var(--ink); }
+.slide.ask .text { top: 50%; transform: translateY(-56%); background: transparent; gap: 12px; padding: 0 8px; }
+.slide.ask .text h3 { padding: 0; font-size: 25px; line-height: 1.15; margin-bottom: 8px; }
+.ask-lead { font-size: 15px; color: #CFC6B8; }
+.answer { width: 100%; min-height: 52px; padding: 12px 16px; border-radius: 12px; border: 1px solid rgba(243, 238, 230, 0.4); background: transparent; color: var(--page); font: inherit; font-size: 18px; line-height: 1.25; text-wrap: balance; }
+.answer:disabled { opacity: 0.45; }
+.answer.wrong { text-decoration: line-through; }
+.answer.right { opacity: 1; background: var(--page); color: var(--ink); border-color: var(--page); font-weight: 600; }
+.ask-note { min-height: 1.4em; font-size: 16px; color: #CFC6B8; }
+@media (max-height: 600px) {
+  .slide.ask .text { gap: 8px; }
+  .slide.ask .text h3 { font-size: 20px; margin-bottom: 2px; }
+  .answer { min-height: 44px; padding: 8px 12px; font-size: 16px; }
+  .ask-lead, .ask-note { font-size: 14px; }
+}
+.toast.high { top: 13%; }

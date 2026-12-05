@@ -1,0 +1,532 @@
+[
+ {
+  "id": "time-collisions",
+  "title": "Time is closer than you think",
+  "fact": "Oxford is older than the Aztecs"
+ },
+ {
+  "id": "lost-landmarks",
+  "title": "Places wiped off the map",
+  "fact": "The densest place there has ever been"
+ },
+ {
+  "id": "heists",
+  "title": "Heists and cons that actually worked",
+  "fact": "The man who sold the Eiffel Tower"
+ },
+ {
+  "id": "last-of-kind",
+  "title": "The last of their kind",
+  "fact": "Five billion birds, then zero"
+ },
+ {
+  "id": "greece",
+  "title": "The Greeks got there first",
+  "fact": "A computer from a shipwreck"
+ },
+ {
+  "id": "alexander",
+  "title": "Alexander never lost a battle",
+  "fact": "King at 20, dead at 32"
+ },
+ {
+  "id": "pirates",
+  "title": "Pirates, the real story",
+  "fact": "The most successful pirate was a woman"
+ },
+ {
+  "id": "rome-built",
+  "title": "Rome was stranger than you think",
+  "fact": "A hill made of broken jars"
+ },
+ {
+  "id": "punic-wars",
+  "title": "Rome against Carthage",
+  "fact": "Rome copied a shipwreck"
+ },
+ {
+  "id": "animals",
+  "title": "Animals that made history",
+  "fact": "Australia lost a war to birds"
+ },
+ {
+  "id": "voyages",
+  "title": "Voyages that went wrong",
+  "fact": "Sunk by a whale, then it got worse"
+ },
+ {
+  "id": "vanished-relics",
+  "title": "Treasures that vanished",
+  "fact": "A whole room goes missing"
+ },
+ {
+  "id": "space-race",
+  "title": "The race to the Moon",
+  "fact": "A beeping ball starts a race"
+ },
+ {
+  "id": "mongols",
+  "title": "The Mongols changed everything",
+  "fact": "The biggest land empire there has ever been"
+ },
+ {
+  "id": "caesar",
+  "title": "Julius Caesar, the real story",
+  "fact": "He told his kidnappers to ask for more"
+ },
+ {
+  "id": "medicine",
+  "title": "Medicine before it knew better",
+  "fact": "An iron bar through the head"
+ },
+ {
+  "id": "unsolved",
+  "title": "Still unsolved",
+  "fact": "The book nobody can read"
+ },
+ {
+  "id": "napoleon",
+  "title": "Napoleon was not who you think",
+  "fact": "He was barely born French"
+ },
+ {
+  "id": "ww2-machines",
+  "title": "The war that was stranger than fiction",
+  "fact": "The corpse that fooled Hitler"
+ },
+ {
+  "id": "ww1-front",
+  "title": "The First World War up close",
+  "fact": "The day the shooting stopped"
+ },
+ {
+  "id": "samurai",
+  "title": "The age of the samurai",
+  "fact": "The African warrior at the warlord's side"
+ },
+ {
+  "id": "napoleonic-wars",
+  "title": "The wars of Napoleon",
+  "fact": "He sold the middle of America"
+ },
+ {
+  "id": "medieval",
+  "title": "The Middle Ages were wild",
+  "fact": "The pope who put a corpse on trial"
+ },
+ {
+  "id": "crusades",
+  "title": "The Crusades did not go to plan",
+  "fact": "The crusade before the Crusade"
+ },
+ {
+  "id": "vietnam",
+  "title": "The Vietnam War up close",
+  "fact": "A battlefield underground"
+ },
+ {
+  "id": "inventions",
+  "title": "Inventions with strange beginnings",
+  "fact": "The chainsaw started as a surgeon's tool"
+ },
+ {
+  "id": "ancient-americas",
+  "title": "The Americas before Columbus",
+  "fact": "The lost city near St Louis"
+ },
+ {
+  "id": "egypt",
+  "title": "Egypt is older than you can picture",
+  "fact": "Cleopatra is closer to you than to this"
+ },
+ {
+  "id": "disasters",
+  "title": "Disasters nobody saw coming",
+  "fact": "The loudest sound ever recorded"
+ },
+ {
+  "id": "vikings",
+  "title": "The Vikings were not what you think",
+  "fact": "In America, dated to the exact year"
+ },
+ {
+  "id": "cold-war",
+  "title": "The Cold War's closest calls",
+  "fact": "The man who said no"
+ },
+ {
+  "id": "shipwrecks",
+  "title": "Ships on the sea floor",
+  "fact": "Sunk within a mile"
+ },
+ {
+  "id": "pharaohs",
+  "title": "Pharaohs you should know",
+  "fact": "The architect who became a god"
+ },
+ {
+  "id": "sparta",
+  "title": "Sparta, the real story",
+  "fact": "A city with two kings"
+ },
+ {
+  "id": "gladiators",
+  "title": "Gladiators, the real story",
+  "fact": "Most fights were not to the death"
+ },
+ {
+  "id": "aztecs",
+  "title": "The Aztecs, before the Spanish",
+  "fact": "Farms built on a lake"
+ },
+ {
+  "id": "first-emperor",
+  "title": "The first emperor of China",
+  "fact": "One country, one script"
+ },
+ {
+  "id": "sumer",
+  "title": "Where history starts",
+  "fact": "The first city"
+ },
+ {
+  "id": "viking-voyages",
+  "title": "How far the Vikings went",
+  "fact": "Iceland, chosen by driftwood"
+ },
+ {
+  "id": "holy-orders",
+  "title": "The warrior monks",
+  "fact": "Knights who still issue passports"
+ },
+ {
+  "id": "black-death",
+  "title": "The Black Death",
+  "fact": "A third of Europe in five years"
+ },
+ {
+  "id": "genghis",
+  "title": "The boy who became Genghis Khan",
+  "fact": "An outcast at nine"
+ },
+ {
+  "id": "samurai-wars",
+  "title": "The wars that made Japan",
+  "fact": "The warlord with the guns"
+ },
+ {
+  "id": "pirate-women",
+  "title": "Women who ran pirate ships",
+  "fact": "She left her husband for a pirate"
+ },
+ {
+  "id": "sea-explorers",
+  "title": "Around the world, barely",
+  "fact": "He got the sums wrong"
+ },
+ {
+  "id": "renaissance-art",
+  "title": "The Renaissance up close",
+  "fact": "He hardly finished anything"
+ },
+ {
+  "id": "american-revolution",
+  "title": "The American Revolution up close",
+  "fact": "Forty-six tonnes of tea"
+ },
+ {
+  "id": "civil-war",
+  "title": "The Civil War up close",
+  "fact": "The first battle killed nobody"
+ },
+ {
+  "id": "wild-west",
+  "title": "The Wild West was not like the films",
+  "fact": "Thirty seconds, and not at the corral"
+ },
+ {
+  "id": "french-revolution",
+  "title": "The French Revolution was stranger than that",
+  "fact": "Seven prisoners"
+ },
+ {
+  "id": "victorians",
+  "title": "The Victorians were stranger than that",
+  "fact": "Eight attempts on her life"
+ },
+ {
+  "id": "ww1-start",
+  "title": "How the Great War began",
+  "fact": "A wrong turn"
+ },
+ {
+  "id": "ww2-europe",
+  "title": "The war in Europe",
+  "fact": "Nine days on the beach"
+ },
+ {
+  "id": "berlin-divided",
+  "title": "Berlin, the divided city",
+  "fact": "The candy bomber"
+ },
+ {
+  "id": "apollo",
+  "title": "To the Moon and back",
+  "fact": "The first people to leave Earth"
+ },
+ {
+  "id": "ottomans",
+  "title": "Six hundred years of the Ottomans",
+  "fact": "One family, six centuries"
+ },
+ {
+  "id": "mali-empire",
+  "title": "The richest man who ever lived",
+  "fact": "The pilgrimage that crashed the gold price"
+ },
+ {
+  "id": "prohibition",
+  "title": "When America banned alcohol",
+  "fact": "Whiskey on prescription"
+ },
+ {
+  "id": "hoaxes",
+  "title": "Hoaxes that fooled everyone",
+  "fact": "The chess machine with a man inside"
+ },
+ {
+  "id": "pyramid-builders",
+  "title": "How the pyramids were built",
+  "fact": "The builders were not slaves"
+ },
+ {
+  "id": "ancient-olympics",
+  "title": "The first Olympics",
+  "fact": "A thousand years of Games"
+ },
+ {
+  "id": "roman-emperors",
+  "title": "Emperors behaving badly",
+  "fact": "The emperor who said he was not one"
+ },
+ {
+  "id": "inca",
+  "title": "An empire without writing",
+  "fact": "No writing, no wheels, no money"
+ },
+ {
+  "id": "china-inventions",
+  "title": "China got there first",
+  "fact": "Paper"
+ },
+ {
+  "id": "persia",
+  "title": "The first superpower",
+  "fact": "The king who let people go home"
+ },
+ {
+  "id": "viking-raids",
+  "title": "The Viking raids",
+  "fact": "The raid that began it"
+ },
+ {
+  "id": "byzantium",
+  "title": "The Roman Empire that would not die",
+  "fact": "They never called themselves Byzantine"
+ },
+ {
+  "id": "castles-knights",
+  "title": "Knights and castles, the real version",
+  "fact": "The first castles were wood"
+ },
+ {
+  "id": "mongol-conquests",
+  "title": "The storm from the east",
+  "fact": "Europe was saved by a death"
+ },
+ {
+  "id": "japan-opens",
+  "title": "Japan shuts the door",
+  "fact": "The English samurai"
+ },
+ {
+  "id": "privateers",
+  "title": "Pirates with permission",
+  "fact": "A licence to steal"
+ },
+ {
+  "id": "polar-race",
+  "title": "The race to the poles",
+  "fact": "A ship built to be frozen in"
+ },
+ {
+  "id": "tudors",
+  "title": "The Tudors",
+  "fact": "A new church for a new wife"
+ },
+ {
+  "id": "founders",
+  "title": "The founders, off the pedestal",
+  "fact": "The fourth of July is the wrong day"
+ },
+ {
+  "id": "lincoln",
+  "title": "Lincoln, beyond the statue",
+  "fact": "One year of school"
+ },
+ {
+  "id": "gold-and-rails",
+  "title": "Gold, wagons and rails",
+  "fact": "The harbour full of empty ships"
+ },
+ {
+  "id": "industrial-revolution",
+  "title": "The machines that changed everything",
+  "fact": "Why engines have horsepower"
+ },
+ {
+  "id": "ww1-machines",
+  "title": "New ways to fight",
+  "fact": "Why it is called a tank"
+ },
+ {
+  "id": "ww2-pacific",
+  "title": "The war in the Pacific",
+  "fact": "The carriers were out"
+ },
+ {
+  "id": "cold-war-spies",
+  "title": "Spies of the Cold War",
+  "fact": "The spy who hunted spies"
+ },
+ {
+  "id": "space-after",
+  "title": "After the Moon",
+  "fact": "A record for whoever finds it"
+ },
+ {
+  "id": "mughals",
+  "title": "The Mughals",
+  "fact": "The homesick conqueror"
+ },
+ {
+  "id": "african-kingdoms",
+  "title": "Kingdoms you were never taught",
+  "fact": "Sudan has more pyramids than Egypt"
+ },
+ {
+  "id": "great-depression",
+  "title": "The Great Depression",
+  "fact": "One worker in four"
+ },
+ {
+  "id": "odd-wars",
+  "title": "Wars over almost nothing",
+  "fact": "Thirty-eight minutes"
+ },
+ {
+  "id": "egypt-life",
+  "title": "Daily life on the Nile",
+  "fact": "Everyone wore eyeliner"
+ },
+ {
+  "id": "greek-thinkers",
+  "title": "The philosophers were odd",
+  "fact": "The philosopher in the jar"
+ },
+ {
+  "id": "pompeii",
+  "title": "The day Pompeii stopped",
+  "fact": "Buried in a day"
+ },
+ {
+  "id": "maya",
+  "title": "The Maya worked it out first",
+  "fact": "They had zero"
+ },
+ {
+  "id": "ming-china",
+  "title": "The treasure fleets of China",
+  "fact": "Seven voyages"
+ },
+ {
+  "id": "stone-age",
+  "title": "Before history began",
+  "fact": "A temple older than farming"
+ },
+ {
+  "id": "hundred-years-war",
+  "title": "The Hundred Years' War lasted 116",
+  "fact": "One hundred and sixteen years"
+ },
+ {
+  "id": "mapping-world",
+  "title": "Filling in the map",
+  "fact": "The map that lies about Greenland"
+ },
+ {
+  "id": "science-revolution",
+  "title": "The people who moved the Earth",
+  "fact": "Published on his deathbed"
+ },
+ {
+  "id": "colonial-america",
+  "title": "The first colonies",
+  "fact": "The winter Jamestown starved"
+ },
+ {
+  "id": "roads-to-freedom",
+  "title": "Roads to freedom",
+  "fact": "She went back thirteen times"
+ },
+ {
+  "id": "native-nations",
+  "title": "The nations who were already there",
+  "fact": "He invented writing on his own"
+ },
+ {
+  "id": "british-empire",
+  "title": "The empire that covered a quarter of the world",
+  "fact": "A quarter of the world"
+ },
+ {
+  "id": "ww1-end",
+  "title": "How the Great War ended",
+  "fact": "Killed at 10:59"
+ },
+ {
+  "id": "ww2-spies",
+  "title": "Spies and resisters",
+  "fact": "The limping lady"
+ },
+ {
+  "id": "korean-war",
+  "title": "The war that never ended",
+  "fact": "Still not over"
+ },
+ {
+  "id": "golden-age-islam",
+  "title": "When Baghdad led the world",
+  "fact": "The great translation"
+ },
+ {
+  "id": "africa-resists",
+  "title": "Africa fights back",
+  "fact": "The queen who made her own chair"
+ },
+ {
+  "id": "civil-rights",
+  "title": "The fight for civil rights",
+  "fact": "Nine months before Rosa Parks"
+ },
+ {
+  "id": "great-escapes",
+  "title": "Great escapes",
+  "fact": "The king in the oak tree"
+ },
+ {
+  "id": "seven-wonders",
+  "title": "The seven wonders, and what became of them",
+  "fact": "A travel guide"
+ }
+]

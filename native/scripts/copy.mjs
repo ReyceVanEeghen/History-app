@@ -5,7 +5,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const here = dirname(fileURLToPath(import.meta.url)), root = join(here, "..", ".."), out = join(here, "..", "www");
-const files = ["index.html", "styles.css", "app.js", "music.js", "topics.js", "photos.js", "config.js", "legal.js", "privacy.html", "terms.html", "support.html"];
+const files = ["index.html", "styles.css", "app.js", "music.js", "topics.js", "photos.js", "quiz.js", "config.js", "legal.js", "privacy.html", "terms.html", "support.html"];
 
 rmSync(out, { recursive: true, force: true });
 mkdirSync(out, { recursive: true });
@@ -21,4 +21,11 @@ const mark = '<script src="config.js" defer>';
 const html = readFileSync(page, "utf8").replace(/^<link rel="manifest".*\n/m, "").replace(mark, '<script src="capacitor.js" defer></script>\n<script src="plugins.js" defer></script>\n' + mark);
 if (!html.includes("plugins.js")) throw new Error("index.html changed: could not add the phone scripts");
 writeFileSync(page, html);
-console.log("Copied the app to native/www");
+
+// The home-screen widget reads a small list: each topic's name and the headline of its first card.
+const sandbox = { window: {} };
+new Function("window", readFileSync(join(root, "topics.js"), "utf8"))(sandbox.window);
+const list = (sandbox.window.TOPICS || []).map((t) => ({ id: t.id, title: t.title, fact: (t.cards[0] && t.cards[0].title) || t.title }));
+if (!list.length) throw new Error("topics.js gave no topics for the widget");
+writeFileSync(join(here, "..", "widget", "topics.json"), JSON.stringify(list, null, 1) + "\n");
+console.log("Copied the app to native/www and " + list.length + " topics to the widget");
