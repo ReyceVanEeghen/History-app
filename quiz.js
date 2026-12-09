@@ -107,5 +107,15 @@ window.QUIZ = {
   "africa-resists": ["About how many Zulu attacked the British camp at Isandlwana?", "20,000", "2,000", "200,000"],
   "civil-rights": ["What did Montgomery's Black citizens stop using after Rosa Parks was arrested?", "The buses", "The schools", "The post office"],
   "great-escapes": ["How many times did Jack Sheppard escape from prison in 1724?", "Four", "One", "Twelve"],
-  "seven-wonders": ["Why did Herostratus say he burned the temple of Artemis?", "To be remembered for ever", "For revenge on its priests", "It was an accident"]
+  "seven-wonders": ["Why did Herostratus say he burned the temple of Artemis?", "To be remembered for ever", "For revenge on its priests", "It was an accident"],
+  "angkor": ["Which country's flag shows Angkor Wat?", "Cambodia", "Thailand", "Vietnam"],
+  "polynesia": ["How did the people of Easter Island say their giant statues reached their places?", "They walked", "They floated", "They fell from the sky"],
+  "flight": ["How long did the Wright brothers' first flight last?", "12 seconds", "12 minutes", "2 minutes"],
+  "tsars": ["What did Peter the Great make Russian men pay a tax to keep?", "Their beards", "Their swords", "Their horses"],
+  "ancient-india": ["Which board game grew out of India's chaturanga?", "Chess", "Draughts", "Backgammon"],
+  "money": ["What was money on the island of Yap?", "Huge stone discs", "Whale teeth", "Painted shells"],
+  "olympics-weird": ["What had the first man across the line in the 1904 Olympic marathon done?", "Ridden part of the way in a car", "Started an hour early", "Swapped places with his twin"],
+  "food": ["What was ketchup first made from?", "Fermented fish", "Tomatoes", "Red peppers"],
+  "korea": ["How many ships did Admiral Yi have at the Battle of Myeongnyang?", "13", "130", "300"],
+  "messages": ["Which word did Thomas Edison push for answering the telephone?", "Hello", "Ahoy", "Greetings"]
 };
