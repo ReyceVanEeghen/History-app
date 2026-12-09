@@ -14,7 +14,7 @@ window.HL_CONFIG = {
   supabaseKey: "",
   siteUrl: "https://historyapp-three.vercel.app/",
   downloadUrl: "",
-  contactEmail: "",
+  contactEmail: "support@vaneeghen.co",
   // Subscription. Leave revenueCatKey empty and every topic is open to everyone. Put RevenueCat's PUBLIC Apple key
   // here (it starts with "appl_") and, inside the phone app, topics other than today's show one card and then offer
   // the subscription. Never put a RevenueCat secret key (it starts with "sk_") in this file.
