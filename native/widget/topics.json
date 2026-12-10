@@ -1578,5 +1578,255 @@
   "id": "peasant-revolts",
   "title": "When the peasants rose",
   "fact": "The yellow scarves that shook the Han"
+ },
+ {
+  "id": "tiger-tanks",
+  "title": "The Tiger and its strange cousins",
+  "fact": "The feared tank that froze to the ground"
+ },
+ {
+  "id": "t-34-tank",
+  "title": "The T-34, built by the thousand",
+  "fact": "A confectioner designed it"
+ },
+ {
+  "id": "stalingrad-city",
+  "title": "Stalingrad, inside the ruins",
+  "fact": "Children dancing in a ruined city"
+ },
+ {
+  "id": "kursk-1943",
+  "title": "Kursk, the battle of the tanks",
+  "fact": "The attack everyone knew was coming"
+ },
+ {
+  "id": "d-day-details",
+  "title": "D-Day, the strange details",
+  "fact": "At least 749 died in the rehearsal"
+ },
+ {
+  "id": "battle-bulge",
+  "title": "The Battle of the Bulge",
+  "fact": "The attack through the rest area"
+ },
+ {
+  "id": "dunkirk-boats",
+  "title": "Dunkirk, boat by boat",
+  "fact": "Run from tunnels at Dover"
+ },
+ {
+  "id": "battle-of-britain-few",
+  "title": "Inside the Battle of Britain",
+  "fact": "Radar began with a death ray"
+ },
+ {
+  "id": "leningrad-siege",
+  "title": "Leningrad under siege",
+  "fact": "The road across the ice"
+ },
+ {
+  "id": "berlin-1945",
+  "title": "The fall of Berlin",
+  "fact": "A million men against one ridge"
+ },
+ {
+  "id": "spitfire-aces",
+  "title": "Spitfires and the fighter aces",
+  "fact": "Built from the first day to the last"
+ },
+ {
+  "id": "heavy-bombers",
+  "title": "The heavy bombers",
+  "fact": "A reporter named it"
+ },
+ {
+  "id": "kamikaze",
+  "title": "Kamikaze",
+  "fact": "Named after a storm"
+ },
+ {
+  "id": "pearl-harbor",
+  "title": "Pearl Harbor up close",
+  "fact": "America fired first"
+ },
+ {
+  "id": "midway",
+  "title": "Midway, the day it turned",
+  "fact": "The stand-in admiral"
+ },
+ {
+  "id": "commandos-sas",
+  "title": "Commandos and the SAS",
+  "fact": "He pitched the SAS on crutches"
+ },
+ {
+  "id": "airborne",
+  "title": "Soldiers from the sky",
+  "fact": "71 men against 1,200"
+ },
+ {
+  "id": "ww2-snipers",
+  "title": "Snipers of the Second World War",
+  "fact": "The White Death"
+ },
+ {
+  "id": "wonder-weapons",
+  "title": "Hitler's wonder weapons",
+  "fact": "The silence was the warning"
+ },
+ {
+  "id": "bletchley",
+  "title": "The codebreakers of Bletchley Park",
+  "fact": "The geese that never cackled"
+ },
+ {
+  "id": "verdun",
+  "title": "Verdun, ten months on one hillside",
+  "fact": "The fort taken through a window"
+ },
+ {
+  "id": "somme-1916",
+  "title": "The Somme beyond the first day",
+  "fact": "The explosion caught on film"
+ },
+ {
+  "id": "gallipoli",
+  "title": "Gallipoli, the landing that failed",
+  "fact": "Twenty-six mines"
+ },
+ {
+  "id": "arab-revolt-lawrence",
+  "title": "Lawrence and the Arab Revolt",
+  "fact": "He shot his own camel"
+ },
+ {
+  "id": "ww1-aces",
+  "title": "The first fighter pilots",
+  "fact": "The pilot behind the tennis stadium"
+ },
+ {
+  "id": "zeppelin-raids",
+  "title": "The Zeppelin raids on Britain",
+  "fact": "The night the bombs came"
+ },
+ {
+  "id": "trench-life",
+  "title": "Life in the trenches",
+  "fact": "A joke newspaper from the front line"
+ },
+ {
+  "id": "ww1-eastern-front",
+  "title": "The war in the east",
+  "fact": "An army given away by radio"
+ },
+ {
+  "id": "versailles-1919",
+  "title": "The peace that pleased nobody",
+  "fact": "Shot during the peace talks"
+ },
+ {
+  "id": "ww1-africa",
+  "title": "The Great War in Africa",
+  "fact": "The first British shot was fired in Africa"
+ },
+ {
+  "id": "berlin-airlift",
+  "title": "The Berlin Airlift",
+  "fact": "A whole city supplied by air"
+ },
+ {
+  "id": "missile-crisis-inside",
+  "title": "Inside the Cuban Missile Crisis",
+  "fact": "Ski boots for a trip to the Caribbean"
+ },
+ {
+  "id": "spy-planes",
+  "title": "Spy planes of the Cold War",
+  "fact": "Spy balloons twenty storeys tall"
+ },
+ {
+  "id": "nuclear-tests",
+  "title": "The age of nuclear tests",
+  "fact": "The bomb that named the bikini"
+ },
+ {
+  "id": "cold-war-subs",
+  "title": "Submarines of the Cold War",
+  "fact": "Underway on nuclear power"
+ },
+ {
+  "id": "falklands-war",
+  "title": "The Falklands War",
+  "fact": "It began with scrap metal workers"
+ },
+ {
+  "id": "soviet-afghan-war",
+  "title": "The Soviet war in Afghanistan",
+  "fact": "The war opened with a palace raid"
+ },
+ {
+  "id": "gulf-war-1991",
+  "title": "The Gulf War of 1991",
+  "fact": "Forty-two countries on one side"
+ },
+ {
+  "id": "space-shuttle",
+  "title": "The Space Shuttle",
+  "fact": "Star Trek fans named the first shuttle"
+ },
+ {
+  "id": "soviet-space",
+  "title": "Secrets of the Soviet space programme",
+  "fact": "The Chief Designer had no public name"
+ },
+ {
+  "id": "hannibal",
+  "title": "Hannibal after the elephants",
+  "fact": "A boy's promise against Rome"
+ },
+ {
+  "id": "spartacus",
+  "title": "Spartacus against Rome",
+  "fact": "Down a cliff on ropes of vine"
+ },
+ {
+  "id": "thermopylae",
+  "title": "Thermopylae, the hot gates",
+  "fact": "The battlefield is 20 metres down"
+ },
+ {
+  "id": "teutoburg",
+  "title": "After the Teutoburg Forest",
+  "fact": "The general who fell on his sword"
+ },
+ {
+  "id": "attila",
+  "title": "Attila the Hun",
+  "fact": "The Roman who had dinner with Attila"
+ },
+ {
+  "id": "boudica",
+  "title": "Boudica's revolt",
+  "fact": "A will the Romans ignored"
+ },
+ {
+  "id": "praetorians",
+  "title": "The Praetorian Guard",
+  "fact": "Bodyguards who picked the emperor"
+ },
+ {
+  "id": "siege-engines",
+  "title": "Siege engines of the ancient world",
+  "fact": "The belly bow"
+ },
+ {
+  "id": "chariot-racing",
+  "title": "Chariots, in war and at the races",
+  "fact": "The biggest chariot battle ever fought"
+ },
+ {
+  "id": "roman-navy",
+  "title": "Rome at sea",
+  "fact": "Perhaps the biggest sea battle ever"
  }
 ]
