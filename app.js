@@ -20,6 +20,11 @@
   const reduced = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
   const moves = () => window.gsap && !reduced();
   const NS = "http://www.w3.org/2000/svg";
+  function roman(n) {
+    let out = "";
+    [[1000, "M"], [900, "CM"], [500, "D"], [400, "CD"], [100, "C"], [90, "XC"], [50, "L"], [40, "XL"], [10, "X"], [9, "IX"], [5, "V"], [4, "IV"], [1, "I"]].forEach(([v, s]) => { while (n >= v) { out += s; n -= v; } });
+    return out;
+  }
 
   // The days the app was opened, newest last, for the week row on the You page.
   const dayKey = (d) => d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
@@ -293,6 +298,10 @@
     slides.setAttribute("aria-label", t.title + ", " + t.cards.length + " photos. Use left and right arrow keys.");
     // cover
     const cover = slide(); cover.root.classList.add("cover");
+    // A chapter opening: the topic's number in the library, its era, a brass rule, then the title.
+    const n = TOPICS.indexOf(t) + 1, num = el("p", "chapter", roman(n)), era = el("p", "chapter-era", t.era === "Across the ages" ? t.theme : t.era), rule = el("span", "chapter-rule");
+    num.setAttribute("aria-label", "Topic " + n); rule.setAttribute("aria-hidden", "true");
+    cover.text.append(num, era, rule);
     cover.text.append(el("h2", "", t.title), el("p", "desc", t.intro || ((t.era === "Across the ages" ? t.theme : t.era) + ", " + t.cards.length + " photographs. Swipe to see them.")));
     const hint = el("button", "hint", "Swipe for the story"); hint.type = "button"; hint.append(chevron(1));
     const shareAll = el("button", "source", "Share this topic"); shareAll.type = "button"; shareAll.onclick = () => shareTopic(t, null);
