@@ -372,7 +372,7 @@ button.badge { width: 100%; padding: 0; border: 0; background: none; font: inher
 .cover-b .text h2 { font-size: 34px; }
 .cover-b .hint { margin-left: -2px; }
 .cover-b .text > button.source { padding-left: 0; }
-.cover-c .chapter { position: absolute; left: 50%; top: -0.62em; transform: translateX(-50%); font-size: clamp(96px, 34vw, 150px); color: rgba(243, 238, 230, 0.13); white-space: nowrap; pointer-events: none; letter-spacing: 0; }
+.cover-c .chapter { position: absolute; left: 50%; top: -0.62em; transform: translateX(-50%); font-size: min(150px, 34vw, calc(88vw / (var(--len, 3) * 0.78))); color: rgba(243, 238, 230, 0.13); white-space: nowrap; pointer-events: none; letter-spacing: 0; }
 .cover-c .chapter-era { margin-top: 0; }
 .cover-c .chapter-rule { width: 44px; margin: 14px 0 18px; }
 .cover-d .text { left: 26px; right: 26px; padding: 26px 18px 20px; border: 1px solid rgba(194, 162, 90, 0.7); outline: 1px solid rgba(194, 162, 90, 0.28); outline-offset: 6px; background: rgba(23, 20, 15, 0.38); }
@@ -383,7 +383,8 @@ button.badge { width: 100%; padding: 0; border: 0; background: none; font: inher
 @media (max-height: 600px) {
   .cover-b .text { bottom: 72px; }
   .cover-b .text h2 { font-size: 26px; }
-  .cover-c .chapter { font-size: 96px; }
   .cover-d .text { padding: 16px 14px 12px; }
   .cover-d .chapter { font-size: 24px; }
 }
+.chapter { font-size: min(64px, 15vw, calc(84vw / (var(--len, 3) * 0.78))); }
+.cover-b .chapter { font-size: min(54px, 13vw, calc(84vw / (var(--len, 3) * 0.78))); }

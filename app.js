@@ -337,6 +337,7 @@
     // A chapter opening: the topic's number in the library, its era, a brass rule, then the title.
     const n = TOPICS.indexOf(t) + 1, num = el("p", "chapter", roman(n)), era = el("p", "chapter-era", t.era === "Across the ages" ? t.theme : t.era), rule = el("span", "chapter-rule");
     num.setAttribute("aria-label", "Topic " + n); rule.setAttribute("aria-hidden", "true");
+    num.style.setProperty("--len", String(roman(n).length)); // long numerals are set smaller, so they are never cut off
     cover.text.append(num, era, rule);
     cover.text.append(el("h2", "", t.title), el("p", "desc", t.intro || ((t.era === "Across the ages" ? t.theme : t.era) + ", " + t.cards.length + " photographs. Swipe to see them.")));
     const hint = el("button", "hint", "Swipe for the story"); hint.type = "button"; hint.append(chevron(1));
