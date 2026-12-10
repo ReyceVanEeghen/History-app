@@ -363,3 +363,27 @@ button.badge { width: 100%; padding: 0; border: 0; background: none; font: inher
   .chapter-rule { margin: 12px 0 14px; }
   .cover .text h2 { font-size: 26px; margin-bottom: 8px; }
 }
+
+/* Four cover layouts from the same parts. a: centred (above). b: set left like a book page. c: a giant faint numeral behind the title. d: a framed plate. */
+.cover-b .text { justify-items: start; text-align: left; top: auto; bottom: 84px; transform: none; }
+.cover-b .chapter { font-size: clamp(40px, 13vw, 54px); }
+.cover-b .chapter-rule { width: 64px; }
+.cover-b .chapter-rule::after { left: 100%; margin-left: 2px; }
+.cover-b .text h2 { font-size: 34px; }
+.cover-b .hint { margin-left: -2px; }
+.cover-b .text > button.source { padding-left: 0; }
+.cover-c .chapter { position: absolute; left: 50%; top: -0.62em; transform: translateX(-50%); font-size: clamp(96px, 34vw, 150px); color: rgba(243, 238, 230, 0.13); white-space: nowrap; pointer-events: none; letter-spacing: 0; }
+.cover-c .chapter-era { margin-top: 0; }
+.cover-c .chapter-rule { width: 44px; margin: 14px 0 18px; }
+.cover-d .text { left: 26px; right: 26px; padding: 26px 18px 20px; border: 1px solid rgba(194, 162, 90, 0.7); outline: 1px solid rgba(194, 162, 90, 0.28); outline-offset: 6px; background: rgba(23, 20, 15, 0.38); }
+.cover-d .chapter { font-size: 30px; letter-spacing: 0.08em; color: var(--brass); }
+.cover-d .chapter-era { color: var(--page); margin-top: 10px; }
+.cover-d .chapter-rule { width: 100%; margin: 14px 0 20px; background: rgba(194, 162, 90, 0.55); }
+.cover-d .chapter-rule::after { display: none; }
+@media (max-height: 600px) {
+  .cover-b .text { bottom: 72px; }
+  .cover-b .text h2 { font-size: 26px; }
+  .cover-c .chapter { font-size: 96px; }
+  .cover-d .text { padding: 16px 14px 12px; }
+  .cover-d .chapter { font-size: 24px; }
+}

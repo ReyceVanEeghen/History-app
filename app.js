@@ -172,15 +172,38 @@
     const url = "https://en.wikipedia.org/api/rest_v1/page/summary/" + encodeURIComponent(title.replace(/ /g, "_"));
     const p = fetch(url, { headers: { Accept: "application/json" } })
       .then((r) => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
-      .then((d) => ({
-        title: String(d.title || title),
-        text: shorten(String(d.extract || "")),
-        ...photoOf(d),
-        thumb: safeImage(d.thumbnail && d.thumbnail.source),
-        link: safeLink(d.content_urls && d.content_urls.desktop && d.content_urls.desktop.page)
-      }));
+      .then(async (d) => {
+        // No stored credit for this card, so ask Wikipedia about the picture now. It is shown only if it is
+        // freely licensed, and then with its author and licence. If that cannot be confirmed, no picture.
+        const pic = photoOf(d), c = pic.image ? await rights(pic.image) : null, ok = !!(c && c.free);
+        return {
+          title: String(d.title || title),
+          text: shorten(String(d.extract || "")),
+          image: ok ? pic.image : "", backup: ok ? pic.backup : "", size: pic.size,
+          thumb: ok ? safeImage(d.thumbnail && d.thumbnail.source) : "",
+          link: safeLink(d.content_urls && d.content_urls.desktop && d.content_urls.desktop.page),
+          credit: ok ? { by: c.by, lic: c.lic, page: c.page } : null
+        };
+      });
     cache.set(title, p);
     p.catch(() => cache.delete(title)); // let a failed card be tried again
+    return p;
+  }
+  const asked = new Map();
+  function rights(src) {
+    const m = /\/wikipedia\/([a-z-]+)\/(?:thumb\/)?[0-9a-f]\/[0-9a-f]{2}\/([^/?]+)/.exec(src || "");
+    if (!m) return Promise.resolve(null);
+    let name = m[2]; try { name = decodeURIComponent(name); } catch (e) {}
+    if (asked.has(name)) return asked.get(name);
+    const shared = m[1] === "commons", tidy = (h) => (new DOMParser().parseFromString(String(h || ""), "text/html").body.textContent || "").replace(/\s+/g, " ").trim();
+    const page = "https://" + (shared ? "commons.wikimedia.org" : "en.wikipedia.org") + "/wiki/File:" + encodeURIComponent(name.replace(/ /g, "_"));
+    const url = "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&origin=*&prop=imageinfo&iiprop=extmetadata&iiextmetadatafilter=Artist%7CLicenseShortName%7CNonFree&titles=" + encodeURIComponent("File:" + name);
+    const p = fetch(url).then((r) => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); }).then((d) => {
+      const info = (((d.query || {}).pages || [])[0] || {}).imageinfo, x = (info && info[0] && info[0].extmetadata) || {}, val = (k) => (x[k] && x[k].value) || "";
+      const lic = tidy(val("LicenseShortName")), by = tidy(val("Artist"));
+      return { free: !val("NonFree") && !!lic && (shared || /^(cc|public domain|pd)/i.test(lic)), by: by.length > 48 ? by.slice(0, 47) + "\u2026" : by, lic, page };
+    }).catch(() => { asked.delete(name); return null; });
+    asked.set(name, p);
     return p;
   }
   function safeImage(u) { return typeof u === "string" && /^https:\/\/(upload|thumb)\.wikimedia\.org\//.test(u) ? u : ""; }
@@ -288,8 +311,19 @@
     if (arrival) arrival.disconnect();
     arrival = new IntersectionObserver((entries) => entries.forEach((e) => { if (e.isIntersecting) { arrive(e.target); arrival.unobserve(e.target); } }), { root: feed, threshold: 0.6 });
     watcher = new IntersectionObserver((entries) => entries.forEach((e) => { if (e.isIntersecting) { loadTopic(e.target); watcher.unobserve(e.target); } }), { root: feed, rootMargin: "100% 0px" });
-    ordered().forEach((t) => { const s = topicSection(t); feed.append(s); watcher.observe(s); arrival.observe(s); });
+    // Every topic gets an empty, full-height place in the feed. Its cards are built when it comes within two screens.
+    if (maker) maker.disconnect();
+    maker = new IntersectionObserver((entries) => entries.forEach((e) => { if (e.isIntersecting) raise(e.target); }), { root: feed, rootMargin: "200% 0px" });
+    ordered().forEach((t) => { const s = el("section", "topic waiting"); s.id = "t-" + t.id; s.dataset.id = t.id; s.setAttribute("aria-label", t.title); feed.append(s); maker.observe(s); });
     built = true;
+  }
+  let maker = null;
+  function raise(place) {
+    if (!place || !place.classList.contains("waiting")) return place;
+    const t = TOPICS.find((x) => x.id === place.dataset.id), s = topicSection(t);
+    if (maker) maker.unobserve(place);
+    place.replaceWith(s); watcher.observe(s); arrival.observe(s);
+    return s;
   }
   function topicSection(t) {
     const sec = el("section", "topic"); sec.id = "t-" + t.id; sec.dataset.id = t.id;
@@ -298,6 +332,8 @@
     slides.setAttribute("aria-label", t.title + ", " + t.cards.length + " photos. Use left and right arrow keys.");
     // cover
     const cover = slide(); cover.root.classList.add("cover");
+    let mix = 0; for (const ch of t.id) mix = (mix * 31 + ch.charCodeAt(0)) >>> 0;
+    cover.root.classList.add("cover-" + "abcd"[mix % 4]); // one of four layouts, always the same for a topic
     // A chapter opening: the topic's number in the library, its era, a brass rule, then the title.
     const n = TOPICS.indexOf(t) + 1, num = el("p", "chapter", roman(n)), era = el("p", "chapter-era", t.era === "Across the ages" ? t.theme : t.era), rule = el("span", "chapter-rule");
     num.setAttribute("aria-label", "Topic " + n); rule.setAttribute("aria-hidden", "true");
@@ -475,7 +511,7 @@
   }
   function openTopic(id) {
     show("feed"); if (!built) buildFeed();
-    requestAnimationFrame(() => { const s = $("t-" + id); if (s) { s.scrollIntoView(); s.querySelector(".slides").scrollLeft = 0; } });
+    requestAnimationFrame(() => { const s = raise($("t-" + id)); if (s) { s.scrollIntoView(); s.querySelector(".slides").scrollLeft = 0; } });
   }
 
   // ---------- badges ----------
