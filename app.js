@@ -351,9 +351,7 @@
     slides.setAttribute("aria-label", t.title + ", " + t.cards.length + " photos. Use left and right arrow keys.");
     // cover
     const cover = slide(); cover.root.classList.add("cover");
-    let mix = 0; for (const ch of t.id) mix = (mix * 31 + ch.charCodeAt(0)) >>> 0;
-    cover.root.classList.add("cover-" + "abcd"[mix % 4]); // one of four layouts, always the same for a topic
-    const tint = tintOf(t); cover.root.style.setProperty("--wash", tint[0]); cover.root.style.setProperty("--tint", tint[1]);
+    cover.root.style.setProperty("--tint", tintOf(t)[1]); // the era's colour, used only on the rule and era label
     // A chapter opening: the topic's number in the library, its era, a brass rule, then the title.
     const n = TOPICS.indexOf(t) + 1, num = el("p", "chapter", roman(n)), era = el("p", "chapter-era", t.era === "Across the ages" ? t.theme : t.era), rule = el("span", "chapter-rule");
     num.setAttribute("aria-label", "Topic " + n); rule.setAttribute("aria-hidden", "true");

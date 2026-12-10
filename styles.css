@@ -364,47 +364,11 @@ button.badge { width: 100%; padding: 0; border: 0; background: none; font: inher
   .cover .text h2 { font-size: 26px; margin-bottom: 8px; }
 }
 
-/* Four cover layouts from the same parts. a: centred (above). b: set left like a book page. c: a giant faint numeral behind the title. d: a framed plate. */
-.cover-b .text { justify-items: start; text-align: left; top: auto; bottom: 84px; transform: none; }
-.cover-b .chapter { font-size: clamp(40px, 13vw, 54px); }
-.cover-b .chapter-rule { width: 64px; }
-.cover-b .chapter-rule::after { left: 100%; margin-left: 2px; }
-.cover-b .text h2 { font-size: 34px; }
-.cover-b .hint { margin-left: -2px; }
-.cover-b .text > button.source { padding-left: 0; }
-.cover-c .chapter { position: absolute; left: 50%; top: -0.62em; transform: translateX(-50%); font-size: min(150px, 34vw, calc(88vw / (var(--len, 3) * 0.98))); color: rgba(243, 238, 230, 0.13); white-space: nowrap; pointer-events: none; letter-spacing: 0; }
-.cover-c .chapter-era { margin-top: 0; }
-.cover-c .chapter-rule { width: 44px; margin: 14px 0 18px; }
-.cover-d .text { left: 26px; right: 26px; padding: 26px 18px 20px; border: 1px solid rgba(194, 162, 90, 0.7); outline: 1px solid rgba(194, 162, 90, 0.28); outline-offset: 6px; background: rgba(23, 20, 15, 0.38); }
-.cover-d .chapter { font-size: 30px; letter-spacing: 0.08em; color: var(--brass); }
-.cover-d .chapter-era { color: var(--page); margin-top: 10px; }
-.cover-d .chapter-rule { width: 100%; margin: 14px 0 20px; background: rgba(194, 162, 90, 0.55); }
-.cover-d .chapter-rule::after { display: none; }
-@media (max-height: 600px) {
-  .cover-b .text { bottom: 72px; }
-  .cover-b .text h2 { font-size: 26px; }
-  .cover-d .text { padding: 16px 14px 12px; }
-  .cover-d .chapter { font-size: 24px; }
-}
 .chapter { font-size: min(64px, 15vw, calc(84vw / (var(--len, 3) * 0.98))); }
-.cover-b .chapter { font-size: min(54px, 13vw, calc(84vw / (var(--len, 3) * 0.98))); }
 
-/* Covers take their era's colours: a lighter wash, so the topic's own photograph shows, and a matching accent. */
-.cover .photo::after { background: linear-gradient(180deg, rgba(var(--wash, 90,20,20), 0.5) 0%, rgba(var(--wash, 90,20,20), 0.34) 34%, rgba(23, 20, 15, 0.62) 66%, rgba(23, 20, 15, 0.92) 100%); }
-.cover .photo img { filter: saturate(0.9); }
+/* Every cover has the same title block. The background is the topic's own photograph, shown in its true colours and darkened only behind the words. The era's colour is kept as a small accent. */
+.cover .photo::after { background: linear-gradient(180deg, rgba(23, 20, 15, 0.22) 0%, rgba(23, 20, 15, 0.38) 30%, rgba(23, 20, 15, 0.74) 62%, rgba(23, 20, 15, 0.93) 100%); }
 .cover .chapter-era { color: var(--tint, var(--brass)); }
 .cover .chapter-rule, .cover .chapter-rule::after { background: var(--tint, var(--brass)); }
-.cover .text h2, .cover .desc, .cover .chapter { text-shadow: 0 1px 14px rgba(0, 0, 0, 0.55); }
-.cover-d .text { border-color: var(--tint, var(--brass)); outline-color: color-mix(in srgb, var(--tint, #C2A25A) 40%, transparent); background: rgba(var(--wash, 90,20,20), 0.42); }
-.cover-d .chapter { color: var(--tint, var(--brass)); }
-.cover-d .chapter-rule { opacity: 0.6; }
-/* Four title styles to go with the four layouts */
-.cover-a .text h2 { font-weight: 600; }
-.cover-b .text h2 { font-weight: 700; letter-spacing: -0.022em; line-height: 1.02; font-size: 36px; }
-.cover-c .text h2 { font-weight: 300; font-size: 36px; letter-spacing: -0.015em; line-height: 1.08; }
-.cover-c .chapter { color: color-mix(in srgb, var(--tint, #F3EEE6) 26%, transparent); }
-.cover-d .text h2 { font-family: var(--display); font-weight: 700; font-size: 23px; line-height: 1.22; letter-spacing: 0.06em; text-transform: uppercase; }
-@media (max-height: 600px) {
-  .cover-b .text h2, .cover-c .text h2 { font-size: 27px; }
-  .cover-d .text h2 { font-size: 19px; }
-}
+.cover .text h2, .cover .desc, .cover .chapter, .cover .chapter-era { text-shadow: 0 1px 14px rgba(0, 0, 0, 0.7); }
+.cover .text h2 { font-weight: 600; }
