@@ -4369,7 +4369,7 @@ window.TOPICS = [
         "Her planes and guns shot down 911 aircraft and sank 71 ships. Despite a public campaign to save her as a museum, she was scrapped from 1958."),
       card("William Halsey Jr.", "Her planes flew into the attack",
         "Enterprise was at sea on 7 December 1941. Eighteen of her dive bombers arrived over Pearl Harbor in the middle of the raid, and seven were shot down.",
-        "Admiral William Halsey then led her task force on raids against Japanese bases. Sailors called him Bull Halsey."),
+        "Admiral William Halsey then led her task force on raids against Japanese bases. Newspapers called him Bull Halsey."),
       card("USS Hornet (CV-8)", "The sister who lasted a year",
         "In April 1942 Enterprise sailed with her sister ship Hornet, which launched the Doolittle Raid on Tokyo. Hornet was sunk that October, one year and six days into her service.",
         "She was the last American fleet carrier ever sunk by enemy fire. Her wreck was found in 2019, about 5,400 metres down off the Solomon Islands."),
