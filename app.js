@@ -20,6 +20,25 @@
   const reduced = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
   const moves = () => window.gsap && !reduced();
   const NS = "http://www.w3.org/2000/svg";
+  // Each era has its own colours on a topic's cover: the wash over the photograph, and the accent for the rule and label.
+  const TINTS = {
+    "The first civilisations": ["122,84,34", "#E8CB7A"], "Ancient Egypt": ["138,96,28", "#F0D27C"], "Ancient Greece": ["16,66,104", "#A9D6E8"],
+    "Ancient Rome": ["104,22,44", "#E0B95C"], "Imperial China": ["150,36,22", "#F0C766"], "The ancient Americas": ["14,88,74", "#F0B955"],
+    "The Vikings": ["38,60,82", "#C7D6E2"], "The Crusades": ["88,24,30", "#D9C9A0"], "The Middle Ages": ["26,66,46", "#DCC57C"],
+    "The Mongol Empire": ["104,66,24", "#EBD9A8"], "Samurai Japan": ["30,30,52", "#EE8468"], "Empires of the East": ["12,82,70", "#C4E6CF"],
+    "African kingdoms": ["132,58,16", "#F4C55C"], "The Renaissance": ["88,30,70", "#E8CD8C"], "The age of exploration": ["14,72,96", "#EAD9A6"],
+    "The age of pirates": ["18,44,58", "#E2B866"], "Revolutionary America": ["24,44,86", "#E6D6B2"], "The age of Napoleon": ["16,62,52", "#E4C56A"],
+    "The Victorian age": ["64,34,78", "#DDBFE6"], "The American Civil War": ["40,52,76", "#D8C9A2"], "The Wild West": ["122,64,26", "#F1D3A0"],
+    "1800s and 1900s": ["62,54,50", "#DDBB8C"], "World War I": ["74,76,46", "#DCD2A4"], "Modern America": ["20,58,88", "#F0C27A"],
+    "World War II": ["34,50,66", "#CBD5DE"], "The Cold War": ["12,66,78", "#F2D472"], "The Space Race": ["28,22,78", "#BCC6FF"]
+  };
+  // Topics that run across the ages take a colour from their theme instead.
+  const THEME_TINTS = [["90,20,20", "#C2A25A"], ["24,56,72", "#E6CF96"], ["70,40,82", "#E0C6EC"], ["28,70,52", "#DDCB86"], ["112,58,22", "#F0D0A0"], ["46,46,58", "#D6C7A8"]];
+  function tintOf(t) {
+    if (TINTS[t.era]) return TINTS[t.era];
+    let h = 0; for (const ch of String(t.theme || t.id)) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
+    return THEME_TINTS[h % THEME_TINTS.length];
+  }
   function roman(n) {
     let out = "";
     [[1000, "M"], [900, "CM"], [500, "D"], [400, "CD"], [100, "C"], [90, "XC"], [50, "L"], [40, "XL"], [10, "X"], [9, "IX"], [5, "V"], [4, "IV"], [1, "I"]].forEach(([v, s]) => { while (n >= v) { out += s; n -= v; } });
@@ -334,6 +353,7 @@
     const cover = slide(); cover.root.classList.add("cover");
     let mix = 0; for (const ch of t.id) mix = (mix * 31 + ch.charCodeAt(0)) >>> 0;
     cover.root.classList.add("cover-" + "abcd"[mix % 4]); // one of four layouts, always the same for a topic
+    const tint = tintOf(t); cover.root.style.setProperty("--wash", tint[0]); cover.root.style.setProperty("--tint", tint[1]);
     // A chapter opening: the topic's number in the library, its era, a brass rule, then the title.
     const n = TOPICS.indexOf(t) + 1, num = el("p", "chapter", roman(n)), era = el("p", "chapter-era", t.era === "Across the ages" ? t.theme : t.era), rule = el("span", "chapter-rule");
     num.setAttribute("aria-label", "Topic " + n); rule.setAttribute("aria-hidden", "true");
