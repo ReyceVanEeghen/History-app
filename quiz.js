@@ -187,5 +187,15 @@ window.QUIZ = {
   "witch-hunts": ["In which year was Helen Duncan jailed under the Witchcraft Act?", "1944", "1844", "1744"],
   "plague-and-fire": ["How far is the Monument from where the Great Fire began?", "202 feet, the same as its height", "One mile", "311 feet"],
   "scotland": ["What is Scotland's national animal?", "The unicorn", "The red deer", "The golden eagle"],
-  "ireland": ["For how long did Arthur Guinness lease his Dublin brewery site?", "9,000 years", "99 years", "900 years"]
+  "ireland": ["For how long did Arthur Guinness lease his Dublin brewery site?", "9,000 years", "99 years", "900 years"],
+  "bismarck-hunt": ["What kind of aircraft jammed Bismarck's rudders?", "A Swordfish biplane", "A Spitfire fighter", "A Lancaster bomber"],
+  "yamato-musashi": ["How were Yamato's 46 cm guns described in official papers?", "As 40 cm guns", "As 50 cm guns", "As anti-aircraft guns"],
+  "hood-royal-navy": ["How many of HMS Hood's 1,418 crew survived her sinking?", "3", "36", "114"],
+  "enterprise-cv6": ["What sign did Enterprise's crew post after Santa Cruz?", "Enterprise vs Japan", "Remember Pearl Harbor", "The Grey Ghost lives"],
+  "tirpitz": ["What finally capsized Tirpitz in November 1944?", "Tallboy bombs from RAF bombers", "Midget submarines", "A torpedo from a destroyer"],
+  "u-boat-war": ["What was unique about HMS Venturer sinking U-864?", "Both submarines were underwater", "It was done by ramming", "It happened in a harbour"],
+  "german-raiders": ["How many of Scharnhorst's crew of 1,968 survived?", "36", "318", "1,100"],
+  "carriers-1942": ["How long did it take to patch up Yorktown for Midway?", "Three days", "Three weeks", "Three months"],
+  "ships-strange-fates": ["What did USS William D. Porter fire at Roosevelt's ship?", "A live torpedo", "A warning flare", "Its main guns"],
+  "odd-ships": ["How did the Abraham Crijnssen escape from Java?", "Disguised as an island", "Towed by a submarine", "Painted as a hospital ship"]
 };
