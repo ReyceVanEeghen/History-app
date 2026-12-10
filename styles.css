@@ -346,3 +346,20 @@ button.badge { width: 100%; padding: 0; border: 0; background: none; font: inher
   .ask-lead, .ask-note { font-size: 14px; }
 }
 .toast.high { top: 13%; }
+
+/* Topic covers open like a chapter: numeral, era, a brass rule, then the title over a wash of oxblood. */
+:root { --brass: #C2A25A; }
+.cover .photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(90, 20, 20, 0.58) 0%, rgba(40, 16, 14, 0.66) 45%, rgba(23, 20, 15, 0.9) 100%); }
+.cover .text { background: none; border-radius: 0; left: 22px; right: 22px; padding: 0; gap: 0; }
+.chapter { font-family: var(--display); font-weight: 700; font-size: clamp(44px, 15vw, 64px); line-height: 1; letter-spacing: 0.02em; }
+.chapter-era { font-family: var(--display); font-weight: 700; font-size: 12px; line-height: 1.2; letter-spacing: 0.2em; text-transform: uppercase; color: var(--brass); margin-top: 14px; }
+.chapter-rule { position: relative; display: block; width: 120px; height: 1px; background: var(--brass); margin: 16px 0 22px; }
+.chapter-rule::after { content: ""; position: absolute; left: 50%; top: -3px; width: 7px; height: 7px; margin-left: -3.5px; background: var(--brass); transform: rotate(45deg); }
+.cover .text h2 { margin-bottom: 12px; }
+.cover .desc { margin-bottom: 10px; }
+.cover .text > button.source { margin: 4px 0 0; }
+@media (max-height: 600px) {
+  .chapter { font-size: 40px; }
+  .chapter-rule { margin: 12px 0 14px; }
+  .cover .text h2 { font-size: 26px; margin-bottom: 8px; }
+}
