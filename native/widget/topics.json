@@ -2078,5 +2078,255 @@
   "id": "gurkhas",
   "title": "Why armies want the Gurkhas",
   "fact": "600 held off 5,000 for a month"
+ },
+ {
+  "id": "lewis-clark-crew",
+  "title": "Who really went with Lewis and Clark",
+  "fact": "The dog that cost half a month's pay"
+ },
+ {
+  "id": "little-bighorn",
+  "title": "Little Bighorn: the people around it",
+  "fact": "Last in his class, a general at 23"
+ },
+ {
+  "id": "salem-people",
+  "title": "Salem: the accused and the judges",
+  "fact": "The first confession"
+ },
+ {
+  "id": "spanish-american-war",
+  "title": "The war of 1898 and Teddy Roosevelt",
+  "fact": "The explosion that started a war"
+ },
+ {
+  "id": "kennedys",
+  "title": "The Kennedys: nine children",
+  "fact": "The father with the plan"
+ },
+ {
+  "id": "public-enemies",
+  "title": "Public enemies and G-men",
+  "fact": "Forty-eight years in charge"
+ },
+ {
+  "id": "dust-bowl-years",
+  "title": "Living through the Dust Bowl",
+  "fact": "The dust got into their lungs"
+ },
+ {
+  "id": "titanic-people",
+  "title": "Titanic: five people and a novel",
+  "fact": "The novel that got there first"
+ },
+ {
+  "id": "passenger-airships",
+  "title": "When people travelled by airship",
+  "fact": "The first airline flew Zeppelins"
+ },
+ {
+  "id": "chicago-fire",
+  "title": "Chicago, the city that rebuilt itself",
+  "fact": "They jacked up a hotel with guests inside"
+ },
+ {
+  "id": "cortes-mexico",
+  "title": "How Cortés really took Mexico",
+  "fact": "The castaway who gave Cortés a voice"
+ },
+ {
+  "id": "pizarro-peru",
+  "title": "Pizarro and the end of the Inca",
+  "fact": "A line drawn in the sand"
+ },
+ {
+  "id": "columbus-voyages",
+  "title": "Columbus, the parts left out",
+  "fact": "The sailor who saw land first"
+ },
+ {
+  "id": "captain-cook",
+  "title": "Captain Cook, beyond the map",
+  "fact": "His famous ship was a coal carrier"
+ },
+ {
+  "id": "livingstone-stanley",
+  "title": "Dr Livingstone, I presume",
+  "fact": "Stanley was not his real name"
+ },
+ {
+  "id": "amazon-explorers",
+  "title": "Into the Amazon",
+  "fact": "Why Brazil is so big"
+ },
+ {
+  "id": "shackleton",
+  "title": "Shackleton and the men of Endurance",
+  "fact": "He turned back 97 miles from the Pole"
+ },
+ {
+  "id": "fur-trade",
+  "title": "The beaver that built Canada",
+  "fact": "A company that lasted 355 years"
+ },
+ {
+  "id": "northwest-passage",
+  "title": "The hunt for the Northwest Passage",
+  "fact": "1,350 tons of worthless rock"
+ },
+ {
+  "id": "mountain-men",
+  "title": "The mountain men",
+  "fact": "The woman who outlasted the winter"
+ },
+ {
+  "id": "anglo-saxons",
+  "title": "What the Anglo-Saxons left behind",
+  "fact": "A helmet in hundreds of rusted pieces"
+ },
+ {
+  "id": "alfred-the-great",
+  "title": "Alfred, the king in the marsh",
+  "fact": "Three brothers were king before him"
+ },
+ {
+  "id": "gunpowder-plot",
+  "title": "The Gunpowder Plot",
+  "fact": "Thirty-six barrels under the Lords"
+ },
+ {
+  "id": "elizabeth-private",
+  "title": "The private life of Elizabeth I",
+  "fact": "The letter she kept by her bed"
+ },
+ {
+  "id": "victoria-family",
+  "title": "Queen Victoria's family",
+  "fact": "The princess who was never left alone"
+ },
+ {
+  "id": "churchill",
+  "title": "Churchill, beyond the speeches",
+  "fact": "He escaped by freight train"
+ },
+ {
+  "id": "london-through-time",
+  "title": "London through time",
+  "fact": "A bridge with a street on top"
+ },
+ {
+  "id": "wales",
+  "title": "Wales, never quite conquered",
+  "fact": "A cape beaten from a sheet of gold"
+ },
+ {
+  "id": "british-eccentrics",
+  "title": "Britain's great eccentrics",
+  "fact": "The philosopher who is still on show"
+ },
+ {
+  "id": "the-blitz",
+  "title": "Stories from the Blitz",
+  "fact": "The raid called Moonlight Sonata"
+ },
+ {
+  "id": "medici",
+  "title": "The Medici, bankers who ruled Florence",
+  "fact": "The banker they could not keep out"
+ },
+ {
+  "id": "peter-the-great",
+  "title": "Peter the Great up close",
+  "fact": "The little boat that started a navy"
+ },
+ {
+  "id": "catherine-the-great",
+  "title": "Catherine the Great, beyond the myths",
+  "fact": "The Hermitage began with one purchase"
+ },
+ {
+  "id": "frederick-the-great",
+  "title": "Frederick the Great and Prussia",
+  "fact": "His father collected giant soldiers"
+ },
+ {
+  "id": "poland-lithuania",
+  "title": "Poland-Lithuania, the elected kingdom",
+  "fact": "Two countries became one giant"
+ },
+ {
+  "id": "napoleon-in-exile",
+  "title": "Napoleon's two islands",
+  "fact": "Emperor of a very small island"
+ },
+ {
+  "id": "iceland-greenland",
+  "title": "Iceland and Greenland, the far north",
+  "fact": "Three ravens found Iceland"
+ },
+ {
+  "id": "switzerland",
+  "title": "How Switzerland was made",
+  "fact": "A birthday chosen centuries later"
+ },
+ {
+  "id": "vatican",
+  "title": "Inside the Vatican",
+  "fact": "A 25-metre stone moved in one day"
+ },
+ {
+  "id": "greek-independence",
+  "title": "How Greece won its freedom",
+  "fact": "It began with a secret society"
+ },
+ {
+  "id": "newton",
+  "title": "The stranger side of Isaac Newton",
+  "fact": "The famous apple was a poor one"
+ },
+ {
+  "id": "einstein",
+  "title": "Einstein beyond the equations",
+  "fact": "He never failed maths"
+ },
+ {
+  "id": "leonardo",
+  "title": "Leonardo's unfinished wonders",
+  "fact": "The horse that became cannons"
+ },
+ {
+  "id": "automata",
+  "title": "Robots before electricity",
+  "fact": "The duck that faked its dinner"
+ },
+ {
+  "id": "longitude",
+  "title": "The hunt for longitude",
+  "fact": "Four warships on the rocks"
+ },
+ {
+  "id": "elements",
+  "title": "Hunting the elements",
+  "fact": "One village, four elements"
+ },
+ {
+  "id": "radio-tv",
+  "title": "How radio and television began",
+  "fact": "'It's of no use whatsoever'"
+ },
+ {
+  "id": "early-rockets",
+  "title": "Rockets before the space age",
+  "fact": "The official and his 47 rockets"
+ },
+ {
+  "id": "radium-craze",
+  "title": "When radioactivity was good for you",
+  "fact": "The jar that made water radioactive"
+ },
+ {
+  "id": "telescopes",
+  "title": "Telescopes, bigger and bigger",
+  "fact": "Nobody knows who invented it"
  }
 ]
