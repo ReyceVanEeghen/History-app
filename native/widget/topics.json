@@ -2328,5 +2328,255 @@
   "id": "telescopes",
   "title": "Telescopes, bigger and bigger",
   "fact": "Nobody knows who invented it"
+ },
+ {
+  "id": "toilet-history",
+  "title": "The toilet took a long time",
+  "fact": "The emperor's 720,000 sheets"
+ },
+ {
+  "id": "beds-and-sleep",
+  "title": "Beds were stranger than you think",
+  "fact": "A mattress 77,000 years old"
+ },
+ {
+  "id": "deadly-beauty",
+  "title": "Beauty that could kill you",
+  "fact": "A face cream 1,800 years old"
+ },
+ {
+  "id": "hair-and-wigs",
+  "title": "Wigs, whiskers and very big hair",
+  "fact": "A balding king started it"
+ },
+ {
+  "id": "weddings",
+  "title": "Weddings were not always like this",
+  "fact": "Alexander's wedding for eighty couples"
+ },
+ {
+  "id": "funeral-customs",
+  "title": "How the world buried its dead",
+  "fact": "Paid to weep"
+ },
+ {
+  "id": "schools-through-time",
+  "title": "School was always hard work",
+  "fact": "Homework on clay tablets"
+ },
+ {
+  "id": "shops-and-stores",
+  "title": "How we learned to shop",
+  "fact": "The arcade where whistling is banned"
+ },
+ {
+  "id": "pets-in-history",
+  "title": "Pets with a place in history",
+  "fact": "A sick puppy, nursed 14,000 years ago"
+ },
+ {
+  "id": "holiday-origins",
+  "title": "Where our holidays came from",
+  "fact": "Rome's upside-down December"
+ },
+ {
+  "id": "sugar-and-chocolate",
+  "title": "Sugar and chocolate, the bitter parts",
+  "fact": "Sugar came as a cone you cut with pincers"
+ },
+ {
+  "id": "salt-and-spice",
+  "title": "Salt, pepper and a boy with a stick",
+  "fact": "Himalayan pink salt comes from Pakistan"
+ },
+ {
+  "id": "beer-and-wine",
+  "title": "Beer, wine and a bottle nobody opens",
+  "fact": "1,700 years old and still sealed"
+ },
+ {
+  "id": "ice-and-cold",
+  "title": "The fight to keep things cold",
+  "fact": "Ice houses in the Persian desert"
+ },
+ {
+  "id": "colours-pigments",
+  "title": "Where colours came from",
+  "fact": "The first man-made colour"
+ },
+ {
+  "id": "glass-and-mirrors",
+  "title": "Glass that does strange things",
+  "fact": "A Roman cup that changes colour"
+ },
+ {
+  "id": "restaurants-fast-food",
+  "title": "Eating out, from automats to sliders",
+  "fact": "The oldest restaurant may not be"
+ },
+ {
+  "id": "canals",
+  "title": "Canals: shortcuts dug by hand",
+  "fact": "Suez had an ancient ancestor"
+ },
+ {
+  "id": "lighthouses",
+  "title": "Lighthouses and their keepers",
+  "fact": "A Roman lighthouse still at work"
+ },
+ {
+  "id": "tunnels-underground",
+  "title": "Tunnels dug for odd reasons",
+  "fact": "A city found behind a basement wall"
+ },
+ {
+  "id": "mafia-fighters",
+  "title": "Standing up to the Mafia",
+  "fact": "The first famous victim, on a train"
+ },
+ {
+  "id": "barbary-corsairs",
+  "title": "The Barbary corsairs and their captives",
+  "fact": "The night an Irish village was taken"
+ },
+ {
+  "id": "smugglers",
+  "title": "Smugglers, from silkworms to submarines",
+  "fact": "Two monks and the silkworm eggs"
+ },
+ {
+  "id": "secret-societies",
+  "title": "Secret societies, minus the myths",
+  "fact": "The real Illuminati did not last"
+ },
+ {
+  "id": "manias",
+  "title": "Manias, panics and popular delusions",
+  "fact": "Dancing by the thousand"
+ },
+ {
+  "id": "executioners",
+  "title": "Executioners and their day jobs",
+  "fact": "The executioner who kept a diary"
+ },
+ {
+  "id": "lost-colonies",
+  "title": "Colonies that failed or vanished",
+  "fact": "French Florida lasted 15 months"
+ },
+ {
+  "id": "treasure-hunts",
+  "title": "Treasure hunts, real and imagined",
+  "fact": "A treasure list written on copper"
+ },
+ {
+  "id": "ghost-ships",
+  "title": "Ghost ships, legend and fact",
+  "fact": "A future king logged a sighting"
+ },
+ {
+  "id": "bank-robbers",
+  "title": "Bank robbers and their methods",
+  "fact": "The robbery planned by Lenin and Stalin"
+ },
+ {
+  "id": "slave-soldiers",
+  "title": "Slave soldiers who ran empires",
+  "fact": "The slave who captured a king"
+ },
+ {
+  "id": "cossacks",
+  "title": "The Cossacks, riders of the frontier",
+  "fact": "A republic of runaways"
+ },
+ {
+  "id": "mercenaries",
+  "title": "Swords for hire",
+  "fact": "Stranded in the middle of Persia"
+ },
+ {
+  "id": "court-jesters",
+  "title": "The king's fools",
+  "fact": "A manor for a jump, a whistle and a fart"
+ },
+ {
+  "id": "royal-favourites",
+  "title": "The power behind the throne",
+  "fact": "France's first official royal mistress"
+ },
+ {
+  "id": "quack-doctors",
+  "title": "Quacks and their miracle cures",
+  "fact": "He operated on both Bach and Handel"
+ },
+ {
+  "id": "killed-by-own-invention",
+  "title": "Killed by their own inventions",
+  "fact": "First to fly, first to die flying"
+ },
+ {
+  "id": "child-prodigies",
+  "title": "The child prodigies",
+  "fact": "The infant scholar of Lübeck"
+ },
+ {
+  "id": "great-rivalries",
+  "title": "Great rivalries",
+  "fact": "The contest over a pair of doors"
+ },
+ {
+  "id": "nizari-assassins",
+  "title": "The Assassins, legend and fact",
+  "fact": "The scholar who took a castle"
+ },
+ {
+  "id": "horse-tales",
+  "title": "Horses that made their mark",
+  "fact": "China went to war for better horses"
+ },
+ {
+  "id": "working-dogs",
+  "title": "Dogs with jobs, dogs with fame",
+  "fact": "The dog bred to turn the roast"
+ },
+ {
+  "id": "cats-with-jobs",
+  "title": "Cats with jobs",
+  "fact": "A keyboard made of cats"
+ },
+ {
+  "id": "whaling-days",
+  "title": "When the world ran on whales",
+  "fact": "The real white whale"
+ },
+ {
+  "id": "zoos-menageries",
+  "title": "Zoos before they were zoos",
+  "fact": "The oldest zoo still open"
+ },
+ {
+  "id": "cities-of-the-dead",
+  "title": "Cities of the dead",
+  "fact": "The cemetery that got too full"
+ },
+ {
+  "id": "odd-museums",
+  "title": "Museums of the odd and the obsessive",
+  "fact": "England's first public museum was the Ark"
+ },
+ {
+  "id": "libraries",
+  "title": "Libraries in strange places",
+  "fact": "A library built on top of a tomb"
+ },
+ {
+  "id": "word-origins",
+  "title": "Where odd words really come from",
+  "fact": "OK began as a spelling joke"
+ },
+ {
+  "id": "shakespeare-stage",
+  "title": "Shakespeare's theatre up close",
+  "fact": "The Globe was built from another theatre"
  }
 ]
