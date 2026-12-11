@@ -1828,5 +1828,255 @@
   "id": "roman-navy",
   "title": "Rome at sea",
   "fact": "Perhaps the biggest sea battle ever"
+ },
+ {
+  "id": "tut-tomb",
+  "title": "Inside Tutankhamun's tomb",
+  "fact": "A king in a second-hand tomb"
+ },
+ {
+  "id": "ramesses-great",
+  "title": "What became of Ramesses the Great",
+  "fact": "'The one for whom the sun shines'"
+ },
+ {
+  "id": "hatshepsut",
+  "title": "Hatshepsut's missing pieces",
+  "fact": "Her husband's tomb turned up in 2022"
+ },
+ {
+  "id": "amarna",
+  "title": "Akhenaten, Nefertiti and Amarna",
+  "fact": "Found in a sculptor's workshop"
+ },
+ {
+  "id": "mummy-makers",
+  "title": "Mummies, beyond the bandages",
+  "fact": "The desert made the first mummies"
+ },
+ {
+  "id": "valley-kings",
+  "title": "The Valley of the Kings",
+  "fact": "A natural pyramid above the tombs"
+ },
+ {
+  "id": "kush",
+  "title": "Kush, Egypt's rival on the Nile",
+  "fact": "A mud-brick temple 20 metres high"
+ },
+ {
+  "id": "megaliths",
+  "title": "Stonehenge and the stone raisers",
+  "fact": "Stonehenge sold for £6,600"
+ },
+ {
+  "id": "indus-cities",
+  "title": "The puzzle of the Indus cities",
+  "fact": "Dental drilling 9,000 years ago"
+ },
+ {
+  "id": "first-temples",
+  "title": "The first builders in stone",
+  "fact": "Beer and bread before farming"
+ },
+ {
+  "id": "archimedes",
+  "title": "Archimedes beyond the bath",
+  "fact": "He designed a ship with a library"
+ },
+ {
+  "id": "alexandria-library",
+  "title": "Inside the Library of Alexandria",
+  "fact": "Free meals, free servants, no tax"
+ },
+ {
+  "id": "delphi-oracle",
+  "title": "The oracle at Delphi",
+  "fact": "The navel of the world"
+ },
+ {
+  "id": "nero",
+  "title": "Nero, as his enemies told it",
+  "fact": "A boat built to sink his mother"
+ },
+ {
+  "id": "augustus",
+  "title": "Augustus, off the record",
+  "fact": "He wrote his own record"
+ },
+ {
+  "id": "hadrian",
+  "title": "Hadrian, the restless emperor",
+  "fact": "The first emperor with a beard"
+ },
+ {
+  "id": "marcus-aurelius",
+  "title": "Marcus Aurelius at war",
+  "fact": "Rome's first pair of emperors"
+ },
+ {
+  "id": "roman-feasts",
+  "title": "At the Roman dinner table",
+  "fact": "Dinner was eaten lying down"
+ },
+ {
+  "id": "greek-theatre",
+  "title": "The Greeks invent the theatre",
+  "fact": "The first actor"
+ },
+ {
+  "id": "ancient-engineering",
+  "title": "Engineers before Rome",
+  "fact": "The oldest big dam failed"
+ },
+ {
+  "id": "joan-of-arc",
+  "title": "Joan of Arc, beyond the legend",
+  "fact": "She never signed herself Joan of Arc"
+ },
+ {
+  "id": "saladin",
+  "title": "Saladin, the sultan who took Jerusalem",
+  "fact": "A battle decided by thirst"
+ },
+ {
+  "id": "medieval-arms-armour",
+  "title": "Swords, mail and myths",
+  "fact": "Mail armour never quite went away"
+ },
+ {
+  "id": "tournaments-jousting",
+  "title": "Tournaments, the sport of knights",
+  "fact": "The knight who jousted as Venus"
+ },
+ {
+  "id": "towns-guilds",
+  "title": "Life in a medieval town",
+  "fact": "City air makes you free"
+ },
+ {
+  "id": "animals-on-trial",
+  "title": "Animals in the dock",
+  "fact": "Beetles given three days to leave"
+ },
+ {
+  "id": "kievan-rus",
+  "title": "Kievan Rus, from Vikings to Mongols",
+  "fact": "The fleet that rolled on wheels"
+ },
+ {
+  "id": "vlad-the-impaler",
+  "title": "Vlad the Impaler, man and myth",
+  "fact": "A name that came from a dragon"
+ },
+ {
+  "id": "medieval-universities",
+  "title": "The first universities",
+  "fact": "A university was a guild, not a place"
+ },
+ {
+  "id": "peoples-childrens-crusades",
+  "title": "Crusades of the poor and the young",
+  "fact": "The preacher who outlived his army"
+ },
+ {
+  "id": "kublai-khan",
+  "title": "Kublai Khan, between two worlds",
+  "fact": "Two brothers, both elected khan"
+ },
+ {
+  "id": "ninja-lore",
+  "title": "Ninja, with the legends removed",
+  "fact": "The province that ambushed an army"
+ },
+ {
+  "id": "tokugawa-shoguns",
+  "title": "The Tokugawa shoguns up close",
+  "fact": "A shrine for the first shogun"
+ },
+ {
+  "id": "ronin-47",
+  "title": "The 47 rōnin, beyond the legend",
+  "fact": "A sword drawn in the wrong corridor"
+ },
+ {
+  "id": "great-wall",
+  "title": "The Great Wall, myth and mortar",
+  "fact": "Its builders did not call it the Great Wall"
+ },
+ {
+  "id": "forbidden-city-life",
+  "title": "Inside the Forbidden City",
+  "fact": "One arch for one man"
+ },
+ {
+  "id": "opium-wars",
+  "title": "The Opium Wars up close",
+  "fact": "The richest man in the world lived in Canton"
+ },
+ {
+  "id": "taiping-rebellion",
+  "title": "The Taiping Rebellion",
+  "fact": "The deadliest civil war in history"
+ },
+ {
+  "id": "boxer-rebellion",
+  "title": "The Boxer Rebellion",
+  "fact": "Why they were called Boxers"
+ },
+ {
+  "id": "meiji-japan",
+  "title": "Meiji Japan in a hurry",
+  "fact": "Smuggled out dressed as sailors"
+ },
+ {
+  "id": "company-raj",
+  "title": "The company that ruled India",
+  "fact": "Yale is named after a sacked governor"
+ },
+ {
+  "id": "mauryas",
+  "title": "The empire that wrote on rock",
+  "fact": "He traded with a Greek king for elephants"
+ },
+ {
+  "id": "rapa-nui",
+  "title": "Easter Island beyond the statues",
+  "fact": "Named for the day a ship turned up"
+ },
+ {
+  "id": "first-australians",
+  "title": "Australia before the ships",
+  "fact": "The oldest known cremation on Earth"
+ },
+ {
+  "id": "siam",
+  "title": "Siam, the kingdom that stayed free",
+  "fact": "A future king found the first Thai writing"
+ },
+ {
+  "id": "spice-islands",
+  "title": "The price of nutmeg",
+  "fact": "All the world's nutmeg came from here"
+ },
+ {
+  "id": "gandhi",
+  "title": "Gandhi before he was the Mahatma",
+  "fact": "He failed as a lawyer first"
+ },
+ {
+  "id": "russo-japanese-war",
+  "title": "The war that shocked the empires",
+  "fact": "The Russian fleet fired on Hull trawlers"
+ },
+ {
+  "id": "singapore-1942",
+  "title": "How Singapore fell",
+  "fact": "An invasion on bicycles"
+ },
+ {
+  "id": "gurkhas",
+  "title": "Why armies want the Gurkhas",
+  "fact": "600 held off 5,000 for a month"
  }
 ]
