@@ -7,30 +7,87 @@
 <title>Help, History Lane</title>
 <link rel="icon" type="image/png" href="assets/icon-192.png">
 <link rel="stylesheet" href="styles.css">
-<style>html, body { background: var(--page); height: auto; }</style>
+<style>
+  html, body { background: var(--page); height: auto; }
+  .report { display: grid; gap: 16px; margin-top: 14px; }
+  .field select, .field textarea { border-radius: 6px; border: 1.5px solid var(--line); background: #FBF8F3; font: inherit; font-size: 17px; color: var(--ink); }
+  .field select { min-height: 50px; padding: 0 12px; }
+  .field textarea { min-height: 150px; padding: 12px 14px; line-height: 1.45; resize: vertical; }
+  .field input:focus-visible, .field select:focus-visible, .field textarea:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+  .report .actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+  .report-note { font-size: 15px; color: var(--muted); }
+  .report-done { padding: 14px 16px; border-left: 3px solid var(--accent); background: #FBF8F3; }
+  .report-done pre { white-space: pre-wrap; font: inherit; font-size: 15px; margin: 10px 0 0; color: var(--ink); }
+</style>
 </head>
 <body>
 <main class="doc">
-  <p><a href="./#you">Back to History Lane</a></p>
+  <p><a id="back" href="./#you">Back to History Lane</a></p>
   <h1>Help</h1>
 
   <h2>How it works</h2>
-  <p>Scroll down for a new topic. Swipe sideways to read its cards. Reach the last card to earn the topic's badge.</p>
+  <p>Scroll down for a new topic. Swipe sideways to read its six cards. The last card asks one question about the topic: answer it right and the topic is finished, which counts towards the badge for its era.</p>
 
   <h2>Saving topics</h2>
-  <p>Tap Save on any topic and it is kept on the You page. With an account, your saved topics, badges and reading log follow you to another phone. Without one, they stay on this phone.</p>
+  <p data-if="no-accounts" hidden>Tap Save on any topic and it is kept on the You page. Saved topics, badges and your reading log are kept on this phone. If you delete the app they are deleted with it.</p>
+  <p data-if="accounts" hidden>Tap Save on any topic and it is kept on the You page. With an account, your saved topics, badges and reading log follow you to another phone. Without one, they stay on this phone.</p>
 
-  <h2>Deleting your account</h2>
-  <p>Open the You page, choose Delete my account, and confirm. Everything kept with the account is removed and cannot be brought back.</p>
+  <h2>Sound and reminders</h2>
+  <p>The music is off until you turn it on with the speaker button at the top right of the feed. A daily reminder can be set on the You page.</p>
 
-  <h2>A fact looks wrong, or a photograph should not be here</h2>
-  <p>Tell us which card and what is wrong. Each photograph comes from Wikimedia Commons and its author and licence are named on the card. If one is yours and should be credited differently or removed, write to us.</p>
+  <section data-if="free" hidden>
+    <h2>Is it free?</h2>
+    <p>Yes. This version has no purchases, no subscription and no adverts.</p>
+  </section>
+
+  <section data-if="subs" hidden>
+    <h2>Subscription</h2>
+    <p>Today's topic is free, and you can read the first card of any other topic. A subscription opens every topic to the end.</p>
+    <p>To cancel, open the Settings app, tap your name, then Subscriptions, and choose History Lane. It runs to the end of the period you have paid for. If you have changed phones or reinstalled the app, open the You page and tap Restore purchases.</p>
+  </section>
+
+  <section data-if="accounts" hidden>
+    <h2>Deleting your account</h2>
+    <p>Open the You page, choose Delete my account, and confirm. Everything kept with the account is removed and cannot be brought back.</p>
+  </section>
+
+  <h2 id="report-title">Report a mistake or a problem</h2>
+  <p>History is argued over and we can get things wrong. If a fact looks wrong, a photograph should not be here, or something in the app is not working, tell us below. If a photograph is yours and should be credited differently or removed, say so here too.</p>
+
+  <form class="report" id="report" novalidate aria-labelledby="report-title">
+    <label class="field"><span>What is it about?</span>
+      <select id="report-kind" name="kind">
+        <option>A fact looks wrong</option>
+        <option>A photograph or its credit</option>
+        <option>Something is not working</option>
+        <option data-if="subs" hidden>The subscription</option>
+        <option>An idea or something else</option>
+      </select>
+    </label>
+    <label class="field"><span>Which topic or card? (if any)</span>
+      <input id="report-where" name="where" type="text" autocomplete="off" maxlength="200">
+    </label>
+    <label class="field"><span>What should we know?</span>
+      <textarea id="report-text" name="text" maxlength="4000" required></textarea>
+    </label>
+    <p class="sheet-error" id="report-error" role="alert" hidden></p>
+    <div class="actions">
+      <button class="btn primary" id="report-send" type="submit">Write the email</button>
+      <button class="btn quiet" id="report-copy" type="button">Copy the message instead</button>
+    </div>
+    <p class="report-note">This opens your own email app with the message filled in. Nothing is sent until you press send there.</p>
+    <div class="report-done" id="report-done" role="status" hidden>
+      <p id="report-done-line"></p>
+      <pre id="report-preview"></pre>
+    </div>
+  </form>
 
   <h2>Contact</h2>
-  <p data-contact>Contact details will be listed here before the app is released.</p>
+  <p data-contact="You can also write to us directly at ">Contact details will be listed here before the app is released.</p>
   <p class="legal"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></p>
 </main>
 <script src="config.js"></script>
 <script src="legal.js"></script>
+<script src="support.js"></script>
 </body>
 </html>

@@ -496,7 +496,11 @@
         const links = el("p", "links"), a = el("a", "source", "Read more"); a.href = d.link; a.target = "_blank"; a.rel = "noopener";
         a.onclick = (e) => { e.preventDefault(); openReader(d.title); };
         const sh = el("button", "source", "Share"); sh.type = "button"; sh.onclick = () => shareTopic(node.topic, node.card);
-        links.append(a, sh); box.append(links);
+        // Report opens the Help page's form with this topic and card filled in; its Back link returns here.
+        const rp = el("a", "source", "Report"), cardTitle = typeof node.card === "object" ? node.card.title : "";
+        rp.href = "support.html?" + new URLSearchParams({ id: node.topic.id, topic: node.topic.title, card: cardTitle || d.title }) + "#report-title";
+        rp.setAttribute("aria-label", "Report a mistake on this card");
+        links.append(a, sh, rp); box.append(links);
       }
       if (pic.credit && !node.querySelector(".credit")) {
         // who took the photograph, and the licence it is shared under
