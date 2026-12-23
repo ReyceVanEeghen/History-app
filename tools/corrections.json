@@ -3236,5 +3236,138 @@
 "src": [
 "https://en.wikipedia.org/wiki/Helepolis"
 ]
+},
+{
+"id": "wales",
+"card": 3,
+"field": "top",
+"old": "On 16 September 1400 Owain Glyndŵr's supporters proclaimed him Prince of Wales. By 1404 and 1405 his rising controlled the whole country.",
+"new": "On 16 September 1400 Owain Glyndŵr's supporters proclaimed him Prince of Wales. By 1404 and 1405 his rising controlled most of Wales.",
+"why": "The article says he gained control over the majority of Wales, not all of it.",
+"src": [
+"https://en.wikipedia.org/wiki/Glynd%C5%B5r_rebellion"
+]
+},
+{
+"id": "einstein",
+"card": 6,
+"field": "title",
+"old": "One board saved, one wiped",
+"new": "One board saved, one partly wiped",
+"why": "The second board was only partly wiped.",
+"src": [
+"https://en.wikipedia.org/wiki/Einstein%27s_Blackboard"
+]
+},
+{
+"id": "einstein",
+"card": 6,
+"field": "top",
+"old": "A blackboard Einstein wrote on at an Oxford lecture on 16 May 1931 was rescued by dons and is kept in a museum there. A second board from the same lecture was wiped clean by a museum cleaner.",
+"new": "A blackboard Einstein wrote on at an Oxford lecture on 16 May 1931 was rescued by dons and is kept in a museum there. A second board from the same lecture was partly wiped by accident by a museum cleaner.",
+"why": "The second board was only partly wiped, by accident.",
+"src": [
+"https://en.wikipedia.org/wiki/Einstein%27s_Blackboard"
+]
+},
+{
+"id": "einstein",
+"card": null,
+"field": "intro",
+"old": "A fridge patent, a Nobel Prize promised in a divorce and a blackboard a cleaner wiped.",
+"new": "A fridge patent, a Nobel Prize promised in a divorce and a blackboard a cleaner partly wiped.",
+"why": "Matches the corrected card 6.",
+"src": [
+"https://en.wikipedia.org/wiki/Einstein%27s_Blackboard"
+]
+},
+{
+"id": "radium-craze",
+"card": 4,
+"field": "bottom",
+"old": "In the Second World War, Allied agents feared that Germans seizing France's thorium were working on a bomb. A captured company man revealed that the plan was toothpaste.",
+"new": "In the Second World War, Allied agents feared that Germans seizing France's thorium were working on a bomb. A captured man from a German chemical firm revealed that the plan was toothpaste.",
+"why": "The source does not name his firm and says it was probably not the maker of Doramad.",
+"src": [
+"https://en.wikipedia.org/wiki/Doramad_Radioactive_Toothpaste"
+]
+},
+{
+"id": "peter-the-great",
+"card": 4,
+"field": "bottom",
+"old": "As Catherine I she was the first woman to rule Imperial Russia, from 1725 to 1727. Later tsars treated the story of her humble origins as a state secret.",
+"new": "As Catherine I she was the first woman to rule Imperial Russia, from 1725 to 1727. Later tsars are said to have treated the story of her humble origins as a state secret.",
+"why": "The state secret claim carries no source in the article, so it is softened.",
+"src": [
+"https://en.wikipedia.org/wiki/Catherine_I_of_Russia"
+]
+},
+{
+"id": "napoleon-in-exile",
+"card": 1,
+"field": "bottom",
+"old": "His army of about 1,000 men cost over half the island's treasury. He filled his days with new roads, iron mines and decrees on farming.",
+"new": "His forces of about 1,000 men cost over half the island's treasury. He filled his days with new roads, iron mines and decrees on farming.",
+"why": "The figure of about 1,000 covers army and navy together.",
+"src": [
+"https://en.wikipedia.org/wiki/Principality_of_Elba"
+]
+},
+{
+"id": "radio-tv",
+"card": 2,
+"field": "top",
+"old": "On 12 December 1901, at Signal Hill in Newfoundland, Guglielmo Marconi's transatlantic experiment picked up its first signal. It was a single letter in Morse code: S.",
+"new": "On 12 December 1901, at Signal Hill in Newfoundland, Guglielmo Marconi reported hearing the first radio signal sent across the Atlantic: the letter S in Morse code. Some experts doubt it.",
+"why": "Reception rests on Marconi's own report; it may have been atmospheric noise.",
+"src": [
+"https://en.wikipedia.org/wiki/Invention_of_radio",
+"https://en.wikipedia.org/wiki/Guglielmo_Marconi"
+]
+},
+{
+"id": "toilet-history",
+"card": 4,
+"field": "bottom",
+"old": "The post was later renamed Groom of the Stole. It lasted, as a title, until Edward VII ended it in 1901.",
+"new": "The post was later renamed Groom of the Stole. By then it was a title of honour, and it lasted in that form into the 1800s.",
+"why": "the claim that Edward VII ended it in 1901 could not be confirmed, so it is removed",
+"src": [
+"https://en.wikipedia.org/wiki/Groom_of_the_Stool"
+]
+},
+{
+"id": "switzerland",
+"card": 2,
+"field": "top",
+"old": "On 15 November 1315 an Austrian army was strung out along a narrow path between a steep slope and a swamp. Swiss farmers and herdsmen threw rocks from above, then attacked the knights with halberds.",
+"new": "On 15 November 1315 an Austrian army was strung out along a narrow path between a steep slope and a swamp. By tradition, Swiss farmers and herdsmen threw rocks from above, then attacked.",
+"why": "the rocks and halberds could not be confirmed beyond tradition",
+"src": [
+"https://en.wikipedia.org/wiki/Battle_of_Morgarten"
+]
+},
+{
+"id": "switzerland",
+"card": 2,
+"field": "bottom",
+"old": "About 1,500 were said to have died, not counting those drowned in the lake. Chronicles say the duke's jester had warned that nobody had planned how to get out again.",
+"new": "Nobody knows for certain how many died. Chronicles say the duke's jester had warned that nobody had planned how to get out again.",
+"why": "the figure of 1,500 could not be confirmed, so it is removed",
+"src": [
+"https://en.wikipedia.org/wiki/Battle_of_Morgarten"
+]
+},
+{
+"id": "switzerland",
+"card": 3,
+"field": "bottom",
+"old": "Swiss law ended foreign service in the mid-1800s, with one exception. The Pope's Swiss Guard at the Vatican is the main remnant of the trade.",
+"new": "The trade came to an end in the 1800s. The Pope's Swiss Guard at the Vatican is the main remnant of it, and still protects him today.",
+"why": "the detail of the law could not be confirmed, so it is removed",
+"src": [
+"https://en.wikipedia.org/wiki/Swiss_mercenaries"
+]
 }
 ]
