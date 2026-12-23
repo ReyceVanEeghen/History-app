@@ -393,3 +393,6 @@ button.badge { width: 100%; padding: 0; border: 0; background: none; font: inher
   .text { padding: 11px 14px 12px; gap: 6px; bottom: 60px; }
   .cover .text { bottom: 66px; } .cover .text h2 { font-size: 32px; } .cover .desc { font-size: 16px; }
 }
+@media (max-width: 340px) {
+  .text h3 { font-size: 20px; } .desc { font-size: 15.5px; line-height: 1.32; } .after { font-size: 14.5px; }
+}

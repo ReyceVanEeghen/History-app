@@ -1853,5 +1853,106 @@
 "src": [
 "https://en.wikipedia.org/wiki/Flavia_Maxima_Fausta"
 ]
+},
+{
+"id": "plague-and-fire",
+"card": 2,
+"field": "bottom",
+"old": "The villagers chose to cut themselves off so the disease would not spread further. About 260 of them died.",
+"new": "The villagers chose to cut themselves off so the disease would not spread further. One account says at least 260 of them died, though the figures are disputed.",
+"why": "260 is one account's figure and has been challenged; the church record lists 273",
+"src": [
+"https://en.wikipedia.org/wiki/Eyam"
+]
+},
+{
+"id": "bismarck-hunt",
+"card": 5,
+"field": "bottom",
+"old": "The British ships left the rest behind. Of more than 2,200 men aboard Bismarck, 114 survived.",
+"new": "The British ships left the rest behind. Of more than 2,200 men aboard Bismarck, only about 115 survived.",
+"why": "Sources give 114 or 115 (110 picked up by the British plus five by the Germans)",
+"src": [
+"https://en.wikipedia.org/wiki/HMS_Dorsetshire_(40)",
+"https://en.wikipedia.org/wiki/German_battleship_Bismarck"
+]
+},
+{
+"id": "u-boat-war",
+"card": 2,
+"field": "bottom",
+"old": "He was called Silent Otto because he so disliked using his radio at sea. After the war he joined the West German navy and retired as a rear admiral in 1970.",
+"new": "He was called Silent Otto for his skill at running silently and his dislike of using the radio at sea. After the war he joined the West German navy and retired as a rear admiral in 1970.",
+"why": "The nickname had two sources, silent running and reluctance to use the radio",
+"src": [
+"https://en.wikipedia.org/wiki/Otto_Kretschmer"
+]
+},
+{
+"id": "odd-ships",
+"card": 2,
+"field": "bottom",
+"old": "She lay still close to shore by day and sailed only at night. She reached Australia on 20 March 1942, the last ship to escape Java. She is now a museum ship.",
+"new": "She lay still close to shore by day and sailed only at night. She reached Australia on 20 March 1942, the last Dutch ship to escape the region. She is now a museum ship.",
+"why": "The article says the last Dutch ship to escape the region, not the last ship to leave Java",
+"src": [
+"https://en.wikipedia.org/wiki/HNLMS_Abraham_Crijnssen_(1936)"
+]
+},
+{
+"id": "el-dorado",
+"card": 1,
+"field": "bottom",
+"old": "In 1969 a small gold model of a chief on his raft turned up in a cave at Pasca. It was cast between about 1295 and 1410.",
+"new": "In 1969 a small gold raft carrying a chief, thought to show this rite, turned up in a cave at Pasca. It was cast between about 1295 and 1410.",
+"why": "That the raft shows the ceremony is probable, not certain",
+"src": [
+"https://en.wikipedia.org/wiki/Muisca_raft"
+]
+},
+{
+"id": "electricity-pioneers",
+"card": 5,
+"field": "top",
+"old": "Around 1890 Edison's direct current was losing ground to Westinghouse's alternating current. An anti-AC campaigner named Brown paid children to round up stray dogs for his electrical experiments.",
+"new": "In the late 1880s Edison's direct current was losing ground to Westinghouse's alternating current. An anti-AC campaigner named Brown paid children to round up stray dogs for his electrical experiments.",
+"why": "Brown's campaign and dog experiments began in 1888, not around 1890",
+"src": [
+"https://en.wikipedia.org/wiki/War_of_the_currents"
+]
+},
+{
+"id": "medical-breakthroughs",
+"card": 3,
+"field": "top",
+"old": "On 6 July 1885 nine-year-old Joseph Meister, badly mauled by a rabid dog, was given Louis Pasteur's rabies vaccine. It was the vaccine's first trial on a human being.",
+"new": "On 6 July 1885 nine-year-old Joseph Meister, badly mauled by a dog thought to be rabid, was given Louis Pasteur's rabies vaccine. He was the first person Pasteur inoculated against the disease.",
+"why": "The source calls the dog supposedly rabid and Meister the first person inoculated by Pasteur, not the first human trial",
+"src": [
+"https://en.wikipedia.org/wiki/Joseph_Meister"
+]
+},
+{
+"id": "enlightenment-science",
+"card": 3,
+"field": "top",
+"old": "Venus crosses the face of the Sun in pairs eight years apart, then not again for more than a century. Guillaume Le Gentil left France to watch the 1761 and 1769 transits from India. He missed both.",
+"new": "Venus crosses the Sun in pairs eight years apart, then not for over a century. Guillaume Le Gentil left France to time the 1761 transit from India, but was still at sea, on a rolling deck, when it came.",
+"why": "He did not miss the first transit: the sky was clear but he was at sea and could not take measurements",
+"src": [
+"https://en.wikipedia.org/wiki/Guillaume_Le_Gentil",
+"https://en.wikipedia.org/wiki/Transit_of_Venus"
+]
+},
+{
+"id": "enlightenment-science",
+"card": 3,
+"field": "bottom",
+"old": "On 4 June 1769 the sky clouded over. He got home after eleven years to find his seat at the Academy filled and, the story goes, himself declared dead and his estate plundered.",
+"new": "He waited for the next one. On 4 June 1769 the sky clouded over. He got home after eleven years to find his Academy seat filled and, the story goes, himself declared dead and his estate plundered.",
+"why": "Follows from the change to the top text",
+"src": [
+"https://en.wikipedia.org/wiki/Guillaume_Le_Gentil"
+]
 }
 ]
