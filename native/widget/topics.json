@@ -3328,5 +3328,55 @@
   "id": "skyscraper-race",
   "title": "The race to build the skyscraper",
   "fact": "A lift that stops if the rope snaps"
+ },
+ {
+  "id": "terracotta-army",
+  "title": "Who found the clay army, and who burned it",
+  "fact": "A well in a dry spring"
+ },
+ {
+  "id": "marco-polo",
+  "title": "Marco Polo and the people around him",
+  "fact": "His father got there years earlier"
+ },
+ {
+  "id": "empress-cixi",
+  "title": "Empress Cixi and the tales told about her",
+  "fact": "The favourite who left the palace"
+ },
+ {
+  "id": "wu-zetian",
+  "title": "The people around Empress Wu",
+  "fact": "The rival who let her in"
+ },
+ {
+  "id": "puyi-last-emperor",
+  "title": "Around China's last emperor",
+  "fact": "Emperor again for twelve days"
+ },
+ {
+  "id": "silk-secret",
+  "title": "Silk, and how the secret got out",
+  "fact": "A cocoon in the tea"
+ },
+ {
+  "id": "taj-mahal",
+  "title": "The Taj Mahal, true and false",
+  "fact": "The one they call the Baby Taj"
+ },
+ {
+  "id": "akbar",
+  "title": "Akbar, before and after the throne",
+  "fact": "The arrow that saved his throne"
+ },
+ {
+  "id": "tipu-sultan",
+  "title": "Tipu Sultan and the war with the Company",
+  "fact": "The ruler who could not read"
+ },
+ {
+  "id": "admiral-yi",
+  "title": "Admiral Yi, the man they broke twice",
+  "fact": "He failed the test with a broken leg"
  }
 ]

@@ -667,5 +667,15 @@ window.QUIZ = {
   "jackie-robinson": ["Who beat Mack Robinson to the 200 metres gold medal in 1936?", "Jesse Owens", "Ralph Metcalfe", "Larry Doby"],
   "roswell-area-51": ["What was Project Mogul built to listen for?", "Soviet atomic bomb tests", "Radio signals from Mars", "Enemy submarines"],
   "las-vegas": ["Which actor's complaint got the neon cowboy Vegas Vic silenced in 1966?", "Lee Marvin", "Frank Sinatra", "Dean Martin"],
-  "skyscraper-race": ["How tall is the building known as the world's littlest skyscraper?", "About 40 feet", "About 140 feet", "About 480 feet"]
+  "skyscraper-race": ["How tall is the building known as the world's littlest skyscraper?", "About 40 feet", "About 140 feet", "About 480 feet"],
+  "terracotta-army": ["Why did Zhao Kangmin keep quiet about the clay soldiers?", "He feared they would be smashed", "He wanted to sell them", "He thought they were fakes"],
+  "marco-polo": ["What had Marco Polo's co-writer Rustichello written before?", "Stories of King Arthur", "A cookery book", "Laws for Genoa"],
+  "empress-cixi": ["What did Edmund Backhouse do to the story of Empress Cixi?", "He forged his main source", "He burned her letters", "He stole her portrait"],
+  "wu-zetian": ["How did later rulers leave Empress Wu's memorial stone?", "Blank", "Smashed to pieces", "Covered in praise"],
+  "puyi-last-emperor": ["What did Wenxiu do in 1931 that shocked the old court?", "She divorced the emperor", "She sold the throne", "She became a spy"],
+  "silk-secret": ["In legend, how did a princess carry silkworm eggs out of China?", "Hidden in her headdress", "Inside a loaf of bread", "Sewn into her shoes"],
+  "taj-mahal": ["What did digging across the river from the Taj Mahal uncover?", "A moonlight garden", "A black marble tomb", "A royal prison"],
+  "akbar": ["About how many followers is Akbar's new faith thought to have had?", "19", "1,900", "190,000"],
+  "tipu-sultan": ["What was special about the rockets of Mysore?", "Their cases were made of iron", "They were fired from ships", "They ran on steam"],
+  "admiral-yi": ["What happened to Yi Sun-sin after he refused an order in 1597?", "He was jailed and tortured", "He was made king", "He fled to China"]
 };
