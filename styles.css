@@ -130,7 +130,7 @@ a.btn { display: inline-flex; align-items: center; text-decoration: none; }
 
 /* The cover: the title is the loudest thing on the screen, set over the foot of the photograph */
 .cover .photo::after { background: linear-gradient(180deg, rgba(23, 20, 15, 0.42) 0, rgba(23, 20, 15, 0) 14%, rgba(23, 20, 15, 0) 36%, rgba(23, 20, 15, 0.72) 70%, var(--dark) 100%); }
-.cover .text { background: none; border-radius: 0; left: 22px; right: 22px; bottom: 78px; padding: 0; gap: 12px; justify-items: start; }
+.cover .text { overflow: visible; max-height: none; background: none; border-radius: 0; left: 22px; right: 22px; bottom: 78px; padding: 0; gap: 12px; justify-items: start; }
 .cover .text h2 { font-size: clamp(2.375rem, 11.6vw, 3.25rem); line-height: 0.98; font-weight: 600; letter-spacing: -0.025em; text-wrap: balance; text-shadow: 0 1px 18px rgba(0, 0, 0, 0.55); }
 .cover .desc { font-size: 1.125rem; line-height: 1.36; color: #E9E1D5; max-width: 36ch; text-shadow: 0 1px 10px rgba(0, 0, 0, 0.6); }
 .chapter { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 10px; font-family: var(--display); font-weight: 700; font-size: 0.8125rem; line-height: 1.2; letter-spacing: 0.08em; text-shadow: 0 1px 8px rgba(0, 0, 0, 0.8); }

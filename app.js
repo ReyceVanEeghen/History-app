@@ -779,7 +779,7 @@
     b.href = "#t-" + t.id;
     body.append(el("span", "row-era", t.era === "Across the ages" ? t.theme : t.era), el("span", "row-title", t.title), el("span", "row-meta", meta || (done.has(t.id) ? "Finished" : t.intro || "")));
     b.append(thumb, body); li.append(b);
-    summary(picOf(t.cards[0])).then((d) => { if (d.thumb) { const img = el("img"); img.alt = ""; img.loading = "lazy"; img.width = 72; img.height = 72; img.src = d.thumb; thumb.append(img); } }).catch(() => {});
+    summary(picOf(t.cards[0])).then((d) => { if (d.thumb) { const img = el("img"); img.alt = ""; img.loading = "lazy"; img.width = 72; img.height = 72; img.onerror = () => img.remove(); img.src = d.thumb; thumb.append(img); } }).catch(() => {});
     return li;
   }
   // ---------- search ----------
@@ -841,7 +841,7 @@
     a.href = "#t-" + t.id;
     body.append(el("span", "tile-title", t.title), el("br"), el("span", "tile-meta", t.era === "Across the ages" ? t.theme : t.era));
     a.append(photo, body); li.append(a);
-    summary(picOf(t.cards[0])).then((d) => { if (d.thumb) { const img = el("img"); img.alt = ""; img.loading = "lazy"; img.src = d.thumb; photo.append(img); } }).catch(() => {});
+    summary(picOf(t.cards[0])).then((d) => { if (d.thumb) { const img = el("img"); img.alt = ""; img.loading = "lazy"; img.onerror = () => img.remove(); img.src = d.thumb; photo.append(img); } }).catch(() => {});
     return li;
   }
   function leafMark() {

@@ -592,7 +592,7 @@ window.QUIZ = {
   "animals-in-space": ["Why was the chimp Ham called No. 65 before his flight?", "To avoid bad press if he died", "To hide him from Soviet spies", "It was his seat number"],
   "apollo-11": ["Where did Jack Kinzler get the idea for the Moon flag's bar?", "His mother hanging curtains", "A sailing boat's mast", "A clothes hanger in a shop"],
   "apollo-13": ["What had Jack Swigert forgotten to do before Apollo 13?", "Post his tax return", "Lock his front door", "Pack his camera"],
-  "mercury-seven": ["What was found in Grissom's capsule when it was raised in 1999?", "35 souvenir dimes", "A live fish", "His golf clubs"],
+  "mercury-seven": ["What was found in Grissom's capsule when it was raised in 1999?", "Souvenir dimes", "A live fish", "His golf clubs"],
   "women-computers-nasa": ["Who asked for Katherine Johnson to check the computer's numbers?", "John Glenn", "Neil Armstrong", "Wernher von Braun"],
   "voyager-probes": ["What did Linda Morabito spot in a Voyager 1 picture?", "A volcano on Io", "A ring around Uranus", "A crack in the camera"],
   "mars-missions": ["Why was Mars Climate Orbiter lost in 1999?", "A mix-up between units", "A dust storm", "A strike by its engineers"],

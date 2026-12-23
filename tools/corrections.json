@@ -6779,5 +6779,516 @@
 "src": [
 "https://news3lv.com/features/video-vault/video-vault-vegas-vic-makes-his-mark-on-fremont-street"
 ]
+},
+{
+"id": "muhammad-ali",
+"card": 5,
+"field": "title",
+"old": "The champion kicked 107 times",
+"new": "Kicked at for fifteen rounds",
+"why": "Andscape gives about 60 kicks and the Telegraph obituary gives 64, so 107 is not settled.",
+"src": [
+"https://andscape.com/features/before-mayweather-mcgregor-there-was-ali-inoki/",
+"https://uk.news.yahoo.com/antonio-inoki-wrestler-took-muhammad-125029114.html"
+]
+},
+{
+"id": "muhammad-ali",
+"card": 5,
+"field": "top",
+"old": "In Tokyo in June 1976 Ali took on the wrestler Antonio Inoki. Inoki spent most of 15 rounds on his back, kicking at Ali's legs. He landed 107 kicks, and Ali landed very few punches.",
+"new": "In Tokyo in June 1976 Ali took on the wrestler Antonio Inoki. Inoki spent most of 15 rounds on his back, kicking at Ali's legs. Counts of the kicks he landed run from about 60 to 107.",
+"why": "Same reason. The count is given as a range; the line about punches is dropped to stay in the length limit.",
+"src": [
+"https://andscape.com/features/before-mayweather-mcgregor-there-was-ali-inoki/",
+"https://uk.news.yahoo.com/antonio-inoki-wrestler-took-muhammad-125029114.html"
+]
+},
+{
+"id": "mars-missions",
+"card": 2,
+"field": "title",
+"old": "Twenty seconds from the surface",
+"new": "A few seconds from the surface",
+"why": "JPL says 14.5 seconds, so 20 is not settled.",
+"src": [
+"https://www.jpl.nasa.gov/news/nasa-mars-orbiter-images-may-show-1971-soviet-lander/"
+]
+},
+{
+"id": "mars-missions",
+"card": 2,
+"field": "top",
+"old": "On 2 December 1971 the Soviet Mars 3 made the first soft landing on Mars, in the middle of a giant dust storm. It sent a signal for about 20 seconds, then fell silent for good.",
+"new": "On 2 December 1971 the Soviet Mars 3 made the first soft landing on Mars, in the middle of a giant dust storm. It sent a signal for 15 to 20 seconds, then fell silent for good.",
+"why": "JPL says 14.5 seconds.",
+"src": [
+"https://www.jpl.nasa.gov/news/nasa-mars-orbiter-images-may-show-1971-soviet-lander/"
+]
+},
+{
+"id": "lalibela",
+"card": 6,
+"field": "bottom",
+"old": "It was traced to Belgium in 1999 and came home in 2001. Priests touch and rub worshippers with it, because people believe that it heals.",
+"new": "It was traced to a collector in Belgium and was home by 2001. Priests touch and rub worshippers with it, because people believe that it heals.",
+"why": "A UN news report of July 2001 says it was back in Lalibela in May 1999.",
+"src": [
+"https://www.thenewhumanitarian.org/report/23514/ethiopia-stolen-artifacts-recovered"
+]
+},
+{
+"id": "mercury-seven",
+"card": 2,
+"field": "bottom",
+"old": "He swore he had not touched the switch, and later evidence supports him. He died in the Apollo 1 fire in 1967. The capsule was raised in 1999 with 35 souvenir dimes inside.",
+"new": "He swore he had not touched the switch, and later evidence supports him. He died in the Apollo 1 fire in 1967. The capsule was raised in 1999 with dozens of souvenir dimes inside.",
+"why": "Linda Hall Library says about 40. THE QUIZ ANSWER \"35 souvenir dimes\" in quiz.js must change to \"Souvenir dimes\" as well.",
+"src": [
+"https://www.lindahall.org/about/news/scientist-of-the-day/liberty-bell-7/"
+]
+},
+{
+"id": "antietam",
+"card": 5,
+"field": "title",
+"old": "About 500 men held up 14,000",
+"new": "About 500 men held up 13,000",
+"why": "The National Park Service says the Ninth Corps had nearly 13,000 men.",
+"src": [
+"https://www.nps.gov/places/antietam-battlefield-burnside-bridge.htm"
+]
+},
+{
+"id": "antietam",
+"card": 5,
+"field": "top",
+"old": "Around 500 soldiers from Georgia held a narrow stone bridge for several hours against a Union corps of about 14,000. It took three attempts to get across.",
+"new": "Around 500 soldiers from Georgia held a narrow stone bridge for several hours against a Union corps of about 13,000. It took three attempts to get across.",
+"why": "Same reason.",
+"src": [
+"https://www.nps.gov/places/antietam-battlefield-burnside-bridge.htm"
+]
+},
+{
+"id": "nazca-lines-guardians",
+"card": 6,
+"field": "title",
+"old": "A giant sign made for sailors to see",
+"new": "A giant sign seen from the sea",
+"why": "Nobody knows why it was made; the old title states one guess as fact.",
+"src": [
+"https://www.discoveryuk.com/mysteries/the-paracas-candelabra-desert-beacon-or-ancient-enigma/"
+]
+},
+{
+"id": "akbar",
+"card": 4,
+"field": "bottom",
+"old": "He left in 1585 to fight in the north-west, and the court never truly came back. By 1610 the city stood empty. Much of it still stands.",
+"new": "He left in 1585 to fight in the north-west, and the court never truly came back. His son sheltered there from plague in 1619. Much of it still stands.",
+"why": "Smithsonian magazine says Jahangir stayed there for three months in 1619, so it was not simply empty by 1610.",
+"src": [
+"https://www.smithsonianmag.com/travel/the-ancient-architecture-of-fatehpur-sikri-37573801/"
+]
+},
+{
+"id": "mercury-seven",
+"card": null,
+"field": "quiz",
+"old": [
+"What was found in Grissom's capsule when it was raised in 1999?",
+"35 souvenir dimes",
+"A live fish",
+"His golf clubs"
+],
+"new": [
+"What was found in Grissom's capsule when it was raised in 1999?",
+"Souvenir dimes",
+"A live fish",
+"His golf clubs"
+],
+"why": "counts of the dimes differ",
+"src": [
+"https://en.wikipedia.org/wiki/Mercury-Redstone_4"
+]
+},
+{
+"id": "george-washington-private",
+"card": 6,
+"field": "top",
+"old": "In 1797 Washington opened a whiskey distillery beside his mill, talked into it by his Scottish farm manager. By 1799 it made 11,000 gallons a year. It is often described as the largest in America.",
+"new": "In 1797 Washington opened a whiskey distillery beside his mill, talked into it by his Scottish farm manager. By 1799 it made 11,000 gallons a year. It was one of the largest in America.",
+"why": "Mount Vernon itself says one of the largest, not the largest.",
+"src": [
+"https://edit.mountvernon.org/the-estate-gardens/distillery/ten-facts-about-the-distillery"
+]
+},
+{
+"id": "george-washington-private",
+"card": 6,
+"field": "bottom",
+"old": "The waste fed 150 cattle and 30 pigs. The building burned down in 1814. A copy opened on the same spot in 2007, paid for by the drinks trade.",
+"new": "The waste fed more than 150 pigs. The building burned down in 1814. A copy opened on the same spot in 2007, paid for by the drinks trade.",
+"why": "Mount Vernon says the leftover mash fed over 150 pigs.",
+"src": [
+"https://edit.mountvernon.org/the-estate-gardens/distillery/ten-facts-about-the-distillery"
+]
+},
+{
+"id": "declaration-signers",
+"card": 5,
+"field": "top",
+"old": "George Wythe taught Thomas Jefferson law. In 1806 he and two others in his house fell violently ill. His cook, Lydia Broadnax, said she saw his great-nephew put a powder in the coffee.",
+"new": "George Wythe taught Thomas Jefferson law. In 1806 he and two others in his house fell violently ill. His cook, Lydia Broadnax, said she saw his great-nephew at the coffee pot, then burning a paper.",
+"why": "In the account at William and Mary Law Library she says she did not see him put anything in the coffee. She saw him throw a white paper in the fire.",
+"src": [
+"https://wythepedia.wm.edu/index.php/Lydia_Broadnax"
+]
+},
+{
+"id": "sekigahara",
+"card": 2,
+"field": "bottom",
+"old": "He held on for 12 days, until about ten men were left. That gave Ieyasu time. A century later one of his descendants led the 47 ronin.",
+"new": "He held on for well over a week, until only a few men were left. That gave Ieyasu time. Then he and the last of them killed themselves.",
+"why": "The National Park Service dates the siege 27 August to 6 September, about 11 days, not 12, and says the last few men killed themselves. No source beyond Wikipedia was found for the link to the 47 ronin.",
+"src": [
+"https://www.nps.gov/articles/000/sekigahara-campaign.htm"
+]
+},
+{
+"id": "sekigahara",
+"card": 5,
+"field": "top",
+"old": "Shimazu Yoshihiro sat out most of the battle with his 1,500 men. When his side fell apart he was left alone among more than 30,000 enemies. So he charged straight through them.",
+"new": "Shimazu Yoshihiro sat out most of the battle with his 1,500 to 2,000 men. When his side fell apart he was left alone among more than 30,000 enemies. So he charged straight through them.",
+"why": "Wikipedia gives 1,500 men. The National Park Service gives 2,000.",
+"src": [
+"https://www.nps.gov/articles/000/battle-of-sekigahara.htm",
+"https://en.wikipedia.org/wiki/Shimazu_Yoshihiro"
+]
+},
+{
+"id": "napoleon-in-egypt",
+"card": 2,
+"field": "top",
+"old": "In August 1798 Napoleon set up a learned society in Cairo with 48 members. He took the job of vice-president, and sat in the maths section. It held 47 meetings before the French left.",
+"new": "In August 1798 Napoleon set up a learned society in Cairo with room for 48 members. He took the job of vice-president, and sat in the maths section. It held 47 meetings before the French left.",
+"why": "It had four sections of 12 seats, and the seats were not all filled.",
+"src": [
+"https://www.lindahall.org/experience/digital-exhibitions/napoleon-and-the-scientific-expedition-to-egypt/03-the-institute-of-egypt/"
+]
+},
+{
+"id": "brunel",
+"card": 4,
+"field": "bottom",
+"old": "In 1845 he sketched a hoist to lift whole loads from one train to another, an early form of container. In 1846 Parliament chose the narrower gauge for most new lines.",
+"new": "In 1845 a royal commission was set up to look into the problem. In 1846 Parliament chose the narrower gauge for most new lines.",
+"why": "No source beyond Wikipedia was found for the 1845 hoist sketch or the container claim. The commission of 1845 and the Act of 1846 are in the life of Brunel by his son.",
+"src": [
+"https://www.gutenberg.org/files/41210/41210-h/41210-h.htm"
+]
+},
+{
+"id": "brunel",
+"card": 6,
+"field": "top",
+"old": "In 1855 Brunel was asked for a hospital for the Crimean War. He designed one in six days, in wooden sections for 1,000 patients, and it went out to Turkey by ship as a kit.",
+"new": "In 1855 Brunel was asked for a hospital for the Crimean War. He designed one within weeks, in wooden sections for 1,000 patients, and it went out to Turkey by ship as a kit.",
+"why": "World History Encyclopedia says the design took a couple of weeks, not six days.",
+"src": [
+"https://www.worldhistory.org/Renkioi_Hospital/"
+]
+},
+{
+"id": "cahokia-life-death",
+"card": 4,
+"field": "title",
+"old": "A grave in the shape of a bird",
+"new": "The grave once seen as a bird",
+"why": "A University of Illinois study of 2016 found a man and a woman at the centre, on a partial bed of beads, and rejects the old reading of the beads as a bird.",
+"src": [
+"https://news.illinois.edu/fresh-look-at-burials-mass-graves-tells-a-new-story-of-cahokia/"
+]
+},
+{
+"id": "cahokia-life-death",
+"card": 4,
+"field": "top",
+"old": "Under a small ridge, archaeologists found important people laid on about 10,000 shell beads, set out in the shape of a bird. Nearby were 709 fine arrowheads from as far off as Oklahoma.",
+"new": "Under a small ridge a man and a woman lay among about 10,000 shell beads. For years the beads were thought to form a bird, but a 2016 study rejects that. Nearby were 709 fine arrowheads.",
+"why": "A University of Illinois study of 2016 found a man and a woman at the centre, on a partial bed of beads, and rejects the old reading of the beads as a bird.",
+"src": [
+"https://news.illinois.edu/fresh-look-at-burials-mass-graves-tells-a-new-story-of-cahokia/"
+]
+},
+{
+"id": "cahokia-life-death",
+"card": null,
+"field": "intro",
+"old": "A sport people bet everything on, a grave shaped like a bird, and a tea with a very unfair name.",
+"new": "A sport people bet everything on, a grave once thought to show a bird, and a tea with a very unfair name.",
+"why": "A University of Illinois study of 2016 found a man and a woman at the centre, on a partial bed of beads, and rejects the old reading of the beads as a bird.",
+"src": [
+"https://news.illinois.edu/fresh-look-at-burials-mass-graves-tells-a-new-story-of-cahokia/"
+]
+},
+{
+"id": "route-66",
+"card": 6,
+"field": "top",
+"old": "In 1974 a group of artists called Ant Farm buried ten Cadillacs nose first in a Texas field for the millionaire Stanley Marsh 3. He had advertised for old ones under the name Leo Wyoming.",
+"new": "In 1974 a group of artists called Ant Farm buried ten Cadillacs nose first in a Texas field for the millionaire Stanley Marsh 3. The artists had looked for old ones through adverts in the Amarillo paper.",
+"why": "Texas Highways says that the artists placed the adverts, not Marsh.",
+"src": [
+"https://texashighways.com/culture/fifty-years-of-cadillac-ranch/"
+]
+},
+{
+"id": "route-66",
+"card": 1,
+"field": "top",
+"old": "Cyrus Avery of Tulsa wanted his new highway to be Route 60. Kentucky objected, and he was offered 62, which he disliked. In 1926 he noticed that 66 was still free.",
+"new": "Cyrus Avery of Tulsa wanted his new highway to be Route 60. Kentucky objected, and he was offered 62, which he disliked. In April 1926 he and two allies in Missouri saw that 66 was still free.",
+"why": "The History Museum on the Square, quoted by KY3, says that three men settled on 66 together at a meeting in Springfield, Missouri.",
+"src": [
+"https://www.ky3.com/2025/09/18/we-people-route-66-got-its-kick-telegram-sent-springfield-missouri/?outputType=amp"
+]
+},
+{
+"id": "chichen-itza-diggers",
+"card": 4,
+"field": "bottom",
+"old": "He reported a layer of blue pigment about 5 metres thick on the bottom. Later teams tried to pump the water out, and lowered it by only 4 metres.",
+"new": "He reported a layer of blue pigment just over 4 metres thick on the bottom. Later teams tried to pump the water out, and lowered it by only 4 metres.",
+"why": "The Field Museum gives 14 feet, which is about 4.3 metres.",
+"src": [
+"https://www.eurekalert.org/news-releases/813702"
+]
+},
+{
+"id": "japanese-castles",
+"card": 5,
+"field": "top",
+"old": "The keep at Inuyama is one of 12 old ones left in Japan. The state took it in 1871. After an earthquake damaged it, the Naruse family got it back in 1895, as long as they paid for the repairs.",
+"new": "The keep at Inuyama is one of 12 old ones left in Japan. The state took it in the 1870s. After an earthquake damaged it, the Naruse family got it back in 1895, as long as they paid for the repairs.",
+"why": "The Japan Tourism Agency text gives 1873, not 1871, so the decade is safer.",
+"src": [
+"https://www.mlit.go.jp/tagengo-db/en/R1-00927.html"
+]
+},
+{
+"id": "japanese-castles",
+"card": 3,
+"field": "title",
+"old": "The gold fish that kept losing gold",
+"new": "The golden beasts on the roof",
+"why": "In August 2026 the City of Nagoya and its research partners said there is no basis for the story that the beasts were melted down for money. They were probably recast for repairs.",
+"src": [
+"https://www.city.nagoya.jp/houdou/3003942/3003947/3005460.html"
+]
+},
+{
+"id": "japanese-castles",
+"card": 3,
+"field": "top",
+"old": "Two golden sea beasts sit on the roof of Nagoya Castle to guard it from fire. Three times its lords ran short of money and had them melted down. Each time they came back with less gold in them.",
+"new": "Two golden sea beasts on the roof of Nagoya Castle guard it from fire. It was long said that its lords melted them down for money. In 2026 researchers found no proof, and think they were recast for repairs.",
+"why": "In August 2026 the City of Nagoya and its research partners said there is no basis for the story that the beasts were melted down for money. They were probably recast for repairs.",
+"src": [
+"https://www.city.nagoya.jp/houdou/3003942/3003947/3005460.html"
+]
+},
+{
+"id": "wives-of-henry-viii",
+"card": 5,
+"field": "top",
+"old": "Catherine Howard was a cousin of Anne Boleyn and served Anne of Cleves at court. Henry married her in July 1540, 19 days after he was free. He was 49 and she was about 17.",
+"new": "Catherine Howard was a cousin of Anne Boleyn and served Anne of Cleves at court. Henry married her in July 1540, less than three weeks after he was free. He was 49 and she was about 17.",
+"why": "Historic Royal Palaces gives 12 July 1540 for the annulment and 28 July for the wedding, which is 16 days.",
+"src": [
+"https://www.hrp.org.uk/hampton-court-palace/history-and-stories/catherine-howard/"
+]
+},
+{
+"id": "andersonville",
+"card": 3,
+"field": "top",
+"old": "Henry Wirz, the Swiss-born officer in charge of the Andersonville prisoners, was tried after the war and hanged on 10 November 1865. He was the only Confederate official executed for war crimes.",
+"new": "Henry Wirz, the Swiss-born officer in charge of the Andersonville prisoners, was tried after the war and hanged on 10 November 1865. He was one of very few Confederates executed for war crimes.",
+"why": "The National Park Service calls the claim that he was the only one a myth, and names others.",
+"src": [
+"https://www.nps.gov/ande/learn/historyculture/wirztribunal.htm"
+]
+},
+{
+"id": "yasuke",
+"card": 6,
+"field": "bottom",
+"old": "The ban ended in 1873 and about 30,000 people came out of hiding. In 2025 fewer than 100 were left on the island of Ikitsuki.",
+"new": "The ban ended in 1873, but some families kept to their own secret ways. In 2025 fewer than 100 were left on the island of Ikitsuki.",
+"why": "The Associated Press report gives about 30,000 hidden Christians for Nagasaki in the 1940s. It does not say that 30,000 came out of hiding in 1873, so the figure is taken out.",
+"src": [
+"https://www.taipeitimes.com/News/feat/archives/2025/06/05/2003838066"
+]
+},
+{
+"id": "women-of-the-revolution",
+"card": 4,
+"field": "top",
+"old": "In 1780 Esther Reed launched a women's collection that brought in over 300,000 dollars for the army. She did not want to buy linen with it. Washington said cash might go on drink, and asked for shirts.",
+"new": "In 1780 Esther Reed launched a women's collection that brought in over 300,000 paper dollars for the army. She did not want to buy linen with it. Washington said cash might go on drink, and asked for shirts.",
+"why": "The American Battlefield Trust gives over 7,000 dollars. The larger sum fits the paper money of the day, which was worth far less than coin.",
+"src": [
+"https://www.battlefields.org/learn/biographies/esther-de-berdt-reed"
+]
+},
+{
+"id": "women-computers-nasa",
+"card": 5,
+"field": "bottom",
+"old": "She stayed, and wrote computer code for the Centaur rocket. At 46 she learned to ski and became the first president of the lab's ski club. A crater on the Moon is named after her.",
+"new": "She stayed, and wrote computer code for the Centaur rocket. At 46 she learned to ski and helped to found the lab's ski club. A crater on the Moon is named after her.",
+"why": "NASA calls her a founding member of the ski club. No good source was found for first president.",
+"src": [
+"https://www.nasa.gov/centers-and-facilities/glenn/annie-easley/"
+]
+},
+{
+"id": "lusitania",
+"card": 1,
+"field": "top",
+"old": "Alfred Vanderbilt, heir to a railway fortune, was sailing to Britain when the torpedo struck on 7 May 1915. He could not swim. He gave his lifejacket to a woman with a baby.",
+"new": "Alfred Vanderbilt, heir to a railway fortune, was sailing to Britain when the torpedo struck on 7 May 1915. He could not swim. He is said to have given his lifejacket to a woman with a baby.",
+"why": "Dorking Museum says only that he probably gave up his lifejacket.",
+"src": [
+"https://dorkingmuseum.org.uk/alfred-gwynne-vanderbilt/"
+]
+},
+{
+"id": "lusitania",
+"card": null,
+"field": "intro",
+"old": "A millionaire gives up his lifejacket, an architect is laid among the dead, and a medal with the wrong date fools the world.",
+"new": "A millionaire said to have given up his lifejacket, an architect is laid among the dead, and a medal with the wrong date fools the world.",
+"why": "Dorking Museum says only that he probably gave up his lifejacket.",
+"src": [
+"https://dorkingmuseum.org.uk/alfred-gwynne-vanderbilt/"
+]
+},
+{
+"id": "olmecs",
+"card": 1,
+"field": "top",
+"old": "From about 1200 to 900 BC this was the largest city in Mesoamerica. The Olmecs raised and levelled its hilltop with earth, one basket at a time. Buried stone channels carried water to the edges.",
+"new": "From about 1200 to 900 BC this was one of the earliest and largest Olmec centres. The Olmecs raised and levelled its hilltop with earth, one basket at a time. Buried stone channels carried water to the edges.",
+"why": "EBSCO says one of the earliest and largest Olmec centres. No page opened says largest city in Mesoamerica.",
+"src": [
+"https://www.ebsco.com/research-starters/anthropology/san-lorenzo-archaeological-site/"
+]
+},
+{
+"id": "olmecs",
+"card": 6,
+"field": "top",
+"old": "In 1939 Matthew and Marion Stirling dug up the lower half of a carved stone. The first number of its date was missing. They said it meant 32 BC, which many experts thought was far too early.",
+"new": "In 1939 Matthew and Marion Stirling dug up the lower half of a carved stone. The first number of its date was missing. They said it meant about 31 BC, which many experts thought was far too early.",
+"why": "FAMSI (Richard Diehl) gives 31 BC. The two years come from different ways of matching the calendars.",
+"src": [
+"https://www.famsi.org/research/diehl/section01d.html"
+]
+},
+{
+"id": "olmecs",
+"card": 6,
+"field": "bottom",
+"old": "In 1970 the top half turned up with the missing number on it. The Stirlings had been right all along.",
+"new": "About 30 years later the top half turned up with the missing number on it. The Stirlings had been right all along.",
+"why": "FAMSI says that the upper part appeared thirty years after 1939, which is 1969, so the exact year is left open.",
+"src": [
+"https://www.famsi.org/research/diehl/section01d.html"
+]
+},
+{
+"id": "satsuma-rebellion",
+"card": 4,
+"field": "top",
+"old": "In March 1877 the two sides fought for a road through the hills near Kumamoto. It poured with rain. Many rebels had old guns that loaded from the front, and wet powder would not fire.",
+"new": "In March 1877 the two sides fought for 17 days over a hill road near Kumamoto. It rained on about seven of them. Many rebels had old guns that loaded from the front, and wet powder would not fire.",
+"why": "A Nikkei article by a weather forecaster checked a diary and weather records: rain fell on seven of the 17 days.",
+"src": [
+"https://bookplus.nikkei.com/atcl/column/102800434/032600005/"
+]
+},
+{
+"id": "satsuma-rebellion",
+"card": 4,
+"field": "bottom",
+"old": "So they drew their swords. Each side had at least 4,000 dead and wounded. There were about 15,000 rebels against an army of 90,000, and they could not hold the road.",
+"new": "So on wet days they drew their swords. Each side is thought to have lost about 4,000 dead and wounded. There were about 15,000 rebels against an army of 90,000, and they could not hold the road.",
+"why": "HistoryNet gives over 4,000 a side, but Nikkei says that rebel losses are not known for certain.",
+"src": [
+"https://bookplus.nikkei.com/atcl/column/102800434/032600005/",
+"https://historynet.com/satsuma-rebellion-satsuma-clan-samurai-against-the-imperial-japanese-army/"
+]
+},
+{
+"id": "space-stations",
+"card": 1,
+"field": "title",
+"old": "The gym that shook the first station",
+"new": "The first station and its only crew",
+"why": "NASA and EBSCO confirm the smell of smoke, the retreat to the Soyuz and the record stay. No source that could be opened says that the treadmill shook the whole station.",
+"src": [
+"https://www.nasa.gov/history/50-years-ago-remembering-the-crew-of-soyuz-11/",
+"https://www.ebsco.com/research-starters/history/russians-launch-salyut-space-station/"
+]
+},
+{
+"id": "space-stations",
+"card": 1,
+"field": "bottom",
+"old": "When they used the treadmill, the whole station shook. Those three men were its only crew, and they died on the way home. It was brought down that October.",
+"new": "They set a new record for time spent in space. Those three men were its only crew, and they died on the way home. It was brought down that October.",
+"why": "NASA and EBSCO confirm the smell of smoke, the retreat to the Soyuz and the record stay. No source that could be opened says that the treadmill shook the whole station.",
+"src": [
+"https://www.nasa.gov/history/50-years-ago-remembering-the-crew-of-soyuz-11/",
+"https://www.ebsco.com/research-starters/history/russians-launch-salyut-space-station/"
+]
+},
+{
+"id": "oda-nobunaga",
+"card": 1,
+"field": "title",
+"old": "He took shouting soldiers for drunks",
+"new": "He took the attack for his own men",
+"why": "EBSCO says that he took the noise for a quarrel among his own men. The drinking is another version of the tale.",
+"src": [
+"https://www.ebsco.com/research-starters/history/battle-okehazama/"
+]
+},
+{
+"id": "oda-nobunaga",
+"card": 1,
+"field": "bottom",
+"old": "The enemy lord, Imagawa Yoshimoto, thought the noise was his own men drinking. He came out to shout at them and was killed. Parts of the tale have been embellished.",
+"new": "The enemy lord, Imagawa Yoshimoto, thought the noise was his own men, drunk or quarrelling. He came out to shout at them and was killed. Parts of the tale have been embellished.",
+"why": "EBSCO says that he took the noise for a quarrel among his own men. The drinking is another version of the tale.",
+"src": [
+"https://www.ebsco.com/research-starters/history/battle-okehazama/"
+]
+},
+{
+"id": "oda-nobunaga",
+"card": 5,
+"field": "top",
+"old": "Azuchi Castle had seven storeys, with an eight-sided floor near the top. At New Year 1582 Nobunaga opened it to guests. Each had to bring 100 coins, and he took the money himself.",
+"new": "Azuchi Castle had seven storeys, with an eight-sided floor near the top. At New Year 1582 Nobunaga opened it to guests. It is said that each brought 100 coins, and he took the money himself.",
+"why": "No second source for the fee could be opened, so it is now given as a report.",
+"src": [
+"https://www.pref.shiga.lg.jp/sd00/2516.html"
+]
 }
 ]
