@@ -587,5 +587,15 @@ window.QUIZ = {
   "tenochtitlan-city": ["Why was the Coatlicue statue buried again after it was found in 1790?", "People began to worship it", "It was cracking in the sun", "The university ran out of room"],
   "palenque-pakal": ["Who did Yuri Knorozov try to list as co-author of an article?", "His cat Asya", "A Maya priest", "His old schoolteacher"],
   "moche-lords": ["How did Spanish colonists break into the great pyramid called Huaca del Sol?", "They turned a river onto it", "They used gunpowder", "They dug a tunnel from the sea"],
-  "ancestral-puebloans": ["What happened to Gustaf Nordenskiöld in Durango in 1891?", "He was arrested in his hotel", "He was elected mayor", "He was lost in a canyon"]
+  "ancestral-puebloans": ["What happened to Gustaf Nordenskiöld in Durango in 1891?", "He was arrested in his hotel", "He was elected mayor", "He was lost in a canyon"],
+  "yuri-gagarin": ["What was read out by radio from the dummy's test flight?", "A recipe for beetroot soup", "A chess game", "A weather forecast"],
+  "animals-in-space": ["Why was the chimp Ham called No. 65 before his flight?", "To avoid bad press if he died", "To hide him from Soviet spies", "It was his seat number"],
+  "apollo-11": ["Where did Jack Kinzler get the idea for the Moon flag's bar?", "His mother hanging curtains", "A sailing boat's mast", "A clothes hanger in a shop"],
+  "apollo-13": ["What had Jack Swigert forgotten to do before Apollo 13?", "Post his tax return", "Lock his front door", "Pack his camera"],
+  "mercury-seven": ["What was found in Grissom's capsule when it was raised in 1999?", "35 souvenir dimes", "A live fish", "His golf clubs"],
+  "women-computers-nasa": ["Who asked for Katherine Johnson to check the computer's numbers?", "John Glenn", "Neil Armstrong", "Wernher von Braun"],
+  "voyager-probes": ["What did Linda Morabito spot in a Voyager 1 picture?", "A volcano on Io", "A ring around Uranus", "A crack in the camera"],
+  "mars-missions": ["Why was Mars Climate Orbiter lost in 1999?", "A mix-up between units", "A dust storm", "A strike by its engineers"],
+  "soyuz-disasters-and-near-misses": ["What did the crew of 1983 do right after their escape rocket fired?", "Switched off the voice recorder", "Sang the national anthem", "Jumped out with parachutes"],
+  "space-stations": ["How did the crew of Salyut 3 have to aim its gun?", "By turning the whole station", "By leaning out of a hatch", "By a mirror on a long pole"]
 };

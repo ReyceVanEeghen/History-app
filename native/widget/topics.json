@@ -2928,5 +2928,55 @@
   "id": "ancestral-puebloans",
   "title": "Trouble at the cliff houses of Mesa Verde",
   "fact": "The rancher who named a people"
+ },
+ {
+  "id": "yuri-gagarin",
+  "title": "Gagarin and the men and women beside him",
+  "fact": "A dummy flew first, with a soup recipe"
+ },
+ {
+  "id": "animals-in-space",
+  "title": "Monkeys, chimps and one cat in space",
+  "fact": "A monkey called Albert went first"
+ },
+ {
+  "id": "apollo-11",
+  "title": "Six side stories from Apollo 11",
+  "fact": "A Soviet robot raced them for Moon soil"
+ },
+ {
+  "id": "apollo-13",
+  "title": "Apollo 13 and the men who flew it",
+  "fact": "Grounded by measles he never caught"
+ },
+ {
+  "id": "mercury-seven",
+  "title": "The Mercury Seven and the ones left out",
+  "fact": "The first American in space was soaked"
+ },
+ {
+  "id": "women-computers-nasa",
+  "title": "The women who did NASA's sums",
+  "fact": "Hired by the Suicide Squad"
+ },
+ {
+  "id": "voyager-probes",
+  "title": "The long journey of the Voyagers",
+  "fact": "A line-up that comes every 175 years"
+ },
+ {
+  "id": "mars-missions",
+  "title": "Mars, where so many robots went quiet",
+  "fact": "The first Mars picture was coloured by hand"
+ },
+ {
+  "id": "soyuz-disasters-and-near-misses",
+  "title": "Close calls and disasters aboard Soyuz",
+  "fact": "The first death in flight"
+ },
+ {
+  "id": "space-stations",
+  "title": "Life and trouble on the first stations",
+  "fact": "The gym that shook the first station"
  }
 ]
