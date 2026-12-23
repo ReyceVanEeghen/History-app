@@ -779,5 +779,562 @@
 "src": [
 "https://en.wikipedia.org/wiki/Shahnameh_of_Shah_Tahmasp"
 ]
+},
+{
+"id": "ancient-americas",
+"card": null,
+"field": "intro",
+"old": "A city bigger than London near modern St Louis, an empire run on knotted string, and a bridge woven from grass every year.",
+"new": "A city that may have outgrown London near modern St Louis, an empire run on knotted string, and a bridge woven from grass every year.",
+"why": "Stated as certain; the estimate is only a maybe",
+"src": [
+"https://en.wikipedia.org/wiki/Cahokia"
+]
+},
+{
+"id": "ancient-americas",
+"card": 5,
+"field": "top",
+"old": "Around AD 400 Teotihuacan, near modern Mexico City, held more than 100,000 people. Its Pyramid of the Sun rises about 65 metres.",
+"new": "Around AD 400 Teotihuacan, near modern Mexico City, held perhaps 100,000 people. Its Pyramid of the Sun rises about 65 metres.",
+"why": "Estimates run from 25,000 to about 100,000, not more than 100,000 for certain",
+"src": [
+"https://en.wikipedia.org/wiki/Teotihuacan"
+]
+},
+{
+"id": "ancient-americas",
+"card": 6,
+"field": "top",
+"old": "The Aztecs founded Tenochtitlan on an island in a lake in 1325. By 1519 it held over 200,000 people. Only a handful of cities in Europe could match it.",
+"new": "The Aztecs founded Tenochtitlan on an island in a lake, by tradition in 1325. By 1519 it may have held 200,000 people. Only a handful of cities in Europe could match it.",
+"why": "Founding date is unclear (1325 was fixed in 1925); population estimates range from 60,000 to over 300,000",
+"src": [
+"https://en.wikipedia.org/wiki/Tenochtitlan",
+"https://en.wikipedia.org/wiki/Spanish_conquest_of_the_Aztec_Empire"
+]
+},
+{
+"id": "disasters",
+"card": 5,
+"field": "bottom",
+"old": "It was most likely an asteroid that burst before it hit the ground. No crater has ever been found.",
+"new": "It was most likely an asteroid or comet that burst before it hit the ground. No crater has ever been confirmed.",
+"why": "Asteroid or comet is still debated, and Lake Cheko has been proposed as a crater",
+"src": [
+"https://en.wikipedia.org/wiki/Tunguska_event"
+]
+},
+{
+"id": "vikings",
+"card": 5,
+"field": "bottom",
+"old": "It is still Iceland's parliament today, and is often called the oldest in the world.",
+"new": "It is still Iceland's parliament, and is often called the oldest in the world, though it lost its power for centuries and was closed from 1800 to 1845.",
+"why": "Implied unbroken life since 930",
+"src": [
+"https://en.wikipedia.org/wiki/Althing"
+]
+},
+{
+"id": "cold-war",
+"card": 1,
+"field": "top",
+"old": "In October 1962 American ships were dropping depth charges around a Soviet submarine near Cuba. Cut off from Moscow, its captain decided war had begun and wanted to fire a nuclear torpedo.",
+"new": "In October 1962 American ships were dropping practice depth charges by a Soviet submarine near Cuba. Cut off from Moscow, its captain decided war had begun and wanted to fire a nuclear torpedo.",
+"why": "They were small practice charges used as signals, not an attack",
+"src": [
+"https://en.wikipedia.org/wiki/Vasily_Arkhipov",
+"https://en.wikipedia.org/wiki/Cuban_Missile_Crisis"
+]
+},
+{
+"id": "shipwrecks",
+"card": 3,
+"field": "top",
+"old": "The wreck of the Titanic was found in 1985 by Robert Ballard, nearly four kilometres down.",
+"new": "The wreck of the Titanic was found in 1985 by a French and American team led by Jean-Louis Michel and Robert Ballard, nearly four kilometres down.",
+"why": "Credited Ballard alone; it was a joint expedition",
+"src": [
+"https://en.wikipedia.org/wiki/Wreck_of_the_Titanic"
+]
+},
+{
+"id": "shipwrecks",
+"card": 3,
+"field": "bottom",
+"old": "The US Navy had paid for his equipment and sent him to map two sunken nuclear submarines. He was allowed to look for the Titanic in whatever time was left over.",
+"new": "The US Navy had sent Ballard to map two sunken nuclear submarines. He was allowed to look for the Titanic in whatever time was left over.",
+"why": "Follows the corrected top text",
+"src": [
+"https://en.wikipedia.org/wiki/Wreck_of_the_Titanic"
+]
+},
+{
+"id": "shipwrecks",
+"card": 4,
+"field": "top",
+"old": "The Spanish galleon San José blew up in battle with the British in 1708 and sank off Colombia with a cargo of gold, silver and emeralds.",
+"new": "The Spanish galleon San José sank in battle with the British in 1708 off Colombia, with a cargo of gold, silver and emeralds. British captains said she blew up. Researchers now question that.",
+"why": "The explosion rests on the British captains' court martial evidence and Colombian researchers dispute it",
+"src": [
+"https://en.wikipedia.org/wiki/Spanish_galleon_San_José",
+"https://www.dimar.mil.co/investigacion-en-colombia-refuta-la-version-del-hundimiento-del-galeon-san-jose-por-una-explosion"
+]
+},
+{
+"id": "shipwrecks",
+"card": 5,
+"field": "bottom",
+"old": "Found in 1984, she is the only pirate shipwreck whose identity has been proved beyond doubt. Divers recovered the ship's bell with her name on it.",
+"new": "Found in 1984, she is often called the only fully proven pirate wreck from the golden age of piracy. Divers recovered the ship's bell with her name on it.",
+"why": "Too absolute: the claim covers the golden age only, and Blackbeard's ship was announced as confirmed in 2011",
+"src": [
+"https://en.wikipedia.org/wiki/Whydah_Gally",
+"https://en.wikipedia.org/wiki/National_Register_of_Historic_Places_listings_in_Carteret_County,_North_Carolina"
+]
+},
+{
+"id": "pharaohs",
+"card": 1,
+"field": "top",
+"old": "Around 2650 BC an official named Imhotep designed the Step Pyramid for King Djoser. It is the oldest large stone building in the world.",
+"new": "Around 2650 BC an official named Imhotep served King Djoser. He is credited with designing the Step Pyramid, one of the oldest large buildings of cut stone in the world.",
+"why": "He is only the possible architect, and nearby enclosures may be older",
+"src": [
+"https://en.wikipedia.org/wiki/Imhotep",
+"https://en.wikipedia.org/wiki/Pyramid_of_Djoser"
+]
+},
+{
+"id": "pharaohs",
+"card": 3,
+"field": "top",
+"old": "Akhenaten closed the old temples, declared that there was one god, the disc of the sun, and built a new capital city in the desert for it.",
+"new": "Akhenaten turned away from the old gods, gave his worship to one, the disc of the sun, and built a new capital city in the desert for it.",
+"why": "Egyptologists disagree on whether he held that only one god existed",
+"src": [
+"https://en.wikipedia.org/wiki/Akhenaten"
+]
+},
+{
+"id": "pharaohs",
+"card": 4,
+"field": "bottom",
+"old": "That is why his tomb survived. Robbers lost track of it, and in 1922 Howard Carter found it almost intact, with more than 5,000 objects inside.",
+"new": "Robbers broke in soon after the burial, but then rubble hid the entrance and it was forgotten. In 1922 Howard Carter found it almost intact, with more than 5,000 objects inside.",
+"why": "The tomb had been robbed in ancient times; debris from a later tomb hid it",
+"src": [
+"https://en.wikipedia.org/wiki/Tutankhamun",
+"https://en.wikipedia.org/wiki/Tomb_of_Tutankhamun"
+]
+},
+{
+"id": "sparta",
+"card": 6,
+"field": "bottom",
+"old": "He never invaded. The region around Sparta was called Laconia, which is why a short, dry answer is called laconic.",
+"new": "He did invade, and laid waste much of the land around Sparta. That region was called Laconia, which is why a short, dry answer is called laconic.",
+"why": "Wrong: Philip did invade and devastate Laconia in 338 BC",
+"src": [
+"https://en.wikipedia.org/wiki/Philip_II_of_Macedon",
+"https://en.wikipedia.org/wiki/Sparta"
+]
+},
+{
+"id": "aztecs",
+"card": null,
+"field": "intro",
+"old": "Farms that floated, money that grew on trees, and a temple found by electricians.",
+"new": "Farms built in a lake, money that grew on trees, and a temple found by electricians.",
+"why": "Chinampas did not float",
+"src": [
+"https://en.wikipedia.org/wiki/Chinampa"
+]
+},
+{
+"id": "aztecs",
+"card": 3,
+"field": "bottom",
+"old": "They made the rubber bouncy by mixing tree sap with the juice of a vine. Europe did not learn to treat rubber until 1839.",
+"new": "They made the rubber bouncy by mixing tree sap with the juice of a vine. The modern way of treating rubber was not worked out until 1839.",
+"why": "The 1839 process was the work of Charles Goodyear, an American, not of Europe",
+"src": [
+"https://en.wikipedia.org/wiki/Natural_rubber",
+"https://en.wikipedia.org/wiki/Vulcanization"
+]
+},
+{
+"id": "aztecs",
+"card": 4,
+"field": "bottom",
+"old": "The Spanish buried it face down. It was found again in 1790 by workmen repairing the main square of Mexico City.",
+"new": "The Spanish buried it under the main square of Mexico City. It was found again in 1790 during repairs around the cathedral.",
+"why": "The article ties the find to repairs on the cathedral; face down could not be confirmed",
+"src": [
+"https://en.wikipedia.org/wiki/Aztec_sun_stone"
+]
+},
+{
+"id": "aztecs",
+"card": 6,
+"field": "top",
+"old": "The great temple of the Aztecs was pulled down by the Spanish, and Mexico City was built over the ruins. Its exact position was forgotten.",
+"new": "The great temple of the Aztecs was pulled down by the Spanish, and Mexico City was built over the ruins. Its exact position was forgotten for centuries.",
+"why": "Scholars had located parts of it from the early 1900s",
+"src": [
+"https://en.wikipedia.org/wiki/Templo_Mayor"
+]
+},
+{
+"id": "aztecs",
+"card": 6,
+"field": "bottom",
+"old": "In 1978 workers laying electric cables hit a carved stone disc more than three metres wide. The temple was underneath.",
+"new": "Archaeologists had found one corner by the early 1900s. Then in 1978 workers laying electric cables hit a carved stone disc more than three metres wide, and the whole temple was dug out.",
+"why": "The temple had been partly found long before 1978",
+"src": [
+"https://en.wikipedia.org/wiki/Templo_Mayor"
+]
+},
+{
+"id": "holy-orders",
+"card": 2,
+"field": "bottom",
+"old": "Their enemies called them a name that reached Europe as assassin. The Mongols destroyed their strongholds in 1256.",
+"new": "Their enemies called them a name that reached Europe as assassin. The Mongols broke their power in Persia in 1256. Their last castle in Syria fell in 1273.",
+"why": "Only the Persian strongholds fell in 1256; the last Syrian one fell to the Mamluks in 1273",
+"src": [
+"https://en.wikipedia.org/wiki/Order_of_Assassins"
+]
+},
+{
+"id": "holy-orders",
+"card": 4,
+"field": "bottom",
+"old": "The crusader states had lasted 192 years. The knightly orders retreated to islands in the Mediterranean and never returned.",
+"new": "The crusader states had lasted 192 years. The Templars and Hospitallers retreated to Cyprus and never won the Holy Land back.",
+"why": "The Teutonic Knights went to Venice, not to an island",
+"src": [
+"https://en.wikipedia.org/wiki/Knights_Hospitaller",
+"https://en.wikipedia.org/wiki/Grand_Master_of_the_Teutonic_Order"
+]
+},
+{
+"id": "black-death",
+"card": 5,
+"field": "top",
+"old": "The plague doctor in a long coat and a mask like a bird's beak is not medieval. The outfit was invented in France around 1619.",
+"new": "The plague doctor in a long coat and a mask like a bird's beak is not medieval. The outfit is first described in a story about a Paris plague of 1619.",
+"why": "The 1619 date comes from a biography of the royal doctor Charles de Lorme, not from proof of invention",
+"src": [
+"https://en.wikipedia.org/wiki/Plague_doctor"
+]
+},
+{
+"id": "black-death",
+"card": 6,
+"field": "bottom",
+"old": "It first appeared in print in 1881, and nobody linked it with plague until the 1900s. Experts on folklore do not accept the story.",
+"new": "Versions of it are first recorded in the 1800s, and nobody linked it with plague until the middle of the 1900s. Experts on folklore do not accept the story.",
+"why": "Wrong: a version was printed in 1855, before 1881",
+"src": [
+"https://en.wikipedia.org/wiki/Ring_a_Ring_o'_Roses"
+]
+},
+{
+"id": "genghis",
+"card": null,
+"field": "intro",
+"old": "An outcast at nine, ruler of the steppe at about forty, and an ancestor of millions.",
+"new": "An outcast at nine, ruler of the steppe at about forty, and perhaps an ancestor of millions.",
+"why": "The descent is disputed",
+"src": [
+"https://en.wikipedia.org/wiki/Tore_dynasty"
+]
+},
+{
+"id": "genghis",
+"card": 5,
+"field": "top",
+"old": "The Mongols promoted on talent. Subutai, the son of a blacksmith, rose to command armies on campaigns from Korea to Hungary.",
+"new": "The Mongols promoted on talent. Subutai, the son of a blacksmith, rose to command armies on campaigns from northern China to Hungary.",
+"why": "No source puts Subutai in Korea",
+"src": [
+"https://en.wikipedia.org/wiki/Subutai",
+"https://en.wikipedia.org/wiki/First_Mongol_invasion_of_Hungary",
+"https://en.wikipedia.org/wiki/Mongol_conquest_of_the_Jin_dynasty"
+]
+},
+{
+"id": "genghis",
+"card": 6,
+"field": "title",
+"old": "Sixteen million grandsons",
+"new": "Sixteen million grandsons?",
+"why": "The claim is disputed",
+"src": [
+"https://en.wikipedia.org/wiki/Tore_dynasty"
+]
+},
+{
+"id": "genghis",
+"card": 6,
+"field": "bottom",
+"old": "That is roughly 16 million men. The likeliest explanation is that they are descended, father to son, from Genghis Khan's family.",
+"new": "That is roughly 16 million men. The study suggested they descend from Genghis Khan's family. Research in 2018 traced the line to ordinary Mongols instead.",
+"why": "A 2018 whole-sequence study contradicts the link",
+"src": [
+"https://en.wikipedia.org/wiki/Tore_dynasty",
+"https://en.wikipedia.org/wiki/List_of_haplogroups_of_historic_people"
+]
+},
+{
+"id": "samurai-wars",
+"card": 3,
+"field": "bottom",
+"old": "It was over in a day. One general sat on a hill until the afternoon, then changed sides and charged his own allies.",
+"new": "It was over in a day. The best-known accounts say one general sat on a hill until the battle was well under way, then changed sides and charged his own allies.",
+"why": "Some historians argue he changed sides at the start; the afternoon has no support",
+"src": [
+"https://en.wikipedia.org/wiki/Kobayakawa_Hideaki"
+]
+},
+{
+"id": "samurai-wars",
+"card": 5,
+"field": "bottom",
+"old": "In 1945 a firebomb landed on its top floor and failed to go off. The town around it was burned flat.",
+"new": "In 1945 a firebomb is said to have landed on its top floor and failed to go off. The town around it was burned flat.",
+"why": "The castle's own site calls the bomb a local story",
+"src": [
+"https://en.wikipedia.org/wiki/Himeji_Castle",
+"https://himejicastle.jp/en/guide/history/"
+]
+},
+{
+"id": "pirate-women",
+"card": 1,
+"field": "top",
+"old": "Anne Bonny was born in Ireland and grew up in the American colonies. In the Bahamas she left her husband and went to sea with the pirate captain Calico Jack.",
+"new": "A book of 1724 says Anne Bonny was born in Ireland and grew up in the American colonies. In the Bahamas she left her husband and went to sea with the pirate captain Calico Jack.",
+"why": "Her early life and husband rest on one unreliable book",
+"src": [
+"https://en.wikipedia.org/wiki/Anne_Bonny",
+"https://en.wikipedia.org/wiki/John_Rackham"
+]
+},
+{
+"id": "pirate-women",
+"card": 1,
+"field": "bottom",
+"old": "She was captured in 1720 and sentenced to hang, then spared because she was pregnant. Nobody knows what became of her.",
+"new": "She was captured in 1720 and sentenced to hang, then spared because she said she was pregnant. What became of her is uncertain.",
+"why": "Pregnancy was her claim; a burial record of 1733 may be hers",
+"src": [
+"https://en.wikipedia.org/wiki/Anne_Bonny",
+"https://en.wikipedia.org/wiki/John_Rackham"
+]
+},
+{
+"id": "pirate-women",
+"card": 2,
+"field": "top",
+"old": "Mary Read was dressed as a boy from childhood and served as a soldier in Flanders. Years later she ended up on the same pirate ship as Anne Bonny.",
+"new": "A book of 1724 says Mary Read was dressed as a boy from childhood and served as a soldier. Later she ended up on the same pirate ship as Anne Bonny.",
+"why": "Her early life rests on one unreliable book",
+"src": [
+"https://en.wikipedia.org/wiki/Mary_Read"
+]
+},
+{
+"id": "pirate-women",
+"card": 2,
+"field": "bottom",
+"old": "Witnesses at their trial said the two women fought harder than the men. Read died of fever in a Jamaican prison in 1721.",
+"new": "Legend says the two women fought harder than the men. Read died in a Jamaican prison in 1721, probably of a fever.",
+"why": "The witness claim could not be supported and the cause of death is only likely",
+"src": [
+"https://en.wikipedia.org/wiki/Mary_Read"
+]
+},
+{
+"id": "pirate-women",
+"card": 3,
+"field": "title",
+"old": "The flag everyone knows",
+"new": "The flag he probably never flew",
+"why": "The flag is a modern invention",
+"src": [
+"https://en.wikipedia.org/wiki/John_Rackham"
+]
+},
+{
+"id": "pirate-women",
+"card": 3,
+"field": "top",
+"old": "Jack Rackham, known as Calico Jack, flew a black flag with a skull above two crossed swords. It is the pirate flag in every film.",
+"new": "Jack Rackham, known as Calico Jack, is famous for a black flag with a skull above two crossed swords. Nobody at his trial mentioned it. The design seems to date from the 1900s.",
+"why": "Wrong: there is no evidence he flew it",
+"src": [
+"https://en.wikipedia.org/wiki/John_Rackham",
+"https://en.wikipedia.org/wiki/Crossed_Swords_Jolly_Roger"
+]
+},
+{
+"id": "pirate-women",
+"card": 3,
+"field": "bottom",
+"old": "He was taken in 1720 while most of his crew were drunk. Bonny is said to have told him that if he had fought like a man, he need not hang like a dog.",
+"new": "He was taken in 1720 after only two months of piracy on record. Bonny is said to have told him that if he had fought like a man, he need not hang like a dog.",
+"why": "The drunken crew story is not in the trial record summary; the 61 day run is documented",
+"src": [
+"https://en.wikipedia.org/wiki/John_Rackham"
+]
+},
+{
+"id": "pirate-women",
+"card": 5,
+"field": "bottom",
+"old": "For about thirteen years she hunted French vessels in the English Channel. Tradition says she painted her ships black and gave them red sails.",
+"new": "She is said to have hunted French ships in the English Channel for about thirteen years. Tradition says she painted her ships black and gave them red sails.",
+"why": "Her years at sea are tradition, not firm record",
+"src": [
+"https://en.wikipedia.org/wiki/Jeanne_de_Clisson"
+]
+},
+{
+"id": "sea-explorers",
+"card": 1,
+"field": "bottom",
+"old": "The real distance is about five times that. He was saved by a continent he did not know was there, and he died insisting he had reached Asia.",
+"new": "The real distance is about five times that. He was saved by a continent he did not know was there, and he never clearly admitted that it was not Asia.",
+"why": "Too strong: how far he understood is uncertain",
+"src": [
+"https://en.wikipedia.org/wiki/Christopher_Columbus"
+]
+},
+{
+"id": "renaissance-art",
+"card": 1,
+"field": "top",
+"old": "Fewer than twenty paintings by Leonardo da Vinci survive. He was easily distracted and left much of his work unfinished.",
+"new": "Fewer than 25 major works are credited to Leonardo da Vinci. He was easily distracted and left much of his work unfinished.",
+"why": "The article gives fewer than 25 attributed major works",
+"src": [
+"https://en.wikipedia.org/wiki/Leonardo_da_Vinci"
+]
+},
+{
+"id": "american-revolution",
+"card": 1,
+"field": "title",
+"old": "Forty-six tonnes of tea",
+"new": "Forty-two tonnes of tea",
+"why": "46 is a figure in American short tons",
+"src": [
+"https://www.bostonteapartyship.com/boston-tea-party-damage"
+]
+},
+{
+"id": "american-revolution",
+"card": 1,
+"field": "bottom",
+"old": "It took about three hours. The tea weighed some 46 tonnes. Nothing else on the ships was damaged, apart from one padlock, which was replaced.",
+"new": "It took about three hours. The tea weighed some 42 tonnes. Nothing else on the ships was damaged, apart from one padlock, which was replaced.",
+"why": "92,000 pounds is 46 short tons, or 42 tonnes",
+"src": [
+"https://www.bostonteapartyship.com/boston-tea-party-damage"
+]
+},
+{
+"id": "american-revolution",
+"card": 6,
+"field": "top",
+"old": "The last big battle, at Yorktown in 1781, was won with a French fleet blocking the sea and more French soldiers than American ones in the siege lines.",
+"new": "The last big battle, at Yorktown in 1781, was won with a French fleet blocking the sea and almost as many French soldiers as American regulars in the siege lines.",
+"why": "Wrong: 7,800 French against 8,845 Continentals and 3,100 militia",
+"src": [
+"https://en.wikipedia.org/wiki/Siege_of_Yorktown"
+]
+},
+{
+"id": "civil-war",
+"card": 2,
+"field": "top",
+"old": "On 9 March 1862 two ships plated in iron, the Monitor and the Virginia, fired at each other for about four hours at close range.",
+"new": "On 9 March 1862 two ships plated in iron, the Monitor and the Virginia, fired at each other for about three hours at close range.",
+"why": "The article gives about three hours, not four",
+"src": [
+"https://en.wikipedia.org/wiki/Battle_of_Hampton_Roads"
+]
+},
+{
+"id": "wild-west",
+"card": 3,
+"field": "title",
+"old": "One in four was Black",
+"new": "Up to one in four was Black",
+"why": "One in four is the high estimate",
+"src": [
+"https://en.wikipedia.org/wiki/Cowboy"
+]
+},
+{
+"id": "wild-west",
+"card": 3,
+"field": "bottom",
+"old": "Historians estimate that about one in four cowboys on the great cattle drives was Black.",
+"new": "Some historians estimate that as many as one in four cowboys on the great cattle drives was Black.",
+"why": "One in four is the high estimate",
+"src": [
+"https://en.wikipedia.org/wiki/Cowboy"
+]
+},
+{
+"id": "wild-west",
+"card": 4,
+"field": "bottom",
+"old": "It stayed on in the wind. Billy the Kid, Bat Masterson and Butch Cassidy were all photographed wearing one.",
+"new": "It stayed on in the wind. Billy the Kid, Bat Masterson and Butch Cassidy are all said to have worn one.",
+"why": "The article says they wore it, not that all were photographed in it",
+"src": [
+"https://en.wikipedia.org/wiki/Bowler_hat",
+"https://en.wikipedia.org/wiki/Western_wear"
+]
+},
+{
+"id": "wild-west",
+"card": 6,
+"field": "bottom",
+"old": "He is said to have been holding two pairs: black aces and black eights. Card players have called it the dead man's hand ever since.",
+"new": "He is said to have been holding two pairs: black aces and black eights. Nobody wrote the cards down at the time, but a book of 1926 made the dead man's hand famous.",
+"why": "No source of the time records the cards; the story spread from 1926",
+"src": [
+"https://en.wikipedia.org/wiki/Dead_man's_hand"
+]
+},
+{
+"id": "french-revolution",
+"card": 5,
+"field": "top",
+"old": "In about a year from 1793 the revolutionary courts sent some 17,000 people to the guillotine. The lawyer Maximilien Robespierre drove it on.",
+"new": "In about a year from 1793 the revolutionary courts sent some 17,000 people to their deaths. The lawyer Maximilien Robespierre was a leading voice for it.",
+"why": "16,594 is all official death sentences, not only the guillotine; his share is debated",
+"src": [
+"https://en.wikipedia.org/wiki/Reign_of_Terror",
+"https://en.wikipedia.org/wiki/Maximilien_Robespierre"
+]
+},
+{
+"id": "ww1-start",
+"card": 6,
+"field": "top",
+"old": "In January 1917 Germany sent Mexico a secret offer. If Mexico joined the war against the United States, it would get back Texas, New Mexico and Arizona.",
+"new": "In January 1917 Germany sent Mexico a secret offer. If America entered the war and Mexico fought it on Germany's side, Mexico would get back Texas, New Mexico and Arizona.",
+"why": "Left out that the offer applied only if the United States went to war with Germany",
+"src": [
+"https://en.wikipedia.org/wiki/Zimmermann_telegram"
+]
 }
 ]
