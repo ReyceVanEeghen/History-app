@@ -37,6 +37,14 @@
 "https://www.battlefields.org/learn/articles/paul-reveres-ride-legends-myths-and-realities"
 ]
 },
+"ancient-americas": {
+"3": [
+"https://festival.si.edu/blog/2015/the-spirit-of-the-inka-survives-in-the-qeswachaka-bridge/"
+],
+"4": [
+"https://www.worldhistory.org/article/672/olmec-colossal-stone-heads/"
+]
+},
 "ancient-engineering": {
 "1": [
 "https://sethna.lassp.cornell.edu/SimScience/cracks/advanced/ebnk_hist1.html"
@@ -111,6 +119,11 @@
 "https://www.medievalists.net/2009/11/how-the-staffordshire-hoard-was-discovered/"
 ]
 },
+"archimedes": {
+"3": [
+"https://physics.weber.edu/carroll/Archimedes/numbers.htm"
+]
+},
 "ataturk-ottoman-end": {
 "2": [
 "https://www.middleeasteye.net/discover/explain-turkey-ottoman-caliphate-abolished"
@@ -136,8 +149,14 @@
 ]
 },
 "augustus": {
+"3": [
+"https://www.livius.org/articles/person/julia-3"
+],
 "4": [
 "https://www.worldhistory.org/ovid/"
+],
+"6": [
+"https://www.turismoroma.it/en/places/mausoleum-augustus"
 ]
 },
 "babylon": {
@@ -179,6 +198,17 @@
 "https://www.nps.gov/places/battle-of-the-bulge.htm"
 ]
 },
+"battle-of-britain-few": {
+"2": [
+"https://www.iwm.org.uk/visits/iwm-duxford/hangar-4-battle-of-britain/large-print-guide"
+],
+"3": [
+"https://www.nationalww2museum.org/war/articles/billy-fiske-fighter-pilot"
+],
+"5": [
+"https://www.rafbf.org/news-and-stories/raf-history/crossing-borders-fight-nazi-regime"
+]
+},
 "beer-and-wine": {
 "1": [
 "https://www.atlasobscura.com/articles/worlds-oldest-wine-speyer-bottle"
@@ -195,6 +225,11 @@
 ],
 "4": [
 "https://corporate.berlin-airport.de/en/company-media/history/berlin-tegel-airport.html"
+]
+},
+"bismarck-hunt": {
+"4": [
+"https://www.worldhistory.org/Battleship_Bismarck/"
 ]
 },
 "black-death": {
@@ -247,6 +282,9 @@
 ]
 },
 "buddhism-spread": {
+"2": [
+"https://www.guinnessworldrecords.com/world-records/oldest-known-human-planted-tree"
+],
 "4": [
 "https://archeologie.culture.gouv.fr/en/a-propos/bamiyan"
 ],
@@ -260,6 +298,9 @@
 ],
 "4": [
 "https://news.wsu.edu/news/2020/02/19/wsu-experts-explain-origins-leap-year/"
+],
+"5": [
+"https://www.nationalgeographic.com/history/history-magazine/article/inside-the-conspiracy-to-kill-julius-caesar"
 ]
 },
 "calendars-time": {
@@ -332,6 +373,11 @@
 "https://human.libretexts.org/Bookshelves/History/World_History/UnRoman_Romans_(McElduff)/03:_Entertainers/03.2:_Charioteers"
 ]
 },
+"charlemagne": {
+"1": [
+"https://library.unr.edu/places/knowledge-center/basque-library/projects/battle-of-rencesvals/the-battle-of-rencesvals"
+]
+},
 "chicago-fire": {
 "2": [
 "https://www.census.gov/about/history/stories/monthly/2021/october-2021.html"
@@ -382,8 +428,20 @@
 ]
 },
 "cold-war-subs": {
+"1": [
+"https://connecticuthistory.org/uss-nautilus-passes-under-the-north-pole/"
+],
+"2": [
+"https://exhibits.library.cornell.edu/olin-50/feature/the-terrors-of-science"
+],
 "4": [
 "https://www.twz.com/26475/the-soviets-golden-fish-missile-submarine-still-holds-the-record-as-the-worlds-fastest"
+],
+"5": [
+"https://www.svt.se/nyheter/inrikes/svenska-ubatsjakter"
+],
+"6": [
+"https://www.twz.com/russias-last-giant-typhoon-class-submarines-fate-may-finally-be-sealed"
 ]
 },
 "colonial-america": {
@@ -425,6 +483,11 @@
 "cossacks": {
 "6": [
 "https://www.gw2ru.com/history/1121-how-brits-turned-over-cossacks"
+]
+},
+"court-jesters": {
+"6": [
+"https://mg.co.za/news/south-africa/2001-12-31-tonga-says-us-jester-lost-millions-of-dollars/"
 ]
 },
 "crime-punishment": {
@@ -505,11 +568,17 @@
 ]
 },
 "early-rockets": {
+"1": [
+"https://sf-encyclopedia.com/entry/rockets"
+],
 "4": [
 "https://www.nasa.gov/history/95-years-ago-goddards-first-liquid-fueled-rocket/"
 ],
 "5": [
 "https://www.media.stellantis.com/em-en/opel/press/90-years-ago-opel-sounds-in-the-era-of-rockets"
+],
+"6": [
+"https://postalmuseum.si.edu/collections/object-spotlight/regulus-missile-mail-letter"
 ]
 },
 "egypt": {
@@ -584,6 +653,14 @@
 "https://hekint.org/2021/11/05/franz-joseph-gall-and-phrenology/"
 ]
 },
+"famous-jewels": {
+"4": [
+"https://postalmuseum.si.edu/delivering-the-hope-diamond"
+],
+"5": [
+"https://www.worldhistory.org/Cullinan_Diamond/"
+]
+},
 "famous-ships": {
 "3": [
 "https://www.cbsnews.com/boston/news/uss-constitution-sails-under-own-power-for-first-time-in-15-years/"
@@ -649,6 +726,11 @@
 "https://www.royalnavy.mod.uk/news/2020/december/26/20201226-scharnhorst-sunk"
 ]
 },
+"germany-italy-unified": {
+"1": [
+"https://www.swissinfo.ch/eng/demographics/solferino-the-bloody-birth-of-a-nation/3664"
+]
+},
 "ghost-ships": {
 "3": [
 "https://www.gi.alaska.edu/alaska-science-forum/ghost-ship-artifacts-emerge-museum"
@@ -712,6 +794,9 @@
 ]
 },
 "gulf-war-1991": {
+"1": [
+"https://rsc.byu.edu/saints-war/overview"
+],
 "6": [
 "https://historynet.com/learned-battle-73-easting/"
 ]
@@ -775,6 +860,9 @@
 "heavy-bombers": {
 "2": [
 "https://vintageaviationnews.com/warbird-articles/wwii-b-24-liberator-hot-stuff-setting-record-straight.html"
+],
+"3": [
+"https://vintageaviationnews.com/warbird-articles/the-gunner-who-fell-from-the-skywithout-a-parachute-the-story-of-sgt-alan-e-magee.html"
 ],
 "6": [
 "https://www.awm.gov.au/collection/C281101"
@@ -925,11 +1013,17 @@
 "2": [
 "https://www.weforum.org/stories/2017/12/bucardo-goat-went-extinct-twice/"
 ],
+"3": [
+"https://www.nma.gov.au/defining-moments/resources/extinction-of-thylacine"
+],
 "4": [
 "https://www.nhm.ac.uk/discover/stellers-sea-cow-first-historical-extinction-of-marine-mammal-at-human-hands.html"
 ]
 },
 "legends": {
+"2": [
+"https://www.discovermagazine.com/was-king-arthur-a-real-person-42308"
+],
 "3": [
 "https://www.newadvent.org/cathen/08407a.htm"
 ]
@@ -969,6 +1063,9 @@
 "little-bighorn": {
 "1": [
 "https://historynet.com/george-armstrong-custer-between-myth-and-reality/"
+],
+"4": [
+"https://kuhistory.ku.edu/horse-comanche"
 ]
 },
 "london-through-time": {
@@ -1010,6 +1107,9 @@
 "mafia-fighters": {
 "1": [
 "https://www.balarm.it/news/fu-il-primo-omicidio-eccellente-di-mafia-il-delitto-notarbartolo-e-la-serie-tv-del-1979-127450"
+],
+"3": [
+"https://themobmuseum.org/blog/joseph-valachis-autobiography-reveals-mafias-inner-workings/"
 ]
 },
 "magna-carta": {
@@ -1106,6 +1206,9 @@
 ]
 },
 "meiji-japan": {
+"2": [
+"https://www.yahoo.com/lifestyle/last-samurai-hollywood-vision-imperial-100626022.html"
+],
 "6": [
 "https://pages.uoregon.edu/jsmacollections/home/artists/utagawa-kuniteru-iii-act-c-1886-1895/tokyo-asakusa-park-picture-of-the-29b6fd148ff6eaa1.html"
 ]
@@ -1222,6 +1325,14 @@
 "https://columbia.edu/~brennan/abandoned/cityirt.html"
 ]
 },
+"ninja-lore": {
+"1": [
+"https://www.ninja-museum.com/ninja-database-en/?p=491"
+],
+"6": [
+"https://www.smithsonianmag.com/smart-news/meet-jinichi-kawakami-japans-last-ninja-28889515/"
+]
+},
 "normans": {
 "4": [
 "https://www.nationalarchives.gov.uk/explore-the-collection/explore-by-time-period/medieval/domesday/"
@@ -1239,6 +1350,9 @@
 "2": [
 "https://whc.unesco.org/en/list/1435"
 ],
+"3": [
+"https://www.wosu.org/2024-08-01/country-club-earthwork-site-settlement-deal"
+],
 "4": [
 "https://www.worldhistory.org/Serpent_Mound/"
 ],
@@ -1247,6 +1361,14 @@
 ],
 "6": [
 "https://www.nps.gov/meve/learn/historyculture/cliff_palace.htm"
+]
+},
+"northwest-passage": {
+"2": [
+"https://archaeology.org/issues/march-april-2012/features/saga-of-the-northwest-passage/"
+],
+"6": [
+"https://www.freightwaves.com/news/maritime-history-notes-the-multipurpose-tanker-manhattan"
 ]
 },
 "nuclear-accidents": {
@@ -1263,6 +1385,14 @@
 ],
 "6": [
 "https://sph.unc.edu/sph-news/cold-war-cache-of-100000-baby-teeth-provides-unique-opportunity-to-understand-long-term-radiation-effects/"
+]
+},
+"odd-islands": {
+"1": [
+"https://www.guinnessworldrecords.com/world-records/66683-most-remote-inhabited-island"
+],
+"3": [
+"https://slate.com/life/2013/05/this-abandoned-island-was-once-the-most-densely-populated-place-on-earth.html"
 ]
 },
 "odd-presidents": {
@@ -1353,6 +1483,11 @@
 "https://www.history.com/articles/10-little-known-facts-about-cleopatra"
 ]
 },
+"photography-and-film": {
+"5": [
+"https://www.museumsandgalleries.leeds.gov.uk/blog-life-mystery-and-legacy-of-louis-le-prince-fylq"
+]
+},
 "pirates": {
 "1": [
 "https://www.worldhistory.org/Zheng_Yi_Sao/"
@@ -1390,6 +1525,11 @@
 "https://australian.museum/learn/cultures/pasifika-collections/rapa-nui-collections/kohau-rongorongo-talking-tablet/"
 ]
 },
+"portugal-empire": {
+"4": [
+"https://www.nhm.ac.uk/discover/the-legacy-of-durers-rhinoceros.html"
+]
+},
 "prohibition": {
 "1": [
 "https://www.history.com/articles/10-things-you-should-know-about-prohibition"
@@ -1401,6 +1541,11 @@
 ],
 "6": [
 "https://www.fbi.gov/news/stories/ten-most-wanted-fugitives-list-turns-70-031220"
+]
+},
+"pyramid-builders": {
+"5": [
+"https://www.worldhistory.org/Egyptian_Obelisk/"
 ]
 },
 "qing-dynasty": {
@@ -1427,6 +1572,9 @@
 "ramesses-great": {
 "2": [
 "https://www.csmonitor.com/1995/0517/17132.html"
+],
+"6": [
+"https://www.nbcnews.com/news/amp/wbna14508580"
 ]
 },
 "rapa-nui": {
@@ -1461,6 +1609,11 @@
 ],
 "6": [
 "https://encyclopedia.ushmm.org/content/en/article/roehm-purge"
+]
+},
+"roads-to-freedom": {
+"3": [
+"https://www.nps.gov/articles/000/freedom-seeker-ellen-craft.htm"
 ]
 },
 "roaring-twenties": {
@@ -1536,6 +1689,11 @@
 "https://www.worldhistory.org/Saladin/"
 ]
 },
+"salem-people": {
+"1": [
+"https://www.smithsonianmag.com/history/unraveling-mysteries-tituba-salem-witch-trials-180956960/"
+]
+},
 "samurai": {
 "2": [
 "https://www.historytoday.com/archive/months-past/death-samurai-legend"
@@ -1590,6 +1748,9 @@
 "ships-strange-fates": {
 "1": [
 "https://www.aspistrategist.org.au/hmas-sydneys-unknown-sailor-identified-but-mysteries-remain/"
+],
+"4": [
+"https://ussnautilus.org/the-sinking-of-the-imperial-japanese-supercarrier-shinano-by-uss-archerfish-ss-311/"
 ]
 },
 "shops-and-stores": {
@@ -1613,6 +1774,11 @@
 ],
 "2": [
 "https://www.incredibleindia.gov.in/en/punjab/amritsar/sri-harmandir-sahib-golden-temple"
+]
+},
+"silk-road-cities": {
+"1": [
+"https://www.getty.edu/news/14-facts-cave-temples-dunhuang/"
 ]
 },
 "slave-revolts": {
@@ -1644,6 +1810,11 @@
 ],
 "6": [
 "https://www.deseret.com/1989/2/15/18795267/soviet-commander-bids-farewell-to-afghanistan/"
+]
+},
+"soviet-bloc-falls": {
+"4": [
+"https://www.bpb.de/kurz-knapp/hintergrund-aktuell/295940/1989-die-erste-montagsdemonstration/"
 ]
 },
 "soviet-space": {
@@ -1690,6 +1861,12 @@
 ]
 },
 "spanish-civil-war": {
+"3": [
+"https://siarchives.si.edu/blog/who-do-you-trust"
+],
+"4": [
+"https://historynet.com/persistent-myths-guernica/"
+],
 "6": [
 "https://www.npr.org/2019/10/24/773022042/spain-moves-dictator-francisco-francos-remains-after-months-of-legal-battles"
 ]
@@ -1737,6 +1914,12 @@
 "stalin-ussr": {
 "2": [
 "https://www.ebsco.com/research-starters/history/soviets-open-white-sea-baltic-canal/"
+],
+"3": [
+"https://www.worldhistory.org/Stakhanovite_Movement/"
+],
+"6": [
+"https://www.rbth.com/history/332355-palace-of-soviets-ussr/amp"
 ]
 },
 "stalingrad-city": {
@@ -1774,8 +1957,16 @@
 ]
 },
 "tang-dynasty": {
+"2": [
+"https://origins.osu.edu/read/wu-zetian-woman-emperor-china"
+],
 "6": [
 "https://www.smithsonianmag.com/smart-news/Five-things-to-know-about-diamond-sutra-worlds-oldest-dated-printed-book-180959052/"
+]
+},
+"tea-coffee-drink": {
+"6": [
+"https://navymuseum.co.nz/explore/by-themes/customs-and-traditions/rnzn-and-the-rum-issue/"
 ]
 },
 "telescopes": {
@@ -1787,6 +1978,11 @@
 ],
 "6": [
 "https://www.jb.man.ac.uk/history/mk1.html"
+]
+},
+"the-blitz": {
+"5": [
+"https://londonist.com/london/history/when-a-music-legend-was-killed-playing-in-central-london"
 ]
 },
 "the-motor-car": {
@@ -1867,6 +2063,14 @@
 "towns-guilds": {
 "3": [
 "https://yorkmysteryplays.org/default.asp?idno=4"
+]
+},
+"toys-games": {
+"2": [
+"https://www.irishtimes.com/life-and-style/homes-and-property/fine-art-antiques/lost-lewis-chessmen-piece-bought-for-5-sells-for-735-000-1.3945226"
+],
+"5": [
+"https://fortune.com/europe/article/rubiks-cube-selling-millions-50-years-gen-z-digital-shift/"
 ]
 },
 "trains": {
@@ -2064,6 +2268,14 @@
 "https://www.ebsco.com/research-starters/history/maxim-patents-his-machine-gun/"
 ]
 },
+"weather": {
+"3": [
+"https://gulfnews.com/world/oceania/the-big-freeze-that-became-an-unforgettable-frost-fair-1.1271569"
+],
+"6": [
+"https://www.londonmuseum.org.uk/collections/london-stories/the-great-smog-of-1952/"
+]
+},
 "witch-hunts": {
 "4": [
 "https://www.history.com/articles/matthew-hopkins-witchfinder-general"
@@ -2102,6 +2314,11 @@
 "https://blogs.loc.gov/law/2017/02/elbridge-gerry-and-the-monstrous-gerrymander/"
 ]
 },
+"working-dogs": {
+"5": [
+"https://www.rmg.co.uk/stories/maritime-history/library-archive/dog-sailor-heart"
+]
+},
 "worlds-fairs": {
 "1": [
 "https://www.history.com/articles/american-centennial-1876-celebrations"
@@ -2118,9 +2335,22 @@
 "https://www.nps.gov/articles/poe-death.htm"
 ]
 },
+"ww1-aces": {
+"1": [
+"https://www.ebsco.com/research-starters/history/roland-garros/"
+],
+"6": [
+"https://airandspace.si.edu/stories/editorial/honoring-balloon-buster-frank-luke"
+]
+},
 "ww1-africa": {
 "6": [
 "https://www.nam.ac.uk/explore/east-africa-campaign"
+]
+},
+"ww1-at-sea-jutland": {
+"1": [
+"https://hmcoastguard.uk/news/22-september-1914-remembering-hm-coastguards-greatest-loss"
 ]
 },
 "ww1-eastern-front": {
@@ -2179,8 +2409,14 @@
 ]
 },
 "ww2-pacific": {
+"3": [
+"https://www.intel.gov/publics-daily-brief/publics-daily-brief-articles/navajo-nation-inventors-of-the-unbreakable-code"
+],
 "5": [
 "https://department.va.gov/history/uss-indianapolis/"
+],
+"6": [
+"https://ahf.nuclearmuseum.org/ahf/key-documents/jewel-voice-broadcast/"
 ]
 },
 "ww2-snipers": {

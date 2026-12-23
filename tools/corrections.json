@@ -9676,5 +9676,207 @@
 "https://en.wikipedia.org/wiki/Ram_Khamhaeng_Inscription",
 "https://www.newmandala.org/another-view-of-the-ramkhamhaeng-inscription/"
 ]
+},
+{
+"id": "ww1-aces",
+"card": 6,
+"field": "title",
+"old": "Eighteen victories in eight days",
+"new": "Fourteen balloons in eighteen days",
+"why": "The Smithsonian gives 14 balloons between 12 and 29 September 1918, three on the last flight, and 19 confirmed victories in all. Eight is only the number of days on which Luke scored.",
+"src": [
+"https://airandspace.si.edu/stories/editorial/honoring-balloon-buster-frank-luke"
+]
+},
+{
+"id": "ww1-aces",
+"card": 6,
+"field": "top",
+"old": "The American Frank Luke hunted German observation balloons. He was credited with shooting down 14 of them and four aeroplanes in just ten flights over eight days.",
+"new": "The American Frank Luke hunted German observation balloons. He shot down 14 of them between 12 and 29 September 1918, three of them on his last flight, and several aeroplanes too.",
+"why": "The Smithsonian gives 14 balloons between 12 and 29 September 1918, three on the last flight, and 19 confirmed victories in all. Eight is only the number of days on which Luke scored.",
+"src": [
+"https://airandspace.si.edu/stories/editorial/honoring-balloon-buster-frank-luke"
+]
+},
+{
+"id": "heavy-bombers",
+"card": 3,
+"field": "top",
+"old": "On 3 January 1943 Alan Magee, a B-17 ball turret gunner, was thrown from his spinning bomber over France. Flak had torn his parachute. He fell more than four miles.",
+"new": "On 3 January 1943 Alan Magee, a B-17 ball turret gunner, leapt from his burning, spinning bomber over France. Flak had torn his parachute. He fell more than four miles.",
+"why": "The source says Magee jumped, and was not thrown out.",
+"src": [
+"https://vintageaviationnews.com/warbird-articles/the-gunner-who-fell-from-the-skywithout-a-parachute-the-story-of-sgt-alan-e-magee.html"
+]
+},
+{
+"id": "caesar",
+"card": 5,
+"field": "top",
+"old": "On 15 March 44 BC a group of about 60 senators surrounded Caesar at a meeting of the Senate and stabbed him 23 times.",
+"new": "About 60 people joined the plot against Caesar. On 15 March 44 BC some of them surrounded him at a meeting of the Senate and stabbed him 23 times.",
+"why": "National Geographic says about 60 people were in the plot, not all of them senators, and that only a few can have stabbed him.",
+"src": [
+"https://www.nationalgeographic.com/history/history-magazine/article/inside-the-conspiracy-to-kill-julius-caesar"
+]
+},
+{
+"id": "buddhism-spread",
+"card": 2,
+"field": "top",
+"old": "A sacred fig in Anuradhapura, Sri Lanka, is believed to have grown from a cutting of the tree under which the Buddha reached enlightenment. Tradition dates its arrival to 236 BC.",
+"new": "A sacred fig in Anuradhapura, Sri Lanka, is believed to have grown from a cutting of the tree under which the Buddha reached enlightenment. Tradition dates its arrival to the 3rd century BC.",
+"why": "Guinness World Records gives 288 BC and the card gave 236 BC, so the date is now given as a century.",
+"src": [
+"https://www.guinnessworldrecords.com/world-records/oldest-known-human-planted-tree"
+]
+},
+{
+"id": "buddhism-spread",
+"card": 2,
+"field": "bottom",
+"old": "At about 2,260 years old on that dating, it is the oldest living tree in the world that was planted by people and has a known planting date.",
+"new": "At more than 2,200 years old on that dating, it is the oldest living tree in the world that was planted by people and has a known planting date.",
+"why": "Guinness World Records gives 288 BC and the card gave 236 BC, so the date is now given as a century.",
+"src": [
+"https://www.guinnessworldrecords.com/world-records/oldest-known-human-planted-tree"
+]
+},
+{
+"id": "charlemagne",
+"card": 1,
+"field": "title",
+"old": "His one real defeat became a legend",
+"new": "A defeat that became a legend",
+"why": "The University of Nevada, Reno calls it one of the greatest defeats of the reign, not the only one.",
+"src": [
+"https://library.unr.edu/places/knowledge-center/basque-library/projects/battle-of-rencesvals/the-battle-of-rencesvals"
+]
+},
+{
+"id": "charlemagne",
+"card": 1,
+"field": "top",
+"old": "In 778 Basques ambushed the rear of Charlemagne's army in a pass in the Pyrenees and wiped it out. It was the only significant defeat of his career. He never led an army into Spain again.",
+"new": "In 778 Basques ambushed the rear of Charlemagne's army in a pass in the Pyrenees and wiped it out. It was one of the worst defeats of his reign. He never led an army into Spain again.",
+"why": "The University of Nevada, Reno calls it one of the greatest defeats of the reign, not the only one.",
+"src": [
+"https://library.unr.edu/places/knowledge-center/basque-library/projects/battle-of-rencesvals/the-battle-of-rencesvals"
+]
+},
+{
+"id": "germany-italy-unified",
+"card": 1,
+"field": "top",
+"old": "In June 1859 about 300,000 soldiers fought at Solferino in northern Italy. It was the last major battle where every army was commanded in person by its monarch.",
+"new": "In June 1859 more than 230,000 soldiers fought at Solferino in northern Italy. It was one of the last battles where the rulers on both sides were present as commanders.",
+"why": "Swissinfo says at least 230,000 soldiers and one of the last such battles. EBSCO's figures add up to about 239,000. Neither supports 300,000.",
+"src": [
+"https://www.swissinfo.ch/eng/demographics/solferino-the-bloody-birth-of-a-nation/3664",
+"https://www.ebsco.com/research-starters/history/battle-solferino/"
+]
+},
+{
+"id": "gulf-war-1991",
+"card": 1,
+"field": "title",
+"old": "Forty-two countries on one side",
+"new": "More than thirty countries on one side",
+"why": "The Smithsonian and Brigham Young University both say more than thirty countries. Other counts read were 35 and 40. No page read gave 42.",
+"src": [
+"https://rsc.byu.edu/saints-war/overview",
+"https://americanhistory.si.edu/ko/node/15334"
+]
+},
+{
+"id": "gulf-war-1991",
+"card": 1,
+"field": "top",
+"old": "Iraq invaded Kuwait on 2 August 1990. A coalition of 42 countries led by the United States gathered against it, the broadest military alliance since the Second World War.",
+"new": "Iraq invaded Kuwait on 2 August 1990. A coalition of more than 30 countries led by the United States gathered against it, the largest since the Second World War.",
+"why": "The Smithsonian and Brigham Young University both say more than thirty countries. Other counts read were 35 and 40. No page read gave 42.",
+"src": [
+"https://rsc.byu.edu/saints-war/overview",
+"https://americanhistory.si.edu/ko/node/15334"
+]
+},
+{
+"id": "gulf-war-1991",
+"card": null,
+"field": "intro",
+"old": "A 42-country coalition, a jet that radar could barely see, and troops who surrendered to a drone.",
+"new": "A coalition of more than 30 countries, a jet that radar could barely see, and troops who surrendered to a drone.",
+"why": "The Smithsonian and Brigham Young University both say more than thirty countries. Other counts read were 35 and 40. No page read gave 42.",
+"src": [
+"https://rsc.byu.edu/saints-war/overview",
+"https://americanhistory.si.edu/ko/node/15334"
+]
+},
+{
+"id": "gulf-war-1991",
+"card": null,
+"field": "quiz",
+"old": [
+"How many countries were in the coalition against Iraq?",
+"42",
+"12",
+"7"
+],
+"new": [
+"How many countries were in the coalition against Iraq?",
+"More than 30",
+"12",
+"7"
+],
+"why": "The Smithsonian and Brigham Young University both say more than thirty countries. Other counts read were 35 and 40. No page read gave 42.",
+"src": [
+"https://rsc.byu.edu/saints-war/overview",
+"https://americanhistory.si.edu/ko/node/15334"
+]
+},
+{
+"id": "spanish-civil-war",
+"card": 3,
+"field": "bottom",
+"old": "Since the 1970s there have been serious doubts about whether it was staged. Capa died in 1954, aged 40, when he stepped on a landmine in Vietnam.",
+"new": "Since the 1970s many have asked whether it was staged. One historian now argues that Capa's partner, Gerda Taro, took it. Capa died in 1954, aged 40, when he stepped on a landmine in Vietnam.",
+"why": "the authorship is newly disputed",
+"src": [
+"https://petapixel.com/2026/09/08/experts-claim-gerda-taro-took-the-falling-soldier-not-robert-capa/",
+"https://artincontext.org/gerda-taro-falling-soldier-attribution-2026/"
+]
+},
+{
+"id": "battle-of-britain-few",
+"card": 2,
+"field": "top",
+"old": "The Spitfire took the fame, but the Hawker Hurricane inflicted 60 per cent of the German air force's losses in the Battle of Britain.",
+"new": "The Spitfire took the fame, but the Hawker Hurricane shot down more German aircraft than the Spitfire did in the Battle of Britain.",
+"why": "the second source supports the comparison but not the figure of 60 per cent",
+"src": [
+"https://en.wikipedia.org/wiki/Hawker_Hurricane"
+]
+},
+{
+"id": "battle-of-britain-few",
+"card": null,
+"field": "quiz",
+"old": [
+"Which fighter caused 60 per cent of German losses in the battle?",
+"Hawker Hurricane",
+"Supermarine Spitfire",
+"Gloster Gladiator"
+],
+"new": [
+"Which fighter shot down the most German aircraft in the Battle of Britain?",
+"Hawker Hurricane",
+"Supermarine Spitfire",
+"Gloster Gladiator"
+],
+"why": "agrees with card 2",
+"src": [
+"https://en.wikipedia.org/wiki/Hawker_Hurricane"
+]
 }
 ]
