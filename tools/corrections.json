@@ -2934,5 +2934,172 @@
 "src": [
 "https://en.wikipedia.org/wiki/Egyptian–Hittite_peace_treaty"
 ]
+},
+{
+"id": "ninja-lore",
+"card": 3,
+"field": "top",
+"old": "Ishikawa Goemon led a band of robbers. In 1594, after a failed attempt to kill the warlord Hideyoshi, he was put to death in public by being boiled alive.",
+"new": "Ishikawa Goemon led a band of robbers. He was put to death in public by being boiled alive, an event usually dated to 1594. Later stories add that he had tried to kill the warlord Hideyoshi.",
+"why": "The assassination attempt belongs to later legend; the earliest record calls him simply a thief",
+"src": [
+"https://en.wikipedia.org/wiki/Ishikawa_Goemon"
+]
+},
+{
+"id": "tokugawa-shoguns",
+"card": 5,
+"field": "title",
+"old": "Fifty years, 900 women, 75 children",
+"new": "Fifty years in office and over 50 children",
+"why": "Records list 26 sons and 27 daughters, not 75",
+"src": [
+"https://www.japanesewiki.com/person/Ienari%20TOKUGAWA.html",
+"https://en.wikipedia.org/wiki/Tokugawa_Ienari"
+]
+},
+{
+"id": "tokugawa-shoguns",
+"card": 5,
+"field": "top",
+"old": "The eleventh shogun, Ienari, held office from 1787 to 1837, longer than any other. He kept a household of 900 women and fathered more than 75 children.",
+"new": "The eleventh shogun, Ienari, held office from 1787 to 1837, longer than any other. He is said to have kept a household of 900 women, and more than 50 of his children are recorded.",
+"why": "75 children is not supported by the lists of his children, which give about 53",
+"src": [
+"https://www.japanesewiki.com/person/Ienari%20TOKUGAWA.html",
+"https://en.wikipedia.org/wiki/Tokugawa_Ienari"
+]
+},
+{
+"id": "tokugawa-shoguns",
+"card": null,
+"field": "intro",
+"old": "A shogun who protected dogs, one who fathered over 75 children, and the last one, who took up cycling.",
+"new": "A shogun who protected dogs, one who fathered over 50 children, and the last one, who took up cycling.",
+"why": "Follows the correction on card 5",
+"src": [
+"https://www.japanesewiki.com/person/Ienari%20TOKUGAWA.html"
+]
+},
+{
+"id": "peoples-childrens-crusades",
+"card": 3,
+"field": "bottom",
+"old": "The communities of Speyer, Worms and Mainz were destroyed. Count Emicho was the most prominent leader involved. Many historians call the attacks pogroms.",
+"new": "At least 800 Jews were killed at Worms and more than 1,000 at Mainz. At Speyer the bishop saved most of the community. Count Emicho was the most prominent leader. Many historians call the attacks pogroms.",
+"why": "Speyer's community was not destroyed: the bishop sheltered most of it",
+"src": [
+"https://en.wikipedia.org/wiki/Rhineland_massacres"
+]
+},
+{
+"id": "company-raj",
+"card": 3,
+"field": "top",
+"old": "Warren Hastings became the first governor-general of Bengal in 1772. In 1787 he was accused of corruption and impeached.",
+"new": "Warren Hastings became governor of Bengal in 1772 and its first governor-general in 1774. In 1787 he was accused of corruption and impeached.",
+"why": "He was governor from 1772; the post of governor-general came later, under an Act of 1773",
+"src": [
+"https://en.banglapedia.org/index.php/Hastings%2C_Warren"
+]
+},
+{
+"id": "kievan-rus",
+"card": 4,
+"field": "top",
+"old": "Anne, a princess of Kievan Rus, married King Henry I of France in 1051. Her signature survives on a document of 1061, written in Cyrillic letters.",
+"new": "Anne, a princess of Kievan Rus, married King Henry I of France in 1051. A document of 1061 bears her name in Cyrillic letters, most likely written for her by an assistant from Rus.",
+"why": "The signature was probably not in her own hand",
+"src": [
+"https://en.wikipedia.org/wiki/Anne_of_Kiev"
+]
+},
+{
+"id": "kievan-rus",
+"card": null,
+"field": "intro",
+"old": "Boats on wheels, a French queen who signed in Cyrillic, and a schoolboy's doodles from the 1200s.",
+"new": "Boats on wheels, a French queen's name in Cyrillic, and a schoolboy's doodles from the 1200s.",
+"why": "Follows the correction on card 4",
+"src": [
+"https://en.wikipedia.org/wiki/Anne_of_Kiev"
+]
+},
+{
+"id": "kievan-rus",
+"card": 6,
+"field": "top",
+"old": "The Mongols besieged Kiev from 28 November to 6 December 1240 and took it. Of about 50,000 people living there before the invasion, about 2,000 survived.",
+"new": "The Mongols besieged Kiev from 28 November to 6 December 1240 and took it. By one estimate, of about 50,000 people living there before the invasion, about 2,000 survived.",
+"why": "The numbers are an estimate and were stated as fact",
+"src": [
+"https://en.wikipedia.org/wiki/Siege_of_Kiev_(1240)"
+]
+},
+{
+"id": "opium-wars",
+"card": 1,
+"field": "title",
+"old": "The richest man in the world lived in Canton",
+"new": "The richest merchant in Canton",
+"why": "'Richest man in the world' cannot be shown; the article body says only perhaps the wealthiest in China",
+"src": [
+"https://en.wikipedia.org/wiki/Howqua"
+]
+},
+{
+"id": "opium-wars",
+"card": 1,
+"field": "top",
+"old": "Before the wars, foreigners in Canton could trade only through a few licensed Chinese merchants. Their leader, known to Westerners as Howqua, was once the richest man in the world.",
+"new": "Before the wars, foreigners in Canton could trade only through a few licensed Chinese merchants. Their leader, known to Westerners as Howqua, has been called the richest man in the world.",
+"why": "Stated as fact, but it is a reputation",
+"src": [
+"https://en.wikipedia.org/wiki/Howqua"
+]
+},
+{
+"id": "opium-wars",
+"card": null,
+"field": "intro",
+"old": "The richest man in the world, an iron warship called the devil ship, and a looted dog given to a queen.",
+"new": "A merchant called the richest man in the world, an iron warship called the devil ship, and a looted dog given to a queen.",
+"why": "Follows the correction on card 1",
+"src": [
+"https://en.wikipedia.org/wiki/Howqua"
+]
+},
+{
+"id": "meiji-japan",
+"card": 4,
+"field": "top",
+"old": "Five girls sailed with the mission to be educated in America. One of them, Tsuda Ume, was six or seven years old. She was Japan's first female exchange student.",
+"new": "Five girls sailed with the mission to be educated in America. One of them, Tsuda Ume, was six or seven years old. She was the youngest of the whole party.",
+"why": "Five girls went together, so she was not the first on her own",
+"src": [
+"https://en.wikipedia.org/wiki/Tsuda_Umeko"
+]
+},
+{
+"id": "ronin-47",
+"card": 6,
+"field": "title",
+"old": "Filmed for the army, then banned",
+"new": "A tale the army filmed and the Allies banned",
+"why": "The ban was on performances of the story after the war, not on this film",
+"src": [
+"https://en.wikipedia.org/wiki/Ch%C5%ABshingura"
+]
+},
+{
+"id": "rapa-nui",
+"card": 5,
+"field": "top",
+"old": "After the statue-building age, the island held a yearly race. Men swam to the islet of Motu Nui and waited for the first sooty tern egg of the season.",
+"new": "The island used to hold a yearly race. Men swam to the islet of Motu Nui and waited for the first sooty tern egg of the season.",
+"why": "It is not known whether the birdman cult followed the statue age or overlapped with it",
+"src": [
+"https://en.wikipedia.org/wiki/Tangata_manu"
+]
 }
 ]
