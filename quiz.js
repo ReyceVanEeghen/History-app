@@ -617,5 +617,15 @@ window.QUIZ = {
   "japanese-castles": ["What did a thief steal from the roof of Nagoya Castle in 1937?", "Golden scales", "A bronze bell", "A silk banner"],
   "edo-city-life": ["How did Edo's fire brigades usually stop a fire?", "By pulling down buildings", "By pumping river water", "By throwing wet sand"],
   "satsuma-rebellion": ["What stopped the rebels' guns from working at Tabaruzaka?", "Heavy rain", "Fake gunpowder", "Freezing cold"],
-  "yasuke": ["What did Anjiro do that made early Japanese converts think Christianity was Buddhism?", "He used a Buddha's name for God", "He wore a monk's robe", "He preached only in temples"]
+  "yasuke": ["What did Anjiro do that made early Japanese converts think Christianity was Buddhism?", "He used a Buddha's name for God", "He wore a monk's robe", "He preached only in temples"],
+  "billy-the-kid": ["Which famous novel did the governor who bargained with Billy the Kid write?", "Ben-Hur", "Moby-Dick", "The Last of the Mohicans"],
+  "jesse-james": ["What did Joseph Heywood tell the robbers at the Northfield bank?", "The safe had a time lock", "The money had been moved", "The sheriff had the only key"],
+  "ok-corral": ["Who was marshal of Tombstone when the famous gunfight broke out?", "Virgil Earp", "Wyatt Earp", "Doc Holliday"],
+  "buffalo-bill": ["What did Red Shirt's people fear might happen if they crossed the ocean?", "Their flesh would waste away", "The sun would never set", "Their horses would go blind"],
+  "annie-oakley-calamity-jane": ["Who is Calamity Jane buried next to?", "Wild Bill Hickok", "Buffalo Bill", "Annie Oakley"],
+  "pony-express": ["What helped to start the Paiute War of 1860?", "Settlers took their water and food", "A rider shot a chief", "A stolen mail bag"],
+  "cattle-drives": ["Who carried Charles Goodnight's money on the cattle trail?", "Bose Ikard", "Joseph McCoy", "Oliver Loving"],
+  "sitting-bull-crazy-horse": ["Who sat with Crazy Horse as he lay dying?", "Touch the Clouds", "Sitting Bull", "One Bull"],
+  "the-alamo": ["Why did Adina De Zavala lock herself in at the Alamo in 1908?", "To stop part of it being knocked down", "To hide from a flood", "To find buried gold"],
+  "donner-party": ["What had Lansford Hastings not done when he first recommended his short cut?", "Travelled it himself", "Seen California", "Crossed a river"]
 };
