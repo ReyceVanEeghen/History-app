@@ -389,7 +389,7 @@ window.QUIZ = {
   "greek-theatre": ["What was the mechane in a Greek theatre?", "A crane for lifting actors", "A mask for comic actors", "A ticket for the front row"],
   "ancient-engineering": ["What destroyed Egypt's Sadd el-Kafara dam?", "A flood", "An earthquake", "An invading army"],
   "joan-of-arc": ["Who asked for Joan of Arc's case to be reopened in the 1450s?", "Her mother and two of her brothers", "King Charles VII", "The Bishop of Beauvais"],
-  "saladin": ["What did Saladin own when he died?", "One piece of gold and forty of silver", "A treasury of crusader ransoms", "Half the gold of Egypt"],
+  "saladin": ["What did Saladin own when he died?", "One piece of gold and forty-seven of silver", "A treasury of crusader ransoms", "Half the gold of Egypt"],
   "medieval-arms-armour": ["How did a swordsman perform the Mordhau?", "Held the blade and struck with the hilt", "Threw the sword like a spear", "Fought with a sword in each hand"],
   "tournaments-jousting": ["What did Ulrich von Liechtenstein say he dressed as?", "Venus, the goddess of love", "King Arthur", "A monk"],
   "towns-guilds": ["How long did a serf have to live in a town to be free?", "A year and a day", "Seven years", "Forty days"],

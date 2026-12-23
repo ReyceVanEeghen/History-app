@@ -9159,5 +9159,149 @@
 "src": [
 "https://www.smithsonianmag.com/history/a-stay-at-ellis-island-hospital-could-determine-whether-an-immigrant-had-a-chance-to-start-a-new-life-in-america-180988202/"
 ]
+},
+{
+"id": "paris",
+"card": 4,
+"field": "bottom",
+"old": "In 1945 it carried 30 million messages. The service kept running until 1984.",
+"new": "In 1945 it carried at least 12 million messages. The service kept running until 1984.",
+"why": "Cabinet magazine gives 12 million items at the 1945 peak, not 30 million.",
+"src": [
+"https://cabinetmagazine.org/issues/41/steenson.php"
+]
+},
+{
+"id": "bridges-towers",
+"card": 1,
+"field": "bottom",
+"old": "By 1990 the tilt had reached 5.5 degrees. Work between 1993 and 2001 brought it back to just under 4 degrees and made it stable.",
+"new": "By 1990 the tilt had reached 5.5 degrees. Work between 1993 and 2001 reduced the tilt by about half a degree and made it stable.",
+"why": "John Burland, an engineer on the project, writes in Ingenia that a tilt of 5.5 degrees was cut by about half a degree. That is not under 4.",
+"src": [
+"https://ingenia.org.uk/articles/the-stabilisation-of-the-leaning-tower-of-pisa/"
+]
+},
+{
+"id": "slave-revolts",
+"card": 5,
+"field": "top",
+"old": "On 25 December 1831 up to 60,000 of Jamaica's 300,000 slaves rose, led by the Baptist deacon Samuel Sharpe. The original plan had been a peaceful general strike.",
+"new": "At Christmas 1831 up to 60,000 of Jamaica's 300,000 slaves rose, led by the Baptist deacon Samuel Sharpe. The original plan had been a peaceful general strike.",
+"why": "The University of Southampton says the rising began two days after Christmas, not on 25 December.",
+"src": [
+"https://blog.soton.ac.uk/slaveryandrevolution/the-baptist-war/"
+]
+},
+{
+"id": "ww1-africa",
+"card": 6,
+"field": "top",
+"old": "The German commander in East Africa, Paul von Lettow-Vorbeck, had about 14,000 men, 11,000 of them African. For four years he held in check some 300,000 Allied troops and was never captured.",
+"new": "The German commander in East Africa, Paul von Lettow-Vorbeck, had about 14,000 men, 11,000 of them African. For four years he tied down at least ten times as many Allied troops and was never captured.",
+"why": "The National Army Museum says he tied down ten times his own number. It does not support 300,000.",
+"src": [
+"https://www.nam.ac.uk/explore/east-africa-campaign"
+]
+},
+{
+"id": "kievan-rus",
+"card": 6,
+"field": "title",
+"old": "Kiev fell in nine days",
+"new": "Kiev fell, perhaps in nine days",
+"why": "The length of the siege is disputed: Ukrainian Jewish Encounter reports eight or nine days in some accounts and 74 in others.",
+"src": [
+"https://ukrainianjewishencounter.org/en/the-siege-of-kyiv-in-1240/"
+]
+},
+{
+"id": "kievan-rus",
+"card": 6,
+"field": "top",
+"old": "The Mongols besieged Kiev from 28 November to 6 December 1240 and took it. By one estimate, of about 50,000 people living there before the invasion, about 2,000 survived.",
+"new": "The Mongols took Kiev on 6 December 1240. Some accounts give the siege eight or nine days, others 74. By one estimate, of about 50,000 people living there before the invasion, about 2,000 survived.",
+"why": "The length of the siege is disputed: Ukrainian Jewish Encounter reports eight or nine days in some accounts and 74 in others.",
+"src": [
+"https://ukrainianjewishencounter.org/en/the-siege-of-kyiv-in-1240/"
+]
+},
+{
+"id": "monks-manuscripts",
+"card": 2,
+"field": "top",
+"old": "A pocket Gospel of John, made in the early 700s, was placed in the coffin of St Cuthbert. It was found there when the coffin was opened at Durham in 1104.",
+"new": "A pocket Gospel of John, made around the year 700, was placed in the coffin of St Cuthbert. It was found there when the coffin was opened at Durham in 1104.",
+"why": "The British Library dates the book to the late 600s and its placing in the coffin to about 698, not the early 700s. Other works say early 700s, so the wording covers both.",
+"src": [
+"https://www.bl.uk/stories/blogs/posts/st-cuthbert-gospel-saved-for-the-nation"
+]
+},
+{
+"id": "louis-xiv",
+"card": 1,
+"field": "title",
+"old": "The longest reign in history",
+"new": "Seventy-two years on the throne",
+"why": "Guinness World Records notes that the pharaoh Pepi II is believed to have reigned about 94 years, so the claim is not certain.",
+"src": [
+"https://www.guinnessworldrecords.com/world-records/longest-ever-reigns"
+]
+},
+{
+"id": "louis-xiv",
+"card": 1,
+"field": "top",
+"old": "Louis XIV became King of France in 1643, aged four. He reigned for 72 years and 110 days, longer than any other monarch in history.",
+"new": "Louis XIV became King of France in 1643, aged four. He reigned for 72 years and 110 days. That is usually counted as the longest reign in history, though the pharaoh Pepi II may have ruled for about 94 years.",
+"why": "Guinness World Records notes that the pharaoh Pepi II is believed to have reigned about 94 years, so the claim is not certain.",
+"src": [
+"https://www.guinnessworldrecords.com/world-records/longest-ever-reigns"
+]
+},
+{
+"id": "volcanoes-earthquakes",
+"card": 1,
+"field": "top",
+"old": "On 1 November 1755, All Saints' Day, an earthquake, a tsunami and fires destroyed almost all of Lisbon. Between 30,000 and 40,000 people died in the city.",
+"new": "On 1 November 1755, All Saints' Day, an earthquake, a tsunami and fires left over two thirds of Lisbon unfit to live in. Estimates of the dead ran from 6,000 to 40,000.",
+"why": "Ana Cristina Araújo (University of Bologna journal) says over two thirds of the city was uninhabitable, and that estimates at the time ran from 6,000 to 8,000 up to 40,000.",
+"src": [
+"https://storicamente.org/araujo_1755_lisbon_earthquake"
+]
+},
+{
+"id": "saladin",
+"card": 5,
+"field": "top",
+"old": "Saladin was the first sultan of both Egypt and Syria, and his realm reached to Yemen. When he died in March 1193 he owned one piece of gold and forty pieces of silver.",
+"new": "Saladin was the first sultan of both Egypt and Syria, and his realm reached to Yemen. When he died in March 1193 he owned one piece of gold and forty-seven pieces of silver.",
+"why": "Baha ad-Din, who served Saladin, wrote that he left one gold piece and forty-seven silver dirhams. World History Encyclopedia gives the same.",
+"src": [
+"https://www.worldhistory.org/Saladin/",
+"https://colorado.pressbooks.pub/warandsocietysourcebook/chapter/the-life-of-saladin/"
+]
+},
+{
+"id": "saladin",
+"card": null,
+"field": "quiz",
+"old": [
+"What did Saladin own when he died?",
+"One piece of gold and forty of silver",
+"A treasury of crusader ransoms",
+"Half the gold of Egypt"
+],
+"new": [
+"What did Saladin own when he died?",
+"One piece of gold and forty-seven of silver",
+"A treasury of crusader ransoms",
+"Half the gold of Egypt"
+],
+"why": "Matches the change to card 5: forty-seven silver pieces, not forty.",
+"src": [
+"https://www.worldhistory.org/Saladin/",
+"https://colorado.pressbooks.pub/warandsocietysourcebook/chapter/the-life-of-saladin/"
+]
 }
 ]
