@@ -431,5 +431,353 @@
 "src": [
 "https://en.wikipedia.org/wiki/Penicillin"
 ]
+},
+{
+"id": "confucius-schools",
+"card": 4,
+"field": "bottom",
+"old": "His own law banned taking in a guest without proper identification. He was executed in 338 BC and his body was torn apart by chariots.",
+"new": "His own law banned taking in a guest without proper identification. He died in 338 BC and chariots tore his body apart, though one account says he had already fallen in battle.",
+"why": "Sources differ on whether he was executed or killed in battle first",
+"src": [
+"https://en.wikipedia.org/wiki/Shang_Yang"
+]
+},
+{
+"id": "old-vietnam",
+"card": 2,
+"field": "top",
+"old": "In the 200s a woman known as Lady Triệu led a rising against Chinese rule. She is quoted as saying she wanted to ride storms, not bend her back as some man's concubine.",
+"new": "In the 200s a woman known as Lady Triệu led a rising against Chinese rule. Later legend has her saying she wanted to ride storms, not bend her back as some man's concubine.",
+"why": "The quotation comes from later apocryphal legend",
+"src": [
+"https://en.wikipedia.org/wiki/Lady_Tri%E1%BB%87u"
+]
+},
+{
+"id": "buddhism-spread",
+"card": null,
+"field": "intro",
+"old": "A tree planted 2,300 years ago, a tooth that made kings, and scripture carved on 81,352 blocks of wood.",
+"new": "A tree planted over 2,200 years ago, a tooth that made kings, and scripture carved on 81,352 blocks of wood.",
+"why": "236 BC is about 2,260 years ago, not 2,300",
+"src": [
+"https://en.wikipedia.org/wiki/Jaya_Sri_Maha_Bodhi"
+]
+},
+{
+"id": "buddhism-spread",
+"card": 1,
+"field": "top",
+"old": "Buddhist tradition says Siddhartha Gautama, the Buddha, was born at Lumbini in what is now Nepal, around 480 BC. A pillar of the emperor Ashoka, found there in 1896, is believed to mark the spot.",
+"new": "Buddhist tradition says Siddhartha Gautama, the Buddha, was born at Lumbini in what is now Nepal. His birth date is debated. A pillar of the emperor Ashoka, found there in 1896, is believed to mark the spot.",
+"why": "480 BC is not the traditional date; traditions and scholars range from 624 to 448 BC",
+"src": [
+"https://en.wikipedia.org/wiki/Lumbini"
+]
+},
+{
+"id": "buddhism-spread",
+"card": 2,
+"field": "bottom",
+"old": "At more than 2,300 years old, it is the oldest living tree in the world that was planted by people and has a known planting date.",
+"new": "At about 2,260 years old on that dating, it is the oldest living tree in the world that was planted by people and has a known planting date.",
+"why": "2,300 years contradicts the 236 BC date on the same card",
+"src": [
+"https://en.wikipedia.org/wiki/Jaya_Sri_Maha_Bodhi"
+]
+},
+{
+"id": "gupta-chola",
+"card": 3,
+"field": "top",
+"old": "The 30 Buddhist caves of Ajanta are cut into a 75-metre wall of rock. The world had lost track of them until 1819, when a British officer named John Smith came upon them while hunting tiger.",
+"new": "The 30 Buddhist caves of Ajanta are cut into a 75-metre wall of rock. Local people knew them, but few others did until 1819, when a British officer named John Smith came upon them while hunting tiger.",
+"why": "The caves were known locally before 1819",
+"src": [
+"https://en.wikipedia.org/wiki/Ajanta_Caves"
+]
+},
+{
+"id": "gupta-chola",
+"card": 4,
+"field": "top",
+"old": "The Chola emperor Rajaraja I built the Brihadisvara Temple at Thanjavur between 1003 and 1010. High on its tower sits a single square block of granite weighing 80 tons.",
+"new": "The Chola emperor Rajaraja I built the Brihadisvara Temple at Thanjavur between 1003 and 1010. The stone crowning its tower is said to be one block of 80 tons, though some say it is several pieces.",
+"why": "The single 80 ton block is disputed",
+"src": [
+"https://en.wikipedia.org/wiki/Brihadisvara_Temple,_Thanjavur",
+"https://veludharan.blogspot.com/2015/10/myths-and-facts-of-rajarajecharam.html"
+]
+},
+{
+"id": "gupta-chola",
+"card": 6,
+"field": "bottom",
+"old": "The system was called kudavoloi, which means pot of palm leaf tickets. It was in use there between about the 7th and 9th centuries.",
+"new": "The system was called kudavoloi, which means pot of palm leaf tickets. The inscriptions that set out its rules date from 919 and 921, under the Chola king Parantaka I.",
+"why": "The election rules are in 10th century inscriptions",
+"src": [
+"https://en.wikipedia.org/wiki/Uthiramerur"
+]
+},
+{
+"id": "sikh-empire",
+"card": 4,
+"field": "top",
+"old": "On a hunt in 1804 a tiger attacked the young Hari Singh and killed his horse. He killed it himself with a dagger, fending off blows with a shield, and earned the name Baghmar, the tiger-killer.",
+"new": "On a hunt in 1804 a tiger attacked the young Hari Singh and killed his horse. He is said to have killed it alone with a dagger, holding it off with a shield, and earned the name Baghmar, the tiger-killer.",
+"why": "The source gives this as alleged",
+"src": [
+"https://en.wikipedia.org/wiki/Hari_Singh_Nalwa"
+]
+},
+{
+"id": "india-partition",
+"card": 3,
+"field": "bottom",
+"old": "The rulers were released from their ties to Britain. Mountbatten, the last viceroy, oversaw the integration of the states into India.",
+"new": "The rulers were freed from their ties to Britain and left to choose. Vallabhbhai Patel and V. P. Menon persuaded almost all of the hundreds of rulers to join India.",
+"why": "Patel and Menon led the integration, not Mountbatten",
+"src": [
+"https://en.wikipedia.org/wiki/Princely_state"
+]
+},
+{
+"id": "india-partition",
+"card": 6,
+"field": "bottom",
+"old": "It ends with a handshake. At Eid and Diwali the two sides exchange sweets.",
+"new": "By custom it ends with a handshake, and sweets are exchanged at Eid and Diwali. In April 2025, after an attack in Kashmir, the gates stayed locked and the handshake was dropped.",
+"why": "The handshake was dropped in 2025",
+"src": [
+"https://www.arabnews.pk/node/2598602/pakistan",
+"https://en.wikipedia.org/wiki/Attari%E2%80%93Wagah_border_ceremony"
+]
+},
+{
+"id": "caliphates",
+"card": 5,
+"field": "top",
+"old": "The caliph Harun al-Rashid, who reigned from 786 to 809, sent presents to the Frankish king Charlemagne. They included ivory chessmen, a colossal tent and an elephant named Abul-Abbas.",
+"new": "The caliph Harun al-Rashid, who reigned from 786 to 809, sent presents to the Frankish king Charlemagne. They included silks, perfume, a colossal tent and an elephant named Abul-Abbas.",
+"why": "The chessmen are a legend: no early account lists them and the surviving set was made about 1050 to 1100",
+"src": [
+"https://en.wikipedia.org/wiki/Charlemagne_chessmen"
+]
+},
+{
+"id": "al-andalus",
+"card": 3,
+"field": "top",
+"old": "Abbas ibn Firnas, an inventor of al-Andalus who died in 887, is reported to have covered himself in feathers fastened to silk, fitted two wings and risen into the air.",
+"new": "Abbas ibn Firnas, an inventor of al-Andalus who died in 887, is said to have covered himself in feathers, fitted two wings and glided some distance, hurting his back on landing.",
+"why": "No support found for the silk; the source tells of a glide and a hard landing",
+"src": [
+"https://en.wikipedia.org/wiki/Abbas_ibn_Firnas"
+]
+},
+{
+"id": "al-andalus",
+"card": 3,
+"field": "bottom",
+"old": "He also built a device that showed the motions of the planets and stars, and worked out a way to make colourless glass.",
+"new": "The main account was written some 700 years later. He also built a device that showed the motions of the planets and stars, and worked out a way to make colourless glass.",
+"why": "The flight rests on one account written about seven centuries later",
+"src": [
+"https://en.wikipedia.org/wiki/Abbas_ibn_Firnas"
+]
+},
+{
+"id": "silk-road-cities",
+"card": 3,
+"field": "bottom",
+"old": "The idea came from Persia, and so did the word. It is what made Turpan a working oasis stop on the Silk Road.",
+"new": "The word comes from Persian. Whether the idea did too, or began in China, is debated. It is what made Turpan a working oasis stop on the Silk Road.",
+"why": "The origin of the system is debated",
+"src": [
+"https://en.wikipedia.org/wiki/Turpan_water_system"
+]
+},
+{
+"id": "silk-road-cities",
+"card": 6,
+"field": "top",
+"old": "In 1218 a Mongol trade caravan of about 450 men reached Otrar, in what is now Kazakhstan. The governor accused them of spying and, with his sultan's assent, had the entire caravan executed.",
+"new": "In 1218 a Mongol trade caravan of about 450 men reached Otrar, in what is now Kazakhstan. The governor accused them of spying and, with his sultan's assent, had them killed. One man is said to have escaped.",
+"why": "Another account has one camel driver escaping",
+"src": [
+"https://en.wikipedia.org/wiki/Otrar",
+"https://en.wikipedia.org/wiki/Muhammad_II_of_Khwarazm"
+]
+},
+{
+"id": "timur",
+"card": 3,
+"field": "top",
+"old": "On 28 July 1402, on a plain near Ankara, Timur defeated the Ottoman sultan Bayezid I and captured him. Bayezid died in captivity three months later.",
+"new": "On 28 July 1402, on a plain near Ankara, Timur defeated the Ottoman sultan Bayezid I and captured him. Bayezid died in captivity in March 1403.",
+"why": "He died about seven months after the battle",
+"src": [
+"https://en.wikipedia.org/wiki/Bayezid_I"
+]
+},
+{
+"id": "timur",
+"card": 6,
+"field": "top",
+"old": "Timur died in February 1405 while gathering his army to invade China, and was buried in Samarkand. Soviet scientists opened his tomb on 19 June 1941, despite a warning that it was cursed.",
+"new": "Timur died in February 1405 while gathering his army to invade China, and was buried in Samarkand. Soviet scientists opened his tomb in June 1941. Legend says it carried a curse.",
+"why": "The curse is a legend that people close to the team call a fabrication; the day is given as 19 or 20 June",
+"src": [
+"https://en.wikipedia.org/wiki/Gur-e-Amir",
+"https://en.wikipedia.org/wiki/Timur"
+]
+},
+{
+"id": "swahili-coast",
+"card": 3,
+"field": "bottom",
+"old": "The town was abandoned by the middle of the 1600s. Outsiders only came upon the ruins again in the 1920s.",
+"new": "The town was abandoned by the middle of the 1600s. A British official, Sir John Kirk, visited the ruins in 1884, but they stayed little known until the 1920s.",
+"why": "Kirk's visit was in 1884",
+"src": [
+"https://en.wikipedia.org/wiki/Ruins_of_Gedi"
+]
+},
+{
+"id": "songhai-empire",
+"card": 6,
+"field": "top",
+"old": "In 1591 Morocco's sultan Ahmad al-Mansur sent an army across the desert under Judar Pasha, a converted Spaniard. Songhai met it at Tondibi with 40,000 men but no gunpowder weapons.",
+"new": "In 1590 Morocco's sultan Ahmad al-Mansur sent an army across the desert under Judar Pasha, a converted Spaniard. Songhai met it at Tondibi with 40,000 men but no gunpowder weapons.",
+"why": "The army left in October 1590; the battle was in March 1591",
+"src": [
+"https://en.wikipedia.org/wiki/Battle_of_Tondibi"
+]
+},
+{
+"id": "songhai-empire",
+"card": 6,
+"field": "bottom",
+"old": "The Songhai army quickly fled. The Moroccans made Timbuktu their capital, and the rule of the Askias ended that year.",
+"new": "The Songhai army quickly fled in March 1591. The Moroccans made Timbuktu their capital, and the rule of the Askias ended that year.",
+"why": "Gives the year of the battle, needed by the last sentence",
+"src": [
+"https://en.wikipedia.org/wiki/Battle_of_Tondibi"
+]
+},
+{
+"id": "scramble-for-africa",
+"card": 2,
+"field": "bottom",
+"old": "His armed force ran it for him. Estimates of the deaths under his rule range from one million to fifteen million. No accurate records were kept.",
+"new": "His armed force ran it for him. Estimates of the fall in population under his rule range from one million to fifteen million. No accurate records were kept.",
+"why": "The 1 to 15 million range is population decline, which includes a lower birth rate",
+"src": [
+"https://en.wikipedia.org/wiki/Leopold_II_of_Belgium"
+]
+},
+{
+"id": "apartheid-mandela",
+"card": 4,
+"field": "bottom",
+"old": "By the end of that day 176 pupils had been killed in Soweto. The date is now Youth Day, a public holiday.",
+"new": "At least 23 people died that day, and the death toll for June reached 176. The date is now Youth Day, a public holiday.",
+"why": "176 is the toll for June 1976, not the first day",
+"src": [
+"https://mg.co.za/2016-06-15-archives-ten-things-about-june-16-1976/",
+"https://en.wikipedia.org/wiki/Soweto_uprising"
+]
+},
+{
+"id": "atlantic-slave-trade",
+"card": 4,
+"field": "top",
+"old": "Thomas Clarkson won a Cambridge prize for an essay on slavery, then gave his life to ending the trade. In one port city a gang of sailors was paid to kill him. He barely escaped.",
+"new": "Thomas Clarkson won a Cambridge prize for an essay on slavery, then gave his life to ending the trade. In Liverpool a gang of sailors attacked him, reportedly paid to kill him.",
+"why": "The payment is only reported",
+"src": [
+"https://en.wikipedia.org/wiki/Thomas_Clarkson"
+]
+},
+{
+"id": "haitian-revolution",
+"card": 1,
+"field": "top",
+"old": "Toussaint Louverture was born enslaved in the French colony of Saint-Domingue, which grew about 40 per cent of the sugar Europe ate. He was trained as a coachman and freed before the revolution.",
+"new": "Toussaint Louverture was born enslaved in the French colony of Saint-Domingue, source of about 40 per cent of the sugar Britain and France imported. He was trained as a coachman and freed before the revolution.",
+"why": "The figure covers British and French imports, not all Europe",
+"src": [
+"https://en.wikipedia.org/wiki/Haitian_Revolution"
+]
+},
+{
+"id": "haitian-revolution",
+"card": 5,
+"field": "top",
+"old": "Fearing the French would return, Henri Christophe had a fortress built on a 900-metre mountain. Up to 20,000 people worked on the Citadelle, and about a tenth of them are believed to have died.",
+"new": "Fearing the French would return, Henri Christophe had a fortress built on a 900-metre mountain. About 20,000 people are thought to have worked on the Citadelle, and many are said to have died.",
+"why": "No source found for a tenth; accounts of the deaths differ widely",
+"src": [
+"https://www.historytoday.com/archive/king-christophes-citadel",
+"https://en.wikipedia.org/wiki/Citadelle_Laferri%C3%A8re"
+]
+},
+{
+"id": "andes-before-inca",
+"card": 2,
+"field": "top",
+"old": "Caral in Peru is put at about 5,000 years old and is considered the oldest city in the Americas. No battlements, weapons or mutilated bodies have been found there.",
+"new": "Caral in Peru is put at about 5,000 years old and is considered one of the oldest cities in the Americas. No battlements, weapons or mutilated bodies have been found there.",
+"why": "Other sites such as Sechin Bajo and Bandurria rival it",
+"src": [
+"https://en.wikipedia.org/wiki/Caral"
+]
+},
+{
+"id": "empire-of-brazil",
+"card": 6,
+"field": "title",
+"old": "An empire ended without a shot",
+"new": "An empire ended with one man shot",
+"why": "The navy minister was shot and wounded",
+"src": [
+"https://en.wikipedia.org/wiki/Proclamation_of_the_Republic_(Brazil)",
+"https://www.brasilparalelo.com.br/artigos/barao-de-ladario-o-militar-que-reagiu-ao-golpe-que-derrubou-a-monarquia"
+]
+},
+{
+"id": "empire-of-brazil",
+"card": 6,
+"field": "top",
+"old": "On 15 November 1889 army officers led by Marshal Deodoro da Fonseca deposed Pedro II in Rio de Janeiro. No violence was used.",
+"new": "On 15 November 1889 army officers led by Marshal Deodoro da Fonseca deposed Pedro II in Rio de Janeiro. The only man hurt was the navy minister, shot while resisting arrest. He survived.",
+"why": "The navy minister was shot and wounded",
+"src": [
+"https://en.wikipedia.org/wiki/Proclamation_of_the_Republic_(Brazil)",
+"https://www.brasilparalelo.com.br/artigos/barao-de-ladario-o-militar-que-reagiu-ao-golpe-que-derrubou-a-monarquia"
+]
+},
+{
+"id": "safavids",
+"card": null,
+"field": "quiz",
+"old": [
+"What was the remains of the Shah Tahmasp book exchanged for in 1994?",
+"A de Kooning painting",
+"A Persian carpet",
+"A gold crown"
+],
+"new": [
+"What were the remains of the Shah Tahmasp book exchanged for in 1994?",
+"A de Kooning painting",
+"A Persian carpet",
+"A gold crown"
+],
+"why": "Grammar: 'was the remains'",
+"src": [
+"https://en.wikipedia.org/wiki/Shahnameh_of_Shah_Tahmasp"
+]
 }
 ]

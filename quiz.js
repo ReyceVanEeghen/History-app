@@ -142,7 +142,7 @@ window.QUIZ = {
   "gupta-chola": ["What was a British officer doing when he came upon the Ajanta Caves?", "Hunting tiger", "Building a railway", "Looking for gold"],
   "sikh-empire": ["What did smallpox cost Ranjit Singh as an infant?", "The sight of his left eye", "His hearing", "The use of one arm"],
   "india-partition": ["How long was Radcliffe given to draw the border?", "Five weeks", "Five months", "Five years"],
-  "safavids": ["What was the remains of the Shah Tahmasp book exchanged for in 1994?", "A de Kooning painting", "A Persian carpet", "A gold crown"],
+  "safavids": ["What were the remains of the Shah Tahmasp book exchanged for in 1994?", "A de Kooning painting", "A Persian carpet", "A gold crown"],
   "caliphates": ["Which animal did Harun al-Rashid send to Charlemagne?", "An elephant", "A lion", "A giraffe"],
   "al-andalus": ["Which river did Abd al-Rahman throw himself into to escape?", "The Euphrates", "The Nile", "The Ebro"],
   "petra": ["What did Burckhardt tell his guide he wished to sacrifice?", "A goat", "A camel", "A sheep"],
