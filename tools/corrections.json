@@ -7631,5 +7631,176 @@
 "src": [
 "https://www.elindependiente.com/tendencias/2025/02/18/madrid-lo-mata-polemica-por-el-estado-de-conservacion-del-templo-de-debod/amp/"
 ]
+},
+{
+"id": "magellan",
+"card": 1,
+"field": "bottom",
+"old": "The mutiny failed. That August Magellan put him ashore with a priest, some biscuit and some water, then sailed off. Neither man was ever seen again.",
+"new": "The mutiny failed. That August Magellan put him ashore with a priest, some biscuit and some wine, then sailed off. Neither man was ever seen again.",
+"why": "ANU Press says that he was left with wine and bags of biscuit. It does not mention water.",
+"src": [
+"https://press-files.anu.edu.au/downloads/press/p66561/html/ch02s06.html"
+]
+},
+{
+"id": "lexington-concord",
+"card": 3,
+"field": "top",
+"old": "Isaac Davis, a gunsmith, had fitted nearly every man in his company with a bayonet. While they waited to march on Concord, some powdered their hair with flour to look like gentlemen.",
+"new": "Isaac Davis, a gunsmith, had fitted nearly every man in his company with a bayonet. While they waited to march on Concord, some are said to have powdered their hair with flour to look like gentlemen.",
+"why": "The American Battlefield Trust confirms the bayonets and the shot to the heart, but not the flour, so the flour is now given as a report.",
+"src": [
+"https://www.battlefields.org/learn/biographies/isaac-davis"
+]
+},
+{
+"id": "lexington-concord",
+"card": 4,
+"field": "bottom",
+"old": "At least 21 colonists died in and around the house, more than anywhere else that day. His widow came home to find 12 bodies laid out on the kitchen floor.",
+"new": "About a dozen colonists died in and around the house, in the bloodiest fighting of the day. His widow came home to find 12 bodies laid out on the kitchen floor.",
+"why": "The American Battlefield Trust says around a dozen men, and Arlington Historical Society says that Russell was buried with eleven others. Neither gives 21.",
+"src": [
+"https://www.battlefields.org/visit/heritage-sites/jason-russell-house",
+"https://arlingtonhistorical.org/learn/articles/the-battle-of-menotomy/"
+]
+},
+{
+"id": "benjamin-franklin",
+"card": 6,
+"field": "bottom",
+"old": "He never sent it to the academy in Brussels it was aimed at. He printed copies for friends, and one was passed to Joseph Priestley, the chemist famous for his work on gases.",
+"new": "He never sent it to the academy in Brussels it was aimed at. He printed copies for friends, and joked that one should go on to Joseph Priestley, the chemist famous for his work on gases.",
+"why": "Founders Online shows that he sent a copy to Richard Price and suggested that Price forward it to Priestley. It does not show that this was done.",
+"src": [
+"https://founders.archives.gov/documents/Franklin/01-32-02-0281"
+]
+},
+{
+"id": "civil-war-medicine",
+"card": 4,
+"field": "bottom",
+"old": "Its initials, I.C., were also stamped on army goods that were Inspected and Condemned. The name was changed to Veteran Reserve Corps. More than 60,000 men served in it.",
+"new": "Its initials, I.C., were also stamped on army goods that were Inspected and Condemned. The name was changed to Veteran Reserve Corps. About 58,000 men served in it.",
+"why": "The National Archives magazine gives about 57,000 enlisted men and 1,036 officers.",
+"src": [
+"https://www.archives.gov/publications/prologue/2003/spring/veteran-reserve-corps"
+]
+},
+{
+"id": "teotihuacan-tunnels",
+"card": 1,
+"field": "top",
+"old": "This pyramid is 225 metres wide and 75 metres high, just over half the height of the Great Pyramid of Giza. It was built around AD 200, then covered in plaster and bright paintings.",
+"new": "This pyramid is 225 metres wide and more than 60 metres high. It was built around AD 200, then covered in plaster and bright paintings.",
+"why": "Live Science gives more than 200 feet, about 63 metres. The comparison with Giza rested on the larger figure, so it is taken out.",
+"src": [
+"https://www.livescience.com/22545-teotihuacan.html"
+]
+},
+{
+"id": "yasuke",
+"card": 3,
+"field": "bottom",
+"old": "Before he joined the Jesuits he had spent a year in jail. In Japan he told his priests to study the language for two years first, and to follow local manners.",
+"new": "Before he joined the Jesuits he had spent more than a year in jail. In Japan he told his priests to study the language for two years first, and to follow local manners.",
+"why": "The New Catholic Encyclopedia gives a year and a half.",
+"src": [
+"https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/valignano-alessandro"
+]
+},
+{
+"id": "yasuke",
+"card": 4,
+"field": "bottom",
+"old": "One was tortured to death for his faith in 1633. Another was thought to have given it up, but in 2017 what looked like rosary beads were found in his grave.",
+"new": "One was tortured to death for his faith in 1633. Another was thought to have given it up, but beads found in his grave suggest that he kept it.",
+"why": "Nippon.com says that there were four digs, the latest in 2021, and that beads and glass make a strong case that he kept his faith. It gives neither 2017 nor rosary beads.",
+"src": [
+"https://www.nippon.com/en/articles/-/13778"
+]
+},
+{
+"id": "yasuke",
+"card": 5,
+"field": "top",
+"old": "In January 1610 a Portuguese ship was attacked off Nagasaki. About 40 men held off a force that grew to 3,000 samurai, for four nights. The attackers even built a floating tower.",
+"new": "In January 1610 a Portuguese ship was attacked off Nagasaki. About 40 men held off some 1,200 samurai for three days and nights. The attackers even built a floating tower.",
+"why": "The Encyclopaedia of Portuguese Expansion and the Macau journal Review of Culture both give about 1,200 men and three days.",
+"src": [
+"https://eve.fcsh.unl.pt/en/node/4749",
+"https://www.icm.gov.mo/rc/viewer/20017/984"
+]
+},
+{
+"id": "retreat-from-moscow",
+"card": 1,
+"field": "bottom",
+"old": "He burned his own country house too. In 1823 he denied setting the city alight, then later admitted it. Tolstoy thought an empty wooden city was bound to burn.",
+"new": "He burned his own country house too. In 1823 he denied setting the city alight, though at other times he boasted of it. Tolstoy thought an empty wooden city was bound to burn.",
+"why": "Russian Life says that he alternately celebrated and denied his part. No page opened says that he admitted it after 1823.",
+"src": [
+"https://fr.wikisource.org/wiki/Rostopchine,_gouverneur_de_Moscou_en_1812",
+"https://www.russianlife.com/the-russia-file/moscows-last-great-fire/"
+]
+},
+{
+"id": "hammurabi",
+"card": 4,
+"field": "top",
+"old": "Hammurabi's son, Samsu-iluna, inherited an empire. In his ninth year the south rose against him, and some 26 cities joined in.",
+"new": "Hammurabi's son, Samsu-iluna, inherited an empire. In about his eighth year the south rose against him, and one city after another broke away.",
+"why": "Dominique Charpin of the College de France dates the start of the revolt to year 8 and names many cities. No page opened gives 26 cities.",
+"src": [
+"https://www.college-de-france.fr/en/agenda/lecture/mesopotamia-under-hammu-rabi-successors/the-abandonment-of-southern-sumer",
+"https://www.college-de-france.fr/en/agenda/lecture/mesopotamia-under-hammu-rabi-successors/the-great-revolt"
+]
+},
+{
+"id": "benin-bronzes",
+"card": 4,
+"field": "title",
+"old": "The king who tried to buy his freedom",
+"new": "The king who came out of the forest",
+"why": "Michael Lobban (Cambridge University Press) describes the surrender on 5 August 1897 in full royal dress before a crowd of 1,000. No page opened confirms the coral or the offer of oil and tusks.",
+"src": [
+"https://www.cambridge.org/core/books/imperial-incarceration/removing-rulers-in-the-niger-delta-18871897/A98E79E85212C0EB9C06C961C4E9BA12",
+"https://www.britishmuseum.org/collection/object/EA_Af-A47-70"
+]
+},
+{
+"id": "benin-bronzes",
+"card": 4,
+"field": "bottom",
+"old": "He gave himself up that August, dressed in coral, and offered 200 barrels of oil and the site of 500 buried tusks. The British had found the tusks. He died in exile in 1914.",
+"new": "He gave himself up that August in full royal dress, before a crowd of a thousand, and put his forehead to the ground. The British removed him as king and sent him to Calabar. He died in exile in 1914.",
+"why": "Michael Lobban (Cambridge University Press) describes the surrender on 5 August 1897 in full royal dress before a crowd of 1,000. No page opened confirms the coral or the offer of oil and tusks.",
+"src": [
+"https://www.cambridge.org/core/books/imperial-incarceration/removing-rulers-in-the-niger-delta-18871897/A98E79E85212C0EB9C06C961C4E9BA12",
+"https://www.britishmuseum.org/collection/object/EA_Af-A47-70"
+]
+},
+{
+"id": "ancestral-puebloans",
+"card": 3,
+"field": "bottom",
+"old": "It has been called the Women's Park, for her and her fellow campaigner Lucy Peabody. She also won a national prize for an Ode to Irrigation.",
+"new": "She had wanted a state park, run by her own club. Her fellow campaigner Lucy Peabody argued for a national one, and won. It has been called the Women's Park, for them both.",
+"why": "The Women of the West Museum says that McClurg opposed a national park and that Peabody prevailed in June 1906. The card hid this. The prize for an ode is left out for space.",
+"src": [
+"https://www.his.com/~njohn/wow/mcclurg.htm"
+]
+},
+{
+"id": "ancestral-puebloans",
+"card": 5,
+"field": "bottom",
+"old": "So many people came to look that their feet wore away the ground. By 1989 one slab had shifted, and the light no longer hits the centre. The rock is now closed.",
+"new": "So many people came to look that their feet wore away the ground. By 1989 two of the slabs had shifted, and the light no longer falls as it did. The rock is now closed.",
+"why": "The High Altitude Observatory says that two of the slabs had shifted slightly, and that the light now drifts towards the centre.",
+"src": [
+"https://www2.hao.ucar.edu/education/prehistoric-southwest/sun-dagger"
+]
 }
 ]
