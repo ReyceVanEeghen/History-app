@@ -697,5 +697,15 @@ window.QUIZ = {
   "anne-frank": ["Where did Miep Gies keep Anne Frank's papers until the war was over?", "In her desk drawer", "Under the floorboards", "In a bank"],
   "iwo-jima-okinawa": ["What did Takeichi Nishi win at the 1932 Olympics in Los Angeles?", "Gold in show jumping", "Silver in fencing", "Gold in the marathon"],
   "ghost-army": ["How many dummies did the Ghost Army use in its last big trick, by the Rhine?", "About 600", "About 60", "About 6,000"],
-  "warsaw-uprisings": ["What did the Ringelblum group use to bury part of its secret archive?", "Milk cans", "Wine barrels", "Coffins"]
+  "warsaw-uprisings": ["What did the Ringelblum group use to bury part of its secret archive?", "Milk cans", "Wine barrels", "Coffins"],
+  "magellan": ["What was Juan de Cartagena left with when Magellan put him ashore?", "A priest and some biscuit", "A small boat and a sail", "A musket and a dog"],
+  "vasco-da-gama": ["What did da Gama do when his brother Paulo fell ill on the way home?", "Stayed with him until he died", "Sent him ahead on a fast ship", "Left him with the monks of Goa"],
+  "bounty-mutiny": ["What was Pandora's Box on HMS Pandora?", "A cell on deck for the prisoners", "The captain's chest of evidence", "A crate of breadfruit plants"],
+  "brunel": ["What did engineers check at Box Tunnel in 2017?", "If the sun shone right through", "If the candles were still there", "If the rails were too wide"],
+  "florence-nightingale": ["What pet did Florence Nightingale carry around in her pocket?", "An owl", "A tortoise", "A squirrel"],
+  "dickens": ["What did Dickens go back into the wrecked train for at Staplehurst?", "Part of a novel", "His pet raven", "A gold watch"],
+  "sherlock-holmes-conan-doyle": ["What made Conan Doyle doubt that George Edalji attacked a pony at night?", "He held a newspaper very close", "He was afraid of horses", "He had mud on only one boot"],
+  "suez-canal": ["What did the young Sa'id fill up on at the French consul's house?", "Spaghetti", "Chocolate", "Oysters"],
+  "jack-the-ripper": ["Who did the police think had written the Dear Boss letter?", "A journalist", "A doctor", "A policeman"],
+  "great-stink-sewers": ["Why did Victorian planners build London's great sewers?", "To get rid of bad smells", "To hide the Underground", "To heat the river in winter"]
 };

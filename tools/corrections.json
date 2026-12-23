@@ -3101,5 +3101,140 @@
 "src": [
 "https://en.wikipedia.org/wiki/Tangata_manu"
 ]
+},
+{
+"id": "versailles-1919",
+"card": 6,
+"field": "top",
+"old": "Marshal Foch had commanded the Allied armies in 1918 and thought the treaty too soft. His verdict on it: 'This is not peace. It is an armistice for twenty years.'",
+"new": "Marshal Foch had commanded the Allied armies in 1918 and thought the treaty too soft. Churchill credited him with the line 'This is not peace. It is an armistice for twenty years.' He may never have said it.",
+"why": "The famous line is treated as apocryphal and reaches us through Churchill, so it cannot be given as Foch's own words.",
+"src": [
+"https://en.wikipedia.org/wiki/Ferdinand_Foch"
+]
+},
+{
+"id": "hannibal",
+"card": 1,
+"field": "bottom",
+"old": "He kept it. His army fought in Italy for about 15 years. After the war was lost, Carthage still elected him its chief magistrate.",
+"new": "He kept it. His army held much of southern Italy for about 15 years. After the war was lost, he still won office in Carthage as a sufet, one of its chief magistrates.",
+"why": "The source gives about 15 years of occupying southern Italy, not 16 years of fighting, and sufet was one of the chief offices, not the only one.",
+"src": [
+"https://en.wikipedia.org/wiki/Hannibal"
+]
+},
+{
+"id": "hannibal",
+"card": 6,
+"field": "top",
+"old": "Bithynia agreed to hand Hannibal to the Romans. Most ancient writers say he took poison first, but how he died is not certain. It was between 183 and 181 BC.",
+"new": "Hannibal was betrayed to the Romans at the court of Bithynia. By the best known account he took poison before they could seize him. He died between 183 and 181 BC.",
+"why": "Ancient writers disagree about how he died, so the poison is given as the best known account.",
+"src": [
+"https://en.wikipedia.org/wiki/Hannibal"
+]
+},
+{
+"id": "hannibal",
+"card": 6,
+"field": "bottom",
+"old": "Ancient writers put his tomb at Libyssa, in modern Turkey. Atatürk, founder of the Turkish republic, admired him and gave him a symbolic tomb near where he died.",
+"new": "Others say a wound and fever killed him, or that the king had him poisoned. His tomb was said to be at Libyssa, in modern Turkey. Atatürk admired him and gave him a symbolic tomb near there.",
+"why": "Adds the rival accounts: Pausanias has a wounded finger and fever, Appian has Prusias poison him.",
+"src": [
+"https://en.wikipedia.org/wiki/Hannibal",
+"https://en.wikipedia.org/wiki/Libyssa"
+]
+},
+{
+"id": "hannibal",
+"card": 6,
+"field": "title",
+"old": "Poison rather than Rome, or so it is said",
+"new": "Betrayed at the court of Bithynia",
+"why": "The old title stated the disputed poison story as fact.",
+"src": [
+"https://en.wikipedia.org/wiki/Hannibal"
+]
+},
+{
+"id": "cold-war-subs",
+"card": 4,
+"field": "top",
+"old": "The Soviet K-222 was the first submarine built with a titanium hull. On trials she reached 42 knots under water, about 78 kilometres an hour, and was the fastest submarine in the world.",
+"new": "The Soviet K-222 was the first submarine built with a titanium hull. In 1970 she reached 44.7 knots under water, about 83 kilometres an hour, the fastest any crewed submarine has gone.",
+"why": "42 knots was the first trial in 1969 at 90 per cent power. The record, set at full power in 1970, was 44.7 knots.",
+"src": [
+"https://en.wikipedia.org/wiki/Soviet_submarine_K-222"
+]
+},
+{
+"id": "soviet-afghan-war",
+"card": 3,
+"field": "bottom",
+"old": "On 3 November 1982 a fire inside the tunnel killed an estimated 64 Soviet soldiers and 112 Afghans.",
+"new": "On 3 November 1982 a disaster in the tunnel killed 64 Soviet soldiers and 112 Afghans by Soviet figures. Western reports put the toll as high as 2,700. Even the cause is disputed.",
+"why": "The low toll is the Soviet figure only, and Soviet army records say there was a collision and jam but no fire.",
+"src": [
+"https://en.wikipedia.org/wiki/1982_Salang_Tunnel_fire",
+"https://en.wikipedia.org/wiki/Salang_Tunnel"
+]
+},
+{
+"id": "soviet-afghan-war",
+"card": 3,
+"field": "title",
+"old": "The tunnel fire of 1982",
+"new": "The tunnel disaster of 1982",
+"why": "Soviet army records deny that there was a fire, so the title should not state one.",
+"src": [
+"https://en.wikipedia.org/wiki/1982_Salang_Tunnel_fire"
+]
+},
+{
+"id": "soviet-space",
+"card": 2,
+"field": "bottom",
+"old": "Some dogs flew more than once. Two of them, Belka and Strelka, were the first animals to survive a flight in orbit.",
+"new": "Some dogs flew more than once. Two of them, Belka and Strelka, were among the first animals to survive a flight in orbit.",
+"why": "They came back in 1960 with a rabbit and other animals aboard the same craft.",
+"src": [
+"https://en.wikipedia.org/wiki/List_of_individual_dogs",
+"https://en.wikipedia.org/wiki/Soviet_space_dogs"
+]
+},
+{
+"id": "praetorians",
+"card": 3,
+"field": "title",
+"old": "A fortress inside the city",
+"new": "One fortress for the whole Guard",
+"why": "The barracks stood just outside the city, not inside it.",
+"src": [
+"https://en.wikipedia.org/wiki/Castra_Praetoria"
+]
+},
+{
+"id": "praetorians",
+"card": 3,
+"field": "top",
+"old": "According to Tacitus, it was Sejanus who in AD 23 brought the scattered divisions of the Guard together in one barracks in Rome, the Castra Praetoria.",
+"new": "According to Tacitus, it was Sejanus who in AD 23 brought the scattered divisions of the Guard together in one barracks just outside Rome, the Castra Praetoria.",
+"why": "The barracks were built just outside the city of Rome.",
+"src": [
+"https://en.wikipedia.org/wiki/Castra_Praetoria"
+]
+},
+{
+"id": "siege-engines",
+"card": 2,
+"field": "bottom",
+"old": "The Rhodians flooded its path with water, mud and sewage. When the siege was lifted, they sold the abandoned engines and spent the money on the Colossus.",
+"new": "One Roman writer says the Rhodians stopped it by flooding its path with water, mud and sewage. When the siege was lifted, they sold the abandoned engines and spent the money on the Colossus.",
+"why": "The flooding is the version of Vitruvius. The other account has the tower withdrawn after its plates were knocked off.",
+"src": [
+"https://en.wikipedia.org/wiki/Helepolis"
+]
 }
 ]

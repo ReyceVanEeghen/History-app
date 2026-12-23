@@ -3478,5 +3478,55 @@
   "id": "warsaw-uprisings",
   "title": "Warsaw rose twice",
   "fact": "The doctor who stayed with the children"
+ },
+ {
+  "id": "magellan",
+  "title": "Magellan's crew, giants and lost ships",
+  "fact": "Left behind with a priest"
+ },
+ {
+  "id": "vasco-da-gama",
+  "title": "The people behind Vasco da Gama",
+  "fact": "Credited with someone else's voyage"
+ },
+ {
+  "id": "bounty-mutiny",
+  "title": "After the mutiny on the Bounty",
+  "fact": "The island where they burned the ship"
+ },
+ {
+  "id": "brunel",
+  "title": "Brunel's wins and flops",
+  "fact": "The father who worked from debtors' prison"
+ },
+ {
+  "id": "florence-nightingale",
+  "title": "Florence Nightingale's friends and rivals",
+  "fact": "The owl in her pocket"
+ },
+ {
+  "id": "dickens",
+  "title": "Charles Dickens at home",
+  "fact": "The raven that liked paint"
+ },
+ {
+  "id": "sherlock-holmes-conan-doyle",
+  "title": "Conan Doyle, the real detective",
+  "fact": "The surgeon who read strangers"
+ },
+ {
+  "id": "suez-canal",
+  "title": "How the Suez Canal got its start",
+  "fact": "The prophet who wanted a canal"
+ },
+ {
+  "id": "jack-the-ripper",
+  "title": "Whitechapel, 1888: the women's lives",
+  "fact": "The letter she wrote home"
+ },
+ {
+  "id": "great-stink-sewers",
+  "title": "Under London: the great sewers",
+  "fact": "Treasure hunters of the sewers"
  }
 ]
