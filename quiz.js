@@ -567,5 +567,15 @@ window.QUIZ = {
   "loyalists": ["What did Spain offer for William Bowles, besides 6,000 dollars?", "1,500 kegs of rum", "A sugar plantation", "A ship full of tobacco"],
   "louisiana-purchase": ["Where was Napoleon when his brothers argued with him over selling Louisiana?", "In the bath", "On horseback", "At the opera"],
   "shays-and-whiskey-rebellions": ["What did tax officials count to value a house in Pennsylvania in 1798?", "Its windows", "Its chimneys", "Its doors"],
-  "saratoga": ["Where did Baroness Riedesel shelter with her children at Saratoga?", "In a cellar", "Inside a church tower", "In a barn"]
+  "saratoga": ["Where did Baroness Riedesel shelter with her children at Saratoga?", "In a cellar", "Inside a church tower", "In a barn"],
+  "golden-horde": ["Which river divided the armies of Ivan III and Akhmat Khan in 1480?", "The Ugra", "The Volga", "The Dnieper"],
+  "mongol-army-methods": ["What new weapon helped end the siege of Xiangyang in 1273?", "The counterweight trebuchet", "The iron cannonball", "The armoured elephant"],
+  "mongol-queens": ["How many sons of Sorghaghtani Beki became rulers?", "Four", "One", "Seven"],
+  "baghdad-1258": ["What did Nasir al-Din al-Tusi persuade Hulegu to build at Maragheh?", "An observatory", "A paper mill", "A harbour"],
+  "mongol-messengers-and-karakorum": ["What poured from the silver tree at Karakorum?", "Drinks for the khan's guests", "Scented oil for lamps", "Gold coins for the poor"],
+  "first-crusade-jerusalem": ["How did Peter Bartholomew try to prove his relic was real?", "He walked through fire", "He swam the River Jordan", "He fasted for forty days"],
+  "richard-the-lionheart": ["Where did Richard the Lionheart marry Berengaria?", "Cyprus", "London", "Sicily"],
+  "fourth-crusade": ["Who led the Venetians on the Fourth Crusade?", "A blind, elderly doge", "A runaway monk", "The pope's nephew"],
+  "crusader-castles": ["How did miners force Margat to surrender in 1285?", "They tunnelled under it", "They poisoned the wells", "They blocked the harbour"],
+  "baldwin-the-leper-king": ["What first made Baldwin's tutor suspect he was ill?", "Scratches did not hurt him", "He could not sleep", "His hair turned white"]
 };
