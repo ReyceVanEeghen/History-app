@@ -4831,7 +4831,7 @@ window.TOPICS = [
         "William Howard Russell of The Times spent 22 months with the army in Crimea. His dispatches are regarded as the world's first war correspondence.",
         "He went on to report the Indian Rebellion, the American Civil War and the Franco-Prussian War."),
       card("Roger Fenton", "One of the first war photographers",
-        "In 1855 Roger Fenton took about 360 photographs of the war in Crimea. The best known shows an empty valley road scattered with cannonballs.",
+        "In 1855 Roger Fenton took more than 350 photographs of the war in Crimea. The best known shows an empty valley road scattered with cannonballs.",
         "He made two versions of it, one with cannonballs on the road and one without. People still argue about whether the famous one was arranged."),
       card("Florence Nightingale", "The nurse who fought with statistics",
         "Florence Nightingale ran the nursing of wounded soldiers at Constantinople and cut death rates by improving hygiene. She was also a statistician.",
@@ -4930,7 +4930,7 @@ window.TOPICS = [
         "About 650 Mexican soldiers were killed against 11 Texans. Mexico's president, Santa Anna, was captured the next day and ordered his army out of Texas."),
       card("Antonio López de Santa Anna", "The general's leg is still in Illinois",
         "At the Battle of Cerro Gordo in 1847, soldiers from Illinois surprised Santa Anna so suddenly that he rode off without his artificial leg. They kept it.",
-        "It is on display in a military museum in Springfield, Illinois. Santa Anna was president of Mexico several times between 1833 and 1855."),
+        "The Illinois State Military Museum still holds it, though it is no longer on display. Santa Anna was president of Mexico several times between 1833 and 1855."),
       card("Treaty of Guadalupe Hidalgo", "Mexico signed away half its land",
         "The treaty that ended the Mexican-American War in February 1848 handed 55 per cent of Mexico's territory to the United States, for 15 million dollars.",
         "Gold had been found in California nine days before it was signed. The land also became Nevada, Utah and most of Arizona.")
@@ -5159,7 +5159,7 @@ window.TOPICS = [
         "In 1881 King Kalākaua spent 281 days travelling around the globe, the first monarch ever to do so. He had been elected to the throne in 1874.",
         "Known as the Merrie Monarch, he sang and played the ukulele. Under him the hula, which had been banned in public, returned."),
       card("ʻIolani Palace", "America's only royal palace",
-        "ʻIolani Palace in Honolulu is the only royal palace on United States soil. In July 1886 it had the first electric lights in the kingdom.",
+        "ʻIolani Palace in Honolulu is the only royal palace on United States soil. King Kalākaua had it finished in 1882, at a cost of over $340,000.",
         "After the monarchy was overthrown in 1893 it served as the capitol building until 1969. It opened as a museum in 1978."),
       card("Liliʻuokalani", "The queen held in her own palace",
         "Liliʻuokalani, Hawaii's only reigning queen and its last monarch, was overthrown in January 1893 in a coup led by foreign residents and Hawaiian subjects of American descent.",
@@ -5347,7 +5347,7 @@ window.TOPICS = [
         "The Germans had left it empty. After the bombing their paratroopers dug into the ruins. Polish troops raised their flag there on 18 May."),
       card("Air raid on Bari", "The secret cargo at Bari",
         "On 2 December 1943 German bombers surprised the Italian port of Bari and sank 27 cargo and transport ships in about an hour.",
-        "One American ship carried a secret load of mustard gas, which leaked and killed. A doctor studying the dead saw that it destroyed white blood cells.")
+        "One American ship carried a secret load of mustard gas, which leaked and killed. A doctor treating the victims found that it badly disrupted the making of white blood cells.")
     ] },
 
   { id: "ww2-air-war", title: "The war in the air", era: "World War II", theme: "Heroes",
@@ -5358,9 +5358,9 @@ window.TOPICS = [
         "When he baled out over France in 1941 one leg stayed trapped in the aircraft. The Germans let an RAF bomber parachute in a replacement."),
       card("Doolittle Raid", "He expected a court martial",
         "On 18 April 1942 sixteen American army bombers took off from an aircraft carrier to bomb Tokyo, with no fighter escort and a plan to fly on to China.",
-        "Their leader, James Doolittle, thought he would be court-martialled. Japan's revenge fell on China, where reprisals killed at least 20,000 people."),
+        "Their leader, James Doolittle, thought he would be court-martialled. Japan's revenge fell on China, where as many as 250,000 people died in reprisals."),
       card("Night Witches", "The Night Witches",
-        "The Soviet 588th Night Bomber Regiment was made up of women, most in their late teens and early twenties. They cut their engines and glided in to bomb.",
+        "The Soviet 588th Night Bomber Regiment was made up of women, most in their late teens and early twenties. They idled their engines and glided in to bomb.",
         "Germans are said to have likened the sound to broomsticks. The regiment flew over 23,000 sorties, and until 1944 its crews carried no parachutes."),
       card("Operation Chastise", "The bombs that bounced",
         "On the night of 16 May 1943 the RAF's 617 Squadron attacked German dams with bombs built to bounce across the water. Two dams were breached.",

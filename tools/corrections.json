@@ -1954,5 +1954,72 @@
 "src": [
 "https://en.wikipedia.org/wiki/Guillaume_Le_Gentil"
 ]
+},
+{
+"id": "texas-mexican-war",
+"card": 5,
+"field": "bottom",
+"old": "It is on display in a military museum in Springfield, Illinois. Santa Anna was president of Mexico several times between 1833 and 1855.",
+"new": "The Illinois State Military Museum still holds it, though it is no longer on display. Santa Anna was president of Mexico several times between 1833 and 1855.",
+"why": "The leg is held by the museum but is no longer on display.",
+"src": [
+"https://en.wikipedia.org/wiki/Antonio_López_de_Santa_Anna"
+]
+},
+{
+"id": "north-africa-italy",
+"card": 6,
+"field": "bottom",
+"old": "One American ship carried a secret load of mustard gas, which leaked and killed. A doctor studying the dead saw that it destroyed white blood cells.",
+"new": "One American ship carried a secret load of mustard gas, which leaked and killed. A doctor treating the victims found that it badly disrupted the making of white blood cells.",
+"why": "Source says the gas severely affected the formation of white blood cells in the doctor's patients.",
+"src": [
+"https://en.wikipedia.org/wiki/Stewart_Francis_Alexander",
+"https://en.wikipedia.org/wiki/Air_raid_on_Bari"
+]
+},
+{
+"id": "ww2-air-war",
+"card": 2,
+"field": "bottom",
+"old": "Their leader, James Doolittle, thought he would be court-martialled. Japan's revenge fell on China, where reprisals killed at least 20,000 people.",
+"new": "Their leader, James Doolittle, thought he would be court-martialled. Japan's revenge fell on China, where as many as 250,000 people died in reprisals.",
+"why": "Estimate for the reprisals is as many as 250,000 dead, mostly civilians.",
+"src": [
+"https://en.wikipedia.org/wiki/Zhejiang-Jiangxi_campaign"
+]
+},
+{
+"id": "ww2-air-war",
+"card": 3,
+"field": "top",
+"old": "The Soviet 588th Night Bomber Regiment was made up of women, most in their late teens and early twenties. They cut their engines and glided in to bomb.",
+"new": "The Soviet 588th Night Bomber Regiment was made up of women, most in their late teens and early twenties. They idled their engines and glided in to bomb.",
+"why": "The engines were idled, not cut.",
+"src": [
+"https://en.wikipedia.org/wiki/Night_Witches"
+]
+},
+{
+"id": "hawaii-kingdom",
+"card": 5,
+"field": "top",
+"old": "ʻIolani Palace in Honolulu is the only royal palace on United States soil. In July 1886 it had the first electric lights in the kingdom.",
+"new": "ʻIolani Palace in Honolulu is the only royal palace on United States soil. King Kalākaua had it finished in 1882, at a cost of over $340,000.",
+"why": "The electric light claim was searched for and could not be supported; replaced with a sourced fact.",
+"src": [
+"https://en.wikipedia.org/wiki/ʻIolani_Palace"
+]
+},
+{
+"id": "crimean-war",
+"card": 3,
+"field": "top",
+"old": "In 1855 Roger Fenton took about 360 photographs of the war in Crimea. The best known shows an empty valley road scattered with cannonballs.",
+"new": "In 1855 Roger Fenton took more than 350 photographs of the war in Crimea. The best known shows an empty valley road scattered with cannonballs.",
+"why": "Source says more than 350 usable large negatives.",
+"src": [
+"https://en.wikipedia.org/wiki/Roger_Fenton"
+]
 }
 ]
