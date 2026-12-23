@@ -18546,7 +18546,7 @@ window.TOPICS = [
         "A supporter unrolled it across the floor of Parliament. That year New Zealand became the first country where all women could vote."),
       card("Sālote Tupou III", "The queen who rode in the rain",
         "At Queen Elizabeth's coronation in London in June 1953 it poured with rain, and the guests' carriages were covered.",
-        "Queen Sālote of Tonga kept hers open, smiling and waving, soaked to the skin. The crowd loved her for it, and so did the newspapers."),
+        "Queen Sālote of Tonga kept hers open, smiling and waving, soaked to the skin. The crowd loved her for it."),
       card("Sinking of the Rainbow Warrior", "French spies who posed as honeymooners",
         "In July 1985 bombs sank the Greenpeace ship Rainbow Warrior in Auckland. It had been going to protest at French nuclear tests. A photographer drowned.",
         "New Zealand police caught two French agents posing as a newly married couple. France admitted it two months later.")
