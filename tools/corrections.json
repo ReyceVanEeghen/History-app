@@ -5845,5 +5845,108 @@
 "https://en.wikipedia.org/wiki/Republic_of_Sal%C3%A9",
 "https://en.wikipedia.org/wiki/Jan_Janszoon"
 ]
+},
+{
+"id": "spice-islands",
+"card": 1,
+"field": "top",
+"old": "Until the mid-1800s the world's only source of nutmeg was the Banda Islands, ten small volcanic islands in Indonesia with about 172 square kilometres of land between them.",
+"new": "Until the mid-1800s the world's only source of nutmeg was the Banda Islands, a group of ten small volcanic islands in the Banda Sea, in what is now Indonesia.",
+"why": "The area does not hold up: Wikipedia's box says 172 sq km, but Oxford's atlas editor gives 17 square miles, about 44 sq km. Figure dropped.",
+"src": [
+"https://en.wikipedia.org/wiki/Banda_Islands",
+"https://blog.oup.com/2007/07/banda_islands/"
+]
+},
+{
+"id": "spice-islands",
+"card": 3,
+"field": "top",
+"old": "Fort Tolukko went up on the clove island of Ternate in 1522. At different times it was held by the Portuguese, the local sultanate, the Dutch, the British and the Spanish.",
+"new": "Fort Tolukko stands on the clove island of Ternate. Accounts date it to 1522 or to 1611. It is said to have been held at various times by the Portuguese, the local sultanate, the Dutch, the British and Spain.",
+"why": "The article contradicts itself: its introduction says 1522, but its history gives that date to another fort and has the Spanish building this one in 1611.",
+"src": [
+"https://en.wikipedia.org/wiki/Fort_Tolukko"
+]
+},
+{
+"id": "mauryas",
+"card": 4,
+"field": "top",
+"old": "The script of the edicts, Brahmi, was deciphered by James Prinsep, an Englishman whose job was testing metal at the mint in Benares.",
+"new": "The script of the edicts, Brahmi, was deciphered in the 1830s by James Prinsep, an Englishman whose job was testing metal at the mint in Calcutta.",
+"why": "Prinsep left the Benares mint in 1830. He was assay master at the Calcutta mint when he published the decipherment in 1836 to 1838.",
+"src": [
+"https://en.wikipedia.org/wiki/James_Prinsep"
+]
+},
+{
+"id": "machiavelli",
+"card": 2,
+"field": "bottom",
+"old": "Machiavelli wrote about her. Cesare Borgia took her prisoner after she stood up to him. Late in life she told a monk that if she wrote it all down, she would shock the world.",
+"new": "Machiavelli wrote about her. Cesare Borgia took her prisoner after she stood up to him. Late in life she is said to have told a monk that if she wrote it all down, she would shock the world.",
+"why": "The saying is marked as unsourced on Wikipedia, and National Geographic's life of her does not carry it.",
+"src": [
+"https://en.wikipedia.org/wiki/Caterina_Sforza",
+"https://www.nationalgeographic.com/history/history-magazine/article/caterina-sforza"
+]
+},
+{
+"id": "gutenberg",
+"card": 5,
+"field": "top",
+"old": "Johannes Trithemius was a German abbot who built his library up from about 50 books to over 2,000. In about 1499 he wrote a book that seemed to be about sending messages by spirits.",
+"new": "Johannes Trithemius was a German abbot who built his abbey's library up to about 2,000 books. In about 1499 he wrote a book that seemed to be about sending messages by spirits.",
+"why": "The starting figure of 50 is marked as unsourced on Wikipedia. The Catholic Encyclopedia gives about 2,000 at the end.",
+"src": [
+"https://en.wikipedia.org/wiki/Johannes_Trithemius",
+"https://www.newadvent.org/cathen/15062a.htm"
+]
+},
+{
+"id": "galileo",
+"card": 1,
+"field": "top",
+"old": "Galileo's father Vincenzo was a lute player. He filled a room with strings and hung weights on them to see how the notes changed. The old rule about string tension turned out to be wrong.",
+"new": "Galileo's father Vincenzo was a lute player. He is said to have filled a room with strings and hung weights on them to see how the notes changed. The old rule about string tension turned out to be wrong.",
+"why": "The room of weighted strings is marked as unsourced on Wikipedia. It rests on what Galileo is said to have told his biographer.",
+"src": [
+"https://en.wikipedia.org/wiki/Vincenzo_Galilei"
+]
+},
+{
+"id": "galileo",
+"card": 1,
+"field": "bottom",
+"old": "Galileo helped, and later said that this was where he learned to test things by measuring them. The painting shows a lute player of the next generation.",
+"new": "Galileo helped, and the story goes that this was where he learned to test things by measuring them. The painting shows a lute player of the next generation.",
+"why": "Same unsourced passage. That Galileo helped with the string research is stated separately.",
+"src": [
+"https://en.wikipedia.org/wiki/Vincenzo_Galilei"
+]
+},
+{
+"id": "singapore-1942",
+"card": 6,
+"field": "bottom",
+"old": "With limpet mines they sank three ships and damaged three more. The Krait is on display at the Australian National Maritime Museum in Sydney.",
+"new": "With limpet mines they sank or damaged at least six ships. The Krait is on display at the Australian National Maritime Museum in Sydney.",
+"why": "Accounts differ: the article on the raid says three sunk and three damaged, the article on the boat says seven sunk.",
+"src": [
+"https://en.wikipedia.org/wiki/Operation_Jaywick",
+"https://en.wikipedia.org/wiki/MV_Krait"
+]
+},
+{
+"id": "ronin-47",
+"card": 5,
+"field": "top",
+"old": "In 1871 a British diplomat, A. B. Mitford, published Tales of Old Japan. It includes The Forty-Seven Rōnin, and is credited with first making the story widely known in the West.",
+"new": "In 1871 a British diplomat, A. B. Mitford, published Tales of Old Japan. It includes The Forty-Seven Rōnin, and helped to carry the story to readers in the West.",
+"why": "that he was the first to make it widely known could not be confirmed",
+"src": [
+"https://en.wikipedia.org/wiki/Bertram_Freeman-Mitford,_1st_Baron_Redesdale"
+]
 }
 ]
