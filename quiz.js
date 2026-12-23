@@ -647,5 +647,15 @@ window.QUIZ = {
   "narmer-first-pharaohs": ["What did archaeologists find buried in the desert at Abydos?", "Fourteen ships", "A stone lighthouse", "A herd of elephants"],
   "hammurabi": ["Who carried Hammurabi's law stone off to Susa?", "A king of Elam", "A French engineer", "Alexander the Great"],
   "gilgamesh": ["What was George Smith's trade before he read the Gilgamesh tablets?", "Banknote engraver", "Ship's surgeon", "Clock maker"],
-  "royal-tombs-of-ur": ["How did Leonard Woolley recover the shape of a rotted lyre?", "He filled the hollow with plaster", "He froze the soil", "He copied an old painting"]
+  "royal-tombs-of-ur": ["How did Leonard Woolley recover the shape of a rotted lyre?", "He filled the hollow with plaster", "He froze the soil", "He copied an old painting"],
+  "great-zimbabwe": ["What did South Africa receive when it returned four Zimbabwe birds in 1981?", "A collection of insects", "A chest of gold coins", "A herd of white rhinos"],
+  "aksum": ["What symbol did King Ezana put on Aksum's coins in the 300s?", "A Christian cross", "A roaring lion", "A sailing ship"],
+  "lalibela": ["What is said to have swarmed around the baby King Lalibela?", "Bees", "White doves", "Butterflies"],
+  "benin-bronzes": ["Which Benin bronze did Jesus College, Cambridge hand back in 2021?", "A cockerel", "A leopard", "A crocodile"],
+  "asante-golden-stool": ["What must never happen to the Asante Golden Stool?", "It must not touch the ground", "It must not be polished", "It must not face the sun"],
+  "shaka-zulu": ["Who played King Cetshwayo in the 1964 film Zulu?", "His great-grandson", "A Welsh rugby player", "The film's director"],
+  "timbuktu-manuscripts": ["What had Alexander Gordon Laing done two days before he left for Timbuktu?", "Got married", "Fought a duel", "Buried his father"],
+  "dahomey-warriors": ["What did King Béhanzin do as French troops neared Abomey in 1892?", "He set fire to the city", "He flooded the roads", "He fled dressed as a monk"],
+  "queen-nzinga": ["What did the Portuguese demand in 1656 for freeing Nzinga's sister?", "130 enslaved people", "A fleet of ships", "A silver mine"],
+  "nok-and-ife-art": ["What was the ancient Nok head doing when it was found in a yam field?", "Serving as a scarecrow's head", "Propping open a gate", "Holding seeds"]
 };
