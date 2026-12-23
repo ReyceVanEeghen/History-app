@@ -12,6 +12,9 @@
 window.HL_CONFIG = {
   supabaseUrl: "",
   supabaseKey: "",
+  // "Forgot your password?" needs an email to be sent. Set this to true once a sender address of your own is
+  // connected in Supabase (Authentication > Emails > SMTP Settings). Until then the link stays hidden.
+  resetEmails: false,
   siteUrl: "https://historyapp-three.vercel.app/",
   downloadUrl: "",
   contactEmail: "support@vaneeghen.co",

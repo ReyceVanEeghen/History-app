@@ -287,6 +287,8 @@ a.btn { display: inline-flex; align-items: center; text-decoration: none; }
 .sheet h2 { font-size: 26px; line-height: 1.12; font-weight: 500; letter-spacing: -0.01em; text-wrap: balance; outline: none; }
 .sheet-lede { color: var(--muted); max-width: 38ch; text-wrap: pretty; overflow-wrap: anywhere; }
 .sheet-error { color: #8A1C1C; }
+.sheet-done { color: #2F5B34; }
+.sheet form [hidden] { display: none; }
 .sheet .btn { width: 100%; justify-content: center; }
 .sheet .btn[disabled] { opacity: 0.6; }
 .check { display: flex; align-items: center; gap: 10px; min-height: 44px; font-size: 16px; color: var(--muted); }

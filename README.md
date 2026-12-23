@@ -53,7 +53,15 @@ With accounts on, tapping Save while signed out opens the account sheet (create 
 
 People can delete their account from the You page; that calls the `delete_my_account` function in `supabase/schema.sql`.
 
-Still to do: "Forgot password". It needs an email, so it waits until a custom sender address is connected in Supabase (Authentication > Emails > SMTP Settings). Before an App Store release it also needs `contactEmail` in `config.js` and a native shell (Capacitor) around the site.
+"Forgot your password?" is built but hidden, because it has to send an email. To show it:
+
+1. In Supabase, connect a sender address of your own (Authentication > Emails > SMTP Settings), so the email comes from you and not from Supabase.
+2. In Authentication > URL Configuration, add the address in `siteUrl` to the allowed redirect URLs. The link in the email opens there and asks for the new password.
+3. Set `resetEmails: true` in `config.js`.
+
+"Confirm email" can stay off. If you turn it on later, the app already handles it.
+
+People are asked to make an account the first time they tap Save, and can choose "Save on this phone only" instead. Apple can reject an app that insists on an account for something that works without one, so keep that choice.
 
 ## The phone app
 

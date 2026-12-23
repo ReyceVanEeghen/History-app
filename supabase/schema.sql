@@ -1,5 +1,5 @@
 -- History Lane: one row per account holding what that person has saved, finished and read.
--- Run this once in the Supabase SQL editor.
+-- Run this in the Supabase SQL editor. It is safe to run again.
 
 create table if not exists public.progress (
   user_id    uuid primary key references auth.users (id) on delete cascade,
@@ -11,10 +11,23 @@ create table if not exists public.progress (
 
 alter table public.progress enable row level security;
 
+-- Only signed-in people touch this table; a visitor who is not signed in gets nothing.
+revoke all on public.progress from public, anon;
+grant select, insert, update, delete on public.progress to authenticated;
+
+-- A row can only grow so far, so nobody can use it as free storage.
+alter table public.progress drop constraint if exists progress_size;
+alter table public.progress add constraint progress_size
+  check (cardinality(saved) <= 5000 and cardinality(done) <= 5000 and pg_column_size(seen) <= 400000);
+
 -- Each person can read and write their own row, and nobody else's.
+drop policy if exists "read own progress" on public.progress;
 create policy "read own progress"   on public.progress for select using (auth.uid() = user_id);
+drop policy if exists "insert own progress" on public.progress;
 create policy "insert own progress" on public.progress for insert with check (auth.uid() = user_id);
+drop policy if exists "update own progress" on public.progress;
 create policy "update own progress" on public.progress for update using (auth.uid() = user_id) with check (auth.uid() = user_id);
+drop policy if exists "delete own progress" on public.progress;
 create policy "delete own progress" on public.progress for delete using (auth.uid() = user_id);
 
 -- Lets a signed-in person delete their own account from inside the app (Apple requires this).

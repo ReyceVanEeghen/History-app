@@ -17,6 +17,9 @@
 
   const APP = window.APP_NAME || "History Lane";
   document.title = APP;
+  // A link from one of our emails carries a short-lived key after the #. Take it out of the address before anything else looks.
+  const mailed = /[#&](access_token|error_code)=/.test(location.hash) ? new URLSearchParams(location.hash.slice(1)) : null;
+  if (mailed) history.replaceState(null, "", location.pathname + location.search + "#feed");
   const reduced = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
   const moves = () => window.gsap && !reduced();
   const NS = "http://www.w3.org/2000/svg";
@@ -409,7 +412,7 @@
       if (on) { const c = document.createElementNS(NS, "svg"), p = document.createElementNS(NS, "path"); c.setAttribute("viewBox", "0 0 16 16"); c.setAttribute("aria-hidden", "true"); p.setAttribute("d", "M3 8.5l3.2 3.2L13 4.8"); p.setAttribute("pathLength", "1"); c.append(p); label.prepend(c); }
     };
     painters.push(paintSave);
-    save.onclick = () => (accountsOn && !session && !saved.has(t.id) ? askSignIn("save this", toggleSave) : toggleSave());
+    save.onclick = () => (accountsOn && !session && !saved.has(t.id) && !store.get("phone-only", false) ? askSignIn("save this", toggleSave) : toggleSave());
     const toggleSave = () => {
       saved.has(t.id) ? saved.delete(t.id) : saved.add(t.id); store.set("saved", [...saved]); changed();
       const on = saved.has(t.id);
@@ -874,96 +877,153 @@
     session = { access: d.access_token, refresh: d.refresh_token, until: Date.now() + (d.expires_in || 3600) * 1000, email: u.email || (session && session.email), id: u.id || (session && session.id) };
     store.set("session", session);
   }
-  function dropSession() { session = null; store.set("session", null); repaint(); }
+  function dropSession() { session = null; clearTimeout(pushTimer); store.set("session", null); repaint(); }
   // a working access token, renewed when it is about to run out
+  let renewing = null;
   async function token() {
     if (!session) return null;
     if (Date.now() < session.until - 60000) return session.access;
-    try { keepSession(await call("/auth/v1/token?grant_type=refresh_token", { method: "POST", body: { refresh_token: session.refresh } })); return session.access; }
-    catch (e) { if (e.status >= 400 && e.status < 500) dropSession(); return null; }
+    if (!renewing) renewing = call("/auth/v1/token?grant_type=refresh_token", { method: "POST", body: { refresh_token: session.refresh } })
+      .then((d) => { if (!session) return null; keepSession(d); return session.access; })
+      .catch((e) => { if ([400, 401, 403].includes(e.status)) dropSession(); return null; }) // only when the server says the key is no good
+      .finally(() => { renewing = null; });
+    return renewing;
   }
   // Send this device's copy to the account.
+  let edits = 0, pushTimer = 0;
   async function push() {
-    const t = await token(); if (!t) return;
+    const t = await token(); if (!t) return false;
+    const n = edits;
     await call("/rest/v1/progress?on_conflict=user_id", { method: "POST", headers: { Prefer: "resolution=merge-duplicates,return=minimal" },
       body: { user_id: session.id, saved: [...saved], done: [...done], seen, updated_at: new Date().toISOString() } }, t);
-    store.set("dirty", false);
+    if (n === edits) store.set("dirty", false); // something changed while this was on its way: it still needs sending
+    return true;
   }
+  function empty() { saved.clear(); done.clear(); Object.keys(seen).forEach((k) => delete seen[k]); }
+  function keepLocal() { store.set("saved", [...saved]); store.set("done", [...done]); store.set("seen", seen); }
   // Fetch the account's copy. On sign-in the two are combined, so nothing saved before signing in is lost;
-  // after that the account's copy replaces this device's.
+  // after that the account's copy replaces this device's, unless something here has not been sent yet.
+  // A copy that belongs to somebody else (a shared phone) is never mixed into this account.
   async function pull(combine) {
     const t = await token(); if (!t) return;
-    const rows = await call("/rest/v1/progress?select=saved,done,seen&user_id=eq." + encodeURIComponent(session.id), {}, t), mine = rows && rows[0];
+    const n = edits, me = session.id, rows = await call("/rest/v1/progress?select=saved,done,seen&user_id=eq." + encodeURIComponent(me), {}, t), mine = rows && rows[0];
+    if (!session || session.id !== me) return;
+    const owner = store.get("owner", null), other = !!owner && owner !== me;
+    if (edits !== n) combine = true;
+    if (other || (mine && !combine)) empty();
     if (mine) {
-      if (!combine) { saved.clear(); done.clear(); Object.keys(seen).forEach((k) => delete seen[k]); }
       (mine.saved || []).forEach((id) => saved.add(id)); (mine.done || []).forEach((id) => done.add(id));
       Object.entries(mine.seen || {}).forEach(([id, v]) => { if (v && typeof v.n === "number" && !(seen[id] && seen[id].n >= v.n)) seen[id] = { n: v.n, at: v.at || 0 }; });
-      store.set("saved", [...saved]); store.set("done", [...done]); store.set("seen", seen);
     }
-    if (combine || !mine) await push();
+    store.set("owner", me); keepLocal();
     repaint();
+    if (combine || !mine) await push();
   }
-  let pushTimer = 0;
-  function changed() { if (!session) return; store.set("dirty", true); clearTimeout(pushTimer); pushTimer = setTimeout(() => push().catch(() => {}), 1200); }
+  function changed() { if (!session) return; edits++; store.set("dirty", true); clearTimeout(pushTimer); pushTimer = setTimeout(() => push().catch(() => {}), 1200); }
 
-  // the account sheet: create an account or sign in with an email and a password
-  const sheet = $("signin"), form = $("signin-form"), delForm = $("delete-form");
-  let afterSignIn = null, creating = true, reason = "";
+  // the account sheet: create an account, sign in, ask for a reset link, or choose a new password
+  const sheet = $("signin"), form = $("signin-form"), delForm = $("delete-form"), newForm = $("newpass-form");
+  const resets = accountsOn && CFG.resetEmails === true; // needs a sender address set up in Supabase
+  let afterSignIn = null, mode = "create", reason = "", resetKey = ""; // mode: create, in, forgot
   const say = (id, text) => { const n = $(id); n.textContent = text || ""; n.hidden = !text; };
   const problem = (e) => {
     const code = (e.body && (e.body.error_code || e.body.code)) || "", msg = String(e.message || "").toLowerCase();
     if (!e.status) return "Could not reach the server. Check your connection and try again.";
     if (e.status === 429) return "Too many tries. Wait a minute, then try again.";
-    if (code === "user_already_exists" || msg.includes("already registered")) return "There is already an account with this email. Choose “I already have an account” to sign in.";
-    if (code === "weak_password" || msg.includes("password should")) return "That password is too easy to guess. Use 8 characters or more.";
+    if (e.status >= 500) return "The server is having trouble. Try again in a few minutes.";
+    if (code === "user_already_exists" || code === "email_exists" || msg.includes("already registered")) return "There is already an account with this email. Choose \u201CI already have an account\u201D to sign in.";
+    if (code === "same_password") return "That is your old password. Choose a new one.";
+    if (code === "weak_password" || msg.includes("password should")) return "That password is too easy to guess. Try a longer one.";
+    if (code === "email_not_confirmed") return "This account still needs confirming. Open the link in the email we sent you, then sign in.";
     if (code === "invalid_credentials" || msg.includes("invalid login")) return "That email and password do not match an account. Check both and try again.";
-    return creating ? "The account could not be created. Check the email address and try again." : "Sign-in did not work. Check your email and password and try again.";
+    return mode === "create" ? "The account could not be created. Check the email address and try again." : "That did not work. Check what you typed and try again.";
   };
   const busy = (btn, on, label) => { btn.disabled = on; btn.textContent = label; };
+  const only = (f) => [form, delForm, newForm].forEach((n) => { n.hidden = n !== f; });
   function paintSheet() {
-    form.hidden = false; delForm.hidden = true; say("signin-error");
-    $("signin-title").textContent = creating ? (reason ? "Create an account to " + reason : "Create an account") : (reason ? "Sign in to " + reason : "Sign in");
-    $("signin-pass-label").textContent = creating ? "Choose a password (8 characters or more)" : "Password";
-    $("signin-pass").autocomplete = creating ? "new-password" : "current-password";
-    $("signin-go").textContent = creating ? "Create account" : "Sign in";
-    $("signin-switch").textContent = creating ? "I already have an account" : "I need to create an account";
+    only(form); say("signin-error"); say("signin-done");
+    const make = mode === "create", lost = mode === "forgot";
+    $("signin-title").textContent = lost ? "Forgot your password?" : (make ? "Create an account" : "Sign in") + (reason ? " to " + reason : "");
+    $("signin-lede").textContent = lost ? "Enter your email and we will send you a link to choose a new one." : "Your saved topics, badges and reading log stay with your account, on any phone.";
+    $("signin-pass-row").hidden = $("signin-show-row").hidden = lost;
+    $("signin-pass-label").textContent = make ? "Choose a password (8 characters or more)" : "Password";
+    $("signin-pass").autocomplete = make ? "new-password" : "current-password";
+    $("signin-agree").hidden = !make;
+    $("signin-go").hidden = false; $("signin-go").textContent = lost ? "Send the link" : make ? "Create account" : "Sign in";
+    $("signin-forgot").hidden = mode !== "in" || !resets;
+    $("signin-switch").textContent = lost ? "Back to sign in" : make ? "I already have an account" : "I need to create an account";
+    $("signin-close").textContent = afterSignIn ? "Save on this phone only" : "Not now";
   }
   // The slide-up is done in CSS. GSAP re-attaches an element to measure it, which would drop a dialog out of its modal state.
   const openSheet = () => { if (!sheet.open) { if (sheet.showModal) sheet.showModal(); else sheet.setAttribute("open", ""); } };
-  function askSignIn(why, then) { afterSignIn = then || null; reason = why || ""; creating = !store.get("had-account", false); $("signin-pass").value = ""; paintSheet(); openSheet(); }
+  const label = (id) => sheet.setAttribute("aria-labelledby", id);
+  function askSignIn(why, then) { afterSignIn = then || null; reason = why || ""; mode = store.get("had-account", false) ? "in" : "create"; $("signin-pass").value = ""; label("signin-title"); paintSheet(); openSheet(); }
   const closeSheet = () => { if (sheet.close) sheet.close(); else sheet.removeAttribute("open"); };
-  sheet.addEventListener("close", () => { afterSignIn = null; });
+  sheet.addEventListener("close", () => { afterSignIn = null; resetKey = ""; $("signin-pass").value = $("newpass").value = ""; $("signin-show").checked = false; $("signin-pass").type = "password"; });
   sheet.addEventListener("click", (e) => { if (e.target === sheet) closeSheet(); }); // a tap on the dimmed area
-  $("signin-close").onclick = closeSheet;
-  $("signin-switch").onclick = () => { creating = !creating; paintSheet(); $("signin-address").focus(); };
+  // Nobody has to make an account to save: this keeps it on the phone, and Save stops asking.
+  $("signin-close").onclick = () => { const then = afterSignIn; closeSheet(); if (then) { store.set("phone-only", true); then(); toast("Saved on this phone. You can make an account later, on the You page."); } };
+  $("signin-switch").onclick = () => { mode = mode === "in" ? "create" : "in"; paintSheet(); $("signin-address").focus(); };
+  $("signin-forgot").onclick = () => { mode = "forgot"; paintSheet(); $("signin-address").focus(); };
   $("signin-show").onchange = (e) => { $("signin-pass").type = e.target.checked ? "text" : "password"; };
   form.addEventListener("submit", async (e) => {
     e.preventDefault();
-    const address = $("signin-address").value.trim(), pass = $("signin-pass").value, btn = $("signin-go"), label = btn.textContent;
+    const address = $("signin-address").value.trim(), pass = $("signin-pass").value, btn = $("signin-go"), words = btn.textContent, now = mode;
+    if (btn.disabled) return;
     if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(address)) { say("signin-error", "That does not look like an email address. Check it and try again."); return $("signin-address").focus(); }
-    if (creating && pass.length < 8) { say("signin-error", "Use a password of 8 characters or more."); return $("signin-pass").focus(); }
-    if (!pass) { say("signin-error", "Enter your password."); return $("signin-pass").focus(); }
-    say("signin-error"); busy(btn, true, creating ? "Creating account…" : "Signing in…");
+    if (now === "create" && pass.length < 8) { say("signin-error", "Use a password of 8 characters or more."); return $("signin-pass").focus(); }
+    if (now === "in" && !pass) { say("signin-error", "Enter your password."); return $("signin-pass").focus(); }
+    say("signin-error"); busy(btn, true, now === "create" ? "Creating account\u2026" : now === "in" ? "Signing in\u2026" : "Sending\u2026");
     try {
-      const d = await call(creating ? "/auth/v1/signup" : "/auth/v1/token?grant_type=password", { method: "POST", body: { email: address, password: pass } });
-      if (!d || !d.access_token) throw Object.assign(new Error("confirm"), { status: 200, confirm: true });
-      keepSession(d); store.set("had-account", true);
-      const then = afterSignIn; closeSheet(); $("signin-pass").value = "";
+      if (now === "forgot") {
+        await call("/auth/v1/recover?redirect_to=" + encodeURIComponent(CFG.siteUrl || location.origin + location.pathname), { method: "POST", body: { email: address } });
+        // the same words whether or not there is an account, so nobody can use this to find out who has one
+        say("signin-done", "If there is an account for " + address + ", a link is on its way. It can take a few minutes. Check your junk folder too.");
+        busy(btn, false, words); btn.hidden = true; return;
+      }
+      const d = await call(now === "create" ? "/auth/v1/signup" : "/auth/v1/token?grant_type=password", { method: "POST", body: { email: address, password: pass } });
+      if (!d || !d.access_token) { store.set("had-account", true); mode = "in"; busy(btn, false, words); paintSheet(); say("signin-done", "Almost done. Open the link in the email we sent to " + address + ", then sign in here."); return; }
+      keepSession(d); store.set("had-account", true); store.set("phone-only", false);
+      const then = afterSignIn; closeSheet();
       await pull(true).catch(() => {});
       if (then) then();
-      repaint();
-    } catch (err) {
-      say("signin-error", err.confirm ? "Your account was created, but it needs confirming by email before you can sign in. Check your inbox." : problem(err));
-    }
-    busy(btn, false, label);
+      repaint(); toast(then ? "Signed in and saved." : "Signed in as " + session.email + ".");
+    } catch (err) { say("signin-error", problem(err)); }
+    busy(btn, false, words);
   });
-  $("account-action").onclick = () => {
+  $("account-action").onclick = async () => {
     if (!session) return askSignIn("", null);
-    const t = session.access; call("/auth/v1/logout", { method: "POST" }, t).catch(() => {});
-    dropSession();
+    const btn = $("account-action"); busy(btn, true, "Signing out\u2026");
+    if (store.get("dirty", false)) await push().catch(() => {}); // send the last change first
+    const t = session && session.access; if (t) call("/auth/v1/logout?scope=local", { method: "POST" }, t).catch(() => {});
+    btn.disabled = false; dropSession(); toast("Signed out. What you saved is still on this phone.");
   };
+  // Back from one of our emails: choose a new password, or be told the address is confirmed, or that the link is too old.
+  async function fromEmail() {
+    if (!mailed || !accountsOn) return;
+    const type = mailed.get("type"), key = mailed.get("access_token");
+    if (!key) { askSignIn("", null); mode = resets ? "forgot" : "in"; paintSheet(); return say("signin-error", "That link has expired or was already used." + (resets ? " Ask for a new one." : "")); }
+    if (type !== "recovery") { askSignIn("", null); mode = "in"; paintSheet(); return say("signin-done", "Your email address is confirmed. Sign in to carry on."); }
+    resetKey = key; label("newpass-title"); only(newForm); say("newpass-error"); openSheet(); $("newpass-title").focus();
+    try { const u = await call("/auth/v1/user", {}, key); $("newpass-lede").textContent = "For " + u.email + "."; $("newpass-user").value = u.email; }
+    catch (err) { if (err.status) { closeSheet(); askSignIn("", null); mode = resets ? "forgot" : "in"; paintSheet(); say("signin-error", "That link has expired or was already used." + (resets ? " Ask for a new one." : "")); } }
+  }
+  newForm.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const pass = $("newpass").value, btn = $("newpass-go"); if (btn.disabled) return;
+    if (pass.length < 8) { say("newpass-error", "Use a password of 8 characters or more."); return $("newpass").focus(); }
+    say("newpass-error"); busy(btn, true, "Saving\u2026");
+    try {
+      const u = await call("/auth/v1/user", { method: "PUT", body: { password: pass } }, resetKey);
+      call("/auth/v1/logout?scope=global", { method: "POST" }, resetKey).catch(() => {}); // a reset signs every device out
+      if (session) dropSession();
+      closeSheet(); store.set("had-account", true); askSignIn("", null); mode = "in"; paintSheet(); $("signin-address").value = (u && u.email) || ""; say("signin-done", "Your new password is set. Sign in with it.");
+    } catch (err) { say("newpass-error", err.status === 401 || err.status === 403 ? "That link has expired. Ask for a new one." : problem(err)); }
+    busy(btn, false, "Save the new password");
+  });
+  $("newpass-cancel").onclick = closeSheet;
   // deleting the account: asks first, then removes the account and its data on the server
-  $("account-delete").onclick = () => { form.hidden = true; delForm.hidden = false; say("delete-error"); openSheet(); $("delete-title").focus(); };
+  $("account-delete").onclick = () => { only(delForm); label("delete-title"); say("delete-error"); openSheet(); $("delete-title").focus(); };
   $("delete-cancel").onclick = closeSheet;
   delForm.addEventListener("submit", async (e) => {
     e.preventDefault();
@@ -972,14 +1032,13 @@
       const t = await token(); if (!t) throw new Error("signed out");
       await call("/rest/v1/rpc/delete_my_account", { method: "POST", body: {} }, t);
       // what was kept with the account is cleared from this device too
-      saved.clear(); done.clear(); Object.keys(seen).forEach((k) => delete seen[k]);
-      store.set("saved", []); store.set("done", []); store.set("seen", {}); store.set("dirty", false); store.set("had-account", false);
-      closeSheet(); dropSession();
-    } catch (err) { say("delete-error", err.status ? "The account could not be deleted. Try again in a moment." : "Could not reach the server. Check your connection and try again."); }
+      empty(); keepLocal(); store.set("dirty", false); store.set("had-account", false); store.set("owner", null);
+      closeSheet(); dropSession(); toast("Your account has been deleted.");
+    } catch (err) { say("delete-error", err.message === "signed out" ? "You have been signed out. Sign in again to delete your account." : err.status ? "The account could not be deleted. Try again in a moment." : "Could not reach the server. Check your connection and try again."); }
     busy(btn, false, "Delete my account");
   });
-  // On opening the app while signed in: send anything not yet sent, otherwise fetch the account's copy.
-  function startAccount() { if (session) (store.get("dirty", false) ? push() : pull(false)).catch(() => {}); }
+  // On opening the app while signed in: fetch the account's copy, combined with anything here not sent yet.
+  function startAccount() { fromEmail(); if (session) pull(store.get("dirty", false)).catch(() => {}); }
 
   // ---------- subscription ----------
   // Off until config.js holds a RevenueCat key, and only inside the phone app: Apple and Google take the payment,
