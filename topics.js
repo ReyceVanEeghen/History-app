@@ -16582,7 +16582,6 @@ const PHOTOS = {
   "Burke and Wills expedition": "Robert O'Hara Burke",
   "Indian Rebellion of 1857": "Siege of Delhi",
   "Battle of Kursk": "Operation Citadel",
-  "Fort Douaumont": "Douaumont Ossuary",
   "Czechoslovak Legion": "Revolt of the Czechoslovak Legion",
   "Potemkin village": "Grigory Potemkin",
   "Haemophilia in European royalty": "Prince Leopold, Duke of Albany"
