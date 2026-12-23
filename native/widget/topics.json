@@ -3378,5 +3378,55 @@
   "id": "admiral-yi",
   "title": "Admiral Yi, the man they broke twice",
   "fact": "He failed the test with a broken leg"
+ },
+ {
+  "id": "michelangelo",
+  "title": "Michelangelo, forger with a broken nose",
+  "fact": "He faked an ancient statue"
+ },
+ {
+  "id": "caravaggio",
+  "title": "Caravaggio, cheats, rivals and thieves",
+  "fact": "The cheats who vanished for 90 years"
+ },
+ {
+  "id": "machiavelli",
+  "title": "Machiavelli and the people he watched",
+  "fact": "The friar who burned the finery"
+ },
+ {
+  "id": "borgias",
+  "title": "The Borgias, saints and suspects",
+  "fact": "The first Borgia pope"
+ },
+ {
+  "id": "gutenberg",
+  "title": "Gutenberg's partners, rivals and heirs",
+  "fact": "The lender who took the press"
+ },
+ {
+  "id": "wives-of-henry-viii",
+  "title": "The queens who married Henry VIII",
+  "fact": "The queen who ran the war with Scotland"
+ },
+ {
+  "id": "mary-queen-of-scots",
+  "title": "Mary, Queen of Scots, and her downfall",
+  "fact": "The secretary killed at supper"
+ },
+ {
+  "id": "spanish-armada",
+  "title": "The Spanish Armada, before and after",
+  "fact": "The raid that brought home the sherry"
+ },
+ {
+  "id": "galileo",
+  "title": "Galileo's family, friends and rivals",
+  "fact": "The father who tested lute strings"
+ },
+ {
+  "id": "suleiman",
+  "title": "The court of Suleiman the Magnificent",
+  "fact": "The knights who marched out in armour"
  }
 ]

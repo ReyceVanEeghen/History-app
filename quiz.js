@@ -677,5 +677,15 @@ window.QUIZ = {
   "taj-mahal": ["What did digging across the river from the Taj Mahal uncover?", "A moonlight garden", "A black marble tomb", "A royal prison"],
   "akbar": ["About how many followers is Akbar's new faith thought to have had?", "19", "1,900", "190,000"],
   "tipu-sultan": ["What was special about the rockets of Mysore?", "Their cases were made of iron", "They were fired from ships", "They ran on steam"],
-  "admiral-yi": ["What happened to Yi Sun-sin after he refused an order in 1597?", "He was jailed and tortured", "He was made king", "He fled to China"]
+  "admiral-yi": ["What happened to Yi Sun-sin after he refused an order in 1597?", "He was jailed and tortured", "He was made king", "He fled to China"],
+  "michelangelo": ["What was found hidden under the Medici Chapels in Florence in 1975?", "A room covered in drawings", "A chest of gold coins", "A tunnel to the river"],
+  "caravaggio": ["Where was Caravaggio's lost Taking of Christ found in 1990?", "In a Jesuit house in Dublin", "In a barn in Sicily", "In a bank vault in Zurich"],
+  "machiavelli": ["What did Machiavelli do each evening before he sat down to read?", "He put on fine court clothes", "He lit a candle for Florence", "He burned his old letters"],
+  "borgias": ["What is kept with Lucrezia Borgia's love letters in a Milan library?", "A lock of her hair", "A gold wedding ring", "A dried white rose"],
+  "gutenberg": ["Why did Johann Fust take Gutenberg to court in 1455?", "To get back money he had lent", "To claim he invented the press", "To stop him printing Bibles"],
+  "wives-of-henry-viii": ["What did Anne of Cleves ask to be done with her wedding ring?", "Broken into pieces", "Sent to her brother", "Buried with the king"],
+  "mary-queen-of-scots": ["How did Mary get out of Lochleven Castle in 1568?", "Dressed as a servant", "Hidden in a wine barrel", "Down a rope from a window"],
+  "spanish-armada": ["What reason did the Duke of Medina Sidonia give for not leading the Armada?", "He was often seasick", "He was too old to fight", "He was a friend of Elizabeth"],
+  "galileo": ["Who gave Jupiter's moons Io, Europa, Ganymede and Callisto their names?", "Simon Marius", "Galileo Galilei", "Thomas Harriot"],
+  "suleiman": ["What was turned into a mosque in Toulon in the winter of 1543?", "The city's cathedral", "The king's castle", "The fish market"]
 };
