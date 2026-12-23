@@ -782,6 +782,39 @@
     summary(picOf(t.cards[0])).then((d) => { if (d.thumb) { const img = el("img"); img.alt = ""; img.loading = "lazy"; img.width = 72; img.height = 72; img.src = d.thumb; thumb.append(img); } }).catch(() => {});
     return li;
   }
+  // ---------- search ----------
+  // Every word typed has to be found somewhere in a topic, in any order. A match in the title counts most, then the era,
+  // then the cards' headlines, then their text. Accents do not matter, and ww2, wwi and American spellings all work.
+  const plainText = (x) => String(x || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[\u2018\u2019']/g, "").replace(/[^a-z0-9]+/g, " ").trim();
+  const WARS = [[/\b(ww ?2|ww ?ii|world war (2|ii|two)|(second|2nd) world war)\b/g, "worldwar2"], [/\b(ww ?1|ww ?i|world war (1|i|one)|(first|1st) world war)\b/g, "worldwar1"]];
+  const US = [[/isation/, "ization"], [/our(s|ed|ing|ful)?$/, "or$1"], [/tre$/, "ter"], [/^plough/, "plow"], [/^grey/, "gray"], [/^aeroplane/, "airplane"], [/^jewellery/, "jewelry"]];
+  function indexed(x) { // the text, with the other ways of writing its words added at the end
+    const t = plainText(x), more = [];
+    WARS.forEach(([re, w]) => { if (t.search(re) >= 0) more.push(w); });
+    (t.match(/\b(\w*isation\w*|\w{2,}our(s|ed|ing|ful)?|\w{2,}tre|plough\w*|grey\w*|aeroplanes?|jewellery)\b/g) || []).forEach((w) => US.forEach(([re, to]) => { if (re.test(w)) more.push(w.replace(re, to)); }));
+    return " " + t + " " + more.join(" ");
+  }
+  const SMALL = new Set(["the", "a", "an", "of", "and", "in", "on", "to", "for", "is", "was", "who", "what", "how", "about"]);
+  let searchIndex = null;
+  function readyIndex() {
+    if (!searchIndex) searchIndex = TOPICS.map((t) => [t, [[9, indexed(t.title)], [6, indexed(t.era + " " + t.theme)], [4, indexed(t.cards.map((c) => c.title + " " + c.wiki).join(" "))], [3, indexed(t.intro)], [1, indexed(t.cards.map((c) => c.top + " " + c.bottom).join(" "))]]]);
+  }
+  function search(text) {
+    let q = plainText(text); if (!q) return TOPICS;
+    WARS.forEach(([re, w]) => { q = q.replace(re, w); });
+    let words = q.split(" "); const main = words.filter((w) => !SMALL.has(w)); if (main.length) words = main;
+    words = words.map((w) => " " + (w.length > 4 && /[^s]s$/.test(w) ? w.slice(0, -1) : w)); // pyramids also finds pyramid
+    readyIndex();
+    const phrase = " " + q, found = [];
+    searchIndex.forEach(([t, parts], i) => {
+      let score = 0;
+      for (const w of words) { const hit = parts.find(([, x]) => x.includes(w)); if (!hit) return; score += hit[0]; }
+      score /= words.length;
+      if (words.length > 1) { const whole = parts.find(([, x]) => x.includes(phrase)); if (whole) score += whole[0]; } // the exact words together
+      found.push([score, i, t]);
+    });
+    return found.sort((x, y) => y[0] - x[0] || x[1] - y[1]).map((x) => x[2]);
+  }
   function renderExplore() {
     const chips = $("era-chips");
     const inOrder = (window.ERA_GROUPS || []).flatMap((g) => g.eras).filter((e) => TOPICS.some((t) => t.era === e));
@@ -792,13 +825,17 @@
     });
     [...chips.children].forEach((c) => c.setAttribute("aria-pressed", String(c.dataset.era === eraFilter)));
     const chosen = [...chips.children].find((c) => c.dataset.era === eraFilter); if (chosen) chips.scrollLeft = Math.max(0, chosen.offsetLeft - 20);
-    const q = $("search").value.trim().toLowerCase();
-    const hits = TOPICS.filter((t) => (!eraFilter || t.era === eraFilter) && (!q || [t.title, t.era, t.theme, ...t.cards.map((c) => (typeof c === "string" ? c : c.wiki + " " + c.title))].join(" ").toLowerCase().includes(q)));
+    const q = $("search").value, every = search(q), hits = every.filter((t) => !eraFilter || t.era === eraFilter);
     $("explore-list").replaceChildren(...hits.map((t) => row(t)));
     $("explore-count").textContent = hits.length ? hits.length + (hits.length === 1 ? " topic" : " topics") : "";
     $("explore-empty").hidden = hits.length > 0;
+    const elsewhere = !hits.length && eraFilter ? every.length : 0; // the words match, but not in the era that is chosen
+    $("explore-empty").textContent = elsewhere ? "Nothing in " + eraFilter + "." : "Nothing matches that search. Try fewer words, or a different spelling.";
+    $("explore-wide").hidden = !elsewhere;
+    $("explore-wide").textContent = "Show " + (elsewhere === 1 ? "the topic" : "the " + elsewhere + " topics") + " in other eras";
   }
-  $("search").addEventListener("input", renderExplore);
+  $("search").addEventListener("input", () => { renderExplore(); $("explore").scrollTop = 0; });
+  $("explore-wide").onclick = () => { eraFilter = ""; renderExplore(); $("explore").scrollTop = 0; };
   function tile(t) {
     const li = el("li"), a = el("a", "tile"), photo = el("span", "tile-photo"), body = el("span");
     a.href = "#t-" + t.id;
@@ -832,7 +869,7 @@
     // the reading log: how many facts have been read, and the topics that are part-way through
     const read = (t) => Math.min(t.cards.length, done.has(t.id) ? t.cards.length : (seen[t.id] || { n: 0 }).n);
     const facts = TOPICS.reduce((n, t) => n + read(t), 0), total = TOPICS.reduce((n, t) => n + t.cards.length, 0), begun = TOPICS.filter((t) => read(t) > 0);
-    $("log-line").textContent = facts ? "You have read " + facts + " of " + total + " facts, across " + begun.length + (begun.length === 1 ? " topic." : " topics.") : "Nothing read yet. Every fact you swipe to is counted here.";
+    $("log-line").textContent = facts ? "You have read " + facts.toLocaleString("en") + " of " + total.toLocaleString("en") + " facts, across " + begun.length + (begun.length === 1 ? " topic." : " topics.") : "Nothing read yet. Every fact you swipe to is counted here.";
     const partway = begun.filter((t) => read(t) < t.cards.length).sort((a, b) => (seen[b.id] || {}).at - (seen[a.id] || {}).at).slice(0, 5);
     $("log-list").replaceChildren(...partway.map((t) => row(t, read(t) + " of " + t.cards.length + " read. Tap to carry on.")));
     $("log-list").hidden = !partway.length;
@@ -843,7 +880,7 @@
     const earned = COLLECTIONS.filter(whole).length, near = (a, b) => have(b) / b.topics.length - have(a) / a.topics.length;
     $("badge-count").textContent = earned ? earned + " of " + COLLECTIONS.length + " earned. These are the closest." : "Finish every topic in an era to earn its badge. These are the quickest to start with.";
     // first the three nearest to being earned (or, before anything is finished, the three quickest); the rest on request
-    const quick = (a, b) => near(a, b) || a.topics.length - b.topics.length;
+    const left = (c) => c.topics.length - have(c), quick = (a, b) => left(a) - left(b) || near(a, b); // fewest topics still to read
     $("badge-near").replaceChildren(...COLLECTIONS.filter((c) => !whole(c)).sort(quick).slice(0, 3).map(badgeItem));
     $("badge-list").replaceChildren(...COLLECTIONS.filter((c) => c.key === "era").sort(near).map(badgeItem));
     $("collection-list").replaceChildren(...COLLECTIONS.filter((c) => c.key === "theme").sort(near).map(badgeItem));
@@ -1181,7 +1218,7 @@
     if (leaveGreeting && name !== "feed") leaveGreeting(); // a link opened while the greeting is up
     if (name.startsWith("t-") && TOPICS.some((t) => "t-" + t.id === name)) return openTopic(name.slice(2));
     if (name.startsWith("t-")) { history.replaceState(null, "", "#feed"); show("feed"); if (!built) buildFeed(); return toast("That topic is not here any more. Here is the feed instead."); }
-    if (name === "explore") { show("explore"); renderExplore(); }
+    if (name === "explore") { show("explore"); renderExplore(); setTimeout(readyIndex, 400); } // ready before the first letter is typed
     else if (name === "you" || name === "saved") { show("you"); renderYou(); }
     else { show("feed"); if (!built) buildFeed(); }
   }

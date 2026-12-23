@@ -398,3 +398,8 @@ button.badge { width: 100%; padding: 0; border: 0; background: none; font: inher
 @media (max-width: 340px) {
   .text h3 { font-size: 20px; } .desc { font-size: 15.5px; line-height: 1.32; } .after { font-size: 14.5px; }
 }
+/* A phone held sideways: there is room for the title and the button, not the summary as well */
+@media (max-height: 430px) {
+  .cover .desc { display: none; }
+  .cover .text h2 { font-size: 30px; }
+}

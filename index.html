@@ -42,7 +42,7 @@
   <a class="skip" href="#feed">Skip to the feed</a>
 
   <!-- First open, step 1: what this is -->
-  <section id="welcome" class="view crest-screen" hidden>
+  <section id="welcome" role="main" class="view crest-screen" hidden>
     <div class="crest">
       <svg class="emblem" data-emblem role="img" aria-label="History Lane"></svg>
       <p class="wordmark" translate="no">History Lane</p>
@@ -61,7 +61,7 @@
   </section>
 
   <!-- First open, steps 2 and 3: pick eras, then kinds of story -->
-  <section id="onboard" class="view" hidden>
+  <section id="onboard" role="main" class="view" hidden>
     <div class="onboard-inner">
       <div class="onboard-top">
         <button class="back" id="onboard-back" type="button"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 4 6.5 10l6 6"/></svg>Back</button>
@@ -84,7 +84,7 @@
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.2L12 18.5v-13L7.2 9.5H4Z"/><path class="on" d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a7.8 7.8 0 0 1 0 11"/><path class="off" d="M15.5 9.5l5 5M20.5 9.5l-5 5"/></svg>
   </button>
 
-  <section id="explore" class="view page" hidden>
+  <section id="explore" role="main" class="view page" hidden>
     <h1>Explore</h1>
     <label class="field"><span>Search topics</span>
       <input id="search" name="search" type="search" placeholder="Rome, shipwrecks, Enigma…" autocomplete="off" spellcheck="false">
@@ -93,9 +93,10 @@
     <p class="count" id="explore-count" role="status"></p>
     <ul class="rows" id="explore-list"></ul>
     <p class="empty" id="explore-empty" hidden>Nothing matches that search. Try a shorter word.</p>
+    <button class="btn" id="explore-wide" type="button" hidden></button>
   </section>
 
-  <section id="you" class="view page" hidden>
+  <section id="you" role="main" class="view page" hidden>
     <h1>You</h1>
     <ul class="stats" id="stats"></ul>
     <div class="week-block">
