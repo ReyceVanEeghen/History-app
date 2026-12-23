@@ -3624,5 +3624,1967 @@
 "src": [
 "https://en.wikipedia.org/wiki/Henry_Wickham_(explorer)"
 ]
+},
+{
+"id": "ww2-pacific",
+"card": null,
+"field": "intro",
+"old": "Five minutes that decided a battle, a code that was never broken, and an emperor's voice.",
+"new": "Six minutes that decided a battle, a code that was never broken, and an emperor's voice.",
+"why": "The article says the carriers were ablaze within six minutes.",
+"src": [
+"https://en.wikipedia.org/wiki/Battle_of_Midway"
+]
+},
+{
+"id": "ww2-pacific",
+"card": 2,
+"field": "title",
+"old": "Five minutes",
+"new": "Six minutes",
+"why": "Matches the six minutes given in the article.",
+"src": [
+"https://en.wikipedia.org/wiki/Battle_of_Midway"
+]
+},
+{
+"id": "ww2-pacific",
+"card": 2,
+"field": "bottom",
+"old": "The Americans were waiting. On 4 June 1942 their dive bombers set three Japanese carriers ablaze in about five minutes.",
+"new": "The Americans were waiting. On 4 June 1942 their dive bombers set three Japanese carriers ablaze in about six minutes.",
+"why": "The article says within six minutes.",
+"src": [
+"https://en.wikipedia.org/wiki/Battle_of_Midway"
+]
+},
+{
+"id": "cold-war-spies",
+"card": 2,
+"field": "top",
+"old": "In 1953 a newspaper boy in Brooklyn dropped a nickel he had been given in change. It split in two. Inside was a tiny photograph of rows of numbers.",
+"new": "In 1953 a newspaper boy in Brooklyn dropped a nickel he had been paid with. It split in two. Inside was a tiny photograph of rows of numbers.",
+"why": "He was collecting for his paper round, so the coin was payment and not change.",
+"src": [
+"https://en.wikipedia.org/wiki/Hollow_Nickel_Case"
+]
+},
+{
+"id": "cold-war-spies",
+"card": 5,
+"field": "top",
+"old": "In the 1960s the CIA spent five years and millions of dollars putting a microphone in a cat's ear and an aerial along its tail.",
+"new": "In the 1960s the CIA spent millions of dollars putting a microphone in a cat's ear, a small radio transmitter at the base of its skull and a thin wire in its fur.",
+"why": "The article gives these details. It does not support five years or an aerial along the tail.",
+"src": [
+"https://en.wikipedia.org/wiki/Acoustic_Kitty"
+]
+},
+{
+"id": "space-after",
+"card": 1,
+"field": "bottom",
+"old": "It holds greetings in 55 languages, whale song, a kiss, and music from Bach to Chuck Berry. Voyager 1 left the solar system in 2012.",
+"new": "It holds greetings in 55 languages, whale song, a kiss, and music from Bach to Chuck Berry. Voyager 1 entered interstellar space in 2012.",
+"why": "It crossed into interstellar space in 2012 but is still within the Sun's far outer reaches.",
+"src": [
+"https://en.wikipedia.org/wiki/Voyager_Golden_Record"
+]
+},
+{
+"id": "space-after",
+"card": 4,
+"field": "bottom",
+"old": "The error was about one fiftieth of the width of a human hair. In 1993 astronauts fitted corrective optics, and it has worked ever since.",
+"new": "The error was tiny, but ten times larger than the design allowed. In 1993 astronauts fitted corrective optics, and it has worked ever since.",
+"why": "NASA says the error was ten times the tolerance. The hair comparison was not found there.",
+"src": [
+"https://science.nasa.gov/mission/hubble/observatory/design/optics/hubbles-mirror-flaw/"
+]
+},
+{
+"id": "space-after",
+"card": 5,
+"field": "bottom",
+"old": "There was no money to bring him down on time. He landed after 311 days, in the newly independent country of Kazakhstan.",
+"new": "His return was delayed and he stayed up twice as long as planned. He landed after 311 days, in the newly independent country of Kazakhstan.",
+"why": "The article supports the long delay but not lack of money as the plain cause.",
+"src": [
+"https://en.wikipedia.org/wiki/Sergei_Krikalev"
+]
+},
+{
+"id": "mughals",
+"card": 4,
+"field": "bottom",
+"old": "It took about 20,000 workers some twenty years. White marble was hauled 300 kilometres to the site.",
+"new": "It took about 20,000 workers some twenty years. The white marble was hauled from Makrana, in Rajasthan.",
+"why": "The article names Makrana as the source. The figure of 300 kilometres was not confirmed.",
+"src": [
+"https://en.wikipedia.org/wiki/Taj_Mahal"
+]
+},
+{
+"id": "mughals",
+"card": 5,
+"field": "bottom",
+"old": "A Persian army carried it away in 1739. It was later broken up and has never been seen since.",
+"new": "A Persian army carried it away in 1739. It vanished after the Persian ruler was murdered in 1747, and was probably broken up for its jewels.",
+"why": "How it was lost is not certain; breaking up is the likely account.",
+"src": [
+"https://en.wikipedia.org/wiki/Peacock_Throne"
+]
+},
+{
+"id": "mughals",
+"card": 1,
+"field": "bottom",
+"old": "He left a frank diary. In it he complains that India has no good horses, no ice and, worst of all, no decent melons.",
+"new": "He left a frank diary. In it he complains that India has no good horses, no ice and no good melons.",
+"why": "The diary lists these together with much else; it does not call melons the worst.",
+"src": [
+"https://www.dawn.com/news/591800"
+]
+},
+{
+"id": "african-kingdoms",
+"card": 3,
+"field": "top",
+"old": "The kingdom of Aksum in Ethiopia cut pillars from single blocks of granite and carved them to look like tower houses with doors and windows.",
+"new": "The kingdom of Aksum in Ethiopia cut pillars from single blocks of stone and carved them to look like tower houses with doors and windows.",
+"why": "The article describes the stone as phonolite, not granite.",
+"src": [
+"https://en.wikipedia.org/wiki/Obelisk_of_Axum"
+]
+},
+{
+"id": "african-kingdoms",
+"card": 4,
+"field": "top",
+"old": "At Lalibela in Ethiopia eleven churches were carved about 800 years ago. They were not built. Masons cut straight down into solid rock and hollowed them out.",
+"new": "At Lalibela in Ethiopia stand eleven churches, traditionally dated to about 800 years ago. They were not built. Masons cut straight down into solid rock and hollowed them out.",
+"why": "The date is the traditional one; scholars' dates range over several centuries.",
+"src": [
+"https://en.wikipedia.org/wiki/Lalibela"
+]
+},
+{
+"id": "african-kingdoms",
+"card": 5,
+"field": "top",
+"old": "Great Zimbabwe was a city of up to 18,000 people built between about 1100 and 1450. Its granite walls stand eleven metres high, without mortar.",
+"new": "Great Zimbabwe was a city built between the 1000s and the 1400s. Older estimates gave it 20,000 people, a recent study no more than 10,000. Its granite walls stand eleven metres high, without mortar.",
+"why": "The article gives building from the 11th century and a recent, lower population estimate.",
+"src": [
+"https://en.wikipedia.org/wiki/Great_Zimbabwe"
+]
+},
+{
+"id": "great-depression",
+"card": 3,
+"field": "bottom",
+"old": "Dust from the plains fell on ships far out in the Atlantic. About two and a half million people left the region.",
+"new": "About two and a half million people had left the Plains states by 1940. Even so, about three in four farmers stayed on their land.",
+"why": "PBS supports both figures. The dust on ships in the Atlantic was not confirmed.",
+"src": [
+"https://www.pbs.org/wgbh/americanexperience/features/surviving-the-dust-bowl-mass-exodus-plains/"
+]
+},
+{
+"id": "great-depression",
+"card": 5,
+"field": "bottom",
+"old": "It holds enough concrete to pave a road from San Francisco to New York. Engineers say the concrete deep inside is still hardening.",
+"new": "It holds enough concrete to pave a road from San Francisco to New York. Samples taken in 1995 showed the concrete was still slowly gaining strength.",
+"why": "This is what the 1995 cores showed; 'still hardening deep inside' goes further than the source.",
+"src": [
+"https://en.wikipedia.org/wiki/Hoover_Dam"
+]
+},
+{
+"id": "odd-wars",
+"card": null,
+"field": "intro",
+"old": "A war that lasted 38 minutes, one that lasted 335 years, and one that began with a pig.",
+"new": "A war that lasted about 40 minutes, one said to have lasted 335 years, and one that began with a pig.",
+"why": "Estimates of the first run from 38 to 45 minutes, and historians doubt the second was ever a war.",
+"src": [
+"https://en.wikipedia.org/wiki/Anglo-Zanzibar_War",
+"https://en.wikipedia.org/wiki/Three_Hundred_and_Thirty_Five_Years'_War"
+]
+},
+{
+"id": "odd-wars",
+"card": 1,
+"field": "title",
+"old": "Thirty-eight minutes",
+"new": "Over in about 40 minutes",
+"why": "Estimates run from 38 to 45 minutes.",
+"src": [
+"https://en.wikipedia.org/wiki/Anglo-Zanzibar_War"
+]
+},
+{
+"id": "odd-wars",
+"card": 1,
+"field": "top",
+"old": "On 27 August 1896 British warships opened fire on the palace of the sultan of Zanzibar at 9:02 in the morning. The sultan's flag came down at about 9:40.",
+"new": "On 27 August 1896 British warships opened fire on the palace of the sultan of Zanzibar at 9:02 in the morning. The sultan's flag was shot down within about 45 minutes.",
+"why": "The article gives the end as 9:46, not 9:40, with estimates of 38 to 45 minutes.",
+"src": [
+"https://en.wikipedia.org/wiki/Anglo-Zanzibar_War"
+]
+},
+{
+"id": "odd-wars",
+"card": 1,
+"field": "bottom",
+"old": "It is the shortest war on record.",
+"new": "It is the shortest war on record. Estimates of its length run from 38 to 45 minutes.",
+"why": "Gives the range the article gives.",
+"src": [
+"https://en.wikipedia.org/wiki/Anglo-Zanzibar_War"
+]
+},
+{
+"id": "odd-wars",
+"card": 2,
+"field": "top",
+"old": "In 1651 a Dutch admiral declared war on the Isles of Scilly, a few small islands off the south-west of England. Nobody fired a shot, and everyone forgot.",
+"new": "In 1651 a Dutch admiral is said to have declared war on the Isles of Scilly, a few small islands off the south-west of England. Nobody fired a shot, and everyone forgot.",
+"why": "Historians doubt that war was ever declared.",
+"src": [
+"https://en.wikipedia.org/wiki/Three_Hundred_and_Thirty_Five_Years'_War"
+]
+},
+{
+"id": "odd-wars",
+"card": 2,
+"field": "bottom",
+"old": "A local historian noticed in 1985 that it had never been ended. The Dutch ambassador came the next year and signed a peace treaty.",
+"new": "In 1986 a local historian asked the Dutch embassy, and no peace treaty could be found. The Dutch ambassador came that April and declared peace. Some historians doubt there was ever a war.",
+"why": "The article dates the inquiry and the peace to 1986 and reports the doubt.",
+"src": [
+"https://en.wikipedia.org/wiki/Three_Hundred_and_Thirty_Five_Years'_War"
+]
+},
+{
+"id": "odd-wars",
+"card": 3,
+"field": "bottom",
+"old": "Eight years later he is said to have shown the ear to members of parliament. Britain went to war with Spain that year.",
+"new": "He is said to have shown the ear to members of parliament in 1738, though no evidence of that survives. Britain went to war with Spain the next year.",
+"why": "The hearing was in 1738, seven years on, and war came in 1739.",
+"src": [
+"https://en.wikipedia.org/wiki/Robert_Jenkins_(master_mariner)"
+]
+},
+{
+"id": "odd-wars",
+"card": 4,
+"field": "bottom",
+"old": "In 1838 France sent a fleet, blockaded the coast and seized the main port. Mexico paid 600,000 pesos.",
+"new": "In 1838 France sent a fleet, blockaded the coast and seized the main port. Mexico agreed to pay 600,000 pesos, but never did.",
+"why": "The sum was promised but not paid.",
+"src": [
+"https://en.wikipedia.org/wiki/Pastry_War"
+]
+},
+{
+"id": "odd-wars",
+"card": 6,
+"field": "top",
+"old": "In June 1969 El Salvador and Honduras met in three bad-tempered qualifying matches for the football World Cup. There were riots after each one.",
+"new": "In June 1969 El Salvador and Honduras met in three bad-tempered qualifying matches for the football World Cup. Fans rioted around the first two.",
+"why": "The article reports trouble around the first two games, not the third in Mexico City.",
+"src": [
+"https://en.wikipedia.org/wiki/Football_War"
+]
+},
+{
+"id": "egypt-life",
+"card": 2,
+"field": "title",
+"old": "A board game 5,000 years old",
+"new": "One of the oldest board games",
+"why": "The 5,000 year date rests on pieces that may or may not be senet boards.",
+"src": [
+"https://en.wikipedia.org/wiki/Senet"
+]
+},
+{
+"id": "egypt-life",
+"card": 2,
+"field": "top",
+"old": "Senet is one of the oldest board games known. Egyptians were playing it about 5,000 years ago.",
+"new": "Senet is one of the oldest board games known. Egyptians were playing it by about 2600 BC, and pieces of what may be boards are about 5,000 years old.",
+"why": "The clear evidence is from about 2600 BC; the earlier fragments are uncertain.",
+"src": [
+"https://en.wikipedia.org/wiki/Senet"
+]
+},
+{
+"id": "egypt-life",
+"card": 4,
+"field": "bottom",
+"old": "In 1888 a farmer dug into a pit holding hundreds of thousands of them. About 19 tonnes were shipped to England and sold as fertiliser.",
+"new": "In the late 1880s more than 200,000 mummified animals, most of them cats, were found in one cemetery. Thousands were shipped to Liverpool, and many were sold as fertiliser.",
+"why": "The article gives this number and Liverpool. It does not support the farmer or 'hundreds of thousands' of cats.",
+"src": [
+"https://en.wikipedia.org/wiki/Cats_in_ancient_Egypt"
+]
+},
+{
+"id": "greek-thinkers",
+"card": 2,
+"field": "bottom",
+"old": "In 399 BC a jury of 501 Athenians sentenced him to death for corrupting the young. He drank a cup of hemlock.",
+"new": "In 399 BC a jury of about 500 Athenians sentenced him to death for corrupting the young. He drank a cup of hemlock.",
+"why": "Sources differ over 500 or 501.",
+"src": [
+"https://en.wikipedia.org/wiki/Trial_of_Socrates"
+]
+},
+{
+"id": "pompeii",
+"card": 3,
+"field": "top",
+"old": "Pompeii was home to about 11,000 people. After the eruption even its name was forgotten. Digging began in 1748.",
+"new": "Pompeii was home to at least 10,000 people. After the eruption even its name was forgotten. Digging began in 1748.",
+"why": "The article's estimates run from 10,000 to 20,000.",
+"src": [
+"https://en.wikipedia.org/wiki/Pompeii"
+]
+},
+{
+"id": "pompeii",
+"card": 3,
+"field": "bottom",
+"old": "About a third of the town is still buried. Archaeologists have left it for future generations with better tools.",
+"new": "Large areas of the town have still not been dug up.",
+"why": "The article mentions unexcavated areas. A third, and the reason given for leaving them, were not confirmed.",
+"src": [
+"https://en.wikipedia.org/wiki/Pompeii"
+]
+},
+{
+"id": "pompeii",
+"card": 6,
+"field": "bottom",
+"old": "For 250 years nobody could unroll them without destroying them. In 2023, X-ray scans and computer software read the first words inside a sealed scroll.",
+"new": "Hundreds were unrolled from the 1750s on, but many were damaged or destroyed. In 2023, X-ray scans and computer software read the first word inside a sealed scroll.",
+"why": "Many scrolls were in fact unrolled, at great cost to them, and one word was read first.",
+"src": [
+"https://en.wikipedia.org/wiki/Herculaneum_papyri"
+]
+},
+{
+"id": "maya",
+"card": null,
+"field": "intro",
+"old": "Zero, a calendar more accurate than Europe's, and thousands of buildings still hidden in the jungle.",
+"new": "Zero, a pyramid that counts the days of the year, and thousands of buildings still hidden in the jungle.",
+"why": "No card or source here supports a calendar more accurate than Europe's.",
+"src": [
+"https://en.wikipedia.org/wiki/Maya_calendar",
+"https://en.wikipedia.org/wiki/El_Castillo,_Chichen_Itza"
+]
+},
+{
+"id": "maya",
+"card": 4,
+"field": "top",
+"old": "The Maya had a full writing system and wrote books on bark paper. In 1562 a Spanish bishop had those he could find burned.",
+"new": "The Maya had a full writing system and wrote books on bark paper. In 1562 a Spanish friar, later a bishop, had those he could find burned.",
+"why": "Diego de Landa was a friar in 1562 and became bishop afterwards.",
+"src": [
+"https://en.wikipedia.org/wiki/Diego_de_Landa"
+]
+},
+{
+"id": "maya",
+"card": 5,
+"field": "bottom",
+"old": "In 2018 a laser survey from the air revealed more than 60,000 unknown Maya structures hidden under the forest around it.",
+"new": "In 2018 a laser survey from the air revealed more than 60,000 unknown Maya structures hidden under the forests of northern Guatemala.",
+"why": "The survey covered northern Guatemala, not only the forest around Tikal.",
+"src": [
+"https://en.wikipedia.org/wiki/History_of_Guatemala"
+]
+},
+{
+"id": "ming-china",
+"card": null,
+"field": "intro",
+"old": "Ships far bigger than anything in Europe, a giraffe in Beijing, and the day China turned its back on the sea.",
+"new": "Ships far bigger than anything in Europe, a giraffe at court, and the day China turned its back on the sea.",
+"why": "The giraffe of 1414 was presented at Nanjing.",
+"src": [
+"https://en.wikipedia.org/wiki/Ming_treasure_voyages"
+]
+},
+{
+"id": "ming-china",
+"card": 3,
+"field": "top",
+"old": "In 1414 the fleet brought a giraffe to the Chinese court, a gift from a ruler in East Africa.",
+"new": "In 1414 a giraffe from East Africa reached the Chinese court. One account says Zheng He's fleet brought it, another that it was a gift from the king of Bengal.",
+"why": "The sources differ on who brought it.",
+"src": [
+"https://en.wikipedia.org/wiki/Qilin",
+"https://en.wikipedia.org/wiki/Ming_treasure_voyages"
+]
+},
+{
+"id": "ming-china",
+"card": null,
+"field": "quiz",
+"old": [
+"Which animal did the fleet bring to the Chinese court in 1414?",
+"A giraffe",
+"An elephant",
+"A lion"
+],
+"new": [
+"Which animal arrived at the Chinese court in 1414?",
+"A giraffe",
+"An elephant",
+"A lion"
+],
+"why": "The fleet may not have brought it, so the question no longer says so.",
+"src": [
+"https://en.wikipedia.org/wiki/Qilin",
+"https://en.wikipedia.org/wiki/Ming_treasure_voyages"
+]
+},
+{
+"id": "ming-china",
+"card": 6,
+"field": "bottom",
+"old": "The great ships were left to rot, and building large ocean-going ships was made a crime. Within a lifetime, European ships were arriving in Asia instead.",
+"new": "The great voyages were never repeated, and a ban on private sea trade held back the building of ocean-going ships. Within a lifetime, European ships were arriving in Asia instead.",
+"why": "The article supports a trade ban that stalled long-distance shipbuilding. It does not say such ships were made a crime to build.",
+"src": [
+"https://en.wikipedia.org/wiki/Haijin"
+]
+},
+{
+"id": "stone-age",
+"card": null,
+"field": "intro",
+"old": "A temple older than farming, a village with stone furniture, and a murder from 5,300 years ago.",
+"new": "Carved pillars older than farming, a village with stone furniture, and a murder from 5,300 years ago.",
+"why": "Whether the site was a temple is disputed.",
+"src": [
+"https://en.wikipedia.org/wiki/Göbekli_Tepe"
+]
+},
+{
+"id": "stone-age",
+"card": 1,
+"field": "title",
+"old": "A temple older than farming",
+"new": "Carved pillars older than farming",
+"why": "Whether the site was a temple is disputed.",
+"src": [
+"https://en.wikipedia.org/wiki/Göbekli_Tepe"
+]
+},
+{
+"id": "stone-age",
+"card": 1,
+"field": "bottom",
+"old": "That is some 6,000 years before Stonehenge. The builders had no metal, no pottery and no farms.",
+"new": "That is some 6,000 years before Stonehenge. The builders had no metal and no pottery, and there is no clear sign that they farmed.",
+"why": "There is no clear evidence of farming there, which is not proof that there was none.",
+"src": [
+"https://en.wikipedia.org/wiki/Göbekli_Tepe"
+]
+},
+{
+"id": "stone-age",
+"card": 6,
+"field": "top",
+"old": "The smaller stones at Stonehenge, each weighing two to five tonnes, came from hills in west Wales about 240 kilometres away.",
+"new": "The smaller stones at Stonehenge, each weighing two to four tonnes, are thought to have come from hills in west Wales about 240 kilometres away.",
+"why": "The article gives two to four tons and says most are believed to be from the Preseli Hills.",
+"src": [
+"https://en.wikipedia.org/wiki/Bluestone"
+]
+},
+{
+"id": "stone-age",
+"card": 6,
+"field": "bottom",
+"old": "They were moved around 5,000 years ago, without wheels or metal tools. Nobody knows exactly how.",
+"new": "Many archaeologists think people brought them, without wheels or metal tools. Others argue that a glacier carried them at least part of the way.",
+"why": "The article sets out both theories and a much later date than 5,000 years ago for their use.",
+"src": [
+"https://en.wikipedia.org/wiki/Bluestone"
+]
+},
+{
+"id": "mapping-world",
+"card": 3,
+"field": "title",
+"old": "The most-named man in science",
+"new": "A name on maps all over the world",
+"why": "'Most-named' is one biographer's claim.",
+"src": [
+"https://www.humboldt-foundation.de/en/explore/alexander-von-humboldt/a-name-to-conjure-with"
+]
+},
+{
+"id": "mapping-world",
+"card": 3,
+"field": "bottom",
+"old": "More places, plants and animals are named after him than after any other person, including an ocean current and a penguin.",
+"new": "His biographer says more natural features, plants and animals are named after him than after anyone else, including an ocean current and a penguin.",
+"why": "The claim is made by the biographer Andrea Wulf.",
+"src": [
+"https://www.humboldt-foundation.de/en/explore/alexander-von-humboldt/a-name-to-conjure-with"
+]
+},
+{
+"id": "mapping-world",
+"card": 5,
+"field": "top",
+"old": "The Scottish missionary David Livingstone vanished into central Africa for years. In 1871 a reporter found him and asked: Doctor Livingstone, I presume?",
+"new": "The Scottish missionary David Livingstone vanished into central Africa for years. In 1871 a reporter found him and is said to have asked: Doctor Livingstone, I presume?",
+"why": "The words may have been made up; Stanley tore the pages out of his diary.",
+"src": [
+"https://en.wikipedia.org/wiki/David_Livingstone"
+]
+},
+{
+"id": "colonial-america",
+"card": 4,
+"field": "top",
+"old": "In March 1621 a Native American walked into the struggling settlement and spoke to the colonists in English.",
+"new": "In March 1621 a Native American, Samoset, walked into the struggling settlement and greeted the colonists in English. Six days later he brought Squanto, who spoke it far better.",
+"why": "The first visitor was Samoset, not Squanto.",
+"src": [
+"https://en.wikipedia.org/wiki/Samoset",
+"https://en.wikipedia.org/wiki/Squanto"
+]
+},
+{
+"id": "roads-to-freedom",
+"card": null,
+"field": "intro",
+"old": "A man who posted himself north, a couple who escaped first class, and a pilot who stole a warship.",
+"new": "A man who posted himself north, a couple who escaped first class, and a pilot who stole a ship.",
+"why": "She was a Confederate transport when he took her.",
+"src": [
+"https://en.wikipedia.org/wiki/Robert_Smalls"
+]
+},
+{
+"id": "roads-to-freedom",
+"card": 5,
+"field": "title",
+"old": "The man who stole a warship",
+"new": "The man who stole a ship",
+"why": "She was a Confederate transport when he took her.",
+"src": [
+"https://en.wikipedia.org/wiki/Robert_Smalls"
+]
+},
+{
+"id": "roads-to-freedom",
+"card": 5,
+"field": "top",
+"old": "In May 1862 Robert Smalls, an enslaved ship's pilot, took a Confederate gunboat out of Charleston harbour before dawn with his family hidden aboard.",
+"new": "In May 1862 Robert Smalls, an enslaved ship's pilot, took a Confederate transport ship out of Charleston harbour before dawn with his family hidden aboard.",
+"why": "She was a military transport.",
+"src": [
+"https://en.wikipedia.org/wiki/Robert_Smalls"
+]
+},
+{
+"id": "native-nations",
+"card": 5,
+"field": "top",
+"old": "By 1886 the Apache leader Geronimo was being hunted by 5,000 soldiers, about a quarter of the United States army. His band numbered fewer than forty.",
+"new": "By 1886 the Apache leader Geronimo was being hunted by about 5,000 soldiers of the United States army. His band numbered fewer than forty.",
+"why": "5,000 is supported; a quarter of the army was not confirmed.",
+"src": [
+"https://en.wikipedia.org/wiki/Geronimo_Campaign",
+"https://en.wikipedia.org/wiki/Geronimo"
+]
+},
+{
+"id": "british-empire",
+"card": 6,
+"field": "title",
+"old": "Bought with a loan before breakfast",
+"new": "Bought with a borrowed four million",
+"why": "'Before breakfast' has no source.",
+"src": [
+"https://en.wikipedia.org/wiki/Suez_Company_(1858–1997)"
+]
+},
+{
+"id": "british-empire",
+"card": 6,
+"field": "top",
+"old": "The Suez Canal opened in 1869. It cut the sea route from Britain to India by about 7,000 kilometres. It had been built by a French company.",
+"new": "The Suez Canal opened in 1869. It cut the voyage between London and the Arabian Sea by about 8,900 kilometres. It had been built by a French company.",
+"why": "The article gives about 8,900 kilometres for this voyage.",
+"src": [
+"https://en.wikipedia.org/wiki/Suez_Canal"
+]
+},
+{
+"id": "british-empire",
+"card": 6,
+"field": "bottom",
+"old": "In 1875 the ruler of Egypt needed money. The British prime minister borrowed four million pounds from a bank and bought his shares before parliament knew anything about it.",
+"new": "In 1875 the ruler of Egypt needed money. The British prime minister, Benjamin Disraeli, acted quickly. He borrowed four million pounds from a banker, Lionel de Rothschild, and bought the canal shares.",
+"why": "The article supports a quick loan, with the queen's permission. That parliament knew nothing was not confirmed.",
+"src": [
+"https://en.wikipedia.org/wiki/Suez_Company_(1858–1997)"
+]
+},
+{
+"id": "ww1-end",
+"card": null,
+"field": "intro",
+"old": "A soldier killed one minute before the end, a flu worse than the war, and a debt paid off in 2010.",
+"new": "A soldier killed one minute before the end, a flu that may have been deadlier than the war, and a debt paid off in 2010.",
+"why": "Estimates of flu deaths run from 17 to 50 million, so it is likely but not certain.",
+"src": [
+"https://en.wikipedia.org/wiki/Spanish_flu"
+]
+},
+{
+"id": "ww1-end",
+"card": 1,
+"field": "bottom",
+"old": "At 10:59 an American soldier, Henry Gunther, charged a German machine-gun post. The gunners tried to wave him back. He was the last soldier killed in the war.",
+"new": "At 10:59 an American soldier, Henry Gunther, charged a German machine-gun post. The gunners tried to wave him back. He was possibly the last soldier killed in the war.",
+"why": "The article says possibly the last.",
+"src": [
+"https://en.wikipedia.org/wiki/Henry_Gunther"
+]
+},
+{
+"id": "ww1-end",
+"card": 2,
+"field": "top",
+"old": "The flu pandemic of 1918 killed perhaps 50 million people, far more than the war itself.",
+"new": "The flu pandemic of 1918 killed somewhere between 17 and 50 million people, by most counts more than the war itself.",
+"why": "The article gives this wide range.",
+"src": [
+"https://en.wikipedia.org/wiki/Spanish_flu"
+]
+},
+{
+"id": "ww1-end",
+"card": null,
+"field": "quiz",
+"old": [
+"What killed far more people than the First World War itself?",
+"The flu pandemic of 1918",
+"A famine in Russia",
+"An earthquake in Japan"
+],
+"new": [
+"What is thought to have killed more people than the First World War itself?",
+"The flu pandemic of 1918",
+"A famine in Russia",
+"An earthquake in Japan"
+],
+"why": "Matches the softer wording of the card.",
+"src": [
+"https://en.wikipedia.org/wiki/Spanish_flu"
+]
+},
+{
+"id": "ww1-end",
+"card": 3,
+"field": "bottom",
+"old": "The daughters had sewn diamonds into their clothing, and the bullets glanced off at first. The remains were identified by DNA in the 1990s.",
+"new": "The daughters had sewn diamonds into their clothing, and the bullets glanced off at first. Most of the family were identified by DNA in the 1990s, the last two children after 2007.",
+"why": "Two of the children were only found in 2007.",
+"src": [
+"https://en.wikipedia.org/wiki/Murder_of_the_Romanov_family"
+]
+},
+{
+"id": "ww1-end",
+"card": 4,
+"field": "bottom",
+"old": "In 1919 he left the only manuscript of his book about it in a bag at Reading station. It was never found, and he wrote it again from memory.",
+"new": "In 1919 he lost most of the only manuscript of his book about it, in a bag at Reading station. It was never found, and he wrote it again from memory.",
+"why": "Most of the manuscript was lost, not all of it.",
+"src": [
+"https://en.wikipedia.org/wiki/Seven_Pillars_of_Wisdom"
+]
+},
+{
+"id": "ww2-spies",
+"card": 6,
+"field": "top",
+"old": "Nancy Wake, raised in Australia, smuggled airmen out of France until the Gestapo put a price of five million francs on her head.",
+"new": "Nancy Wake, raised in Australia, helped Allied airmen escape from France. She was so hard to catch that the Gestapo called her the White Mouse.",
+"why": "The price of five million francs is not in the article.",
+"src": [
+"https://en.wikipedia.org/wiki/Nancy_Wake"
+]
+},
+{
+"id": "ww2-spies",
+"card": 6,
+"field": "bottom",
+"old": "She came back by parachute in 1944 to help lead 7,000 resistance fighters. Once she cycled 500 kilometres in three days to replace lost radio codes.",
+"new": "She came back by parachute in 1944 to link London with resistance groups of about 7,000 men. By her own account she once cycled 500 kilometres in three days to get a message to London.",
+"why": "The men were led by others, and the ride is her own claim.",
+"src": [
+"https://en.wikipedia.org/wiki/Nancy_Wake"
+]
+},
+{
+"id": "korean-war",
+"card": 4,
+"field": "top",
+"old": "In December 1950 a cargo ship built to carry twelve passengers took about 14,000 refugees off the beach at Hungnam in North Korea.",
+"new": "In December 1950 a cargo ship built to carry twelve passengers took about 14,000 refugees from the port of Hungnam in North Korea.",
+"why": "They were taken from the port.",
+"src": [
+"https://en.wikipedia.org/wiki/SS_Meredith_Victory"
+]
+},
+{
+"id": "golden-age-islam",
+"card": 4,
+"field": "top",
+"old": "The Persian doctor Ibn Sina, known in Europe as Avicenna, was treating patients at 18. His five-volume Canon of Medicine was finished in 1025.",
+"new": "The Persian doctor Ibn Sina, known in Europe as Avicenna, was physician to a ruler at 17. His five-volume Canon of Medicine was finished in 1025.",
+"why": "The article has him serving a ruler at 17.",
+"src": [
+"https://en.wikipedia.org/wiki/Avicenna"
+]
+},
+{
+"id": "golden-age-islam",
+"card": 5,
+"field": "top",
+"old": "In 1206 the engineer al-Jazari finished a book describing a hundred machines he had built. They included water clocks, pumps and a hand-washing servant made of metal.",
+"new": "In 1206 the engineer al-Jazari finished a book describing 50 machines he had built. They included water clocks, pumps and a hand-washing servant made of metal.",
+"why": "The article says 50.",
+"src": [
+"https://en.wikipedia.org/wiki/Ismail_al-Jazari"
+]
+},
+{
+"id": "golden-age-islam",
+"card": 5,
+"field": "bottom",
+"old": "One was a boat of mechanical musicians whose drum rhythms could be changed by moving pegs. Another was a clock in the form of an elephant, two metres tall.",
+"new": "One was a boat of mechanical musicians whose drum rhythms could be changed by moving pegs. Another was a clock in the form of an elephant.",
+"why": "The height was not confirmed.",
+"src": [
+"https://en.wikipedia.org/wiki/Ismail_al-Jazari"
+]
+},
+{
+"id": "golden-age-islam",
+"card": 6,
+"field": "title",
+"old": "The oldest university, founded by a woman",
+"new": "Perhaps the oldest university",
+"why": "It began as a mosque, and historians dispute both its founding story and when it became a university.",
+"src": [
+"https://en.wikipedia.org/wiki/University_of_al-Qarawiyyin",
+"https://en.wikipedia.org/wiki/Fatima_al-Fihriya"
+]
+},
+{
+"id": "golden-age-islam",
+"card": 6,
+"field": "top",
+"old": "In 859 Fatima al-Fihri, the daughter of a rich merchant, used her inheritance to found a mosque and school in the city of Fez in Morocco.",
+"new": "Tradition says that in 859 Fatima al-Fihri, the daughter of a rich merchant, used her inheritance to found a mosque in Fez in Morocco. Some historians doubt the story.",
+"why": "The story is first recorded in the 1300s and is doubted.",
+"src": [
+"https://en.wikipedia.org/wiki/Fatima_al-Fihriya"
+]
+},
+{
+"id": "golden-age-islam",
+"card": 6,
+"field": "bottom",
+"old": "It has taught ever since. Guinness World Records lists it as the oldest university in the world still operating.",
+"new": "The mosque became a centre of learning. Guinness World Records lists it as the oldest university in the world still operating.",
+"why": "Teaching grew up around the mosque over time.",
+"src": [
+"https://en.wikipedia.org/wiki/University_of_al-Qarawiyyin"
+]
+},
+{
+"id": "africa-resists",
+"card": 1,
+"field": "top",
+"old": "In 1622 Nzinga went to negotiate with the Portuguese governor in Angola. He sat on a chair and offered her a mat on the floor.",
+"new": "In 1622 Nzinga went to negotiate with the Portuguese governor in Angola. The story goes that he sat on a chair and offered her a mat on the floor.",
+"why": "The article calls it a popular story.",
+"src": [
+"https://en.wikipedia.org/wiki/Nzinga_of_Ndongo_and_Matamba"
+]
+},
+{
+"id": "africa-resists",
+"card": 6,
+"field": "top",
+"old": "In 1900 a British governor demanded to sit on the Golden Stool, the most sacred object of the Asante people of Ghana.",
+"new": "In 1900 a British governor demanded the Golden Stool, the most sacred object of the Asante people of Ghana.",
+"why": "He demanded that it be handed over.",
+"src": [
+"https://en.wikipedia.org/wiki/Yaa_Asantewaa"
+]
+},
+{
+"id": "africa-resists",
+"card": 6,
+"field": "bottom",
+"old": "The chiefs hesitated. A queen mother of about sixty, Yaa Asantewaa, said that if the men would not fight, the women would. She led the uprising herself.",
+"new": "The chiefs hesitated. A queen mother of about sixty, Yaa Asantewaa, told them they were behaving like cowards, fired a gun in front of them and led the uprising herself.",
+"why": "The quote about women fighting is not in the article; this is what it reports.",
+"src": [
+"https://en.wikipedia.org/wiki/Yaa_Asantewaa"
+]
+},
+{
+"id": "civil-rights",
+"card": 2,
+"field": "top",
+"old": "After Rosa Parks was arrested in December 1955, the Black citizens of Montgomery stopped using the buses. About 40,000 people walked or shared cars.",
+"new": "After Rosa Parks was arrested in December 1955, the Black citizens of Montgomery stopped using the buses. On the first day 90 per cent of them stayed off. They walked or shared cars.",
+"why": "The King Institute gives 90 per cent. The figure of 40,000 was not confirmed.",
+"src": [
+"https://kinginstitute.stanford.edu/montgomery-bus-boycott"
+]
+},
+{
+"id": "civil-rights",
+"card": 4,
+"field": "top",
+"old": "In November 1960 six-year-old Ruby Bridges became the first Black child at her primary school in New Orleans. Four federal marshals walked her in.",
+"new": "In November 1960 six-year-old Ruby Bridges became the first Black child at her primary school in New Orleans. Federal marshals walked her in.",
+"why": "The sources say marshals but give no number.",
+"src": [
+"https://en.wikipedia.org/wiki/Ruby_Bridges",
+"https://www.womenshistory.org/stories/biographies/ruby-bridges"
+]
+},
+{
+"id": "civil-rights",
+"card": null,
+"field": "intro",
+"old": "A schoolgirl on a bus, a six-year-old with four bodyguards, and a speech that went off script.",
+"new": "A schoolgirl on a bus, a six-year-old guarded by marshals, and a speech that went off script.",
+"why": "The sources say marshals but give no number.",
+"src": [
+"https://en.wikipedia.org/wiki/Ruby_Bridges",
+"https://www.womenshistory.org/stories/biographies/ruby-bridges"
+]
+},
+{
+"id": "civil-rights",
+"card": 5,
+"field": "bottom",
+"old": "Within two months sit-ins had spread to 55 cities. The shop began serving everyone that July.",
+"new": "Sit-ins soon spread to other Southern cities, and about 70,000 people took part. The shop began serving everyone that July.",
+"why": "The article gives 70,000 people. 55 cities was not confirmed.",
+"src": [
+"https://en.wikipedia.org/wiki/Greensboro_sit-ins"
+]
+},
+{
+"id": "berlin-divided",
+"card": 1,
+"field": "bottom",
+"old": "One pilot, Gail Halvorsen, began dropping sweets to children on tiny handkerchief parachutes. Other crews joined in and dropped about 23 tonnes.",
+"new": "One pilot, Gail Halvorsen, began dropping sweets to children on tiny handkerchief parachutes. Other crews joined in and dropped more than 20 tonnes.",
+"why": "The source gives over 23 US tons, which is about 21 metric tonnes.",
+"src": [
+"https://en.wikipedia.org/wiki/Gail_Halvorsen"
+]
+},
+{
+"id": "berlin-divided",
+"card": 2,
+"field": "bottom",
+"old": "People on the western side called to him to come over. He ran, and jumped the wire. A photographer caught him in mid-air.",
+"new": "West Berliners had been shouting at him all day. He ran, and jumped the wire. A photographer caught him in mid-air.",
+"why": "The article says the crowd shouted insults and slogans; it does not say they called him over.",
+"src": [
+"https://en.wikipedia.org/wiki/Konrad_Schumann"
+]
+},
+{
+"id": "berlin-divided",
+"card": 3,
+"field": "bottom",
+"old": "They stood about a hundred metres apart, guns loaded, for sixteen hours. Then each side backed away a few metres at a time.",
+"new": "They stood about ninety metres apart, main guns trained on each other, into the next morning. The Soviet tanks pulled back first, and the American ones soon followed.",
+"why": "The US Army account gives barely 100 yards and a stand-off into the next morning; it does not support sixteen hours or the step by step retreat.",
+"src": [
+"https://www.army.mil/article/46993/standoff_in_berlin_october_1961"
+]
+},
+{
+"id": "berlin-divided",
+"card": 4,
+"field": "bottom",
+"old": "Over two nights 57 people crawled through it to the West. It was the largest escape of the wall's history.",
+"new": "Over two nights 57 people crawled through it to the West. It was the longest and deepest escape tunnel dug in Berlin.",
+"why": "The source supports longest and deepest tunnel, not largest escape.",
+"src": [
+"https://en.wikipedia.org/wiki/Tunnel_57"
+]
+},
+{
+"id": "berlin-divided",
+"card": 5,
+"field": "top",
+"old": "In 1979 two East German families sewed a hot-air balloon out of raincoat fabric and bed sheets, working in an attic.",
+"new": "In 1979 two East German families sewed a hot-air balloon out of taffeta, a dress fabric. They bought it in small amounts all over the country, so that nobody would grow suspicious.",
+"why": "The balloon that flew was taffeta bought all over the country; raincoat fabric, bed sheets and the attic are not in the source.",
+"src": [
+"https://en.wikipedia.org/wiki/East_Germany_balloon_escape"
+]
+},
+{
+"id": "berlin-divided",
+"card": 5,
+"field": "bottom",
+"old": "Eight people, four of them children, flew for 28 minutes at night and landed a few kilometres inside West Germany.",
+"new": "Eight people, four of them children, flew for 28 minutes at night and landed about ten kilometres inside West Germany.",
+"why": "They landed near Naila, 10 km from the border.",
+"src": [
+"https://en.wikipedia.org/wiki/East_Germany_balloon_escape"
+]
+},
+{
+"id": "apollo",
+"card": null,
+"field": "intro",
+"old": "A computer weaker than a calculator, a rescue with sticky tape, and three cars parked on the Moon.",
+"new": "A computer with its programs woven by hand, a rescue with sticky tape, and three cars parked on the Moon.",
+"why": "No pocket calculator of the next few years had more memory than about 4 kilobytes; matches card 2.",
+"src": [
+"https://en.wikipedia.org/wiki/Apollo_Guidance_Computer"
+]
+},
+{
+"id": "apollo",
+"card": 2,
+"field": "title",
+"old": "Less memory than a calculator",
+"new": "A computer woven by hand",
+"why": "The calculator comparison could not be supported; title now uses the woven memory.",
+"src": [
+"https://en.wikipedia.org/wiki/Apollo_Guidance_Computer"
+]
+},
+{
+"id": "apollo",
+"card": 2,
+"field": "top",
+"old": "The computer that steered Apollo to the Moon had about four kilobytes of working memory. A pocket calculator of a few years later had more.",
+"new": "The computer that steered Apollo to the Moon had about four kilobytes of working memory. It performed about as well as the first home computers of the late 1970s.",
+"why": "The article compares it with the first home computers of the 1970s, not with a calculator.",
+"src": [
+"https://en.wikipedia.org/wiki/Apollo_Guidance_Computer"
+]
+},
+{
+"id": "apollo",
+"card": 4,
+"field": "top",
+"old": "In April 1970 an oxygen tank exploded on Apollo 13, about 320,000 kilometres from Earth. The crew moved into the lunar lander to stay alive.",
+"new": "In April 1970 an oxygen tank exploded on Apollo 13, about 330,000 kilometres from Earth. The crew moved into the lunar lander to stay alive.",
+"why": "The article gives 330,000 km.",
+"src": [
+"https://en.wikipedia.org/wiki/Apollo_13"
+]
+},
+{
+"id": "apollo",
+"card": 4,
+"field": "bottom",
+"old": "The air filters there were round and the spares were square. Engineers on the ground worked out an adapter from a sock, a plastic bag, a manual cover and sticky tape.",
+"new": "The air filters there were round and the spares were square. Engineers on the ground worked out an adapter from plastic bags, the covers of flight-plan books and sticky tape.",
+"why": "PBS lists book covers, plastic bags and duct tape; no sock.",
+"src": [
+"https://www.pbs.org/wgbh/nova/mir/1970.html"
+]
+},
+{
+"id": "apollo",
+"card": 5,
+"field": "bottom",
+"old": "All three cars are still there. The lunar speed record is 18 kilometres an hour, set going downhill.",
+"new": "All three cars are still there. The unofficial lunar speed record is 18 kilometres an hour, set by Gene Cernan on the last mission.",
+"why": "The article calls the record unofficial and does not say downhill.",
+"src": [
+"https://en.wikipedia.org/wiki/Lunar_Roving_Vehicle"
+]
+},
+{
+"id": "apollo",
+"card": 6,
+"field": "bottom",
+"old": "Before he climbed the ladder, Gene Cernan wrote his daughter's initials in the dust. With no wind or rain, they should last for millions of years.",
+"new": "Before he climbed the ladder, Gene Cernan wrote his daughter's initials in the dust. With no wind or rain, they will probably stay there for a very long time.",
+"why": "The source supports a very long time but gives no figure of millions of years.",
+"src": [
+"https://www.thewrap.com/eugene-cernan-astronaut-who-carved-daughters-name-on-the-moon-dead-at-82/"
+]
+},
+{
+"id": "mali-empire",
+"card": 3,
+"field": "bottom",
+"old": "He wears a gold crown and holds up a gold nugget the size of an orange.",
+"new": "The caption says that so much gold was found in his lands that he was the richest man in the whole region.",
+"why": "The size of an orange and the nugget could not be confirmed; the map's own caption can.",
+"src": [
+"https://en.wikipedia.org/wiki/Catalan_Atlas"
+]
+},
+{
+"id": "mali-empire",
+"card": 4,
+"field": "bottom",
+"old": "A set of rules for the new empire, passed down by word of mouth, is listed by the United Nations among the world's oldest statements of human rights.",
+"new": "A set of rules for the new empire is still passed down by word of mouth. The United Nations' culture agency calls it one of the oldest constitutions in the world.",
+"why": "UNESCO's listing says one of the oldest constitutions, not one of the oldest statements of human rights.",
+"src": [
+"https://ich.unesco.org/en/RL/manden-charter-proclaimed-in-kurukan-fuga-00290"
+]
+},
+{
+"id": "mali-empire",
+"card": 5,
+"field": "bottom",
+"old": "When armed militants took the city in 2012, librarians packed about 350,000 manuscripts into metal trunks and smuggled them out by car and boat.",
+"new": "When armed militants took the city in 2012, librarians packed hundreds of thousands of manuscripts into metal trunks and smuggled them out by car and boat.",
+"why": "Counts differ: this source says almost 400,000 were to be moved.",
+"src": [
+"https://mg.co.za/news/africa/2014-05-30-scroll-smugglers-how-timbuktu-s-secret-treasures-were-saved/"
+]
+},
+{
+"id": "mali-empire",
+"card": 6,
+"field": "bottom",
+"old": "Rain wears it away, so once a year the whole town turns out to replaster it by hand in a single day. The wooden beams sticking out of the walls are the scaffolding.",
+"new": "Rain wears it away, so once a year the whole town turns out for a festival and replasters it by hand. The wooden beams sticking out of the walls are the scaffolding.",
+"why": "The source describes an annual festival; it does not say a single day.",
+"src": [
+"https://en.wikipedia.org/wiki/Great_Mosque_of_Djenn%C3%A9"
+]
+},
+{
+"id": "prohibition",
+"card": 2,
+"field": "title",
+"old": "More bars than before",
+"new": "Thirty thousand secret bars",
+"why": "More bars than before could not be supported.",
+"src": [
+"https://prohibition.themobmuseum.org/the-history/the-prohibition-underworld/the-speakeasies-of-the-1920s/"
+]
+},
+{
+"id": "prohibition",
+"card": 2,
+"field": "bottom",
+"old": "By the mid-1920s New York City was thought to have at least 30,000 of them. That was about twice as many as the legal bars it had replaced.",
+"new": "By 1925 New York City was thought to have at least 30,000 of them. One had a secret wine cellar behind a false wall, and a bar that dropped its bottles down a chute in a raid.",
+"why": "Twice as many as the legal bars could not be supported; replaced with a detail from the museum's page.",
+"src": [
+"https://en.wikipedia.org/wiki/Prohibition_in_the_United_States",
+"https://prohibition.themobmuseum.org/the-history/the-prohibition-underworld/the-speakeasies-of-the-1920s/"
+]
+},
+{
+"id": "prohibition",
+"card": 3,
+"field": "top",
+"old": "Two New York prohibition agents, Izzy Einstein and Moe Smith, made 4,932 arrests in five years. They went in disguised as gravediggers, opera singers and football players.",
+"new": "Two New York prohibition agents, Izzy Einstein and Moe Smith, made 4,932 arrests in five years. They went in disguised as gravediggers, opera singers and icemen.",
+"why": "The article lists gravedigger, opera singer and iceman, not football player.",
+"src": [
+"https://en.wikipedia.org/wiki/Izzy_Einstein_and_Moe_Smith"
+]
+},
+{
+"id": "prohibition",
+"card": 3,
+"field": "bottom",
+"old": "The newspapers loved them. Their bosses did not, and both were sacked in 1925 for attracting too much attention.",
+"new": "The newspapers loved them. Their bosses did not, and both were laid off in 1925, reportedly for attracting too much attention.",
+"why": "They were laid off in a reorganisation; the publicity motive is a press report.",
+"src": [
+"https://en.wikipedia.org/wiki/Izzy_Einstein_and_Moe_Smith"
+]
+},
+{
+"id": "prohibition",
+"card": 4,
+"field": "top",
+"old": "The Chicago gangster Al Capone was making tens of millions of dollars a year from illegal beer and spirits. No witness would testify against him.",
+"new": "The Chicago gangster Al Capone was making tens of millions of dollars a year from illegal beer and spirits. It supplied thousands of speakeasies.",
+"why": "That no witness would testify could not be confirmed; the speakeasies he supplied can.",
+"src": [
+"https://prohibition.themobmuseum.org/the-history/the-prohibition-underworld/the-speakeasies-of-the-1920s/"
+]
+},
+{
+"id": "prohibition",
+"card": 5,
+"field": "bottom",
+"old": "At weekends they raced each other. Those races grew into stock car racing, and several of its first champions had learned to drive that way.",
+"new": "At weekends they raced each other. Those races grew into stock car racing, and some of its early drivers had learned to drive that way.",
+"why": "Sources confirm moonshine runners among early drivers, not several first champions.",
+"src": [
+"https://en.wikipedia.org/wiki/Raymond_Parks_(auto_racing)",
+"https://en.wikipedia.org/wiki/NASCAR"
+]
+},
+{
+"id": "hoaxes",
+"card": 2,
+"field": "bottom",
+"old": "Sales soared. The paper never properly admitted it had made the whole thing up.",
+"new": "The story is said to have sent sales soaring, though that has been exaggerated. The paper never printed a retraction.",
+"why": "The article says the rise in circulation was exaggerated, and that the paper never retracted, though it says elsewhere that the paper admitted the hoax.",
+"src": [
+"https://en.wikipedia.org/wiki/Great_Moon_Hoax"
+]
+},
+{
+"id": "hoaxes",
+"card": 3,
+"field": "bottom",
+"old": "The showman P. T. Barnum offered to buy it and was refused. So he made a copy and exhibited that. His fake drew bigger crowds than the original fake.",
+"new": "The showman P. T. Barnum offered to buy it and was refused. So he made a copy and exhibited that. He claimed that his was the real giant and the original was the fake.",
+"why": "Bigger crowds is not in the source; his claim is.",
+"src": [
+"https://en.wikipedia.org/wiki/Cardiff_Giant"
+]
+},
+{
+"id": "hoaxes",
+"card": 6,
+"field": "title",
+"old": "The panic that never happened",
+"new": "The panic that barely happened",
+"why": "The article says the scale of the panic is disputed and reports rare cases, so never is too strong.",
+"src": [
+"https://en.wikipedia.org/wiki/The_War_of_the_Worlds_(1938_radio_drama)"
+]
+},
+{
+"id": "hoaxes",
+"card": 6,
+"field": "bottom",
+"old": "It had not. Few people were listening, and surveys found little real alarm. The newspapers, which were losing advertising to radio, exaggerated the story.",
+"new": "It had not. A survey that night found only two per cent of people listening. Some were frightened, but the newspapers, which saw radio as a threat to their business, exaggerated it.",
+"why": "Surveys finding little alarm could not be confirmed; the two per cent listening figure and the exaggeration can.",
+"src": [
+"https://en.wikipedia.org/wiki/The_War_of_the_Worlds_(1938_radio_drama)"
+]
+},
+{
+"id": "pyramid-builders",
+"card": 1,
+"field": "bottom",
+"old": "They were paid Egyptian workers, fed on bread, beer and beef, and given medical care. Skeletons show healed fractures and even a survived amputation.",
+"new": "They were paid workers. They served in three-month shifts, ate beef and mutton sent in from farms across Egypt, and were buried beside the king's pyramid.",
+"why": "The amputation and medical care were not in a source I could open; these details are.",
+"src": [
+"https://www.nbcnews.com/id/wbna34794254",
+"https://en.wikipedia.org/wiki/Giza_pyramid_complex"
+]
+},
+{
+"id": "pyramid-builders",
+"card": 2,
+"field": "top",
+"old": "In 2013 archaeologists found the oldest inscribed papyri ever discovered, in a cave by the Red Sea. One is the work diary of an official called Merer.",
+"new": "In 2013 archaeologists found the oldest inscribed papyri ever discovered, outside some caves by the Red Sea. One is the work diary of an official called Merer.",
+"why": "The papyri were buried in front of the caves, not in one.",
+"src": [
+"https://en.wikipedia.org/wiki/Diary_of_Merer"
+]
+},
+{
+"id": "pyramid-builders",
+"card": 2,
+"field": "bottom",
+"old": "It records his crew of about 40 men ferrying limestone blocks down the Nile to Giza, for the Great Pyramid, some 4,500 years ago.",
+"new": "It records his crew moving limestone blocks by boat from the Tura quarries to Giza, for the Great Pyramid, some 4,500 years ago.",
+"why": "A crew of about 40 could not be confirmed; the quarries and boats can.",
+"src": [
+"https://en.wikipedia.org/wiki/Diary_of_Merer"
+]
+},
+{
+"id": "pyramid-builders",
+"card": 4,
+"field": "bottom",
+"old": "It took more than a decade to put back together. The ship is nearly 44 metres long and was held together with rope, not nails.",
+"new": "It took years to put back together. The ship is more than 43 metres long, and its parts were lashed together with rope made of grass.",
+"why": "The article gives 43.4 m, says years without a decade, and describes lashing with halfah grass.",
+"src": [
+"https://en.wikipedia.org/wiki/Khufu_ship"
+]
+},
+{
+"id": "pyramid-builders",
+"card": 5,
+"field": "bottom",
+"old": "A crack appeared while it was being cut, and the workers walked away. The marks of their stone pounding tools are still on it.",
+"new": "Large cracks appeared, and the project was abandoned. They can still be seen today. Its underside was never cut free from the rock.",
+"why": "The stone tool marks could not be confirmed; the cracks and the uncut underside can.",
+"src": [
+"https://en.wikipedia.org/wiki/Unfinished_obelisk"
+]
+},
+{
+"id": "ancient-olympics",
+"card": 6,
+"field": "bottom",
+"old": "The statue is long gone. In the 1950s the sculptor's workshop was dug up nearby, with a cup scratched with the words: I belong to Phidias.",
+"new": "The statue is long gone. In the 1950s the sculptor's workshop was dug up nearby, with a cup scratched with the words: I belong to Phidias. Some suspect the words are a forgery.",
+"why": "The article notes that some consider the inscription a forgery.",
+"src": [
+"https://en.wikipedia.org/wiki/Statue_of_Zeus_at_Olympia"
+]
+},
+{
+"id": "roman-emperors",
+"card": 1,
+"field": "title",
+"old": "The emperor who said he was not one",
+"new": "The emperor who called himself first citizen",
+"why": "He used the name Imperator, the root of emperor, so he did not deny being one.",
+"src": [
+"https://en.wikipedia.org/wiki/Augustus"
+]
+},
+{
+"id": "roman-emperors",
+"card": 1,
+"field": "top",
+"old": "Augustus ruled Rome alone for more than 40 years, but he never took the title of king or emperor. He called himself first citizen.",
+"new": "Augustus ruled Rome alone for more than 40 years, but he kept up the look of a republic. One of his titles was princeps, or first citizen.",
+"why": "He used the name Imperator Caesar, so never took the title of emperor is wrong.",
+"src": [
+"https://en.wikipedia.org/wiki/Augustus"
+]
+},
+{
+"id": "inca",
+"card": 3,
+"field": "bottom",
+"old": "The chain could cover about 240 kilometres in a day. It is said to have brought fresh fish from the coast to the emperor in the mountains.",
+"new": "The chain could cover up to 300 kilometres in a day. It is said to have brought fresh fish from the coast to the emperor in the mountains.",
+"why": "The article gives up to 300 km a day.",
+"src": [
+"https://en.wikipedia.org/wiki/Chasqui"
+]
+},
+{
+"id": "inca",
+"card": 5,
+"field": "top",
+"old": "In 1532 Francisco Pizarro seized the Inca emperor Atahualpa with a force of 168 men. Atahualpa offered to fill a room with gold, and two more with silver, for his freedom.",
+"new": "In 1532 Francisco Pizarro seized the Inca emperor Atahualpa with a force of 168 men. Atahualpa offered to fill a room with gold, and two more with silver, as a ransom.",
+"why": "The article says that freedom is the common belief, not the settled reason.",
+"src": [
+"https://en.wikipedia.org/wiki/Atahualpa"
+]
+},
+{
+"id": "inca",
+"card": null,
+"field": "quiz",
+"old": [
+"What did Atahualpa offer Pizarro for his freedom?",
+"A room filled with gold",
+"Half his empire",
+"His army"
+],
+"new": [
+"What did Atahualpa offer Pizarro as a ransom?",
+"A room filled with gold",
+"Half his empire",
+"His army"
+],
+"why": "Matches the corrected card 5.",
+"src": [
+"https://en.wikipedia.org/wiki/Atahualpa"
+]
+},
+{
+"id": "inca",
+"card": 6,
+"field": "title",
+"old": "The city the Spanish never found",
+"new": "The city with the wrong name",
+"why": "Spanish accounts of the late 1500s mention the site, so never found is unsafe.",
+"src": [
+"https://www.smithsonianmag.com/smart-news/have-we-been-calling-machu-picchu-by-the-wrong-name-180979824/"
+]
+},
+{
+"id": "inca",
+"card": 6,
+"field": "top",
+"old": "Machu Picchu was built around 1450 on a ridge 2,400 metres up and abandoned about a century later. The Spanish conquerors never knew it existed.",
+"new": "Machu Picchu was built around 1450 on a ridge 2,400 metres up and abandoned about a century later. Spanish accounts from the late 1500s suggest that its people called it Huayna Picchu.",
+"why": "Late 16th century Spanish accounts mention the place under that name.",
+"src": [
+"https://www.smithsonianmag.com/smart-news/have-we-been-calling-machu-picchu-by-the-wrong-name-180979824/"
+]
+},
+{
+"id": "inca",
+"card": 6,
+"field": "bottom",
+"old": "Its stones fit so tightly, with no mortar, that the walls have ridden out centuries of earthquakes.",
+"new": "Its stones fit so tightly that no mortar was needed. The name we use dates from 1911, when the American Hiram Bingham made the site famous.",
+"why": "The claim about surviving centuries of earthquakes could not be confirmed; the 1911 naming can.",
+"src": [
+"https://en.wikipedia.org/wiki/Machu_Picchu",
+"https://www.smithsonianmag.com/smart-news/have-we-been-calling-machu-picchu-by-the-wrong-name-180979824/"
+]
+},
+{
+"id": "persia",
+"card": 4,
+"field": "top",
+"old": "A royal road of about 2,700 kilometres crossed the empire. Riders changing horses at relay stations carried messages along it in about a week.",
+"new": "A royal road of about 2,700 kilometres crossed the empire. Riders changing horses at relay stations carried messages along it in about nine days.",
+"why": "The article gives nine days.",
+"src": [
+"https://en.wikipedia.org/wiki/Royal_Road"
+]
+},
+{
+"id": "persia",
+"card": 5,
+"field": "top",
+"old": "King Darius began a ceremonial capital at Persepolis around 518 BC. Clay records found there show the workers were paid, in silver, grain and wine.",
+"new": "King Darius began a ceremonial capital at Persepolis around 515 BC. Clay records found there show the workers were paid, in silver, grain and wine.",
+"why": "The article dates the earliest remains to 515 BC.",
+"src": [
+"https://en.wikipedia.org/wiki/Persepolis"
+]
+},
+{
+"id": "viking-raids",
+"card": 4,
+"field": "top",
+"old": "In 1904 a Norwegian farmer dug into a mound on his land and found a Viking ship more than 21 metres long, built of oak around 820.",
+"new": "In 1903 a Norwegian farmer dug into a mound on his land and found a Viking ship more than 21 metres long, built of oak around 820.",
+"why": "The farmer made his find in August 1903; 1904 was the excavation.",
+"src": [
+"https://www.world-archaeology.com/great-discoveries/gustafson-at-oseberg/"
+]
+},
+{
+"id": "viking-raids",
+"card": 4,
+"field": "bottom",
+"old": "Two women had been buried in it in 834, with sledges, a cart, beds and fifteen horses. Nobody knows for certain who they were.",
+"new": "Two women had been buried in it in about 834, with sledges, a cart, beds and silks. Nobody knows for certain who they were.",
+"why": "Fifteen horses could not be confirmed; the grave goods listed can. The burial was no earlier than 834.",
+"src": [
+"https://www.world-archaeology.com/great-discoveries/gustafson-at-oseberg/",
+"https://en.wikipedia.org/wiki/Oseberg_ship"
+]
+},
+{
+"id": "viking-raids",
+"card": 5,
+"field": "top",
+"old": "In 911 the king of the Franks gave up fighting a Viking chief named Rollo and handed him land at the mouth of the Seine instead.",
+"new": "In 911, after a failed Viking siege of Chartres, the king of the Franks made a deal with their chief, Rollo. He gave him land at the mouth of the Seine in return for peace.",
+"why": "The Vikings lost at Chartres, so gave up fighting misstates it.",
+"src": [
+"https://en.wikipedia.org/wiki/Rollo"
+]
+},
+{
+"id": "viking-raids",
+"card": 6,
+"field": "title",
+"old": "The last Viking invasion",
+"new": "The end of the Viking Age, by tradition",
+"why": "Danish and Norwegian campaigns followed in 1069, 1098 and 1102, so it was not the last invasion.",
+"src": [
+"https://en.wikipedia.org/wiki/Battle_of_Stamford_Bridge"
+]
+},
+{
+"id": "byzantium",
+"card": 1,
+"field": "bottom",
+"old": "The name Byzantine was coined by a German scholar about a century after the empire was gone.",
+"new": "The name Byzantine was made popular by a German scholar about a century after the empire was gone.",
+"why": "The article says the term may have begun earlier and was spread through Hieronymus Wolf.",
+"src": [
+"https://en.wikipedia.org/wiki/Byzantine_Empire"
+]
+},
+{
+"id": "byzantium",
+"card": 3,
+"field": "bottom",
+"old": "Its dome is 31 metres across. For nearly a thousand years it was the largest church in the world.",
+"new": "Its dome is 31 metres across. When it was finished it had the largest interior space in the world.",
+"why": "The thousand-year record could not be confirmed; the article states the largest interior space at completion.",
+"src": [
+"https://en.wikipedia.org/wiki/Hagia_Sophia"
+]
+},
+{
+"id": "castles-knights",
+"card": 5,
+"field": "top",
+"old": "In 1304 King Edward I of England besieged Stirling Castle in Scotland and had the largest catapult ever made built on the spot. It was called Warwolf.",
+"new": "In 1304 King Edward I of England besieged Stirling Castle in Scotland and had what may be the largest catapult ever made built on the spot. It was called Warwolf.",
+"why": "The article says believed to have been the largest.",
+"src": [
+"https://en.wikipedia.org/wiki/Warwolf"
+]
+},
+{
+"id": "mongol-conquests",
+"card": null,
+"field": "intro",
+"old": "Baghdad destroyed, Europe saved by a funeral, and the road that Marco Polo took.",
+"new": "Baghdad destroyed, Europe saved, perhaps, by a funeral, and the road that Marco Polo took.",
+"why": "The reason for the withdrawal is disputed; matches card 1.",
+"src": [
+"https://en.wikipedia.org/wiki/Mongol_invasion_of_Europe"
+]
+},
+{
+"id": "mongol-conquests",
+"card": 1,
+"field": "title",
+"old": "Europe was saved by a death",
+"new": "Was Europe saved by a death?",
+"why": "The reason for the withdrawal is disputed.",
+"src": [
+"https://en.wikipedia.org/wiki/Mongol_invasion_of_Europe"
+]
+},
+{
+"id": "mongol-conquests",
+"card": 1,
+"field": "bottom",
+"old": "Then news came that the Great Khan had died in Mongolia. The armies turned for home, and never came back so far west.",
+"new": "Then news came that the Great Khan had died in Mongolia, and the armies turned for home. Some historians think Europe's stone castles were a bigger reason.",
+"why": "Historians dispute that the death was the main reason; stone fortifications are offered instead.",
+"src": [
+"https://en.wikipedia.org/wiki/Mongol_invasion_of_Europe"
+]
+},
+{
+"id": "mongol-conquests",
+"card": 2,
+"field": "title",
+"old": "The river ran black",
+"new": "The river said to run black",
+"why": "The ink story is a later tradition.",
+"src": [
+"https://en.wikipedia.org/wiki/House_of_Wisdom"
+]
+},
+{
+"id": "mongol-conquests",
+"card": 2,
+"field": "bottom",
+"old": "Its libraries were thrown into the Tigris. Writers of the time said the river ran black with ink.",
+"new": "Books from its libraries were thrown into the Tigris in such numbers, the story goes, that the river ran black with ink.",
+"why": "The article reports it as something said, not as the word of writers of the time.",
+"src": [
+"https://en.wikipedia.org/wiki/House_of_Wisdom"
+]
+},
+{
+"id": "mongol-conquests",
+"card": 5,
+"field": "top",
+"old": "Marco Polo of Venice said he spent 17 years in the service of Kublai Khan. He told his story later, in a prison in Genoa, to a cellmate who wrote romances.",
+"new": "Marco Polo of Venice said he served Kublai Khan for many years as an envoy. He told his story later, in a prison in Genoa, to a cellmate who wrote romances.",
+"why": "The article confirms the service as an envoy; the 17 years could not be confirmed.",
+"src": [
+"https://en.wikipedia.org/wiki/Marco_Polo",
+"https://en.wikipedia.org/wiki/The_Travels_of_Marco_Polo"
+]
+},
+{
+"id": "japan-opens",
+"card": 1,
+"field": "bottom",
+"old": "Adams built him ships and became an adviser. He was given an estate and two swords, the mark of a samurai. He never went home.",
+"new": "Adams built him ships and became an adviser. He was given an estate and the rank of a samurai. He never went home.",
+"why": "The two swords could not be confirmed; the estate and rank can.",
+"src": [
+"https://en.wikipedia.org/wiki/William_Adams_(samurai)"
+]
+},
+{
+"id": "japan-opens",
+"card": 4,
+"field": "title",
+"old": "The biggest city on Earth",
+"new": "The fishing village of a million people",
+"why": "The article says by many estimates.",
+"src": [
+"https://en.wikipedia.org/wiki/Edo"
+]
+},
+{
+"id": "japan-opens",
+"card": 4,
+"field": "bottom",
+"old": "That made it the largest city in the world at the time. In 1868 it was renamed Tokyo.",
+"new": "By many estimates that made it the largest city in the world. In 1868 it was renamed Tokyo.",
+"why": "The article says by many estimates.",
+"src": [
+"https://en.wikipedia.org/wiki/Edo"
+]
+},
+{
+"id": "japan-opens",
+"card": 6,
+"field": "top",
+"old": "In 1868 the last shogun gave up power. Japan's new leaders decided to learn everything the West knew, as fast as possible.",
+"new": "In November 1867 the last shogun gave up power, and in 1868 the emperor took over. Japan's new leaders decided to learn everything the West knew, as fast as possible.",
+"why": "Yoshinobu renounced power on 8 or 9 November 1867; the restoration was in 1868.",
+"src": [
+"https://en.wikipedia.org/wiki/Meiji_Restoration"
+]
+},
+{
+"id": "privateers",
+"card": 2,
+"field": "bottom",
+"old": "The queen's share of his treasure came to more than the crown's income for a year. She knighted him on the deck of his ship.",
+"new": "The queen's share of his treasure came to more than the crown's income for a year. She had him knighted on the deck of his ship, by a French diplomat.",
+"why": "The dubbing was done by a French diplomat, Marchaumont.",
+"src": [
+"https://en.wikipedia.org/wiki/Francis_Drake"
+]
+},
+{
+"id": "privateers",
+"card": 4,
+"field": "top",
+"old": "Captain William Kidd was hired in 1696 to hunt pirates. Within two years he was accused of being one.",
+"new": "Captain William Kidd was hired in 1695 to hunt pirates. Within a few years he was accused of being one.",
+"why": "The commission was in 1695; he sailed in 1696 and took his big prize in 1698.",
+"src": [
+"https://en.wikipedia.org/wiki/William_Kidd"
+]
+},
+{
+"id": "tudors",
+"card": 1,
+"field": "bottom",
+"old": "He went on to marry six times. Two of his wives were beheaded.",
+"new": "He married six times in all. Two of his wives were beheaded.",
+"why": "Six is the total, including the first marriage.",
+"src": [
+"https://en.wikipedia.org/wiki/Henry_VIII"
+]
+},
+{
+"id": "founders",
+"card": 4,
+"field": "bottom",
+"old": "It happened at the same place in New Jersey where Hamilton's eldest son had been killed in a duel three years before.",
+"new": "It happened close to the spot in New Jersey where Hamilton's eldest son had been killed in a duel three years before.",
+"why": "The article says close to the spot.",
+"src": [
+"https://en.wikipedia.org/wiki/Burr%E2%80%93Hamilton_duel"
+]
+},
+{
+"id": "founders",
+"card": 5,
+"field": "title",
+"old": "Cracked, and misspelt",
+"new": "Cracked the first time it rang",
+"why": "Pensylvania was an accepted spelling then, so misspelt is wrong.",
+"src": [
+"https://en.wikipedia.org/wiki/Liberty_Bell"
+]
+},
+{
+"id": "founders",
+"card": 5,
+"field": "top",
+"old": "The Liberty Bell cracked the first time it was rung, in 1752, and was recast twice. The name of the state on it is spelt Pensylvania.",
+"new": "The Liberty Bell cracked the first time it was rung, in 1752, and was recast twice. The state's name on it is spelt Pensylvania, which was accepted then.",
+"why": "The article says it was an accepted alternative spelling.",
+"src": [
+"https://en.wikipedia.org/wiki/Liberty_Bell"
+]
+},
+{
+"id": "gold-and-rails",
+"card": 4,
+"field": "top",
+"old": "In 1846 a wagon party of 87 took an untested short cut to California. It cost them weeks, and the snow closed the mountain pass a day before they reached it.",
+"new": "In 1846 a wagon party of 87 took an untested short cut to California. It cost them weeks, and snow closed the mountain pass before they could cross it.",
+"why": "A day before could not be confirmed.",
+"src": [
+"https://en.wikipedia.org/wiki/Donner_Party"
+]
+},
+{
+"id": "industrial-revolution",
+"card": 2,
+"field": "top",
+"old": "From 1811 skilled English weavers, facing ruin from the new machines, broke into mills at night and smashed them. They said their leader was General Ludd, who did not exist.",
+"new": "From 1811 skilled English textile workers, facing ruin from the new machines, broke into mills at night and smashed them. They said their leader was General Ludd, who did not exist.",
+"why": "The article describes textile workers of several trades.",
+"src": [
+"https://en.wikipedia.org/wiki/Luddites"
+]
+},
+{
+"id": "industrial-revolution",
+"card": 2,
+"field": "bottom",
+"old": "Breaking a machine was made a hanging offence. At one point more soldiers were fighting the Luddites than were fighting Napoleon in Spain.",
+"new": "Breaking a machine was made a hanging offence. The government sent in troops, and Luddites were executed or shipped to the colonies as convicts.",
+"why": "More soldiers than in Spain could not be confirmed; force, executions and transportation can.",
+"src": [
+"https://en.wikipedia.org/wiki/Luddites"
+]
+},
+{
+"id": "industrial-revolution",
+"card": 3,
+"field": "bottom",
+"old": "A law of 1833 banned children under nine from textile mills and limited those under thirteen to nine hours a day. It was the first to send inspectors to check.",
+"new": "A law of 1833 banned children under nine from most textile mills and limited those under thirteen to nine hours a day. It was the first to send inspectors to check.",
+"why": "Silk mills were exempt.",
+"src": [
+"https://en.wikipedia.org/wiki/Factory_Acts"
+]
+},
+{
+"id": "ww1-machines",
+"card": 1,
+"field": "top",
+"old": "Britain built the first armoured fighting vehicles in secret. Workers were told they were making water carriers for the desert, so the crates were labelled tank.",
+"new": "Britain built its new armoured fighting vehicles in secret. To hide what they were, it was put about that they were water carriers, and they were given the code name tank.",
+"why": "The desert and the labelled crates could not be confirmed, and armoured cars came earlier; the cover story and code name can.",
+"src": [
+"https://en.wikipedia.org/wiki/Tank",
+"https://en.wikipedia.org/wiki/British_heavy_tanks_of_the_First_World_War"
+]
+},
+{
+"id": "ww1-machines",
+"card": 2,
+"field": "bottom",
+"old": "It was the first time civilians far from any battlefield had been attacked from the air. Streetlights were dimmed and London had its first blackout.",
+"new": "The raids killed more than 500 people in Britain, and brought the war to civilians far from any battlefield.",
+"why": "Airships had already killed civilians in Belgium in 1914, so first time is unsafe; the first blackout could not be confirmed.",
+"src": [
+"https://en.wikipedia.org/wiki/Zeppelin",
+"https://en.wikipedia.org/wiki/German_bombing_of_Britain,_1914%E2%80%931918"
+]
+},
+{
+"id": "ww1-machines",
+"card": 4,
+"field": "bottom",
+"old": "The patterns made it hard for a submarine commander to judge a ship's speed and direction through a periscope. Thousands of ships were painted.",
+"new": "The patterns made it hard for a submarine commander to judge a ship's speed and direction through a periscope. Each ship had its own pattern.",
+"why": "The number of ships could not be confirmed; unique patterns can.",
+"src": [
+"https://en.wikipedia.org/wiki/Dazzle_camouflage"
+]
+},
+{
+"id": "rome-built",
+"card": 5,
+"field": "title",
+"old": "Fifty thousand people, out in minutes",
+"new": "Numbered tickets for fifty thousand people",
+"why": "No source beyond Wikipedia gives a time for emptying the building, so the title no longer claims minutes.",
+"src": [
+"https://en.wikipedia.org/wiki/Colosseum",
+"https://www.worldhistory.org/Colosseum/"
+]
+},
+{
+"id": "rome-built",
+"card": 5,
+"field": "top",
+"old": "The Colosseum had 80 entrances and numbered tickets, so a crowd of about 50,000 could find their seats and leave again in minutes.",
+"new": "The Colosseum had 80 entrances, most of them numbered to match the tickets. They were meant to help a crowd of about 50,000 find their seats and leave again quickly.",
+"why": "76 of the 80 entrances were numbered and matched to tickets. The time of 'minutes' could not be confirmed outside Wikipedia, so it becomes 'quickly'.",
+"src": [
+"https://en.wikipedia.org/wiki/Colosseum",
+"https://www.worldhistory.org/Colosseum/"
+]
+},
+{
+"id": "gladiators",
+"card": 6,
+"field": "top",
+"old": "The emperor Commodus fought in the arena himself, hundreds of times, and charged the state a fortune for each appearance.",
+"new": "The emperor Commodus fought in the arena himself. Ancient writers credit him with hundreds of fights and say he took a million sesterces a day from the gladiators' fund.",
+"why": "The number of fights comes from the Historia Augusta and the fee from Cassius Dio, so both are now given as what ancient writers say.",
+"src": [
+"https://pressbooks.bccampus.ca/spectaclesintheromanworldsourcebook/chapter/case-study-ii-commodus-161-92-ce/"
+]
+},
+{
+"id": "first-emperor",
+"card": 5,
+"field": "bottom",
+"old": "No two faces are the same. They were once brightly painted. The colour flakes off within minutes of meeting the air.",
+"new": "The faces were made in moulds, then finished by hand so that they looked different. They were once brightly painted, but the colour can flake off within minutes of meeting the air.",
+"why": "The faces came from a limited set of moulds with details added by hand. That no two are the same is not shown. One study found the lacquer flakes off in four minutes.",
+"src": [
+"https://www.nationalgeographic.com/magazine/article/terra-cotta-warriors",
+"https://en.wikipedia.org/wiki/Terracotta_Army"
+]
+},
+{
+"id": "american-revolution",
+"card": 4,
+"field": "title",
+"old": "The drillmaster who spoke no English",
+"new": "The drillmaster who spoke little English",
+"why": "He knew a few English words, so 'no English' was too strong.",
+"src": [
+"https://www.smithsonianmag.com/history/baron-von-steuben-180963048/"
+]
+},
+{
+"id": "american-revolution",
+"card": 4,
+"field": "top",
+"old": "In 1778 a Prussian officer, Baron von Steuben, arrived at the frozen American camp at Valley Forge. He spoke no English.",
+"new": "In 1778 a Prussian officer, Baron von Steuben, arrived at the frozen American camp at Valley Forge. He spoke only a few words of English.",
+"why": "He knew a few English words, so 'no English' was too strong.",
+"src": [
+"https://www.smithsonianmag.com/history/baron-von-steuben-180963048/",
+"https://en.wikipedia.org/wiki/Friedrich_Wilhelm_von_Steuben"
+]
+},
+{
+"id": "american-revolution",
+"card": 4,
+"field": "bottom",
+"old": "He drilled the army anyway, swearing in German and French and asking an aide to curse for him in English. His training manual was used for decades.",
+"new": "He drilled the army anyway, swearing in German and French. Soldiers told how he called on an aide for help when he had run out of curses. His training manual was used for decades.",
+"why": "The swearing is well supported. The aide and the curses is a story the soldiers told, so it is now given as one.",
+"src": [
+"https://www.americanheritage.com/magnificent-fraud?page=3",
+"https://www.smithsonianmag.com/history/baron-von-steuben-180963048/"
+]
+},
+{
+"id": "pirate-women",
+"card": 4,
+"field": "bottom",
+"old": "In 1593 she sailed to London to ask Elizabeth I to free her son. The two women are said to have talked in Latin. The queen agreed.",
+"new": "In 1593 she sailed to England to ask Elizabeth I to free her son, and the queen ordered his release. They are often said to have talked in Latin, but her biographer thinks it was English.",
+"why": "Her biographer Anne Chambers says the talk would have been in English, not Latin as often said.",
+"src": [
+"https://en.wikipedia.org/wiki/Grace_O%27Malley",
+"https://www.rmg.co.uk/stories/maritime-history/grace-o-malley-pirate-history-fact-fiction-legend"
+]
+},
+{
+"id": "space-race",
+"card": 4,
+"field": "bottom",
+"old": "His capsule had no way to land softly, so he ejected about seven kilometres up and came down by parachute. The Soviet Union did not admit this until 1971, because the record rules said a pilot had to land with his craft.",
+"new": "His capsule had no way to land softly, so he ejected about seven kilometres up and came down by parachute. The Soviet record claim left this out, because the rules said a pilot had to land with his craft.",
+"why": "The date of 1971 is only in Wikipedia. The Smithsonian confirms that the papers sent for the record left the ejection out.",
+"src": [
+"https://airandspace.si.edu/stories/editorial/why-yuri-gagarin-remains-first-man-space-even-though-he-did-not-land-inside-his",
+"https://en.wikipedia.org/wiki/Vostok_1"
+]
+},
+{
+"id": "deep-sea",
+"card": 6,
+"field": "top",
+"old": "The giant squid has eyes at least 27 centimetres across, the largest of any living animal except perhaps the colossal squid. Yet the first images of a live one in its habitat were only taken in 2004.",
+"new": "The giant squid can have eyes about 27 centimetres across. Only the colossal squid's are as large among living animals. Yet the first images of a live one in its habitat were only taken in 2004.",
+"why": "One measured eye was at least 27 cm. The old wording said every giant squid has eyes at least that big.",
+"src": [
+"https://www.guinnessworldrecords.com/world-records/70673-largest-eye",
+"https://en.wikipedia.org/wiki/Giant_squid"
+]
+},
+{
+"id": "witch-hunts",
+"card": 5,
+"field": "bottom",
+"old": "In all, between 40,000 and 60,000 people were executed, and about four in five of those convicted were women. Glarus formally cleared Göldi's name in 2008.",
+"new": "In all, between 40,000 and 60,000 people were executed, and about four in five of those accused were women. Glarus formally cleared Göldi's name in 2008.",
+"why": "The figure of about 80 per cent is for people put on trial or accused, not for those convicted.",
+"src": [
+"https://en.wikipedia.org/wiki/Witch_trials_in_the_early_modern_period"
+]
+},
+{
+"id": "portugal-empire",
+"card": 5,
+"field": "bottom",
+"old": "The ruin of a 1600s Portuguese church is still one of its best-known landmarks. Macau's gambling trade is about seven times the size of Las Vegas's.",
+"new": "The ruin of a 1600s Portuguese church is still one of its best-known landmarks. In 2025 Macau's casinos took about 31 billion US dollars, more than double the Las Vegas Strip.",
+"why": "'Seven times Las Vegas' is an old figure. The 2025 total was 30.84 billion US dollars, reported as more than double the Strip.",
+"src": [
+"https://www.casino.org/news/macau-casinos-win-30-9-billion-2025-best-mark-since-covid/",
+"https://en.wikipedia.org/wiki/Macau"
+]
+},
+{
+"id": "habsburgs",
+"card": 6,
+"field": "title",
+"old": "Even an emperor has to knock",
+"new": "Three knocks at the crypt door",
+"why": "The records of emperors' funerals such as Franz Joseph's do not mention the ritual, so the title no longer says an emperor has to knock.",
+"src": [
+"https://de.wikipedia.org/wiki/Kaisergruft"
+]
+},
+{
+"id": "habsburgs",
+"card": 6,
+"field": "bottom",
+"old": "At a funeral an official knocks and the friars ask who is there. The doors open only when the dead person is called a 'poor sinner'.",
+"new": "By tradition the friars open the doors only when the dead person is called a poor sinner, not an emperor. That ritual was first documented at a real funeral in 1989, for Empress Zita.",
+"why": "A friar of the crypt called the ritual a legend, and a family spokeswoman said this form was first used for Empress Zita in 1989.",
+"src": [
+"https://de.wikipedia.org/wiki/Kaisergruft",
+"https://en.wikipedia.org/wiki/Imperial_Crypt"
+]
+},
+{
+"id": "habsburgs",
+"card": null,
+"field": "intro",
+"old": "A collector emperor, sixteen children in nineteen years, and a crypt where emperors must knock.",
+"new": "A collector emperor, sixteen children in nineteen years, and a crypt with a ritual at the door.",
+"why": "Matches the corrected card: emperors are not shown to have had to knock.",
+"src": [
+"https://de.wikipedia.org/wiki/Kaisergruft"
+]
+},
+{
+"id": "egyptologists",
+"card": 4,
+"field": "bottom",
+"old": "The war delayed its journey. Then the label fell off and nobody knew whose head it was. It was identified in the end.",
+"new": "The war delayed its journey. The story goes that its label then fell off and for a time nobody knew whose head it was. Another tale, that his widow carried it home in a hat box, is untrue.",
+"why": "The label story could not be confirmed outside Wikipedia. University College London says many tales about the head are legends and that letters disprove the hat box.",
+"src": [
+"https://blogs.ucl.ac.uk/museums/2013/10/09/the-legend-of-petries-head-a-personal-response/",
+"https://en.wikipedia.org/wiki/Flinders_Petrie"
+]
+},
+{
+"id": "pearl-harbor",
+"card": 1,
+"field": "bottom",
+"old": "The submarine's wreck was found in 2002, 366 metres down. Ward was hit by a kamikaze on 7 December 1944, three years later to the day, and sunk by US Navy guns.",
+"new": "The submarine's wreck was found in 2002, about 400 metres down. Ward was hit by a kamikaze on 7 December 1944, three years later to the day, and sunk by US Navy guns.",
+"why": "The laboratory that found the wreck gives the depth as 400 metres.",
+"src": [
+"https://www.soest.hawaii.edu/HURL/midget.php"
+]
+},
+{
+"id": "famous-body-parts",
+"card": 6,
+"field": "bottom",
+"old": "In 1971 it was found in a crypt in Milan under the name María Maggi de Magistris. It was exhumed and flown to her husband in Spain.",
+"new": "In 1971 it was dug up from a cemetery in Milan, where it lay under the name María Maggi de Magistris, and taken to her husband in Spain.",
+"why": "The body lay in a grave in Milan's main cemetery. That it was flown to Spain was not confirmed, so it now says taken.",
+"src": [
+"https://www.ilpost.it/2022/07/28/la-tormentata-storia-della-salma-di-evita-peron/",
+"https://en.wikipedia.org/wiki/Eva_Per%C3%B3n"
+]
+},
+{
+"id": "decipherments",
+"card": 4,
+"field": "title",
+"old": "The bishop who burned the books",
+"new": "The friar who burned the books",
+"why": "he was still a friar in 1562",
+"src": [
+"https://en.wikipedia.org/wiki/Diego_de_Landa"
+]
+},
+{
+"id": "decipherments",
+"card": 4,
+"field": "top",
+"old": "In the 1500s the Spanish bishop Diego de Landa burned Maya books in Yucatán during a campaign against idolatry. He also wrote a detailed account of the Maya and their writing.",
+"new": "In 1562 the Spanish friar Diego de Landa, later a bishop, burned Maya books in Yucatán during a campaign against idolatry. He also wrote a detailed account of the Maya and their writing.",
+"why": "he was still a friar in 1562",
+"src": [
+"https://en.wikipedia.org/wiki/Diego_de_Landa"
+]
+},
+{
+"id": "korean-war",
+"card": 3,
+"field": "title",
+"old": "Fighting at minus thirty",
+"new": "Fighting in the deep freeze",
+"why": "the temperature could not be confirmed",
+"src": [
+"https://en.wikipedia.org/wiki/Battle_of_Chosin_Reservoir"
+]
+},
+{
+"id": "korean-war",
+"card": 3,
+"field": "bottom",
+"old": "It was around minus thirty. Weapons jammed and medicine froze solid. They fought their way 125 kilometres to the sea in two weeks.",
+"new": "The cold was so severe that weapons jammed and medicine froze solid. They fought their way 125 kilometres to the sea in two weeks.",
+"why": "the temperature could not be confirmed",
+"src": [
+"https://en.wikipedia.org/wiki/Battle_of_Chosin_Reservoir"
+]
+},
+{
+"id": "roads-to-freedom",
+"card": 4,
+"field": "bottom",
+"old": "He sat for about 160 portraits, more than any other American of his century. He believed photographs could show Black Americans as they really were.",
+"new": "He is often called the most photographed American man of his century. He believed photographs could show Black Americans as they really were.",
+"why": "the count of 160 could not be confirmed",
+"src": [
+"https://en.wikipedia.org/wiki/Frederick_Douglass"
+]
 }
 ]
