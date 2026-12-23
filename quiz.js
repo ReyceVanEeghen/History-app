@@ -557,5 +557,15 @@ window.QUIZ = {
   "booth-manhunt": ["What did George Atzerodt do instead of killing the vice president?", "Got drunk at the hotel bar", "Warned the White House", "Took a train to New York"],
   "drummer-boys-mascots": ["What animal carried band instruments for a Mississippi regiment?", "A camel called Old Douglas", "A mule called Jeff Davis", "An elephant called Vicksburg"],
   "civil-war-photographers": ["What did Gardner's team do for the famous picture of a dead sharpshooter?", "Moved the body about 40 yards", "Used a wax dummy", "Painted in the rifle later"],
-  "css-alabama": ["Where did the last Confederate warship surrender in November 1865?", "Liverpool, England", "Cape Town, South Africa", "Charleston, South Carolina"]
+  "css-alabama": ["Where did the last Confederate warship surrender in November 1865?", "Liverpool, England", "Cape Town, South Africa", "Charleston, South Carolina"],
+  "george-washington-private": ["What did Ona Judge do while the Washingtons were eating dinner in 1796?", "Escaped to freedom", "Burned the president's letters", "Stole the family silver"],
+  "hamilton-burr": ["What was Aaron Burr's Manhattan Company officially set up to supply?", "Clean water", "Gas lighting", "Firewood"],
+  "jefferson-adams": ["What did the town of Cheshire, Massachusetts, send to President Jefferson?", "A giant cheese", "A live bull", "A carved throne"],
+  "paul-revere-riders": ["Who was the only one of the three riders to reach Concord that night in 1775?", "Samuel Prescott", "Paul Revere", "William Dawes"],
+  "john-paul-jones": ["What had John Paul Jones's coffin been filled with to preserve his body?", "Alcohol", "Honey", "Salt"],
+  "oneida-and-iroquois-in-the-revolution": ["What did the Oneida carry to Washington's army at Valley Forge in 1778?", "Corn", "Gunpowder", "Blankets"],
+  "loyalists": ["What did Spain offer for William Bowles, besides 6,000 dollars?", "1,500 kegs of rum", "A sugar plantation", "A ship full of tobacco"],
+  "louisiana-purchase": ["Where was Napoleon when his brothers argued with him over selling Louisiana?", "In the bath", "On horseback", "At the opera"],
+  "shays-and-whiskey-rebellions": ["What did tax officials count to value a house in Pennsylvania in 1798?", "Its windows", "Its chimneys", "Its doors"],
+  "saratoga": ["Where did Baroness Riedesel shelter with her children at Saratoga?", "In a cellar", "Inside a church tower", "In a barn"]
 };
