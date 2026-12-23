@@ -597,5 +597,15 @@ window.QUIZ = {
   "voyager-probes": ["What did Linda Morabito spot in a Voyager 1 picture?", "A volcano on Io", "A ring around Uranus", "A crack in the camera"],
   "mars-missions": ["Why was Mars Climate Orbiter lost in 1999?", "A mix-up between units", "A dust storm", "A strike by its engineers"],
   "soyuz-disasters-and-near-misses": ["What did the crew of 1983 do right after their escape rocket fired?", "Switched off the voice recorder", "Sang the national anthem", "Jumped out with parachutes"],
-  "space-stations": ["How did the crew of Salyut 3 have to aim its gun?", "By turning the whole station", "By leaning out of a hatch", "By a mirror on a long pole"]
+  "space-stations": ["How did the crew of Salyut 3 have to aim its gun?", "By turning the whole station", "By leaning out of a hatch", "By a mirror on a long pole"],
+  "blackbeard": ["What was found stuffed inside a cannon on Blackbeard's wreck?", "Scraps of a sea voyage book", "A map of buried treasure", "A letter to the king"],
+  "captain-kidd": ["Who had Captain Kidd arrested in 1699?", "The lord who had backed his voyage", "His own wife", "A Spanish admiral"],
+  "henry-morgan": ["How did Morgan fill the decks of his fireship at Maracaibo?", "With logs dressed as sailors", "With captured Spanish soldiers", "With barrels of rum"],
+  "black-bart-roberts": ["How did Bartholomew Roberts first join a pirate crew?", "He was captured from a slave ship", "He answered an advert", "He bought his own ship"],
+  "nassau-pirate-republic": ["Why did Benjamin Hornigold's crew vote him out in 1716?", "He would not attack British ships", "He drank all the rum", "He lost the ship in a storm"],
+  "whydah-gally": ["How did Paulsgrave Williams escape the wreck of the Whydah?", "He had gone to visit his family", "He swam ashore", "He was in prison"],
+  "pirate-ship-rules": ["What did a red flag mean when pirates raised it?", "No mercy would be shown", "The ship had plague", "They wanted to trade"],
+  "henry-every": ["What did Emperor Aurangzeb do after the Ganj-i-Sawai was robbed?", "He shut English trading posts", "He sent a fleet to London", "He paid a ransom"],
+  "wokou": ["Who were most of the 'Japanese pirates' of the 1550s?", "Chinese", "Portuguese", "Mongols"],
+  "tortuga-buccaneers": ["Where does the word buccaneer come from?", "A frame for smoking meat", "A type of ship", "A Spanish curse"]
 };

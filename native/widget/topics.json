@@ -2978,5 +2978,55 @@
   "id": "space-stations",
   "title": "Life and trouble on the first stations",
   "fact": "The gym that shook the first station"
+ },
+ {
+  "id": "blackbeard",
+  "title": "Blackbeard's last year",
+  "fact": "A flagship for less than a year"
+ },
+ {
+  "id": "captain-kidd",
+  "title": "Captain Kidd and his fatal voyage",
+  "fact": "A warship that could be rowed"
+ },
+ {
+  "id": "henry-morgan",
+  "title": "Henry Morgan's raids",
+  "fact": "The governor's ten per cent"
+ },
+ {
+  "id": "black-bart-roberts",
+  "title": "Black Bart, the reluctant pirate",
+  "fact": "The guest who took the fort"
+ },
+ {
+  "id": "nassau-pirate-republic",
+  "title": "Nassau, the pirate republic",
+  "fact": "Eleven ships lost in one storm"
+ },
+ {
+  "id": "whydah-gally",
+  "title": "The people of the Whydah",
+  "fact": "A slave ship becomes a pirate ship"
+ },
+ {
+  "id": "pirate-ship-rules",
+  "title": "Life and death by pirate rules",
+  "fact": "Black was the kinder flag"
+ },
+ {
+  "id": "henry-every",
+  "title": "The Red Sea pirates",
+  "fact": "The raid that started a rush"
+ },
+ {
+  "id": "wokou",
+  "title": "The pirate coast of Ming China",
+  "fact": "The harbour filled with stones"
+ },
+ {
+  "id": "tortuga-buccaneers",
+  "title": "The buccaneers of Tortuga",
+  "fact": "An island shaped like a turtle"
  }
 ]
