@@ -5753,5 +5753,97 @@
 "src": [
 "https://en.wikipedia.org/wiki/Auspicious_Incident"
 ]
+},
+{
+"id": "sugar-and-chocolate",
+"card": 5,
+"field": "top",
+"old": "The Swiss chocolatier Daniel Peter is credited with inventing milk chocolate in 1875 or 1876, by adding powdered milk. His neighbour in the town of Vevey was Henri Nestlé.",
+"new": "The Swiss chocolatier Daniel Peter is credited with inventing milk chocolate in 1875, using condensed milk. His neighbour in the town of Vevey was Henri Nestlé, whose milk condensing gave him the answer.",
+"why": "The working recipe used condensed milk, not powdered milk, and Cailler dates it to 1875.",
+"src": [
+"https://www.cailler.ch/en/150-years-milk-chocolate-exhibition-display-2",
+"https://en.wikipedia.org/wiki/Daniel_Peter"
+]
+},
+{
+"id": "weddings",
+"card": 2,
+"field": "bottom",
+"old": "It is a medieval myth. Every vein leads to the heart, as William Harvey showed in the 1600s. The custom of the left hand follows the prayer book of 1662.",
+"new": "It is a myth. Every vein leads to the heart, as William Harvey showed in the 1600s. In England the prayer book of 1549 already told the groom to use the fourth finger of the left hand.",
+"why": "The left hand is already ordered in the 1549 prayer book, so it does not come from the 1662 one. The vein story also goes back to Roman writers, so it is not a medieval myth.",
+"src": [
+"http://justus.anglican.org/resources/bcp/1549/Marriage_1549.htm",
+"https://en.wikipedia.org/wiki/Vena_amoris"
+]
+},
+{
+"id": "weddings",
+"card": 5,
+"field": "bottom",
+"old": "Almost anyone could lead the ceremony. The village blacksmiths did, and became known as anvil priests. One of them, Richard Rennison, married 5,147 couples.",
+"new": "Almost anyone could lead the ceremony. The village blacksmiths did, and became known as anvil priests. One of the last, Richard Rennison, married 5,147 couples in the 20th century.",
+"why": "Rennison lived from 1889 to 1969, so the card wrongly placed his weddings in the age of the 1754 law.",
+"src": [
+"https://en.wikipedia.org/wiki/Gretna_Green"
+]
+},
+{
+"id": "colours-pigments",
+"card": 5,
+"field": "bottom",
+"old": "It was said to smell unpleasant too. A ban on making it around 1908 is often claimed, but researchers doubt the story.",
+"new": "It was said to smell unpleasant too. Tests published in 2018 on a sample collected in 1883 backed the story. A ban around 1908 is often claimed, but no record of such a law has been found.",
+"why": "The card said researchers doubt the story, but the 2018 analysis supported the cow urine origin. It is the ban that lacks evidence.",
+"src": [
+"https://en.wikipedia.org/wiki/Indian_yellow"
+]
+},
+{
+"id": "holiday-origins",
+"card": 6,
+"field": "bottom",
+"old": "By December 2025, 43 of 60 goats had been wrecked, 30 of them by fire, despite guards and a fire station close by. A court says arson normally means three months in prison.",
+"new": "Of the first 60 goats, 41 were wrecked or damaged, 30 of them by fire, despite guards and a fire station close by. A court says arson normally means three months in prison.",
+"why": "The source gives 41 of 60 goats, not 43.",
+"src": [
+"https://en.wikipedia.org/wiki/G%C3%A4vle_goat"
+]
+},
+{
+"id": "beer-and-wine",
+"card": 4,
+"field": "bottom",
+"old": "In 2023 a record 7.2 million visitors drank about 7.4 million litres of beer. It is still held on the Theresienwiese, Therese's meadow.",
+"new": "In 2023 a record 7.2 million visitors drank about 6.5 million litres of beer. It is still held on the Theresienwiese, Therese's meadow.",
+"why": "Munich's own closing report for 2023 gives 6.5 million litre mugs of beer, not 7.4 million.",
+"src": [
+"https://www.muenchen.de/veranstaltungen/oktoberfest/aktuell/wiesn-2023-das-ist-die-abschlussbilanz"
+]
+},
+{
+"id": "lighthouses",
+"card": 3,
+"field": "top",
+"old": "The second Eddystone lighthouse stood for fifty years, then burned down. Its keeper Henry Hall, aged 94, was rescued from the rock but died days later from swallowing molten lead off the lantern roof.",
+"new": "The second Eddystone lighthouse stood for 47 years, then burned down. Its keeper Henry Hall, aged 94, was rescued from the rock but died days later from swallowing molten lead off the lantern roof.",
+"why": "The second tower stood for 47 years, not fifty.",
+"src": [
+"https://www.trinityhouse.co.uk/lighthouses-and-lightvessels/eddystone-lighthouse",
+"https://en.wikipedia.org/wiki/Eddystone_Lighthouse"
+]
+},
+{
+"id": "barbary-corsairs",
+"card": 2,
+"field": "bottom",
+"old": "Spain had deported the Moriscos, descendants of its Muslims. The republic's first president was the Dutch captain who raided Baltimore.",
+"new": "Spain had deported the Moriscos, descendants of its Muslims. The Dutch captain who raided Baltimore is often named as the republic's first president.",
+"why": "Sources differ: one makes him first president, another only grand admiral, who left in 1627 as the republic was proclaimed.",
+"src": [
+"https://en.wikipedia.org/wiki/Republic_of_Sal%C3%A9",
+"https://en.wikipedia.org/wiki/Jan_Janszoon"
+]
 }
 ]
