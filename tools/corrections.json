@@ -9303,5 +9303,378 @@
 "https://www.worldhistory.org/Saladin/",
 "https://colorado.pressbooks.pub/warandsocietysourcebook/chapter/the-life-of-saladin/"
 ]
+},
+{
+"id": "weapons-changed-war",
+"card": 3,
+"field": "title",
+"old": "No longbow survives from its great age",
+"new": "The longbows that went down with a ship",
+"why": "The Mary Rose museum says its 172 bows are the only precisely dated English longbows, found with over 2,000 complete arrows and about 7,000 fragments.",
+"src": [
+"https://maryrose.org/discover/collections/the-weaponry-of-the-mary-rose/longbows-and-arrows/"
+]
+},
+{
+"id": "weapons-changed-war",
+"card": 3,
+"field": "top",
+"old": "The English longbow, about 1.8 metres long, beat the French at Crécy and Agincourt. Yet not one survives from the years it ruled the battlefield, about 1250 to 1450.",
+"new": "The English longbow, about 1.8 metres long, beat the French at Crécy and Agincourt. Yet no surviving bow can be firmly dated to the years it ruled the battlefield, about 1250 to 1450.",
+"why": "The Mary Rose museum says its 172 bows are the only precisely dated English longbows, found with over 2,000 complete arrows and about 7,000 fragments.",
+"src": [
+"https://maryrose.org/discover/collections/the-weaponry-of-the-mary-rose/longbows-and-arrows/"
+]
+},
+{
+"id": "weapons-changed-war",
+"card": 3,
+"field": "bottom",
+"old": "Most of the longbows that do survive came up, with more than 3,500 arrows, from the Mary Rose, Henry VIII's warship, which sank in 1545.",
+"new": "Most of the longbows that do survive came up, with more than 2,000 whole arrows, from the Mary Rose, Henry VIII's warship, which sank in 1545.",
+"why": "The Mary Rose museum says its 172 bows are the only precisely dated English longbows, found with over 2,000 complete arrows and about 7,000 fragments.",
+"src": [
+"https://maryrose.org/discover/collections/the-weaponry-of-the-mary-rose/longbows-and-arrows/"
+]
+},
+{
+"id": "new-york",
+"card": 4,
+"field": "top",
+"old": "Before the park there was Seneca Village, founded in 1825 by free Black New Yorkers. At its peak it had about 225 residents, three churches and two schools.",
+"new": "Before the park there was Seneca Village, founded in 1825 by free Black New Yorkers. At its peak it had about 225 residents, three churches and a school.",
+"why": "The Central Park Conservancy counts one school.",
+"src": [
+"https://www.centralparknyc.org/seneca-village-history"
+]
+},
+{
+"id": "berlin-airlift",
+"card": 1,
+"field": "bottom",
+"old": "Aircraft landed in Berlin more than 200,000 times before it was over. The effort cost 101 lives, among them 40 Britons and 31 Americans.",
+"new": "Aircraft landed in Berlin more than 200,000 times before it was over. Counts of the dead run from 77 to 101, with 31 Americans among them.",
+"why": "Air and Space Forces Magazine gives 77 dead, 31 of them American. The card gave 101.",
+"src": [
+"https://www.airandspaceforces.com/article/0698berlin/"
+]
+},
+{
+"id": "hatshepsut",
+"card": 1,
+"field": "top",
+"old": "Hatshepsut married her half-brother, Thutmose II, who died before he was 30. His tomb was found in 2022 and confirmed as his in 2025.",
+"new": "Hatshepsut married her half-brother, Thutmose II. His tomb was found in 2022 and confirmed as his in 2025.",
+"why": "His age at death is not settled. LiveScience reports that the mummy identified as his may be that of a man of about 40.",
+"src": [
+"https://www.livescience.com/archaeology/ancient-egyptians/archaeologists-discover-tomb-of-thutmose-ii-1st-ancient-egyptian-burial-of-a-pharaoh-to-be-found-in-100-years"
+]
+},
+{
+"id": "victoria-family",
+"card": 3,
+"field": "bottom",
+"old": "After three months' hard labour he was back within two weeks, stealing food from the larders. The police finally steered him into going to sea.",
+"new": "After three months in a house of correction he was back within two weeks, stealing food from the larders. The police finally steered him into going to sea.",
+"why": "Guinness World Records says his first sentence was three months in a house of correction. Hard labour came with the later one.",
+"src": [
+"https://www.guinnessworldrecords.com/news/2023/5/bizarre-story-of-boy-who-broke-a-record-by-stealing-the-queens-underwear"
+]
+},
+{
+"id": "lost-landmarks",
+"card": 1,
+"field": "top",
+"old": "About 35,000 people lived on a plot the size of four football fields in Hong Kong. No architect planned it, and almost no law reached inside.",
+"new": "An estimated 35,000 to 50,000 people lived on a plot the size of four football fields in Hong Kong. No architect planned it, and almost no law reached inside.",
+"why": "History Hit gives 50,000 residents, well above the figure on the card.",
+"src": [
+"https://www.historyhit.com/locations/kowloon-walled-city/"
+]
+},
+{
+"id": "samurai",
+"card": 4,
+"field": "bottom",
+"old": "Even they were confined to Dejima, a man-made island in Nagasaki harbour just 120 metres long and 75 wide, joined to the city by one guarded bridge.",
+"new": "Even they were confined to Dejima, a small man-made island in Nagasaki harbour, joined to the city by one guarded bridge.",
+"why": "The National Diet Library gives about 15,000 square metres. The measurements on the card make only 9,000.",
+"src": [
+"https://www.ndl.go.jp/nichiran/e/s1/s1_2.html"
+]
+},
+{
+"id": "samurai",
+"card": 6,
+"field": "top",
+"old": "In 1877 the last samurai rebels made their stand on a hill called Shiroyama. About 500 of them faced an imperial army of 30,000 with modern guns.",
+"new": "In 1877 the last samurai rebels made their stand on a hill called Shiroyama. Only 400 to 500 of them faced an imperial army of 30,000 with modern guns.",
+"why": "The University of Oregon says that no more than 400 rebels were left.",
+"src": [
+"https://pages.uoregon.edu/jsmacollections/home/artists/utagawa-kunimasa-iv-1848-1920/illustration-of-the-rebels-last-stand.html"
+]
+},
+{
+"id": "witch-hunts",
+"card": 4,
+"field": "bottom",
+"old": "He and a colleague sent more people to be hanged for witchcraft than all England's other witch-hunters of the previous 160 years. He died in 1647, in his twenties.",
+"new": "He and his partner John Stearne were behind about 100 executions, a fifth of all those for witchcraft in England. He died in 1647, in his twenties.",
+"why": "The historian Malcolm Gaskill, on History.com, counts about 100 of roughly 500 executions. The comparison on the card was not supported.",
+"src": [
+"https://www.history.com/articles/matthew-hopkins-witchfinder-general"
+]
+},
+{
+"id": "manhattan-project",
+"card": 4,
+"field": "top",
+"old": "The first atomic bomb was exploded in the New Mexico desert at 5:29 a.m. on 16 July 1945.",
+"new": "The first atomic bomb was exploded in the New Mexico desert at about 5:30 a.m. on 16 July 1945.",
+"why": "The US Department of Energy history gives 5:30, not 5:29.",
+"src": [
+"https://www.osti.gov/opennet/manhattan-project-history/Events/1945/trinity.htm"
+]
+},
+{
+"id": "caliphates",
+"card": 2,
+"field": "top",
+"old": "The Dome of the Rock in Jerusalem was built in 691 and 692 on the orders of the Umayyad caliph Abd al-Malik. It is the oldest surviving work of Islamic architecture in the world.",
+"new": "The Dome of the Rock in Jerusalem was finished in 691 or 692, on the orders of the Umayyad caliph Abd al-Malik. It is the oldest surviving work of Islamic architecture in the world.",
+"why": "Boston University dates the work from 685 to 691, and MIT gives 692.",
+"src": [
+"https://www.bu.edu/mzank/Michael_Zank/Jerusalem/domeoftherock.html",
+"https://web.mit.edu/4.614/www/domerock.html"
+]
+},
+{
+"id": "ww2-snipers",
+"card": 3,
+"field": "top",
+"old": "Aliya Moldagulova was born in a Kazakh village in 1925. In the famine of the early 1930s her mother was shot dead by a watchman while gathering leftover potatoes.",
+"new": "Aliya Moldagulova was born in a Kazakh village in 1925. In the famine of the early 1930s her mother was shot dead by a guard beside a collective farm potato field.",
+"why": "Qalam says that she was shot as she walked past the field, and that the full story is not known.",
+"src": [
+"https://qalam.global/en/articles/aliya-moldagulova-the-deadliest-shot-you-never-heard-of-en"
+]
+},
+{
+"id": "alexandria-library",
+"card": 4,
+"field": "bottom",
+"old": "Roman soldiers destroyed the Serapeum in 391. Long before that, around 145 BC, a king had killed or driven out most of the city's scholars.",
+"new": "The Serapeum was destroyed in 391 under the city's Christian bishop. Long before that, around 145 BC, a king had banished the city's foreign scholars.",
+"why": "World History Encyclopedia says that Bishop Theophilus supervised the destruction, and that Ptolemy VIII expelled the foreign scholars. It does not say he killed them.",
+"src": [
+"https://www.worldhistory.org/Library_of_Alexandria/"
+]
+},
+{
+"id": "shackleton",
+"card": 4,
+"field": "title",
+"old": "1,300 km in a 22-foot boat",
+"new": "Across the Southern Ocean in a 22-foot boat",
+"why": "Canterbury Museum gives 1,500 kilometres and NOVA 800 miles, which is about 1,300 kilometres.",
+"src": [
+"https://www.canterburymuseum.com/explore/latest-news/researchers-use-museum-logbook-to-chart-extraordinary-voyage-of-endurance-lifeboat",
+"https://www.pbs.org/wgbh/nova/shackletonexped/dispatches/19991108.html"
+]
+},
+{
+"id": "shackleton",
+"card": 4,
+"field": "top",
+"old": "To fetch help, Shackleton and five men sailed a 22.5-foot ship's boat 1,300 kilometres across the Southern Ocean, from Elephant Island to South Georgia.",
+"new": "To fetch help, Shackleton and five men sailed a 22.5-foot ship's boat 1,300 to 1,500 kilometres across the Southern Ocean, from Elephant Island to South Georgia.",
+"why": "Canterbury Museum gives 1,500 kilometres and NOVA 800 miles, which is about 1,300 kilometres.",
+"src": [
+"https://www.canterburymuseum.com/explore/latest-news/researchers-use-museum-logbook-to-chart-extraordinary-voyage-of-endurance-lifeboat",
+"https://www.pbs.org/wgbh/nova/shackletonexped/dispatches/19991108.html"
+]
+},
+{
+"id": "strange-taxes",
+"card": 6,
+"field": "top",
+"old": "To stop smugglers dodging its salt tax, British India built a customs barrier more than 4,000 kilometres long. At least 1,300 kilometres of it became a living thorn hedge, in places 3.7 metres high.",
+"new": "To stop smugglers dodging its salt tax, British India built a customs barrier more than 4,000 kilometres long. By 1878 over 1,700 kilometres of it was hedge, much of it living thorn, up to 3.7 metres high.",
+"why": "The second source puts the hedge at over 1,100 miles in 1878, with a little more than half of it green, so 1,300 kilometres of living hedge is not agreed.",
+"src": [
+"https://en.wikipedia.org/wiki/Inland_Customs_Line",
+"https://www.atlasobscura.com/articles/colonial-india-british-hedge-salt-tax"
+]
+},
+{
+"id": "strange-taxes",
+"card": null,
+"field": "intro",
+"old": "A tax on windows, a death penalty for faking a hat stamp, and a thorn hedge 1,300 kilometres long.",
+"new": "A tax on windows, a death penalty for faking a hat stamp, and a thorn hedge more than 1,000 kilometres long.",
+"why": "Keeps the cover in step with card 6, with a figure that both sources support.",
+"src": [
+"https://en.wikipedia.org/wiki/Inland_Customs_Line",
+"https://www.atlasobscura.com/articles/colonial-india-british-hedge-salt-tax"
+]
+},
+{
+"id": "leningrad-siege",
+"card": 1,
+"field": "bottom",
+"old": "They ran in the winters of 1941 to 1942 and 1942 to 1943. More than 1.3 million people, mostly women and children, were taken out along them.",
+"new": "They ran in the winters of 1941 to 1942 and 1942 to 1943. Estimates of how many people left the besieged city run from about 1 million to 1.3 million, many of them over the ice.",
+"why": "The second source gives about one million evacuated in the whole siege, fewer than the card gave for the ice roads alone.",
+"src": [
+"https://en.wikipedia.org/wiki/Road_of_Life",
+"https://soviethistory.msu.edu/1943/900-days/"
+]
+},
+{
+"id": "leningrad-siege",
+"card": 3,
+"field": "bottom",
+"old": "They would not eat the collection. At least 19 of them died, mostly of starvation. Its founder, Nikolai Vavilov, had been arrested in 1940 and died in prison in 1943.",
+"new": "They would not eat the collection. Counts of those who died, mostly of hunger, run from nine to 19 or more. Its founder, Nikolai Vavilov, had been arrested in 1940 and died in prison in 1943.",
+"why": "The Science History Institute says nine starved, so 19 cannot stand as a minimum.",
+"src": [
+"https://en.wikipedia.org/wiki/Institute_of_Plant_Industry",
+"https://www.sciencehistory.org/stories/magazine/the-tragedy-of-the-worlds-first-seed-bank/"
+]
+},
+{
+"id": "verdun",
+"card": 4,
+"field": "top",
+"old": "In June 1916 Major Raynal's garrison fought German troops inside the corridors of Fort Vaux with grenades and bayonets. His final message out read: 'This is my last pigeon.'",
+"new": "In June 1916 Major Raynal's garrison fought German troops inside the corridors of Fort Vaux with grenades and bayonets. The message sent with his last bird read: 'This is my last pigeon.'",
+"why": "The pigeon left on 4 June, but a signal by lamp or mirror got out on 5 June, so it was not his final message.",
+"src": [
+"https://en.wikipedia.org/wiki/Fort_Vaux",
+"https://www.mentalfloss.com/history/world-war-i/wwi-centennial-germans-capture-fort-vaux"
+]
+},
+{
+"id": "kush",
+"card": 1,
+"field": "title",
+"old": "A mud-brick temple 20 metres high",
+"new": "A mud-brick temple 18 metres high or more",
+"why": "Sources give 18 or 20 metres.",
+"src": [
+"https://en.wikipedia.org/wiki/Western_Deffufa",
+"https://www.atlasobscura.com/places/western-deffufa-kerma",
+"https://www.worldhistory.org/image/1111/western-deffufa-temple-kerma/"
+]
+},
+{
+"id": "kush",
+"card": 1,
+"field": "top",
+"old": "Kerma, in what is now Sudan, was the capital of a kingdom that by about 1700 BC rivalled Egypt. At its centre stood the Western Deffufa, a temple of sun-dried mud brick about 20 metres high.",
+"new": "Kerma, in what is now Sudan, was the capital of a kingdom that by about 1700 BC rivalled Egypt. At its centre stood the Western Deffufa, a temple of sun-dried mud brick 18 to 20 metres high.",
+"why": "Sources give 18 or 20 metres.",
+"src": [
+"https://en.wikipedia.org/wiki/Western_Deffufa",
+"https://www.atlasobscura.com/places/western-deffufa-kerma",
+"https://www.worldhistory.org/image/1111/western-deffufa-temple-kerma/"
+]
+},
+{
+"id": "kush",
+"card": 1,
+"field": "bottom",
+"old": "It was built after 1750 BC and is one of the oldest known monumental buildings in the Nile valley. Egypt absorbed Kerma around 1500 BC, but rebellions went on for centuries.",
+"new": "Sources disagree on its age: some say it was built before 1750 BC, others after. Egypt absorbed Kerma around 1500 BC, but rebellions went on for centuries.",
+"why": "World History Encyclopedia dates it to about 2050 to 1750 BC. The claim to be among the oldest in the Nile valley sits badly with a date after 1750 BC, as the pyramids are far older.",
+"src": [
+"https://en.wikipedia.org/wiki/Western_Deffufa",
+"https://www.atlasobscura.com/places/western-deffufa-kerma",
+"https://www.worldhistory.org/image/1111/western-deffufa-temple-kerma/"
+]
+},
+{
+"id": "medieval",
+"card": 6,
+"field": "title",
+"old": "Up to six in every ten",
+"new": "Perhaps six in every ten",
+"why": "The highest estimate is above six in ten.",
+"src": [
+"https://en.wikipedia.org/wiki/Black_Death",
+"https://www.medievalists.net/2023/11/how-many-people-died-black-death/"
+]
+},
+{
+"id": "medieval",
+"card": 6,
+"field": "top",
+"old": "The plague known as the Black Death reached Europe in 1347. By 1353 it had killed somewhere between a quarter and 60 per cent of the people living there.",
+"new": "The plague known as the Black Death reached Europe in 1347. By 1353 it had killed somewhere between a quarter and 65 per cent of the people living there.",
+"why": "The historian Ole Benedictow's estimate is now 65 per cent, above the card's upper limit.",
+"src": [
+"https://en.wikipedia.org/wiki/Black_Death",
+"https://www.medievalists.net/2023/11/how-many-people-died-black-death/"
+]
+},
+{
+"id": "tirpitz",
+"card": 2,
+"field": "top",
+"old": "In July 1942 London was told that Tirpitz was moving to intercept the Arctic convoy PQ 17. The escorts were pulled away and the 35 merchant ships were ordered to scatter.",
+"new": "In July 1942 London was told that Tirpitz was moving to intercept the Arctic convoy PQ 17. The escorts were pulled away and the merchant ships were ordered to scatter.",
+"why": "The Imperial War Museum counts 34 ships, not 35.",
+"src": [
+"https://en.wikipedia.org/wiki/Convoy_PQ_17",
+"https://www.iwm.org.uk/history/second-world-war/arctic-convoys/why-convoy-pq-17-was-doomed-to-destruction"
+]
+},
+{
+"id": "tirpitz",
+"card": 2,
+"field": "bottom",
+"old": "German aircraft and U-boats did so much damage that Tirpitz's own sortie was cancelled as unnecessary. Only eleven of the ships reached the Soviet Union.",
+"new": "German aircraft and U-boats did so much damage that Tirpitz's own sortie was cancelled as unnecessary. Only eleven of the 34 or 35 merchant ships reached the Soviet Union.",
+"why": "Gives both counts, moved from the top box.",
+"src": [
+"https://en.wikipedia.org/wiki/Convoy_PQ_17",
+"https://www.iwm.org.uk/history/second-world-war/arctic-convoys/why-convoy-pq-17-was-doomed-to-destruction"
+]
+},
+{
+"id": "ww2-air-war",
+"card": 4,
+"field": "bottom",
+"old": "About 1,600 people drowned. Around 1,000 of them were forced labourers, mostly Soviet. Eight aircraft were lost and 53 airmen killed.",
+"new": "Counts of the people killed on the ground run from about 1,300 to 1,600, many of them forced labourers, mostly Soviet. Eight aircraft were lost and 53 airmen killed.",
+"why": "The Imperial War Museum says almost 1,300.",
+"src": [
+"https://en.wikipedia.org/wiki/Operation_Chastise",
+"https://www.iwm.org.uk/history/second-world-war/bombing/dambusters"
+]
+},
+{
+"id": "nero",
+"card": 5,
+"field": "bottom",
+"old": "The digging was done by Jewish prisoners of war and stopped soon after he died. The canal was finally finished in 1893.",
+"new": "The diggers were slaves, soldiers and prisoners, among them Jewish captives. Work stopped soon after he died. The canal was finally finished in 1893.",
+"why": "National Geographic lists slaves, prisoners and soldiers, not Jewish prisoners alone.",
+"src": [
+"https://en.wikipedia.org/wiki/Corinth_Canal",
+"https://www.nationalgeographic.com/history/article/greece-corinth-canal"
+]
+},
+{
+"id": "siam",
+"card": 1,
+"field": "bottom",
+"old": "From the late 1980s some scholars called it a later forgery. Microscope tests suggest it is as old as claimed, and most experts accept it as at least partly authentic.",
+"new": "From the late 1980s some scholars called it a later forgery. Others have defended it, pointing to microscope tests of the stone.",
+"why": "The debate is confirmed by a page hosted by the Australian National University, but no second source was found for what most experts think.",
+"src": [
+"https://en.wikipedia.org/wiki/Ram_Khamhaeng_Inscription",
+"https://www.newmandala.org/another-view-of-the-ramkhamhaeng-inscription/"
+]
 }
 ]
