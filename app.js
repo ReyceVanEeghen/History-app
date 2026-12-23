@@ -192,10 +192,10 @@
     addEventListener("keydown", onKey);
   }
 
-  // ---------- Wikipedia: photo, description and source for one article ----------
+  // ---------- the photograph and source for one article ----------
   // photos.js already holds each card's photograph, its author and its licence, so nothing has to be fetched to show a card.
-  // An article that is not in it (or a card with no words of its own) is looked up from Wikipedia as before.
-  const cache = new Map(), PHOTO_ROWS = window.PHOTO_DATA || {};
+  // tools/check.mjs fails if any card has no saved photograph, so a picture never changes by itself.
+  const PHOTO_ROWS = window.PHOTO_DATA || {};
   // photos.js keeps one short row per article: [folder, file name, width, height, author, licence, real article title].
   // Wikimedia's address for any size of the picture follows from it, so nothing has to be asked for while reading.
   function photoRow(key) {
@@ -206,68 +206,11 @@
     return { t: real || key, src: at(w), sm: at(Math.min(w, 330)), w, h, by, lic, page: "https://commons.wikimedia.org/wiki/File:" + name };
   }
   const wikiLink = (t) => "https://en.wikipedia.org/wiki/" + encodeURIComponent(t.replace(/ /g, "_"));
-  function summary(title, words) {
-    const b = photoRow(title);
-    if (b && !words) return Promise.resolve({ title: b.t || title, text: "", image: b.src || "", backup: b.sm && b.sm !== b.src ? b.sm : "", size: { width: b.w, height: b.h },
-      thumb: b.sm || "", link: wikiLink(b.t || title), credit: b.src ? { by: b.by, lic: b.lic, page: b.page } : null });
-    // Not saved yet: ask Wikipedia, as before. tools/check.mjs fails while any card still needs this.
-    if (cache.has(title)) return cache.get(title);
-    const url = "https://en.wikipedia.org/api/rest_v1/page/summary/" + encodeURIComponent(title.replace(/ /g, "_"));
-    const p = fetch(url, { headers: { Accept: "application/json" } })
-      .then((r) => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
-      .then(async (d) => {
-        // No stored credit for this card, so ask Wikipedia about the picture now. It is shown only if it is
-        // freely licensed, and then with its author and licence. If that cannot be confirmed, no picture.
-        const pic = photoOf(d), c = pic.image ? await rights(pic.image) : null, ok = !!(c && c.free);
-        return {
-          title: String(d.title || title),
-          text: shorten(String(d.extract || "")),
-          image: ok ? pic.image : "", backup: ok ? pic.backup : "", size: pic.size,
-          thumb: ok ? safeImage(d.thumbnail && d.thumbnail.source) : "",
-          link: safeLink(d.content_urls && d.content_urls.desktop && d.content_urls.desktop.page),
-          credit: ok ? { by: c.by, lic: c.lic, page: c.page } : null
-        };
-      });
-    cache.set(title, p);
-    p.catch(() => cache.delete(title)); // let a failed card be tried again
-    return p;
-  }
-  const asked = new Map();
-  function rights(src) {
-    const m = /\/wikipedia\/([a-z-]+)\/(?:thumb\/)?[0-9a-f]\/[0-9a-f]{2}\/([^/?]+)/.exec(src || "");
-    if (!m) return Promise.resolve(null);
-    let name = m[2]; try { name = decodeURIComponent(name); } catch (e) {}
-    if (asked.has(name)) return asked.get(name);
-    const shared = m[1] === "commons", tidy = (h) => (new DOMParser().parseFromString(String(h || ""), "text/html").body.textContent || "").replace(/\s+/g, " ").trim();
-    const page = "https://" + (shared ? "commons.wikimedia.org" : "en.wikipedia.org") + "/wiki/File:" + encodeURIComponent(name.replace(/ /g, "_"));
-    const url = "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&origin=*&prop=imageinfo&iiprop=extmetadata&iiextmetadatafilter=Artist%7CLicenseShortName%7CNonFree&titles=" + encodeURIComponent("File:" + name);
-    const p = fetch(url).then((r) => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); }).then((d) => {
-      const info = (((d.query || {}).pages || [])[0] || {}).imageinfo, x = (info && info[0] && info[0].extmetadata) || {}, val = (k) => (x[k] && x[k].value) || "";
-      const lic = tidy(val("LicenseShortName")), by = tidy(val("Artist"));
-      return { free: !val("NonFree") && !!lic && (shared || /^(cc|public domain|pd)/i.test(lic)), by: by.length > 48 ? by.slice(0, 47) + "\u2026" : by, lic, page };
-    }).catch(() => { asked.delete(name); return null; });
-    asked.set(name, p);
-    return p;
-  }
-  function safeImage(u) { return typeof u === "string" && /^https:\/\/(upload|thumb)\.wikimedia\.org\//.test(u) ? u : ""; }
-  // Wikipedia gives a small thumbnail and the full original. Small originals are used as they are;
-  // for big ones, ask Wikimedia for a 960px-wide version so phones don't download a huge file.
-  function photoOf(d) {
-    const o = d.originalimage || {}, t = d.thumbnail || {};
-    const small = safeImage(t.source);
-    if (o.source && o.width <= 1400) return { image: safeImage(o.source), backup: small, size: o };
-    if (small && /\/\d+px-/.test(small)) {
-      const big = small.split("?")[0].replace(/\/\d+px-/, "/960px-");
-      return { image: big, backup: small, size: { width: 960, height: Math.round(960 * (o.height || t.height || 1) / (o.width || t.width || 1)) } };
-    }
-    return { image: small || safeImage(o.source), backup: "", size: t.width ? t : o };
-  }
-  function safeLink(u) { return typeof u === "string" && /^https:\/\/[a-z-]+\.wikipedia\.org\//.test(u) ? u : ""; }
-  // Keep whole sentences, up to about 200 characters, so the text box stays small over the photo.
-  function shorten(text) {
-    if (text.length <= 200) return text;
-    const cut = text.slice(0, 200), end = Math.max(cut.lastIndexOf(". "), cut.lastIndexOf(".) "));
-    return end > 90 ? cut.slice(0, end + 1) : cut.slice(0, cut.lastIndexOf(" ")) + "…";
+  // What a card needs about its article: the link, and the saved photograph with its author and licence. Nothing is fetched.
+  function summary(title) {
+    const b = photoRow(title), t = (b && b.t) || title;
+    return Promise.resolve({ title: t, link: wikiLink(t), image: b ? b.src : "", backup: b && b.sm !== b.src ? b.sm : "", thumb: b ? b.sm : "",
+      size: b ? { width: b.w, height: b.h } : null, credit: b ? { by: b.by, lic: b.lic, page: b.page } : null });
   }
 
   // ---------- onboarding ----------
@@ -515,23 +458,21 @@
     root.append(photo, text);
     return { root, photo, text };
   }
-  // Fill a topic's slides from Wikipedia the first time it comes near the screen.
+  // Fill a topic's slides the first time it comes near the screen.
   function loadTopic(sec) {
     const cards = [...sec.querySelectorAll(".slide[data-card]")], cover = sec.querySelector(".cover");
     Promise.all(cards.map((node, i) => fillCard(node, i === 0 ? cover : null))).then(() => { sec.loaded = true; if (sec.wake) sec.wake(); });
   }
   function fillCard(node, cover) {
-    const photo = node.querySelector(".photo"), text = node.querySelector(".text"), title = node.dataset.card;
+    const photo = node.querySelector(".photo"), title = node.dataset.card;
     const other = typeof node.card === "object" && node.card.photo;
-    const written = typeof node.card === "object";
-    return Promise.all([summary(title, !written), other ? summary(other).catch(() => null) : null]).then(([d, p]) => {
+    return Promise.all([summary(title), other ? summary(other) : null]).then(([d, p]) => {
       const pic = p && p.image ? p : d; // the picture may come from another article; the words and link never do
       node.about = { title: d.title, link: d.link, credit: pic.credit };
       setPhoto(photo, pic, d.title);
       if (cover) setPhoto(cover.querySelector(".photo"), pic, "", true);
       const behind = cover && cover.parentNode.querySelector(".ask .photo"); // the same photograph, dimmed, behind the question
       if (behind) setPhoto(behind, { image: pic.backup || pic.image }, "");
-      if (!written) text.replaceChildren(el("h3", "", d.title), el("p", "desc", d.text || "No description is available for this one."));
     }).catch(() => plain(photo));
   }
   // No picture, or it would not load: the wreath on oxblood, so a card never looks broken.
