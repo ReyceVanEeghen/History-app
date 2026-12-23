@@ -11942,7 +11942,7 @@ window.TOPICS = [
         "Norse sagas claim that Harald did the blinding himself. The Greek accounts do not name him, and some historians doubt the story."),
       card("Elisiv of Kiev", "A love poem to a princess in Kiev",
         "While he served the emperor, Harald wrote verses about a woman in the land of the Rus who would not accept his gold rings. The writer Snorri said she was Elisiv, a princess of Kiev.",
-        "One saga says her father had once turned Harald down for being too poor. He came back rich and married her in the winter of 1043-44. By 1048 he had taken a second wife as well."),
+        "One saga says her father had once turned Harald down for being too poor. He came back rich and married her in the winter of 1043-44. By 1048 he had a second wife, or perhaps a mistress."),
       card("Battle of Niså", "He sent half his fleet home too soon",
         "In 1062 Harald and King Sweyn of Denmark agreed a time and place for a sea battle, the saga says. Sweyn did not appear, so Harald sent half his force home. Then the Danish fleet came into view.",
         "They fought all night, each side with its ships tied together. Harald won and left 70 Danish ships empty, but one of his own earls secretly rescued Sweyn from the water."),
@@ -12113,16 +12113,16 @@ window.TOPICS = [
     ] },
 
   { id: "boston-tea-party", title: "Boston tea, before and after the party", era: "Revolutionary America", theme: "Strange but true",
-    intro: "A governor with tea of his own to sell, a whistling shoemaker, and a merchant who had to burn his own ship.",
+    intro: "A governor whose sons had tea to sell, a whistling shoemaker, and a merchant who had to burn his own ship.",
     cards: [
-      card("Thomas Hutchinson (governor)", "The governor was in the tea trade",
-        "When tea ships reached Boston in November 1773, the governor, Thomas Hutchinson, would not let them sail home with it. He and his sons were among the merchants the tea had been sent to.",
+      card("Thomas Hutchinson (governor)", "The governor's sons were in the tea trade",
+        "When tea ships reached Boston in November 1773, the governor, Thomas Hutchinson, would not let them sail home with it. Two of his sons were among the merchants the tea had been sent to.",
         "Duty was due within twenty days of arrival. On the last night, 16 December, protesters threw the tea in the harbour. Hutchinson left for England in June 1774 and never came back."),
       card("Old South Meeting House", "The church that became a riding school",
         "The crowd that met before the Boston Tea Party was too big for the town hall, so it packed into a church, the Old South Meeting House. Between 5,000 and 7,000 people came.",
         "British troops took revenge in 1775. They burned the pews and the pulpit, covered the floor with dirt and practised horse riding inside."),
       card("George Robert Twelves Hewes", "Promoted for his whistling",
-        "George Hewes, a poor Boston shoemaker, was made boatswain of one of the boarding parties, mostly because he could whistle loudly. He went to the captain and demanded the keys to the tea chests.",
+        "George Hewes, a poor Boston shoemaker, was made boatswain of one of the boarding parties, mostly because he could whistle loudly. He went to the captain and demanded the keys to the hatches.",
         "Hardly anyone knew his name until a writer found him in 1833. He then toured New England as a celebrity, one of the last survivors, and lived to 98."),
       card("John Malcolm (Loyalist)", "Tarred, feathered and filled with tea",
         "In January 1774 a customs man, John Malcolm, knocked George Hewes out with a cane. That night a crowd stripped Malcolm to the waist, covered him in hot tar and feathers, and forced him to drink tea.",
@@ -12497,7 +12497,7 @@ window.TOPICS = [
         "She hid plans in her shoes, was caught and was sentenced to hang, but Union troops arrived first. She later toured telling the story, and a friend's book about her exaggerated it."),
       card("Henry Thomas Harrison", "The actor who moved an army",
         "Henry Harrison was an actor too short to win the big parts. On 28 June 1863 he told the Confederates that the Union army was closing in and had a new commander.",
-        "General Lee had never heard of him and would not see him, but he acted on the news and pulled his army together near Gettysburg. The battle began three days later."),
+        "General Lee had never heard of him, and some say would not see him, but he acted on the news and pulled his army together near Gettysburg. The battle began three days later."),
       card("Elizabeth Van Lew", "Messages in hollow eggs",
         "Elizabeth Van Lew ran a Union spy ring from her house in Richmond, the Confederate capital. It included clerks in government offices and free and enslaved Black people.",
         "Notes left the city inside hollowed-out eggs. She spent her family's fortune on the work and was never fully paid back. Her neighbours shunned her for the rest of her life.")
@@ -12836,7 +12836,7 @@ window.TOPICS = [
         "It broke the hold of Hamilton's bank on the city. The water pipes were hollowed-out tree trunks. The bank did better. It is the oldest ancestor of today's JPMorgan Chase."),
       card("Philip Hamilton", "The son who would not shoot first",
         "In November 1801 Hamilton's eldest son, Philip, 19, fought a duel with a lawyer who had insulted his father. On his father's advice he held his fire. For a minute the two men just stood there.",
-        "Then the other man raised his pistol and shot him. Philip died the next morning. Less than three years later his father was killed in a duel a few miles away."),
+        "Then the other man raised his pistol and shot him. Philip died the next morning. Less than three years later his father was killed in a duel too."),
       card("Harman Blennerhassett", "The island mansion that Burr ruined",
         "Harman Blennerhassett, a rich Irish lawyer, had a grand mansion on an island in the Ohio River. In 1806 Burr made it the base for a mysterious armed expedition. What he was planning is still argued over.",
         "Local militia looted the house. Both men were arrested, and Burr was acquitted of treason in 1807. Blennerhassett never lived there again. The house burned down in 1811."),
@@ -12844,7 +12844,7 @@ window.TOPICS = [
         "On 31 December 1812 Burr's only daughter, Theodosia, sailed from South Carolina to see him in New York. Her ship, the Patriot, was never heard of again. She was 29.",
         "Stories of pirates and walking the plank went round for a century. British logbooks give a plainer answer: a severe storm hit that stretch of coast on 2 January 1813."),
       card("Eliza Jumel", "Divorced on the day he died",
-        "At 76 Burr married Eliza Jumel, one of New York's richest women, who had been born into poverty. He lost much of her ready money, and she left him after four months.",
+        "At 77 Burr married Eliza Jumel, one of New York's richest women, who had been born into poverty. He lost much of her ready money, and she left him after four months.",
         "The divorce became final on 14 September 1836, the day Burr died. It is often said her lawyer was the son of Alexander Hamilton. Sources disagree on whether that is true.")
     ] },
 
@@ -12936,7 +12936,7 @@ window.TOPICS = [
         "In 1779, after raids on American settlements, George Washington sent an army against the Iroquois nations that sided with Britain. The aim was the total destruction of their towns. Forty were razed.",
         "Their crops and food stores were destroyed too. More than 5,000 people fled to a British fort at Niagara. Some scholars call the campaign genocide, and others dispute the word."),
       card("Cornplanter", "Forever ended with a dam",
-        "Cornplanter, a Seneca leader, fought for the British but worked for peace afterwards. In 1796 he was granted about 1,500 acres in Pennsylvania for him and his heirs forever.",
+        "Cornplanter, a Seneca leader, fought for the British but worked for peace afterwards. In the 1790s he was granted about 1,500 acres in Pennsylvania for him and his heirs forever.",
         "In 1960 the government began a dam on the river. The land was flooded and most of the last families had to leave. Even Cornplanter's grave had to be moved.")
     ] },
 
@@ -12954,13 +12954,13 @@ window.TOPICS = [
         "He created Munich's English Garden and a soup for the poor. He boiled water with the friction of boring a cannon and argued that heat is a form of motion. He was made Count Rumford."),
       card("Book of Negroes", "A ledger of 3,000 people",
         "When the war ended the Americans wanted escaped slaves handed back. The British refused, because they had promised them freedom. In 1783 officers in New York wrote down the names of about 3,000 people.",
-        "Those listed sailed away as free people, many of them to Nova Scotia. The ledger runs to 150 pages and describes each person. London and Washington each hold a version."),
+        "Most of those listed sailed away as free people, many of them to Nova Scotia. The ledger runs to 150 pages and describes each person. London and Washington each hold a version."),
       card("Harry Washington", "He fled Washington, then fought a tax",
         "Harry Washington was born in West Africa and enslaved by George Washington, whose horses he looked after. In 1776 he ran away to join the British, who had promised freedom.",
         "He was evacuated to Nova Scotia, then helped to found a colony in Sierra Leone. In 1800 the settlers there rebelled against British rule over taxes on their land. He was banished for it."),
       card("William Augustus Bowles", "A bounty of money and rum",
-        "William Bowles joined a Loyalist regiment at 13. He later lived among the Muscogee people and in 1795 set up a state in Florida, with himself as Director General. In 1800 he declared war on Spain.",
-        "Spain offered 6,000 dollars and 1,500 kegs of rum for him. He was caught, escaped by taking over a ship and was caught again. He starved himself to death in a Havana prison in 1805.")
+        "William Bowles joined a Loyalist regiment at 13 and later lived with the Muscogee. Spain caught him in 1792 but he escaped. In 1800, as Director General of his own Florida state, he declared war on Spain.",
+        "Spain is said to have offered 6,000 dollars and 1,500 kegs of rum for him. He was handed over in 1803 and died in a Havana prison in 1805. It is said that he starved himself.")
     ] },
 
   { id: "louisiana-purchase", title: "How Louisiana was sold", era: "Revolutionary America", theme: "Strange but true",
@@ -13028,8 +13028,8 @@ window.TOPICS = [
         "Retreating from Saratoga, the British burned down General Philip Schuyler's country house. A week later they surrendered. Their commander, Burgoyne, was then a guest at Schuyler's mansion in Albany.",
         "Then he rebuilt. The new house went up in 29 days that November, using nails, locks and hinges picked out of the ashes. Some of the builders were captured British soldiers."),
       card("Convention Army", "The army that was promised a trip home",
-        "The British who gave up at Saratoga were not meant to be prisoners. The deal said they could sail home if they never came back to fight. Congress broke it off, and about 5,900 men were stuck.",
-        "They were marched from Boston to Virginia, about 700 miles, and later on to Maryland. More than a thousand slipped away, some after meeting local women. The rest went home in 1783.")
+        "The British who gave up at Saratoga were not meant to be prisoners. The deal said they could sail home if they never came back to fight. Congress broke it off, and about 6,000 men were stuck.",
+        "They were marched from Boston to Virginia, about 700 miles, and later on to Maryland. Thousands slipped away, some after meeting local women. The rest went home in 1783.")
     ] },
 
   { id: "golden-horde", title: "The Golden Horde and its Russian princes", era: "The Mongol Empire", theme: "Conquerors",
@@ -13220,10 +13220,10 @@ window.TOPICS = [
     intro: "A needle of rock holds a bridge, miners bring down a wall, and one fort is now inside a navy base.",
     cards: [
       card("Belvoir Castle (Israel)", "A castle inside a castle",
-        "The Knights Hospitaller bought a hilltop above the Jordan valley in 1168 and built Belvoir there, with one square fortress inside another. It was guarded by a dry moat 20 metres wide and 12 deep.",
+        "The Knights Hospitaller bought a hilltop above the Jordan valley in 1168 and built Belvoir there, with one square fortress inside another. It was guarded by a dry moat 20 metres wide and more than 10 deep.",
         "After Saladin crushed the crusader army in 1187 Belvoir held out for a year and a half. The clever double plan was only recognised when the site was dug in the 1960s."),
       card("Sahyun Castle", "A 28-metre needle left for the bridge",
-        "To guard Sahyun in Syria, a ditch 28 metres deep was cut through solid rock for 156 metres. One thin pillar of stone was left standing in the middle, to hold up the drawbridge.",
+        "To guard Sahyun in Syria, a ditch up to 28 metres deep was cut through solid rock for 100 metres or more. One thin pillar of stone was left standing in the middle, to hold up the drawbridge.",
         "Saladin took it in 1188 in only three days. T. E. Lawrence called it the most sensational castle building he had seen. An earthquake in February 2023 brought down one of its towers."),
       card("Margat", "The defenders who were shown the tunnels",
         "Saladin looked at Margat, on the Syrian coast, in 1188 and marched past it. In 1285 Sultan Qalawun came with miners, who dug under the walls until part of them came down.",
@@ -13634,7 +13634,7 @@ window.TOPICS = [
     intro: "A line-up seen once in 175 years, a volcano in a routine photo, and engines restarted after 37 years.",
     cards: [
       card("Grand Tour program", "A line-up that comes every 175 years",
-        "In 1964 Gary Flandro saw that the outer planets would soon line up so that one craft could swing past them all, as happens once every 175 years. NASA's billion-dollar plan was cancelled in 1971.",
+        "In the mid 1960s Gary Flandro saw that the outer planets would soon line up so that one craft could swing past them all, as happens once every 175 years. NASA's billion-dollar plan was cancelled in 1971.",
         "A cheaper pair of probes was approved for Jupiter and Saturn only. The engineers quietly built them to last longer, in the hope of going on. In 1977 they were named Voyager."),
       card("Linda A. Morabito", "A volcano in a routine photo",
         "In March 1979 Linda Morabito was checking a Voyager 1 picture used for steering when she saw a huge pale cloud on the edge of Io, a moon of Jupiter. It rose about 270 km.",
@@ -13694,8 +13694,8 @@ window.TOPICS = [
       card("Soyuz 23", "Eleven hours in a freezing lake",
         "In October 1976 Soyuz 23 came down at night, in a blizzard, on a freezing lake. The parachute dragged it under. Rescuers thought that the two men were dead and called a team to collect the bodies.",
         "When the hatch was opened, 11 hours after the landing, both were alive. The full story was kept quiet for about ten years."),
-      card("Soyuz 7K-ST No.16L", "Six seconds ahead of the fireball",
-        "In September 1983 a rocket caught fire on the launch pad with two cosmonauts on top. The flames burned through the control cables. The escape rocket fired just six seconds before everything blew up.",
+      card("Soyuz 7K-ST No.16L", "Seconds ahead of the fireball",
+        "In September 1983 a rocket caught fire on the launch pad with two cosmonauts on top. The flames burned through the control cables. The escape rocket fired only seconds before everything blew up.",
         "They landed about 4 km away and were given vodka. The first thing they had done was to switch off the voice recorder. 'We were swearing,' one of them explained.")
     ] },
 
@@ -13827,7 +13827,7 @@ window.TOPICS = [
         "Nassau's government had collapsed. In 1716 the governor of Bermuda reported over 1,000 pirates there, beside only 100 or so residents. They called themselves the Flying Gang, and voted for their captains.",
         "One of them, Thomas Barrow, declared himself governor. Later writers named the place a pirate republic."),
       card("Benjamin Hornigold", "The pirate who stole hats",
-        "Benjamin Hornigold, who taught Blackbeard the trade, refused to rob British ships. His crew voted him out in 1716. One victim said his men took only hats, having thrown their own overboard while drunk.",
+        "Benjamin Hornigold, who taught Blackbeard the trade, refused to rob British ships. In the end his crew voted him out. One victim said his men took only hats, having thrown their own overboard while drunk.",
         "He accepted a pardon and hunted pirates for the new governor. He was lost when his ship hit a reef in 1719."),
       card("Charles Vane", "A burning ship for a welcome",
         "Charles Vane wanted no pardon. When the new governor's ships blocked the harbour in the summer of 1718, he set a captured French ship alight, sent it at them, and sailed out by another channel.",
@@ -13856,7 +13856,7 @@ window.TOPICS = [
         "Captain Cyprian Southack was sent to Cape Cod to save the treasure for the Crown. The locals had got there before him and would not say what they had taken.",
         "The coroner then asked him to pay for burying 102 bodies. Southack did leave one useful thing, a map with the wreck marked on it."),
       card("Barry Clifford", "The old map pays off",
-        "Barry Clifford used Southack's map to look for the Whydah, and found her in the 1980s. She lay in about 14 feet of water, under 5 feet of sand. The courts let him keep everything.",
+        "Barry Clifford used Southack's map to look for the Whydah, and found her in the 1980s. She lay in shallow water, buried in the sand. The courts let him keep everything.",
         "His team has raised about 200,000 objects. In 2018 a bone was tested to see if it was Bellamy's. It was not.")
     ] },
 
@@ -14199,7 +14199,7 @@ window.TOPICS = [
         "He spent about an hour working at his leg irons with an axe, then rode off. The sheriff was away collecting taxes."),
       card("Pat Garrett", "The sheriff had to wait for his reward",
         "Pat Garrett shot the Kid in a dark bedroom on 14 July 1881. The acting governor refused to pay the $500 reward at first, so people raised over $7,000 for Garrett instead.",
-        "He put out a book about the Kid, written with a friend. In 1908 Garrett was shot dead himself, in a quarrel over goats on his land."),
+        "He put out a book about the Kid, written with a friend. In 1908 Garrett was shot dead himself, after a quarrel over goats on his land. Who fired is still argued over."),
       card("Brushy Bill Roberts", "The old man who asked for a pardon",
         "In November 1950 a Texan called Brushy Bill Roberts told the governor of New Mexico he was Billy the Kid, and asked for the pardon. Under questioning he could not recall Pat Garrett's name.",
         "A family Bible put his birth in 1879, which would make him two when the Kid was shot. He died weeks later. His grave still says Billy the Kid.")
@@ -14238,7 +14238,7 @@ window.TOPICS = [
         "Virgil Earp, not Wyatt, was the marshal that day, and he was enforcing a rule against carrying guns in town. Two months later gunmen shot him from the dark and wrecked his left arm.",
         "He told his wife Allie he still had one arm to hug her with. In 1898 he met a grown daughter who had been told he died in the Civil War."),
       card("C. S. Fly", "The photographer next door",
-        "The fight broke out beside the studio of C. S. Fly. Ike Clanton hid inside. Fly came out with a rifle and took the pistol from Ike's dying brother.",
+        "The fight broke out beside the studio of C. S. Fly. Ike Clanton escaped through it. Fly came out with a rifle and took the pistol from Ike's dying brother.",
         "In March 1886 he photographed Geronimo at talks with the army, and told him where to stand. Two fires later destroyed most of his negatives."),
       card("Big Nose Kate", "The doctor's daughter who loved Holliday",
         "Mary Katherine Horony was born in Hungary, a doctor's daughter. As Big Nose Kate she lived with Doc Holliday. After a quarrel in 1881 she got drunk and signed a paper naming him in a stage robbery.",
@@ -14422,7 +14422,7 @@ window.TOPICS = [
         "In November 1805 Marshals Murat and Lannes took a Danube bridge at Vienna by claiming a truce had been signed. It had not. Days later the Russians offered Murat truce talks, and he believed them.",
         "The talks were a way to gain time for the Russian army to escape. Napoleon wrote Murat a furious letter. The fight that followed is in War and Peace."),
       card("Franz von Weyrother", "He planned three defeats",
-        "The Austrian staff officer Franz von Weyrother drew up the plan for Rivoli in 1797 and for Hohenlinden in 1800. Both were lost. In 1805 the tsar trusted him to plan Austerlitz.",
+        "The Austrian staff officer Franz von Weyrother is credited with the plan for Rivoli in 1797 and for Hohenlinden in 1800. Both were lost. In 1805 the tsar trusted him to plan Austerlitz.",
         "The Russian commander Kutuzov wanted to wait, but was overruled. After the defeat some Russians said Weyrother was in French pay. He died weeks later, aged 51."),
       card("Jean Rapp", "A janitor's son leads the Guard",
         "Jean Rapp was a janitor's son who had trained to be a church minister. At Austerlitz he led the charge of the Guard cavalry and the Mamluks, and broke the tsar's own horse guards.",
@@ -14625,8 +14625,8 @@ window.TOPICS = [
       card("French Imperial Eagle", "The eagle stolen in Boston",
         "From December 1804 each French regiment carried a bronze eagle on a pole, an idea borrowed from Rome. It weighed 1.85 kg. To lose one in battle was a disgrace.",
         "An Irish sergeant took one at Barrosa in 1811. In 1990 thieves at the Gardner Museum in Boston stole an eagle from the top of a flag. There is a $100,000 reward for it."),
-      card("Jean-Roch Coignet", "He fought 48 battles without a wound",
-        "Jean-Roch Coignet served in 16 campaigns and 48 battles, and was never wounded. At Montebello he captured an Austrian cannon on his own. He only learned to read as a grown man.",
+      card("Jean-Roch Coignet", "48 battles and never badly hurt",
+        "Jean-Roch Coignet served in 16 campaigns and 48 battles, and was never badly wounded. At Montebello he captured an Austrian cannon on his own. He only learned to read as a grown man.",
         "Later he sold tobacco in Auxerre and wrote down his memories. They were printed in the early 1850s, and he sold about 500 copies himself."),
       card("Marie-Thérèse Figueur", "The woman who fought as herself",
         "Marie-Thérèse Figueur fought in the French army for 22 years under her own name. She took four sabre cuts in 1799. She was made an attendant to Josephine, and left after ten days, bored.",
@@ -14758,11 +14758,11 @@ window.TOPICS = [
     ] },
 
   { id: "deir-el-medina", title: "The people who dug the kings' tombs", era: "Ancient Egypt", theme: "Everyday life",
-    intro: "A foreman's 59 loincloths, a worker accused of robbing a king, and a mother who cut four children out.",
+    intro: "A foreman's 50 loincloths, a worker accused of robbing a king, and a mother who cut four children out.",
     cards: [
       card("Tomb of Kha and Merit", "A foreman packs for eternity",
         "Kha was a foreman in the village of the royal tomb builders. His own tomb, shared with his wife Merit, was found untouched in 1906 with more than 400 things inside.",
-        "He took 59 loincloths and 19 tunics. Clothes were marked with his own sign, like a name tag. He also took a folding ruler in a leather case."),
+        "He took at least 50 loincloths and 17 tunics. Clothes were marked with his own sign, like a name tag. He also took a folding ruler in a leather case."),
       card("Sennedjem", "The family behind the wooden door",
         "In 1886 local villagers dug for seven days and reached a wooden door. Behind it lay the workman Sennedjem and his family, at least twenty people, with his own bed and stool.",
         "His wife Iyneferti lived to at least 75. By the end she had no teeth. Pictured: the mask of their son Khonsu."),
@@ -14945,10 +14945,10 @@ window.TOPICS = [
     intro: "A giant ditch, a queen saved by her son and a bronze cockerel that spent a century in Cambridge.",
     cards: [
       card("Benin Moat", "The ditch that took 5,000 men",
-        "Around 1460 the king of Benin ringed his city with a bank and ditch up to 17 metres from top to bottom. One estimate says 5,000 men could have dug it in 97 days.",
+        "In the 1400s or early 1500s a king of Benin ringed his city with a bank and ditch up to 17 metres from top to bottom. One estimate says 5,000 men could have dug it in 97 days.",
         "It ran for about 12 km and had nine gates, where travellers paid a toll. More than half of the ramparts have been destroyed since the 1960s."),
       card("Manilla (money)", "The bracelets that bought people",
-        "Portuguese traders paid in brass and copper bracelets called manillas. In the early 1500s a captive cost about 12 to 15 of them. In 1522 a girl of 16 was bought for 50.",
+        "Portuguese traders paid in brass and copper bracelets called manillas. Around 1500 a captive cost about 12 to 15 of them. In 1522 a girl of 16 was bought for 50.",
         "African craftsmen melted many down to make works of art. They were still money in 1948, when they began to be withdrawn. More than 32 million were bought up for scrap."),
       card("Idia", "The queen mother who was allowed to live",
         "Idia raised an army to help her son Esigie win the throne of Benin in 1504. By custom, a new king's mother had to die. Esigie hid her away and then ended the custom.",
@@ -14982,9 +14982,9 @@ window.TOPICS = [
       card("Kofi Karikari", "The gold head in a London mansion",
         "King Kofi Karikari of the Asante owned a trophy head made of gold. In May 1874 it was sold to the collector Sir Richard Wallace for 500 pounds.",
         "It is still in the Wallace Collection in London. The king is said to have let his army run down to avoid war. That October he was forced off the throne."),
-      card("Prempeh I", "The exile who became Chief Scout",
+      card("Prempeh I", "The king who came home after 28 years",
         "King Prempeh told his people not to fight when the British came in 1896. They arrested him all the same and he spent 28 years away, most of them in the Seychelles.",
-        "He came home in 1924. A soldier on the 1896 march had been Robert Baden-Powell, who later founded the Scouts. Prempeh became Chief Scout of the Gold Coast.")
+        "He came home in 1924. A soldier on the 1896 march had been Robert Baden-Powell, who later founded the Scouts. Prempeh is said to have become Chief Scout of the Gold Coast.")
     ] },
 
   { id: "shaka-zulu", title: "The people around Shaka", era: "African kingdoms", theme: "Rulers",
@@ -15281,16 +15281,16 @@ window.TOPICS = [
       card("Nevada State Route 375", "Speed limit: warp 7",
         "A lonely road near Area 51, with about 200 cars a day, became the Extraterrestrial Highway in 1996. Stars of the film Independence Day came to the ceremony.",
         "One of the signs unveiled that day read Speed Limit Warp 7. In 2006 KFC laid out a giant tiled logo beside the road, said to be the first company logo visible from space."),
-      card("Storm Area 51", "Two million said yes, 150 came",
+      card("Storm Area 51", "Two million said yes, very few came",
         "In June 2019 Matty Roberts posted a joke event asking people to rush the gates of Area 51 together. More than two million clicked to say they were going.",
-        "The county had 184 hotel rooms, and the nearest town 56 people. On the day, 20 September, only about 150 people turned up at the gates.")
+        "The county had 184 hotel rooms, and the nearest town 56 people. On the day, 20 September, reports put the crowd at the gates at only 40 to 150 people.")
     ] },
 
   { id: "las-vegas", title: "Las Vegas characters and long shots", era: "Modern America", theme: "Strange but true",
     intro: "A cowboy told to be quiet, a professor in a false beard, and two men who flew for 64 days without landing.",
     cards: [
       card("Vegas Vic", "The neon cowboy who was hushed",
-        "Vegas Vic, a 40-foot neon cowboy, went up over Fremont Street in 1951 and said \"Howdy\" every 15 minutes. In 1966 the actor Lee Marvin complained about the noise, and he was silenced.",
+        "Vegas Vic, a 40-foot neon cowboy, went up over Fremont Street in 1951 and said \"Howdy\" every 15 minutes. He was silenced in 1966 after complaints. The story goes that one came from the actor Lee Marvin.",
         "His waving arm stopped in 1991. In 1994 several feet were cut off his hat to fit him under a new roof over the street, and he was married to a neon cowgirl, Vegas Vickie."),
       card("Moulin Rouge Hotel", "The integrated casino that lasted months",
         "The Moulin Rouge opened in May 1955 as the first hotel casino in the country open to Black and white guests alike. Joe Louis was its host, and there was a third show at 2.30 a.m.",
@@ -15443,7 +15443,7 @@ window.TOPICS = [
         "From 1950 Puyi was held at Fushun with his brother and hundreds of Japanese soldiers. The prison had been built by the Japanese in 1936.",
         "The aim was to change how prisoners thought. Puyi was pardoned in 1959. The prison is now a museum, and scenes of The Last Emperor are set there."),
       card("Li Shuxian", "The last wife",
-        "In 1962 a friend introduced Puyi to Li Shuxian, a hospital worker. They married that year, with the approval of the prime minister. It was his fifth marriage and her third.",
+        "In 1962 Puyi married Li Shuxian, a hospital worker. Some say a friend introduced them, others that the prime minister chose her. It was his fifth marriage and her third.",
         "He died in 1967. She later moved his ashes near the tombs of his ancestors, but she refused to be buried with him. She said she had given him enough.")
     ] },
 
@@ -15739,7 +15739,7 @@ window.TOPICS = [
         "The Girona stopped in Donegal to mend her rudder, then sailed for Scotland with about 1,300 men. On 26 October 1588 she hit rocks off the coast of Antrim in a gale. Nine people lived.",
         "Divers found her in 1967. They brought up gold coins, jewels and even gold toothpicks. The treasure is in the Ulster Museum in Belfast."),
       card("El Gran Grifón", "Nearly 300 guests on Fair Isle",
-        "On 27 September 1588 El Gran Grifon was wrecked on Fair Isle, a tiny island between Orkney and Shetland. Her men got ashore and were stuck there for about two months.",
+        "In late September 1588 El Gran Grifon was wrecked on Fair Isle, a tiny island between Orkney and Shetland. Her men got ashore and were stuck there for about two months.",
         "About 50 of them died there and were buried in a place still called the Spaniards' Grave. In 1984 visitors from Spain put up an iron cross for them."),
       card("Armada Portrait", "The victory in the background",
         "Queen Elizabeth had the win painted into her portrait. Behind her on the left English fireships drift at the Armada. On the right the Spanish ships are blown on to the rocks.",
@@ -16016,7 +16016,7 @@ window.TOPICS = [
         "He stayed in Poland and became a noted heart doctor. Each April he laid flowers for his comrades. He died in 2009, the last surviving leader of the ghetto rising."),
       card("The Little Insurrectionist", "The helmet that was too big",
         "The second rising began on 1 August 1944 and lasted 63 days. Children took part. This statue in the Old Town shows a boy in a captured German helmet far too large for him.",
-        "It stands for all of them, not for one real child. Scouts raised the money. In 1983 it was unveiled by a heart specialist who had been a courier in the rising at 14."),
+        "It stands for all of them, though some link it to a corporal of 13 who was killed. Scouts raised the money. In 1983 it was unveiled by a heart specialist who had been a courier in the rising at 14."),
       card("Destruction of Warsaw", "A city burned on purpose",
         "After the rising failed, the Germans drove out the people who were left. Special squads then burned and blew up the city, with its libraries, churches and palaces.",
         "By January 1945 about 85 per cent or more of the buildings were gone. The city was rebuilt over decades with the help of old plans. The Old Town looks much as it did before the war.")
@@ -16086,9 +16086,9 @@ window.TOPICS = [
       card("Mayhew Folger", "Ten hours at Pitcairn",
         "In February 1808 Mayhew Folger, a sealing captain from Nantucket, came to Pitcairn Island while hunting for seals. He had found the hiding place of the Bounty's men. Only one mutineer was still alive.",
         "He stayed for about ten hours. His news took more than a year to reach the Admiralty in London. He later became the first postmaster of Massillon, Ohio."),
-      card("Pitcairn Islands", "A country of 35",
-        "The Pitcairn Islands were settled by nine mutineers and the Tahitians they brought with them. Most of today's islanders are their descendants, and in 2023 there were just 35 people.",
-        "That makes it the smallest territory in the world by number of permanent residents. It is still British.")
+      card("Pitcairn Islands", "A whole territory of about 40 people",
+        "The Pitcairn Islands were settled by nine mutineers and the Tahitians they brought with them. Most of today's islanders are their descendants, and there are only about 40 people in all.",
+        "That makes it one of the smallest territories in the world by number of people. It is still British.")
     ] },
 
   { id: "brunel", title: "Brunel's wins and flops", era: "The Victorian age", theme: "Inventions",

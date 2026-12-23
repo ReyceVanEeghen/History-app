@@ -6286,5 +6286,498 @@
 "src": [
 "https://en.wikipedia.org/wiki/Venice"
 ]
+},
+{
+"id": "hamilton-burr",
+"card": 6,
+"field": "top",
+"old": "At 76 Burr married Eliza Jumel, one of New York's richest women, who had been born into poverty. He lost much of her ready money, and she left him after four months.",
+"new": "At 77 Burr married Eliza Jumel, one of New York's richest women, who had been born into poverty. He lost much of her ready money, and she left him after four months.",
+"why": "Burr was born in February 1756 and married in July 1833, so was 77.",
+"src": [
+"https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/jumel-eliza-bowen-1775-1865"
+]
+},
+{
+"id": "hamilton-burr",
+"card": 3,
+"field": "bottom",
+"old": "Then the other man raised his pistol and shot him. Philip died the next morning. Less than three years later his father was killed in a duel a few miles away.",
+"new": "Then the other man raised his pistol and shot him. Philip died the next morning. Less than three years later his father was killed in a duel too.",
+"why": "The two duels were at or near the same spot, not miles apart. Agrees with the founders topic.",
+"src": [
+"https://www.pbs.org/wgbh/americanexperience/features/hamilton-philip-hamilton-1782-1801/"
+]
+},
+{
+"id": "grande-armee-life",
+"card": 2,
+"field": "title",
+"old": "He fought 48 battles without a wound",
+"new": "48 battles and never badly hurt",
+"why": "The source says he had a slight first wound at Marengo and no serious one after 48 battles.",
+"src": [
+"https://www.napoleon-empire.org/en/personalities/coignet.php"
+]
+},
+{
+"id": "grande-armee-life",
+"card": 2,
+"field": "top",
+"old": "Jean-Roch Coignet served in 16 campaigns and 48 battles, and was never wounded. At Montebello he captured an Austrian cannon on his own. He only learned to read as a grown man.",
+"new": "Jean-Roch Coignet served in 16 campaigns and 48 battles, and was never badly wounded. At Montebello he captured an Austrian cannon on his own. He only learned to read as a grown man.",
+"why": "Same point as the title.",
+"src": [
+"https://www.napoleon-empire.org/en/personalities/coignet.php"
+]
+},
+{
+"id": "soyuz-disasters-and-near-misses",
+"card": 6,
+"field": "title",
+"old": "Six seconds ahead of the fireball",
+"new": "Seconds ahead of the fireball",
+"why": "The rocket blew up three to four seconds after the capsule left, by this account, not six.",
+"src": [
+"https://thespacereview.com/article/4692/1"
+]
+},
+{
+"id": "soyuz-disasters-and-near-misses",
+"card": 6,
+"field": "top",
+"old": "In September 1983 a rocket caught fire on the launch pad with two cosmonauts on top. The flames burned through the control cables. The escape rocket fired just six seconds before everything blew up.",
+"new": "In September 1983 a rocket caught fire on the launch pad with two cosmonauts on top. The flames burned through the control cables. The escape rocket fired only seconds before everything blew up.",
+"why": "Same point as the title.",
+"src": [
+"https://thespacereview.com/article/4692/1"
+]
+},
+{
+"id": "loyalists",
+"card": 4,
+"field": "bottom",
+"old": "Those listed sailed away as free people, many of them to Nova Scotia. The ledger runs to 150 pages and describes each person. London and Washington each hold a version.",
+"new": "Most of those listed sailed away as free people, many of them to Nova Scotia. The ledger runs to 150 pages and describes each person. London and Washington each hold a version.",
+"why": "The ledger also records people handed back to owners, such as a woman named Betty.",
+"src": [
+"https://archives.novascotia.ca/africanns/archives/?ID=26"
+]
+},
+{
+"id": "loyalists",
+"card": 6,
+"field": "top",
+"old": "William Bowles joined a Loyalist regiment at 13. He later lived among the Muscogee people and in 1795 set up a state in Florida, with himself as Director General. In 1800 he declared war on Spain.",
+"new": "William Bowles joined a Loyalist regiment at 13 and later lived with the Muscogee. Spain caught him in 1792 but he escaped. In 1800, as Director General of his own Florida state, he declared war on Spain.",
+"why": "He was a prisoner of Spain from 1792 to 1798, so cannot have set up a state in Florida in 1795.",
+"src": [
+"https://encyclopediaofalabama.org/article/bowles-william-augustus/"
+]
+},
+{
+"id": "loyalists",
+"card": 6,
+"field": "bottom",
+"old": "Spain offered 6,000 dollars and 1,500 kegs of rum for him. He was caught, escaped by taking over a ship and was caught again. He starved himself to death in a Havana prison in 1805.",
+"new": "Spain is said to have offered 6,000 dollars and 1,500 kegs of rum for him. He was handed over in 1803 and died in a Havana prison in 1805. It is said that he starved himself.",
+"why": "Puts the capture in the right order. The second source gives the prison death but not the bounty or the starving.",
+"src": [
+"https://encyclopediaofalabama.org/article/bowles-william-augustus/"
+]
+},
+{
+"id": "billy-the-kid",
+"card": 5,
+"field": "bottom",
+"old": "He put out a book about the Kid, written with a friend. In 1908 Garrett was shot dead himself, in a quarrel over goats on his land.",
+"new": "He put out a book about the Kid, written with a friend. In 1908 Garrett was shot dead himself, after a quarrel over goats on his land. Who fired is still argued over.",
+"why": "A man confessed, was acquitted, and the case is still treated as unsolved.",
+"src": [
+"https://historynet.com/who-shot-pat-garrett/"
+]
+},
+{
+"id": "civil-war-spies",
+"card": 5,
+"field": "bottom",
+"old": "General Lee had never heard of him and would not see him, but he acted on the news and pulled his army together near Gettysburg. The battle began three days later.",
+"new": "General Lee had never heard of him, and some say would not see him, but he acted on the news and pulled his army together near Gettysburg. The battle began three days later.",
+"why": "The Park Service says Longstreet sent him on to Lee with the news.",
+"src": [
+"https://www.nps.gov/people/henry-thomas-harrison.htm"
+]
+},
+{
+"id": "harald-hardrada",
+"card": 4,
+"field": "bottom",
+"old": "One saga says her father had once turned Harald down for being too poor. He came back rich and married her in the winter of 1043-44. By 1048 he had taken a second wife as well.",
+"new": "One saga says her father had once turned Harald down for being too poor. He came back rich and married her in the winter of 1043-44. By 1048 he had a second wife, or perhaps a mistress.",
+"why": "Historians are not sure that Tora was a wife.",
+"src": [
+"https://www.sciencenorway.no/history-viking-age/the-princess-from-kyiv-was-norways-last-viking-queen/2121771"
+]
+},
+{
+"id": "deir-el-medina",
+"card": 1,
+"field": "bottom",
+"old": "He took 59 loincloths and 19 tunics. Clothes were marked with his own sign, like a name tag. He also took a folding ruler in a leather case.",
+"new": "He took at least 50 loincloths and 17 tunics. Clothes were marked with his own sign, like a name tag. He also took a folding ruler in a leather case.",
+"why": "Counts differ: this source says 50 and 17.",
+"src": [
+"https://www.encyclopedia.com/history/news-wires-white-papers-and-books/clothing-and-jewelry-tombs-kha-and-hatnofre"
+]
+},
+{
+"id": "deir-el-medina",
+"card": null,
+"field": "intro",
+"old": "A foreman's 59 loincloths, a worker accused of robbing a king, and a mother who cut four children out.",
+"new": "A foreman's 50 loincloths, a worker accused of robbing a king, and a mother who cut four children out.",
+"why": "Matches the softened card 1.",
+"src": [
+"https://www.encyclopedia.com/history/news-wires-white-papers-and-books/clothing-and-jewelry-tombs-kha-and-hatnofre"
+]
+},
+{
+"id": "roswell-area-51",
+"card": 6,
+"field": "title",
+"old": "Two million said yes, 150 came",
+"new": "Two million said yes, very few came",
+"why": "Counts of the crowd at the gates differ.",
+"src": [
+"https://www.npr.org/2019/09/20/762897934/storm-area-51-fails-to-materialize"
+]
+},
+{
+"id": "roswell-area-51",
+"card": 6,
+"field": "bottom",
+"old": "The county had 184 hotel rooms, and the nearest town 56 people. On the day, 20 September, only about 150 people turned up at the gates.",
+"new": "The county had 184 hotel rooms, and the nearest town 56 people. On the day, 20 September, reports put the crowd at the gates at only 40 to 150 people.",
+"why": "NPR, quoting Nevada authorities, says about 40.",
+"src": [
+"https://www.npr.org/2019/09/20/762897934/storm-area-51-fails-to-materialize"
+]
+},
+{
+"id": "nassau-pirate-republic",
+"card": 4,
+"field": "top",
+"old": "Benjamin Hornigold, who taught Blackbeard the trade, refused to rob British ships. His crew voted him out in 1716. One victim said his men took only hats, having thrown their own overboard while drunk.",
+"new": "Benjamin Hornigold, who taught Blackbeard the trade, refused to rob British ships. In the end his crew voted him out. One victim said his men took only hats, having thrown their own overboard while drunk.",
+"why": "This source dates it to the summer of 1717.",
+"src": [
+"https://www.qaronline.org/blog/2018-03-08/did-you-know-blackbeards-mentor-was-pirate-hunter"
+]
+},
+{
+"id": "nassau-pirate-republic",
+"card": null,
+"field": "quiz",
+"old": [
+"Why did Benjamin Hornigold's crew vote him out in 1716?",
+"He would not attack British ships",
+"He drank all the rum",
+"He lost the ship in a storm"
+],
+"new": [
+"Why did Benjamin Hornigold's crew vote him out?",
+"He would not attack British ships",
+"He drank all the rum",
+"He lost the ship in a storm"
+],
+"why": "Same date point as card 4.",
+"src": [
+"https://www.qaronline.org/blog/2018-03-08/did-you-know-blackbeards-mentor-was-pirate-hunter"
+]
+},
+{
+"id": "benin-bronzes",
+"card": 1,
+"field": "top",
+"old": "Around 1460 the king of Benin ringed his city with a bank and ditch up to 17 metres from top to bottom. One estimate says 5,000 men could have dug it in 97 days.",
+"new": "In the 1400s or early 1500s a king of Benin ringed his city with a bank and ditch up to 17 metres from top to bottom. One estimate says 5,000 men could have dug it in 97 days.",
+"why": "This source dates the ramparts to about 1500, under another king.",
+"src": [
+"https://archaeology.org/issues/july-august-2024/letters-from/a-west-african-kingdoms-roots/"
+]
+},
+{
+"id": "benin-bronzes",
+"card": 2,
+"field": "top",
+"old": "Portuguese traders paid in brass and copper bracelets called manillas. In the early 1500s a captive cost about 12 to 15 of them. In 1522 a girl of 16 was bought for 50.",
+"new": "Portuguese traders paid in brass and copper bracelets called manillas. Around 1500 a captive cost about 12 to 15 of them. In 1522 a girl of 16 was bought for 50.",
+"why": "The Ashmolean puts this price in the 1400s.",
+"src": [
+"https://ashmolean.org/node/2236216"
+]
+},
+{
+"id": "voyager-probes",
+"card": 1,
+"field": "top",
+"old": "In 1964 Gary Flandro saw that the outer planets would soon line up so that one craft could swing past them all, as happens once every 175 years. NASA's billion-dollar plan was cancelled in 1971.",
+"new": "In the mid 1960s Gary Flandro saw that the outer planets would soon line up so that one craft could swing past them all, as happens once every 175 years. NASA's billion-dollar plan was cancelled in 1971.",
+"why": "PBS dates his work on this to 1965, other sources to 1964.",
+"src": [
+"https://www.pbs.org/the-farthest/mission/fantastic-voyage/"
+]
+},
+{
+"id": "las-vegas",
+"card": 1,
+"field": "top",
+"old": "Vegas Vic, a 40-foot neon cowboy, went up over Fremont Street in 1951 and said \"Howdy\" every 15 minutes. In 1966 the actor Lee Marvin complained about the noise, and he was silenced.",
+"new": "Vegas Vic, a 40-foot neon cowboy, went up over Fremont Street in 1951 and said \"Howdy\" every 15 minutes. He was silenced in 1966 after complaints. The story goes that one came from the actor Lee Marvin.",
+"why": "The Nevada State Museum's director says the Lee Marvin story may be apocryphal. Hotel guests had complained.",
+"src": [
+"https://news3lv.com/features/video-vault/video-vault-vegas-vic-makes-his-mark-on-fremont-street"
+]
+},
+{
+"id": "crusader-castles",
+"card": 1,
+"field": "top",
+"old": "The Knights Hospitaller bought a hilltop above the Jordan valley in 1168 and built Belvoir there, with one square fortress inside another. It was guarded by a dry moat 20 metres wide and 12 deep.",
+"new": "The Knights Hospitaller bought a hilltop above the Jordan valley in 1168 and built Belvoir there, with one square fortress inside another. It was guarded by a dry moat 20 metres wide and more than 10 deep.",
+"why": "The Israeli account gives 14 metres deep, not 12.",
+"src": [
+"https://jewishvirtuallibrary.org/belvoir-crusader-fortress"
+]
+},
+{
+"id": "crusader-castles",
+"card": 2,
+"field": "top",
+"old": "To guard Sahyun in Syria, a ditch 28 metres deep was cut through solid rock for 156 metres. One thin pillar of stone was left standing in the middle, to hold up the drawbridge.",
+"new": "To guard Sahyun in Syria, a ditch up to 28 metres deep was cut through solid rock for 100 metres or more. One thin pillar of stone was left standing in the middle, to hold up the drawbridge.",
+"why": "The historian Michael Fulton gives about 27 metres deep and about 100 metres long, not 156.",
+"src": [
+"https://www.medievalists.net/2022/09/saladin-siege-saone/"
+]
+},
+{
+"id": "puyi-last-emperor",
+"card": 6,
+"field": "top",
+"old": "In 1962 a friend introduced Puyi to Li Shuxian, a hospital worker. They married that year, with the approval of the prime minister. It was his fifth marriage and her third.",
+"new": "In 1962 Puyi married Li Shuxian, a hospital worker. Some say a friend introduced them, others that the prime minister chose her. It was his fifth marriage and her third.",
+"why": "Women in World History says that Zhou Enlai chose her and that the marriage was arranged.",
+"src": [
+"https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/li-shuxian-1924-1997"
+]
+},
+{
+"id": "boston-tea-party",
+"card": 1,
+"field": "title",
+"old": "The governor was in the tea trade",
+"new": "The governor's sons were in the tea trade",
+"why": "The merchants named to receive the tea were his two sons, not the governor.",
+"src": [
+"https://www.sec.state.ma.us/divisions/commonwealth-museum/exhibits/online/the_boston_tea_party/the_boston_tea_party_5.htm"
+]
+},
+{
+"id": "boston-tea-party",
+"card": 1,
+"field": "top",
+"old": "When tea ships reached Boston in November 1773, the governor, Thomas Hutchinson, would not let them sail home with it. He and his sons were among the merchants the tea had been sent to.",
+"new": "When tea ships reached Boston in November 1773, the governor, Thomas Hutchinson, would not let them sail home with it. Two of his sons were among the merchants the tea had been sent to.",
+"why": "The merchants named to receive the tea were his two sons, not the governor.",
+"src": [
+"https://www.sec.state.ma.us/divisions/commonwealth-museum/exhibits/online/the_boston_tea_party/the_boston_tea_party_5.htm"
+]
+},
+{
+"id": "boston-tea-party",
+"card": null,
+"field": "intro",
+"old": "A governor with tea of his own to sell, a whistling shoemaker, and a merchant who had to burn his own ship.",
+"new": "A governor whose sons had tea to sell, a whistling shoemaker, and a merchant who had to burn his own ship.",
+"why": "Agrees with the corrected card.",
+"src": [
+"https://www.sec.state.ma.us/divisions/commonwealth-museum/exhibits/online/the_boston_tea_party/the_boston_tea_party_5.htm"
+]
+},
+{
+"id": "boston-tea-party",
+"card": 3,
+"field": "top",
+"old": "George Hewes, a poor Boston shoemaker, was made boatswain of one of the boarding parties, mostly because he could whistle loudly. He went to the captain and demanded the keys to the tea chests.",
+"new": "George Hewes, a poor Boston shoemaker, was made boatswain of one of the boarding parties, mostly because he could whistle loudly. He went to the captain and demanded the keys to the hatches.",
+"why": "Hewes asked for the keys to the hatches and for candles. The chests were broken open with axes.",
+"src": [
+"https://www.sec.state.ma.us/divisions/commonwealth-museum/exhibits/online/the_boston_tea_party/the_boston_tea_party_13.htm"
+]
+},
+{
+"id": "oneida-and-iroquois-in-the-revolution",
+"card": 6,
+"field": "top",
+"old": "Cornplanter, a Seneca leader, fought for the British but worked for peace afterwards. In 1796 he was granted about 1,500 acres in Pennsylvania for him and his heirs forever.",
+"new": "Cornplanter, a Seneca leader, fought for the British but worked for peace afterwards. In the 1790s he was granted about 1,500 acres in Pennsylvania for him and his heirs forever.",
+"why": "American Heritage dates the grant to 1791. 1796 is the date usually given for the final papers.",
+"src": [
+"https://www.americanheritage.com/cornplanter-can-you-swim"
+]
+},
+{
+"id": "whydah-gally",
+"card": 6,
+"field": "top",
+"old": "Barry Clifford used Southack's map to look for the Whydah, and found her in the 1980s. She lay in about 14 feet of water, under 5 feet of sand. The courts let him keep everything.",
+"new": "Barry Clifford used Southack's map to look for the Whydah, and found her in the 1980s. She lay in shallow water, buried in the sand. The courts let him keep everything.",
+"why": "National Geographic says more than 30 feet of sand, so the figures do not agree.",
+"src": [
+"https://www.nationalgeographic.com/history/article/whydah-gally-pirate-ship"
+]
+},
+{
+"id": "asante-golden-stool",
+"card": 6,
+"field": "title",
+"old": "The exile who became Chief Scout",
+"new": "The king who came home after 28 years",
+"why": "No second source was found for the Chief Scout claim, so it should not be the headline.",
+"src": [
+"https://www.myjoyonline.com/celebrating-prempeh-the-asantehene-banished-by-the-british/"
+]
+},
+{
+"id": "asante-golden-stool",
+"card": 6,
+"field": "bottom",
+"old": "He came home in 1924. A soldier on the 1896 march had been Robert Baden-Powell, who later founded the Scouts. Prempeh became Chief Scout of the Gold Coast.",
+"new": "He came home in 1924. A soldier on the 1896 march had been Robert Baden-Powell, who later founded the Scouts. Prempeh is said to have become Chief Scout of the Gold Coast.",
+"why": "No second source was found for this claim.",
+"src": [
+"https://www.myjoyonline.com/celebrating-prempeh-the-asantehene-banished-by-the-british/"
+]
+},
+{
+"id": "saratoga",
+"card": 6,
+"field": "top",
+"old": "The British who gave up at Saratoga were not meant to be prisoners. The deal said they could sail home if they never came back to fight. Congress broke it off, and about 5,900 men were stuck.",
+"new": "The British who gave up at Saratoga were not meant to be prisoners. The deal said they could sail home if they never came back to fight. Congress broke it off, and about 6,000 men were stuck.",
+"why": "The National Park Service counts about 6,300 who surrendered, so an exact 5,900 is too precise.",
+"src": [
+"https://www.nps.gov/sara/learn/historyculture/after-saratoga.htm"
+]
+},
+{
+"id": "saratoga",
+"card": 6,
+"field": "bottom",
+"old": "They were marched from Boston to Virginia, about 700 miles, and later on to Maryland. More than a thousand slipped away, some after meeting local women. The rest went home in 1783.",
+"new": "They were marched from Boston to Virginia, about 700 miles, and later on to Maryland. Thousands slipped away, some after meeting local women. The rest went home in 1783.",
+"why": "The National Park Service says that thousands deserted and only about a sixth were left at the end.",
+"src": [
+"https://www.nps.gov/sara/learn/historyculture/after-saratoga.htm"
+]
+},
+{
+"id": "austerlitz",
+"card": 3,
+"field": "top",
+"old": "The Austrian staff officer Franz von Weyrother drew up the plan for Rivoli in 1797 and for Hohenlinden in 1800. Both were lost. In 1805 the tsar trusted him to plan Austerlitz.",
+"new": "The Austrian staff officer Franz von Weyrother is credited with the plan for Rivoli in 1797 and for Hohenlinden in 1800. Both were lost. In 1805 the tsar trusted him to plan Austerlitz.",
+"why": "The Fondation Napoleon confirms his Austerlitz plan and an earlier defeat at Bassano, but no second source was found for Rivoli and Hohenlinden.",
+"src": [
+"https://www.napoleon.org/en/history-of-the-two-empires/biographies/weyrother-franz-von/"
+]
+},
+{
+"id": "warsaw-uprisings",
+"card": 5,
+"field": "bottom",
+"old": "It stands for all of them, not for one real child. Scouts raised the money. In 1983 it was unveiled by a heart specialist who had been a courier in the rising at 14.",
+"new": "It stands for all of them, though some link it to a corporal of 13 who was killed. Scouts raised the money. In 1983 it was unveiled by a heart specialist who had been a courier in the rising at 14.",
+"why": "The Warsaw guide says that it was inspired by a real boy, Corporal Antek, aged 13.",
+"src": [
+"https://www.inyourpocket.com/poland/warsaw/venues/the-little-insurgent-monument"
+]
+},
+{
+"id": "spanish-armada",
+"card": 5,
+"field": "top",
+"old": "On 27 September 1588 El Gran Grifon was wrecked on Fair Isle, a tiny island between Orkney and Shetland. Her men got ashore and were stuck there for about two months.",
+"new": "In late September 1588 El Gran Grifon was wrecked on Fair Isle, a tiny island between Orkney and Shetland. Her men got ashore and were stuck there for about two months.",
+"why": "Shetland sources give 28 September.",
+"src": [
+"https://www.shetland.org/blog/spanish-armada-cannon"
+]
+},
+{
+"id": "bounty-mutiny",
+"card": 6,
+"field": "title",
+"old": "A country of 35",
+"new": "A whole territory of about 40 people",
+"why": "It is a British territory, not a country, and counts differ: the United Nations gives 42.",
+"src": [
+"https://www.un.org/dppa/decolonization/en/node/718"
+]
+},
+{
+"id": "bounty-mutiny",
+"card": 6,
+"field": "top",
+"old": "The Pitcairn Islands were settled by nine mutineers and the Tahitians they brought with them. Most of today's islanders are their descendants, and in 2023 there were just 35 people.",
+"new": "The Pitcairn Islands were settled by nine mutineers and the Tahitians they brought with them. Most of today's islanders are their descendants, and there are only about 40 people in all.",
+"why": "Counts differ: 35 in one, 42 at the United Nations.",
+"src": [
+"https://www.un.org/dppa/decolonization/en/node/718"
+]
+},
+{
+"id": "bounty-mutiny",
+"card": 6,
+"field": "bottom",
+"old": "That makes it the smallest territory in the world by number of permanent residents. It is still British.",
+"new": "That makes it one of the smallest territories in the world by number of people. It is still British.",
+"why": "No second source was found for a flat 'smallest'.",
+"src": [
+"https://www.ebsco.com/research-starters/political-science/pitcairn-islands/"
+]
+},
+{
+"id": "ok-corral",
+"card": 3,
+"field": "top",
+"old": "The fight broke out beside the studio of C. S. Fly. Ike Clanton hid inside. Fly came out with a rifle and took the pistol from Ike's dying brother.",
+"new": "The fight broke out beside the studio of C. S. Fly. Ike Clanton escaped through it. Fly came out with a rifle and took the pistol from Ike's dying brother.",
+"why": "Arizona Highways says that he ran in at the front door and straight out again.",
+"src": [
+"https://www.arizonahighways.com/archive/issues/chapter/Doc.573.Chapter.1"
+]
+},
+{
+"id": "las-vegas",
+"card": null,
+"field": "quiz",
+"old": [
+"Which actor's complaint got the neon cowboy Vegas Vic silenced in 1966?",
+"Lee Marvin",
+"Frank Sinatra",
+"Dean Martin"
+],
+"new": [
+"Which actor is said to have got the neon cowboy Vegas Vic silenced in 1966?",
+"Lee Marvin",
+"Frank Sinatra",
+"Dean Martin"
+],
+"why": "Agrees with the corrected card.",
+"src": [
+"https://news3lv.com/features/video-vault/video-vault-vegas-vic-makes-his-mark-on-fremont-street"
+]
 }
 ]
