@@ -1684,5 +1684,174 @@
 "src": [
 "https://en.wikipedia.org/wiki/Leshan_Giant_Buddha"
 ]
+},
+{
+"id": "normans",
+"card": 3,
+"field": "bottom",
+"old": "It was probably made in England, not Normandy. In September 2026 it left France for the first time in its history, on loan to the British Museum.",
+"new": "It was probably made in England, not Normandy. In July 2026 it came to Britain for the first time in over 900 years, on loan to the British Museum.",
+"why": "It arrived on 10 July 2026, not September, and 'first time in its history' contradicts it being made in England.",
+"src": [
+"https://www.museumsassociation.org/museums-journal/news/2026/07/bayeux-tapestry-arrives-in-uk-overnight-accompanied-by-police-escort/",
+"https://en.wikipedia.org/wiki/Bayeux_Tapestry"
+]
+},
+{
+"id": "normans",
+"card": 3,
+"field": "top",
+"old": "It is an embroidery, stitched in wool on linen, nearly 70 metres long and half a metre tall. It shows 623 people, 994 animals and 41 ships. The final scenes are missing.",
+"new": "It is an embroidery, stitched in wool on linen, nearly 70 metres long and half a metre tall. It shows more than 600 people, hundreds of animals and dozens of ships. The final scenes are missing.",
+"why": "Exact counts differ between sources (Wikipedia now gives 627 people, 737 animals, 37 ships).",
+"src": [
+"https://en.wikipedia.org/wiki/Bayeux_Tapestry"
+]
+},
+{
+"id": "medieval-queens",
+"card": 3,
+"field": "top",
+"old": "Eleanor married the King of France in 1137 and went with him on crusade. The marriage was annulled in 1152. The same year she married Henry, who became King of England two years later.",
+"new": "In 1137 Eleanor married the heir to France. He was soon king, and she went with him on crusade. The marriage was annulled in 1152. The same year she married Henry, who became King of England two years later.",
+"why": "Louis was still the king's son at the wedding; his father died shortly afterwards.",
+"src": [
+"https://en.wikipedia.org/wiki/Eleanor_of_Aquitaine"
+]
+},
+{
+"id": "medieval-queens",
+"card": 5,
+"field": "bottom",
+"old": "She deposed him and ruled for her young son. In 1330 the boy, now 18, took power and had her ally Roger Mortimer executed. She is remembered as the She-Wolf of France.",
+"new": "She deposed him and ruled for her young son. In 1330 the boy, still 17, took power and had her ally Roger Mortimer executed. She is remembered as the She-Wolf of France.",
+"why": "Edward III was born on 13 November 1312 and led the coup at seventeen.",
+"src": [
+"https://en.wikipedia.org/wiki/Edward_III"
+]
+},
+{
+"id": "roman-engineering",
+"card": 3,
+"field": "bottom",
+"old": "The Roman writer Vitruvius credited the invention to a man named Sergius Orata, around 80 BC, though an earlier case is recorded.",
+"new": "The invention is often credited to a rich Roman, Sergius Orata, around 80 BC, but that is not certain and an earlier case is recorded.",
+"why": "The credit to Orata is not fully established, and the Vitruvius attribution could not be confirmed in a second source.",
+"src": [
+"https://en.wikipedia.org/wiki/Sergius_Orata",
+"https://en.wikipedia.org/wiki/Hypocaust"
+]
+},
+{
+"id": "roman-engineering",
+"card": 4,
+"field": "bottom",
+"old": "Pliny the Elder wrote that 20,000 Roman pounds of gold were taken out each year, about 6,500 kilograms. It was the largest open-pit gold mine in the empire.",
+"new": "Pliny the Elder wrote that this whole corner of Spain and Portugal gave 20,000 Roman pounds of gold a year, about 6,500 kilograms. Las Médulas was the largest open-pit gold mine in the empire.",
+"why": "Pliny's figure is for Asturia, Gallaecia and Lusitania together, not this one mine.",
+"src": [
+"https://peterburk.github.io/pliny/ChaptersHtml/33.%20Book%20XXXIII.%20The%20Natural%20History%20Of%20Metals./21.%20Chap.%2021.%20(4.)-How%20Gold%20Is%20Found..html",
+"https://en.wikipedia.org/wiki/Las_M%C3%A9dulas"
+]
+},
+{
+"id": "roman-engineering",
+"card": 5,
+"field": "bottom",
+"old": "It was in use for only 165 years, yet is often counted as the longest arch bridge anywhere for more than a thousand years. Ruins of its piers survive.",
+"new": "The next emperor, Hadrian, had its wooden top taken down, yet it is often counted as the longest arch bridge anywhere for more than a thousand years. Ruins of its piers survive.",
+"why": "The same article says Hadrian dismantled the wooden superstructure, which conflicts with 165 years of use.",
+"src": [
+"https://en.wikipedia.org/wiki/Trajan%27s_Bridge"
+]
+},
+{
+"id": "fall-of-rome",
+"card": 3,
+"field": "bottom",
+"old": "He left it disappointed, having lost thousands of men for little recognition. Legend says his followers buried him beneath the bed of the river Busento.",
+"new": "He left the army disappointed, having lost thousands of men for little recognition. Legend says his followers buried him beneath the bed of the river Busento.",
+"why": "It read as if he left Rome disappointed.",
+"src": [
+"https://en.wikipedia.org/wiki/Alaric_I"
+]
+},
+{
+"id": "fall-of-rome",
+"card": 6,
+"field": "top",
+"old": "The last Roman emperor in the west was a boy who bore the names of Romulus, the legendary founder of Rome, and Augustus, its first emperor. He was deposed in 476 after ten months.",
+"new": "The boy usually counted as the last Roman emperor in the west bore the names of Romulus, the legendary founder of Rome, and Augustus, its first emperor. He was deposed in 476 after ten months.",
+"why": "Julius Nepos still claimed the title in exile, so Romulus is only typically regarded as the last.",
+"src": [
+"https://en.wikipedia.org/wiki/Romulus_Augustulus"
+]
+},
+{
+"id": "hansa",
+"card": 2,
+"field": "top",
+"old": "In 1361 the King of Denmark seized the Hanseatic town of Visby. The merchant towns raised a fleet and utterly defeated him. The peace was signed at Stralsund in 1370.",
+"new": "In 1361 the King of Denmark seized the Hanseatic town of Visby. The merchant towns lost the first round, then raised a new fleet and utterly defeated him. The peace was signed at Stralsund in 1370.",
+"why": "The first Hanseatic counterstrike was beaten at Helsingborg in 1362.",
+"src": [
+"https://en.wikipedia.org/wiki/Treaty_of_Stralsund_(1370)"
+]
+},
+{
+"id": "reconquista",
+"card": 3,
+"field": "bottom",
+"old": "It ends with the performer asking for wine. It also gets the hero's daughters' names wrong and marries them to princes they never wed.",
+"new": "It ends with the performer asking for wine. It also gets the hero's daughters' names wrong and never mentions his son.",
+"why": "The article supports the wrong names and the missing son; the 'never wed' claim could not be supported.",
+"src": [
+"https://en.wikipedia.org/wiki/Cantar_de_mio_Cid"
+]
+},
+{
+"id": "spanish-inquisition",
+"card": 4,
+"field": "bottom",
+"old": "He was held for nearly 17 years, in Spain and then in Rome. The final judgment in 1576 found no proof of heresy. He died soon afterwards.",
+"new": "He was held for nearly 17 years, in Spain and then in Rome. The final judgment in 1576 did not find him guilty of heresy but made him renounce 16 suspect statements. He died soon afterwards.",
+"why": "He was made to abjure sixteen propositions, which the card left out.",
+"src": [
+"https://en.wikipedia.org/wiki/Bartolom%C3%A9_Carranza"
+]
+},
+{
+"id": "north-america-before",
+"card": 4,
+"field": "bottom",
+"old": "Experts still argue over which people built it. It sits on the site of a crater 14 kilometres wide, left by a meteorite over 250 million years ago.",
+"new": "Experts still argue over which people built it. It sits on the site of a crater 8 to 14 kilometres wide, left by a meteorite over 250 million years ago.",
+"why": "The usual estimate is 8 km; 14 km is a 2010 maximum.",
+"src": [
+"https://en.wikipedia.org/wiki/Serpent_Mound_crater"
+]
+},
+{
+"id": "louis-xiv",
+"card": 2,
+"field": "top",
+"old": "In 1653 the 14-year-old Louis made his debut in a court ballet that took 13 hours to perform. He danced as Apollo, the Sun King.",
+"new": "In 1653 the 14-year-old Louis starred in a court ballet that took 13 hours to perform. He danced as Apollo, the Sun King.",
+"why": "He had already made his ballet debut at 12 in the Ballet de Cassandre in 1651.",
+"src": [
+"https://en.wikipedia.org/wiki/French_ballet",
+"https://en.wikipedia.org/wiki/Ballet_Royal_de_la_Nuit"
+]
+},
+{
+"id": "constantine-early-christians",
+"card": 5,
+"field": "bottom",
+"old": "He also founded Constantinople, now Istanbul. In 326 his son Crispus and his wife Fausta both died on his orders, Fausta in an overheated bath.",
+"new": "He also founded Constantinople, now Istanbul. In 326 his son Crispus and his wife Fausta both died on his orders, Fausta, later writers say, in an overheated bath.",
+"why": "No contemporary source gives details of her fate; the bath comes from later writers.",
+"src": [
+"https://en.wikipedia.org/wiki/Flavia_Maxima_Fausta"
+]
 }
 ]
