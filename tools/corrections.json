@@ -8970,5 +8970,29 @@
 "https://afe.easia.columbia.edu/mongols/history/history4_a.htm",
 "https://www.worldhistory.org/Pax_Mongolica/"
 ]
+},
+{
+"id": "restaurants-fast-food",
+"card": 2,
+"field": "title",
+"old": "A restaurant with no waiters, in 1895",
+"new": "A restaurant with no waiters, in the 1890s",
+"why": "a restaurant historian puts a coin-fed dispenser at Berlin's zoo in 1895 and the first automatic restaurant in 1896",
+"src": [
+"https://restaurant-ingthroughhistory.com/2013/04/30/before-horn-hardart-european-automats-2",
+"https://en.wikipedia.org/wiki/Automat"
+]
+},
+{
+"id": "restaurants-fast-food",
+"card": 2,
+"field": "top",
+"old": "The world's first automat opened in Berlin in 1895: a restaurant where vending machines served the food and nobody waited on you. One opened in Philadelphia in 1902.",
+"new": "The first automats opened in Berlin in the mid 1890s: places where vending machines served the food and nobody waited on you. One opened in Philadelphia in 1902.",
+"why": "sources differ over 1895 and 1896",
+"src": [
+"https://restaurant-ingthroughhistory.com/2013/04/30/before-horn-hardart-european-automats-2",
+"https://en.wikipedia.org/wiki/Automat"
+]
 }
 ]
