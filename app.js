@@ -58,11 +58,23 @@
   const isFresh = new Set(fresh.map((t) => t.id));
   store.set("known", TOPICS.map((t) => t.id));
 
-  // Today's topic: one a day, in the order of topics.js, the same for everyone on the same date.
-  // It leads the feed, the greeting names it, and reading it to the last card marks the day as read.
+  // Today's topic: one a day, the same for everyone on the same date. It walks the library in long steps, so
+  // neighbouring days are not neighbouring topics, and every topic gets its turn before any comes round again.
+  // It leads the feed, the greeting names it, and reading its last card marks the day as read.
+  // The day's choice is kept, so topics added during the day do not change it.
   const dayNumber = Math.round((new Date().setHours(12, 0, 0, 0) - new Date(2026, 0, 1, 12).getTime()) / 864e5);
-  const daily = TOPICS.length ? TOPICS[((dayNumber % TOPICS.length) + TOPICS.length) % TOPICS.length] : null;
   const todayKey = dayKey(new Date());
+  function pickDaily() {
+    const n = TOPICS.length; if (!n) return null;
+    const kept = store.get("daily", null), same = kept && kept.day === todayKey && TOPICS.find((t) => t.id === kept.id);
+    if (same) return same;
+    const gcd = (a, b) => (b ? gcd(b, a % b) : a); let step = Math.max(1, Math.round(n * 0.382)); while (gcd(step, n) !== 1) step++;
+    const t = TOPICS[(((dayNumber * step) % n) + n) % n];
+    store.set("daily", { day: todayKey, id: t.id }); return t;
+  }
+  const daily = pickDaily();
+  // Left open past midnight, the app starts again on the new day the next time it is looked at.
+  document.addEventListener("visibilitychange", () => { if (!document.hidden && dayKey(new Date()) !== todayKey && !document.querySelector("dialog[open]")) location.reload(); });
   const readToday = () => store.get("read", "") === todayKey;
   const markRead = () => { if (!readToday()) { store.set("read", todayKey); if (current === "you") renderYou(); } };
 
@@ -100,6 +112,7 @@
   // On a first visit the crest stays where it is and the welcome screen forms around it.
   // On a return visit to the feed a greeting forms under the crest, and a swipe up lifts the screen away.
   let opened = false, waiting = null;
+  let leaveGreeting = null; // set while the greeting is up
   function openApp() { opened = true; if (waiting) { arrive(waiting); waiting = null; } }
   function opening() {
     const node = $("splash"), first = !prefs, greet = !first && /^(#feed)?$/.test(location.hash);
@@ -151,9 +164,10 @@
     const under = [$("feed"), $("tabs")]; under.forEach((n) => (n.inert = true));
     themeColor("#5A1414");
     let startY = null, dy = 0, gone = false;
+    leaveGreeting = leave;
     const onKey = (e) => { if (["Enter", " ", "ArrowDown", "ArrowUp", "Escape"].includes(e.key)) { e.preventDefault(); leave(); } };
     function leave() {
-      if (gone) return; gone = true;
+      if (gone) return; gone = true; leaveGreeting = null;
       skipIntro(); removeEventListener("keydown", onKey);
       under.forEach((n) => (n.inert = false));
       themeColor("#1B1814"); openApp();
@@ -181,12 +195,22 @@
   // ---------- Wikipedia: photo, description and source for one article ----------
   // photos.js already holds each card's photograph, its author and its licence, so nothing has to be fetched to show a card.
   // An article that is not in it (or a card with no words of its own) is looked up from Wikipedia as before.
-  const cache = new Map(), BAKED = window.PHOTO_DATA || {};
+  const cache = new Map(), PHOTO_ROWS = window.PHOTO_DATA || {};
+  // photos.js keeps one short row per article: [folder, file name, width, height, author, licence, real article title].
+  // Wikimedia's address for any size of the picture follows from it, so nothing has to be asked for while reading.
+  function photoRow(key) {
+    const r = PHOTO_ROWS[key]; if (!r) return null;
+    const [dir, file, w, h, by, lic, real] = r, name = encodeURIComponent(file).replace(/[!'()*]/g, (c) => "%" + c.charCodeAt(0).toString(16).toUpperCase());
+    const ext = file.slice(file.lastIndexOf(".")).toLowerCase(), svg = ext === ".svg", tif = /^\.tiff?$/.test(ext), long = new TextEncoder().encode(file).length > 160;
+    const at = (px) => "https://thumb.wikimedia.org/wikipedia/commons/thumb/" + dir[0] + "/" + dir + "/" + name + "/" + (tif ? "lossy-page1-" : "") + px + "px-" + (long ? "thumbnail" + file.slice(file.lastIndexOf(".")) : name) + (svg ? ".png" : tif ? ".jpg" : "");
+    return { t: real || key, src: at(w), sm: at(Math.min(w, 330)), w, h, by, lic, page: "https://commons.wikimedia.org/wiki/File:" + name };
+  }
   const wikiLink = (t) => "https://en.wikipedia.org/wiki/" + encodeURIComponent(t.replace(/ /g, "_"));
   function summary(title, words) {
-    const b = BAKED[title];
+    const b = photoRow(title);
     if (b && !words) return Promise.resolve({ title: b.t || title, text: "", image: b.src || "", backup: b.sm && b.sm !== b.src ? b.sm : "", size: { width: b.w, height: b.h },
       thumb: b.sm || "", link: wikiLink(b.t || title), credit: b.src ? { by: b.by, lic: b.lic, page: b.page } : null });
+    // Not saved yet: ask Wikipedia, as before. tools/check.mjs fails while any card still needs this.
     if (cache.has(title)) return cache.get(title);
     const url = "https://en.wikipedia.org/api/rest_v1/page/summary/" + encodeURIComponent(title.replace(/ /g, "_"));
     const p = fetch(url, { headers: { Accept: "application/json" } })
@@ -250,7 +274,7 @@
   const wikiOf = (card) => (typeof card === "string" ? card : card.wiki);
   const picOf = (card) => (typeof card === "object" && card.photo) || wikiOf(card); // the article the picture comes from
   const uniq = (key) => [...new Set(TOPICS.map((t) => t[key]))];
-  let step = 0, picks = { eras: new Set(), themes: new Set() }, pending = null;
+  let step = 0, picks = { eras: new Set(), themes: new Set() };
   function showOnboard() {
     step = 0; picks = { eras: new Set(prefs ? prefs.eras : []), themes: new Set(prefs ? prefs.themes : []) };
     renderStep(); show("onboard");
@@ -287,7 +311,7 @@
     prefs = skip ? { eras: [], themes: [] } : { eras: [...picks.eras], themes: [...picks.themes] };
     store.set("prefs", prefs); built = false;
     // a shared link to one topic still opens that topic after the first-run questions
-    location.hash = pending || "#feed"; pending = null; route();
+    location.hash = "#feed"; route();
   }
   const toStep = (n) => { step = n; renderStep(); $("onboard").scrollTop = 0; $("onboard-title").focus(); };
   $("onboard-next").onclick = () => (step === 0 ? toStep(1) : finishOnboard(false));
@@ -295,7 +319,7 @@
   $("onboard-skip").onclick = () => finishOnboard(true);
   $("welcome-go").onclick = () => { showOnboard(); $("onboard-title").focus(); };
   $("welcome-skip").onclick = () => finishOnboard(true);
-  $("reset").onclick = showOnboard;
+  $("reset").onclick = () => { showOnboard(); $("onboard-title").focus(); };
 
   // ---------- feed ----------
   // Topics matching the chosen eras and themes come first; everything else follows.
@@ -310,8 +334,7 @@
     if (!opened) { waiting = waiting || sec; return; } // hold the first topic's entrance until the opening has finished
     if (pendingAward && pendingAward.t.id !== sec.dataset.id) celebrate(); // moved on from a topic just finished
     if (!moves()) return;
-    const img = sec.querySelector(".cover .photo img"), lines = sec.querySelectorAll(".cover .text > *");
-    if (img) gsap.fromTo(img, { scale: 1.07 }, { scale: 1, duration: 1.1, ease: "expo.out", overwrite: "auto" });
+    const lines = sec.querySelectorAll(".cover .text > *");
     gsap.fromTo(lines, { y: 14, autoAlpha: 0 }, { y: 0, autoAlpha: 1, duration: 0.7, ease: "expo.out", stagger: 0.07, clearProps: "all" });
     // nudge the swipe hint sideways a few times so people see there is more to the right
     const arrow = sec.querySelector(".hint svg");
@@ -327,6 +350,9 @@
   function buildFeed() {
     const feed = $("feed"); feed.replaceChildren();
     if (watcher) watcher.disconnect();
+    if (onStage) onStage.disconnect();
+    // Only the topic on screen takes focus and moves; the rest wait.
+    onStage = new IntersectionObserver((entries) => entries.forEach((e) => { e.target.inert = !e.isIntersecting; e.target.classList.toggle("on", e.isIntersecting); if (e.isIntersecting && e.target.wake) e.target.wake(); }), { root: feed, threshold: 0.55 });
     if (arrival) arrival.disconnect();
     arrival = new IntersectionObserver((entries) => entries.forEach((e) => { if (e.isIntersecting) { arrive(e.target); arrival.unobserve(e.target); } }), { root: feed, threshold: 0.6 });
     watcher = new IntersectionObserver((entries) => entries.forEach((e) => { if (e.isIntersecting) { loadTopic(e.target); watcher.unobserve(e.target); } }), { root: feed, rootMargin: "100% 0px" });
@@ -336,31 +362,29 @@
     ordered().forEach((t) => { const s = el("section", "topic waiting"); s.id = "t-" + t.id; s.dataset.id = t.id; s.setAttribute("aria-label", t.title); feed.append(s); maker.observe(s); });
     built = true;
   }
-  let maker = null;
+  let maker = null, onStage = null;
   function raise(place) {
     if (!place || !place.classList.contains("waiting")) return place;
     const t = TOPICS.find((x) => x.id === place.dataset.id), s = topicSection(t);
     if (maker) maker.unobserve(place);
-    place.replaceWith(s); watcher.observe(s); arrival.observe(s);
+    place.replaceWith(s); watcher.observe(s); arrival.observe(s); onStage.observe(s);
     return s;
   }
   function topicSection(t) {
     const sec = el("section", "topic"); sec.id = "t-" + t.id; sec.dataset.id = t.id;
     sec.setAttribute("aria-label", t.title);
     const slides = el("div", "slides"); slides.tabIndex = 0; slides.setAttribute("role", "group");
-    slides.setAttribute("aria-label", t.title + ", " + t.cards.length + " photos. Use left and right arrow keys.");
+    slides.setAttribute("aria-label", t.title + ", " + t.cards.length + " cards. Left and right arrow keys move between cards, up and down between topics.");
     // cover
     const cover = slide(); cover.root.classList.add("cover");
     cover.root.style.setProperty("--tint", tintOf(t)[1]); // the era's colour, used only on the rule and era label
-    // A chapter opening: the topic's number in the library, its era, a brass rule, then the title.
-    const n = TOPICS.indexOf(t) + 1, num = el("p", "chapter", roman(n)), era = el("p", "chapter-era", t.era === "Across the ages" ? t.theme : t.era), rule = el("span", "chapter-rule");
-    num.setAttribute("aria-label", "Topic " + n); rule.setAttribute("aria-hidden", "true");
-    num.style.setProperty("--len", String(roman(n).length)); // long numerals are set smaller, so they are never cut off
-    cover.text.append(num, era, rule);
-    cover.text.append(el("h2", "", t.title), el("p", "desc", t.intro || ((t.era === "Across the ages" ? t.theme : t.era) + ", " + t.cards.length + " photographs. Swipe to see them.")));
+    // A chapter opening: the topic's number in the library and its era, small, then the title in large letters.
+    const n = TOPICS.indexOf(t) + 1, line = el("p", "chapter"), num = el("span", "chapter-num", roman(n)), era = el("span", "chapter-era", t.era === "Across the ages" ? t.theme : t.era);
+    num.setAttribute("aria-label", "Topic " + n); line.append(era, num);
+    if (t === daily) line.prepend(el("span", "chapter-today", "Today"));
+    cover.text.append(line, el("h2", "", t.title), el("p", "desc", t.intro || t.cards.length + " photographs. Swipe to see them."));
     const hint = el("button", "hint", "Swipe for the story"); hint.type = "button"; hint.append(chevron(1));
-    const shareAll = el("button", "source", "Share this topic"); shareAll.type = "button"; shareAll.onclick = () => shareTopic(t, null);
-    cover.text.append(hint, shareAll);
+    cover.text.append(hint);
     slides.append(cover.root);
     // Without a subscription, a topic shows its first card and then a card that offers the rest. Today's topic is always whole.
     const locked = !unlocked(t) && t.cards.length > FREE_CARDS, shown = locked ? FREE_CARDS : t.cards.length;
@@ -371,7 +395,7 @@
       if (typeof card === "string") s.text.append(el("h3", "", title.replace(/ \(.*\)$/, "")));
       else { // written card: the words are ready before Wikipedia answers
         s.text.append(el("h3", "", card.title), el("p", "desc", card.top));
-        if (card.bottom) { const more = el("div", "more"); more.append(el("p", "", card.bottom)); s.root.append(more); }
+        if (card.bottom) s.text.append(el("p", "after", card.bottom));
       }
       slides.append(s.root);
     });
@@ -419,19 +443,23 @@
       if (done.has(t.id)) settle("You have answered this one.");
       slides.append(q.root);
     }
-    // bar: pager, arrows, save
-    const bar = el("div", "bar"), pager = el("div", "pager"), count = el("span", "", "");
-    pager.append(count);
-    const actions = el("div", "bar-actions");
-    const prev = el("button", "step"), next = el("button", "step"), save = el("button", "save", "Save");
+    // Across the top: one segment for each card, filling as you swipe.
+    const track = el("div", "track"), fills = Array.from({ length: last }, () => { const seg = el("i"), fill = el("b"); seg.append(fill); track.append(seg); return fill; });
+    track.setAttribute("aria-hidden", "true");
+    // Along the bottom: where you are, then About, Share and Save. The arrows show only where there is a mouse.
+    const bar = el("div", "bar"), count = el("span", "pager", ""), actions = el("div", "bar-actions");
+    const prev = el("button", "step prev"), next = el("button", "step next"), save = el("button", "save", "Save");
     prev.append(chevron(-1)); next.append(chevron(1)); count.setAttribute("aria-live", "polite");
     prev.type = next.type = save.type = "button";
-    prev.setAttribute("aria-label", "Previous photo"); next.setAttribute("aria-label", "Next photo");
-    const go = (d) => slides.scrollBy({ left: d * slides.clientWidth, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+    prev.setAttribute("aria-label", "Previous card"); next.setAttribute("aria-label", "Next card");
+    const go = (d) => slides.scrollBy({ left: d * slides.clientWidth, behavior: reduced() ? "auto" : "smooth" });
     prev.onclick = () => go(-1); next.onclick = () => go(1); hint.onclick = () => go(1);
-    const down = el("button", "step down"); down.type = "button"; down.setAttribute("aria-label", "Next topic"); down.append(chevron("down"));
-    down.onclick = () => { const f = $("feed"); f.scrollBy({ top: f.clientHeight, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); };
-    slides.addEventListener("keydown", (e) => { if (e.key === "ArrowRight") { go(1); e.preventDefault(); } if (e.key === "ArrowLeft") { go(-1); e.preventDefault(); } });
+    sec.go = go;
+    const here = () => Math.round(slides.scrollLeft / Math.max(1, slides.clientWidth));
+    const cardHere = () => { const node = slides.children[here()]; return node && node.card ? node : null; };
+    const about = iconButton("About this card", "M12 11v6M12 7.2v.1", true), share = iconButton("Share", "M12 15V4M8 7.5 12 3.5l4 4M6 11.5v8h12v-8");
+    about.onclick = () => openInfo(t, cardHere() || slides.querySelector(".slide[data-card]"));
+    share.onclick = () => { const c = cardHere(); shareTopic(t, c ? c.card : null); };
     const label = el("span", "save-label"); save.textContent = ""; save.append(label);
     const paintSave = () => {
       const on = saved.has(t.id); label.textContent = on ? "Saved" : "Save"; save.setAttribute("aria-pressed", String(on));
@@ -452,89 +480,113 @@
         .fromTo(save, { scale: 1 }, { scale: on ? 1.08 : 0.96, duration: 0.12, ease: "power2.out", yoyo: true, repeat: 1, clearProps: "all" }, 0.1);
     };
     paintSave();
+    let at = -1;
     const paintPager = () => {
-      const i = Math.round(slides.scrollLeft / Math.max(1, slides.clientWidth));
-      count.textContent = i === 0 ? t.cards.length + " photos" : i > shown ? (locked ? "For subscribers" : "One question") : i + " of " + t.cards.length;
-      prev.disabled = i === 0; next.disabled = i === last;
+      const wide = Math.max(1, slides.clientWidth), x = slides.scrollLeft / wide, i = Math.round(x);
+      fills.forEach((f, k) => (f.style.transform = "scaleX(" + Math.max(0, Math.min(1, x - k)) + ")"));
+      // The words travel a little further than the photograph, so a swipe has depth.
+      if (!reduced()) [Math.floor(x), Math.ceil(x)].forEach((k) => {
+        const node = slides.children[k], off = k - x; if (!node) return;
+        const words = node.querySelector(".text"); if (words && !node.classList.contains("ask")) { words.style.translate = off ? (off * 64).toFixed(1) + "px 0" : ""; words.style.opacity = off ? String(Math.max(0, 1 - Math.abs(off) * 1.5)) : ""; }
+      });
+      if (i === at || !slides.clientWidth) return;
+      at = i;
+      [...slides.children].forEach((node, k) => { node.inert = k !== i; node.classList.toggle("now", k === i); });
+      count.textContent = i === 0 ? t.cards.length + " cards" : i > shown ? (locked ? "For subscribers" : "One question") : i + " of " + t.cards.length;
+      prev.disabled = i === 0; next.disabled = i === last; about.hidden = i > shown;
+      ready(i);
       const read = Math.min(i, shown);
-      if (read > 0 && slides.clientWidth && !(seen[t.id] && seen[t.id].n >= read)) { seen[t.id] = { n: read, at: Date.now() }; store.set("seen", seen); changed(); }
-      if (t === daily && i === t.cards.length && slides.clientWidth) markRead();
-      if (!locked && !ask && i === t.cards.length && slides.clientWidth) complete(t);
+      if (read > 0 && !(seen[t.id] && seen[t.id].n >= read)) { seen[t.id] = { n: read, at: Date.now() }; store.set("seen", seen); changed(); }
+      if (t === daily && i === t.cards.length) markRead();
+      if (!locked && !ask && i === t.cards.length) complete(t);
       else if (pendingAward && pendingAward.t === t) celebrate();
     };
+    // The photograph in view and the next two are fetched ahead of the swipe.
+    const ready = (i) => { if (sec.loaded) [...slides.children].slice(Math.max(0, i - 1), i + 3).forEach((node) => node.querySelectorAll("img[data-src]").forEach((im) => { im.src = im.dataset.src; im.removeAttribute("data-src"); })); };
+    sec.wake = () => { paintPager(); ready(Math.max(0, at)); };
     slides.addEventListener("scroll", () => requestAnimationFrame(paintPager), { passive: true });
-    paintPager();
-    actions.append(prev, next, save); bar.append(pager, down, actions);
-    sec.append(slides, bar);
+    actions.append(about, share, save); bar.append(count, actions);
+    sec.append(slides, track, prev, next, bar);
     return sec;
   }
   function slide() {
     const root = el("article", "slide"), photo = el("figure", "photo"), text = el("div", "text");
-    photo.append(el("div", "status", "Loading photograph…"));
+    photo.append(el("div", "status"));
     root.append(photo, text);
     return { root, photo, text };
   }
   // Fill a topic's slides from Wikipedia the first time it comes near the screen.
   function loadTopic(sec) {
     const cards = [...sec.querySelectorAll(".slide[data-card]")], cover = sec.querySelector(".cover");
-    cards.forEach((node, i) => fillCard(node, i === 0 ? cover : null));
+    Promise.all(cards.map((node, i) => fillCard(node, i === 0 ? cover : null))).then(() => { sec.loaded = true; if (sec.wake) sec.wake(); });
   }
   function fillCard(node, cover) {
     const photo = node.querySelector(".photo"), text = node.querySelector(".text"), title = node.dataset.card;
     const other = typeof node.card === "object" && node.card.photo;
     const written = typeof node.card === "object";
-    Promise.all([summary(title, !written), other ? summary(other).catch(() => null) : null]).then(([d, p]) => {
+    return Promise.all([summary(title, !written), other ? summary(other).catch(() => null) : null]).then(([d, p]) => {
       const pic = p && p.image ? p : d; // the picture may come from another article; the words and link never do
-      setPhoto(photo, pic.image, d.title, pic.size, false, pic.backup);
-      if (cover) setPhoto(cover.querySelector(".photo"), pic.image, "", pic.size, true, pic.backup);
+      node.about = { title: d.title, link: d.link, credit: pic.credit };
+      setPhoto(photo, pic, d.title);
+      if (cover) setPhoto(cover.querySelector(".photo"), pic, "", true);
       const behind = cover && cover.parentNode.querySelector(".ask .photo"); // the same photograph, dimmed, behind the question
-      if (behind) setPhoto(behind, pic.backup || pic.image, "", null, false, "");
+      if (behind) setPhoto(behind, { image: pic.backup || pic.image }, "");
       if (!written) text.replaceChildren(el("h3", "", d.title), el("p", "desc", d.text || "No description is available for this one."));
-      const box = written && node.querySelector(".more") || text;
-      if (d.link && !node.querySelector(".source")) {
-        // "Read more" opens the article inside the app. The link is still a real one, for anyone who opens it in a new tab.
-        const links = el("p", "links"), a = el("a", "source", "Read more"); a.href = d.link; a.target = "_blank"; a.rel = "noopener";
-        a.onclick = (e) => { e.preventDefault(); openReader(d.title); };
-        const sh = el("button", "source", "Share"); sh.type = "button"; sh.onclick = () => shareTopic(node.topic, node.card);
-        // Report opens the Help page's form with this topic and card filled in; its Back link returns here.
-        const rp = el("a", "source", "Report"), cardTitle = typeof node.card === "object" ? node.card.title : "";
-        rp.href = "support.html?" + new URLSearchParams({ id: node.topic.id, topic: node.topic.title, card: cardTitle || d.title }) + "#report-title";
-        rp.setAttribute("aria-label", "Report a mistake on this card");
-        links.append(a, sh, rp); box.append(links);
-      }
-      if (pic.credit && !node.querySelector(".credit")) {
-        // who took the photograph, and the licence it is shared under
-        const c = el("a", "credit", "Photo: " + (pic.credit.by ? pic.credit.by + ", " : "") + pic.credit.lic); c.href = pic.credit.page; c.target = "_blank"; c.rel = "noopener";
-        c.onclick = (e) => { e.preventDefault(); openReader("", pic.credit.page, "About this photograph"); };
-        box.append(c);
-      }
-    }).catch(() => {
-      const status = photo.querySelector(".status") || photo.appendChild(el("div", "status"));
-      status.replaceChildren(el("span", "", "This photograph didn't load. Check your connection. "));
-      const retry = el("button", "btn", "Try again"); retry.type = "button"; retry.style.cssText = "color:#F3EEE6;border-color:#F3EEE6;margin-top:12px";
-      retry.onclick = () => { status.textContent = "Loading photograph…"; fillCard(node, cover); };
-      status.append(retry);
-      if (cover) { const cs = cover.querySelector(".status"); if (cs) cs.textContent = ""; }
-    });
+    }).catch(() => plain(photo));
   }
-  function setPhoto(fig, src, alt, size, first, backup) {
-    const status = fig.querySelector(".status");
-    if (!src) { if (status) status.textContent = "No photograph for this one"; return; }
-    let img = fig.querySelector("img");
-    if (!img) { img = el("img"); img.decoding = "async"; fig.prepend(img); }
-    if (size && size.width && size.height) { img.width = size.width; img.height = size.height; }
-    if (first) img.fetchPriority = "high"; else img.loading = "lazy";
-    img.alt = alt;
-    img.onload = () => { img.classList.add("ready"); if (status) status.remove(); };
+  // No picture, or it would not load: the wreath on oxblood, so a card never looks broken.
+  function plain(fig, retry) {
+    if (fig.querySelector(".blank")) return;
+    const b = el("div", "blank"), mark = document.createElementNS(NS, "svg"); mark.setAttribute("class", "emblem"); mark.setAttribute("aria-hidden", "true"); buildEmblem(mark); b.append(mark);
+    const status = fig.querySelector(".status"); if (status) status.remove();
+    fig.append(b);
+    if (retry) { const r = el("button", "btn light", "Load the photograph"); r.type = "button"; r.onclick = () => { b.remove(); retry(); }; b.append(r); }
+  }
+  // The small version shows at once, softly out of focus, and the full one fades in over it.
+  function setPhoto(fig, pic, alt, first) {
+    if (!pic.image) return plain(fig);
+    fig.querySelectorAll("img").forEach((n) => n.remove());
+    const img = el("img", "full"); img.decoding = "async"; img.alt = alt;
+    if (pic.size && pic.size.width && pic.size.height) { img.width = pic.size.width; img.height = pic.size.height; }
+    const small = pic.backup && pic.backup !== pic.image ? el("img", "soft") : null;
+    const done = () => { const s = fig.querySelector(".status"); if (s) s.remove(); };
+    if (small) { small.alt = ""; small.decoding = "async"; small.onload = () => { small.classList.add("ready"); done(); }; small.onerror = () => small.remove(); }
+    let tries = 0;
+    img.onload = () => { img.classList.add("ready"); done(); if (small) setTimeout(() => small.remove(), 500); };
     img.onerror = () => {
-      if (backup && img.src !== backup) { const b = backup; backup = ""; img.src = b; return; } // fall back to the small version
-      if (status) status.textContent = "This photograph didn't load";
+      if (++tries === 1) { setTimeout(() => { img.src = pic.image + "?r=1"; }, 1500); return; }
+      img.remove(); if (small && small.isConnected && small.complete && small.naturalWidth) return; // keep the small one
+      plain(fig, () => setPhoto(fig, pic, alt, true));
     };
-    img.src = src;
+    if (first) { img.fetchPriority = "high"; if (small) small.src = pic.backup; img.src = pic.image; }
+    else { img.dataset.src = pic.image; if (small) small.dataset.src = pic.backup; }
+    if (small) fig.prepend(small, img); else fig.prepend(img);
   }
+
+  // ---------- about a card ----------
+  function iconButton(label, d, ring) {
+    const b = el("button", "icon"), svg = document.createElementNS(NS, "svg"), p = document.createElementNS(NS, "path"); b.type = "button"; b.setAttribute("aria-label", label);
+    svg.setAttribute("viewBox", "0 0 24 24"); svg.setAttribute("aria-hidden", "true"); p.setAttribute("d", d);
+    if (ring) { const c = document.createElementNS(NS, "circle"); c.setAttribute("cx", 12); c.setAttribute("cy", 12); c.setAttribute("r", 9); svg.append(c); }
+    svg.append(p); b.append(svg); return b;
+  }
+  // The article behind the card, who took the photograph and under what licence, and a way to report a mistake.
+  function openInfo(t, node) {
+    const sheet = $("info"), a = (node && node.about) || {}, card = node && typeof node.card === "object" ? node.card : null;
+    $("info-title").textContent = card ? card.title : a.title || t.title;
+    $("info-credit").textContent = a.credit ? "Photograph: " + (a.credit.by ? a.credit.by + ", " : "") + a.credit.lic + "." : "This card has no photograph yet.";
+    const read = $("info-read"), pic = $("info-photo"), rep = $("info-report"), shut = () => sheet.close();
+    read.hidden = !a.link; if (a.link) { read.href = a.link; read.onclick = (e) => { e.preventDefault(); shut(); openReader(a.title); }; }
+    pic.hidden = !a.credit; if (a.credit) { pic.href = a.credit.page; pic.onclick = (e) => { e.preventDefault(); shut(); openReader("", a.credit.page, "About this photograph"); }; }
+    rep.href = "support.html?" + new URLSearchParams({ id: t.id, topic: t.title, card: card ? card.title : a.title || "" }) + "#report-title";
+    if (!sheet.open) sheet.showModal();
+    $("info-title").focus();
+  }
+  $("info-close").onclick = () => $("info").close();
+  $("info").addEventListener("click", (e) => { if (e.target === $("info")) $("info").close(); });
   function openTopic(id) {
     show("feed"); if (!built) buildFeed();
-    requestAnimationFrame(() => { const s = raise($("t-" + id)); if (s) { s.scrollIntoView(); s.querySelector(".slides").scrollLeft = 0; } });
+    requestAnimationFrame(() => { const s = raise($("t-" + id)); if (s) { s.scrollIntoView({ behavior: "instant" }); s.querySelector(".slides").scrollLeft = 0; } });
   }
 
   // ---------- badges ----------
@@ -618,7 +670,7 @@
     };
     badgeArt(art, item, got);
     const label = el("span", "", item.name);
-    label.append(el("small", "", got ? "Earned" : have(item) + " of " + item.topics.length + " read"));
+    label.append(el("small", "", got ? "Earned" : have(item) + " of " + item.topics.length + " finished"));
     box.append(art, label); li.append(box); return li;
   }
 
@@ -626,9 +678,7 @@
   let toastTimer = 0;
   function toast(text) {
     const n = $("toast"); n.textContent = text; n.hidden = false;
-    // on a question card the answers sit in the middle, so the note goes up top where that card is empty
-    const mid = document.elementFromPoint(innerWidth / 2, innerHeight / 2);
-    n.classList.toggle("high", current === "feed" && !!(mid && mid.closest(".slide.ask")));
+    n.classList.toggle("high", current === "feed"); // on the feed it stays clear of the words and the buttons
     clearTimeout(toastTimer); toastTimer = setTimeout(() => (n.hidden = true), 4500);
     if (moves()) gsap.fromTo(n, { autoAlpha: 0, y: 8 }, { autoAlpha: 1, y: 0, duration: 0.3, ease: "power2.out", clearProps: "all" });
   }
@@ -783,22 +833,25 @@
   function row(t, meta) {
     const li = el("li"), b = el("a", "row"), thumb = el("span", "thumb"), body = el("span");
     b.href = "#t-" + t.id;
-    body.append(el("span", "row-title", t.title), el("br"), el("span", "row-meta", meta || t.era + ", " + t.cards.length + " photographs" + (done.has(t.id) ? ". Finished" : "")));
+    body.append(el("span", "row-era", t.era === "Across the ages" ? t.theme : t.era), el("span", "row-title", t.title), el("span", "row-meta", meta || (done.has(t.id) ? "Finished" : t.intro || "")));
     b.append(thumb, body); li.append(b);
     summary(picOf(t.cards[0])).then((d) => { if (d.thumb) { const img = el("img"); img.alt = ""; img.loading = "lazy"; img.width = 72; img.height = 72; img.src = d.thumb; thumb.append(img); } }).catch(() => {});
     return li;
   }
   function renderExplore() {
     const chips = $("era-chips");
-    if (!chips.children.length) ["", ...uniq("era")].forEach((era) => {
+    const inOrder = (window.ERA_GROUPS || []).flatMap((g) => g.eras).filter((e) => TOPICS.some((t) => t.era === e));
+    if (!chips.children.length) ["", ...inOrder, ...uniq("era").filter((e) => !inOrder.includes(e))].forEach((era) => {
       const c = el("button", "chip", era || "All eras"); c.type = "button"; c.dataset.era = era;
-      c.onclick = () => { eraFilter = era; renderExplore(); };
+      c.onclick = () => { eraFilter = era; renderExplore(); $("explore").scrollTop = 0; };
       chips.append(c);
     });
     [...chips.children].forEach((c) => c.setAttribute("aria-pressed", String(c.dataset.era === eraFilter)));
+    const chosen = [...chips.children].find((c) => c.dataset.era === eraFilter); if (chosen) chips.scrollLeft = Math.max(0, chosen.offsetLeft - 20);
     const q = $("search").value.trim().toLowerCase();
     const hits = TOPICS.filter((t) => (!eraFilter || t.era === eraFilter) && (!q || [t.title, t.era, t.theme, ...t.cards.map((c) => (typeof c === "string" ? c : c.wiki + " " + c.title))].join(" ").toLowerCase().includes(q)));
-    $("explore-list").replaceChildren(...hits.map(row));
+    $("explore-list").replaceChildren(...hits.map((t) => row(t)));
+    $("explore-count").textContent = hits.length ? hits.length + (hits.length === 1 ? " topic" : " topics") : "";
     $("explore-empty").hidden = hits.length > 0;
   }
   $("search").addEventListener("input", renderExplore);
@@ -830,7 +883,7 @@
     const line = $("today-line"); line.replaceChildren();
     if (daily) {
       const a = el("a", "", daily.title); a.href = "#t-" + daily.id;
-      line.append(readToday() ? "You have read today's topic, " : "Today's topic is ", a, readToday() ? ". A new one arrives tomorrow." : ". Swipe to its last card to finish it.");
+      line.append(readToday() ? "You have read today's topic, " : "Today's topic is ", a, readToday() ? ". A new one arrives tomorrow." : ". Read its six cards to mark the day.");
     }
     // the reading log: how many facts have been read, and the topics that are part-way through
     const read = (t) => Math.min(t.cards.length, done.has(t.id) ? t.cards.length : (seen[t.id] || { n: 0 }).n);
@@ -844,9 +897,13 @@
     $("account-action").textContent = session ? "Sign out" : "Sign in or create an account";
     // badges: earned first, then the ones closest to being earned
     const earned = COLLECTIONS.filter(whole).length, near = (a, b) => have(b) / b.topics.length - have(a) / a.topics.length;
-    $("badge-count").textContent = (earned ? earned + " of " + COLLECTIONS.length + " earned. " : "") + "Finish every topic in an era to earn its badge. Tap a badge to see what is left.";
+    $("badge-count").textContent = earned ? earned + " of " + COLLECTIONS.length + " earned. These are the closest." : "Finish every topic in an era to earn its badge. These are the quickest to start with.";
+    // first the three nearest to being earned (or, before anything is finished, the three quickest); the rest on request
+    const quick = (a, b) => near(a, b) || a.topics.length - b.topics.length;
+    $("badge-near").replaceChildren(...COLLECTIONS.filter((c) => !whole(c)).sort(quick).slice(0, 3).map(badgeItem));
     $("badge-list").replaceChildren(...COLLECTIONS.filter((c) => c.key === "era").sort(near).map(badgeItem));
     $("collection-list").replaceChildren(...COLLECTIONS.filter((c) => c.key === "theme").sort(near).map(badgeItem));
+    $("stats").replaceChildren(...[[run, run === 1 ? "day" : "days in a row"], [facts, facts === 1 ? "fact read" : "facts read"], [TOPICS.filter((t) => done.has(t.id)).length, TOPICS.filter((t) => done.has(t.id)).length === 1 ? "topic finished" : "topics finished"], [earned, earned === 1 ? "badge" : "badges"]].map(([v, words]) => { const li = el("li"); li.append(el("b", "", String(v)), el("span", "", words)); return li; }));
     paintReminder();
     $("account-delete").hidden = !session;
     const list = TOPICS.filter((t) => saved.has(t.id));
@@ -1089,6 +1146,19 @@
   $("sound").onclick = () => { soundOn = !soundOn; store.set("sound", soundOn); tune(); toast(soundOn ? "Music on" : "Music off"); };
   document.addEventListener("visibilitychange", tune);
 
+  // ---------- keyboard ----------
+  // Arrow keys work anywhere on the feed: left and right between cards, up and down between topics.
+  addEventListener("keydown", (e) => {
+    if (current !== "feed" || e.defaultPrevented || e.altKey || e.ctrlKey || e.metaKey || leaveGreeting || !$("award").hidden || document.querySelector("dialog[open]")) return;
+    if (/^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) return;
+    const f = $("feed"), behavior = reduced() ? "auto" : "smooth", sec = [...f.children][Math.round(f.scrollTop / Math.max(1, f.clientHeight))];
+    if (e.key === "ArrowRight" || e.key === "ArrowLeft") { if (sec && sec.go) sec.go(e.key === "ArrowRight" ? 1 : -1); }
+    else if (e.key === "ArrowDown" || e.key === "PageDown") f.scrollBy({ top: f.clientHeight, behavior });
+    else if (e.key === "ArrowUp" || e.key === "PageUp") f.scrollBy({ top: -f.clientHeight, behavior });
+    else return;
+    e.preventDefault();
+  });
+
   // ---------- views ----------
   let current = "";
   function show(name) {
@@ -1099,13 +1169,18 @@
     document.querySelectorAll(".tabs a").forEach((a) => (a.dataset.tab === name ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current")));
     // a quick fade when changing screens, so the change reads as a move and not a jump
     if (current && current !== name && opened && window.gsap) gsap.fromTo($(name), { autoAlpha: 0 }, { autoAlpha: 1, duration: 0.2, ease: "power1.out", clearProps: "opacity,visibility" });
+    if (current !== name) $("toast").hidden = true;
     current = name;
     tune();
   }
   function route() {
-    if (!prefs) { if (/^#t-/.test(location.hash)) pending = location.hash; return show("welcome"); }
-    const name = (location.hash || "#feed").slice(1);
+    let name = (location.hash || "#feed").slice(1); try { name = decodeURIComponent(name); } catch (e) {}
+    // Someone who arrives by a shared link gets that topic at once. They can choose interests later, on the You page.
+    if (!prefs && name.startsWith("t-") && TOPICS.some((t) => "t-" + t.id === name)) { prefs = { eras: [], themes: [] }; store.set("prefs", prefs); }
+    if (!prefs) return show("welcome");
+    if (leaveGreeting && name !== "feed") leaveGreeting(); // a link opened while the greeting is up
     if (name.startsWith("t-") && TOPICS.some((t) => "t-" + t.id === name)) return openTopic(name.slice(2));
+    if (name.startsWith("t-")) { history.replaceState(null, "", "#feed"); show("feed"); if (!built) buildFeed(); return toast("That topic is not here any more. Here is the feed instead."); }
     if (name === "explore") { show("explore"); renderExplore(); }
     else if (name === "you" || name === "saved") { show("you"); renderYou(); }
     else { show("feed"); if (!built) buildFeed(); }

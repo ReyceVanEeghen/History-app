@@ -14,10 +14,10 @@ window.APP_NAME = "History Lane";
 const card = (wiki, title, top, bottom) => ({ wiki, title, top, bottom });
 
 window.TOPICS = [
-  { id: "time-collisions", title: "Time is closer than you think", era: "Across the ages", theme: "Strange but true",
+  { id: "time-collisions", title: "Oxford is older than the Aztec capital", era: "Across the ages", theme: "Strange but true",
     intro: "Things that feel centuries apart and were not, and things that feel ancient and are not.",
     cards: [
-      card("University of Oxford", "Oxford is older than the Aztecs",
+      card("University of Oxford", "Oxford is older than the Aztec capital",
         "People were teaching at Oxford by 1096. The Aztec capital, Tenochtitlan, was not founded until 1325.",
         "By the time the Aztec empire began, Oxford had already been a university for more than two hundred years."),
       card("Nintendo", "Nintendo is as old as the Eiffel Tower",
@@ -106,7 +106,7 @@ window.TOPICS = [
         "By about 1895 the island's cats had killed them all. Legend blames a single cat called Tibbles. In truth it took a whole population of them.")
     ] },
 
-  { id: "greece", title: "The Greeks got there first", era: "Ancient Greece", theme: "Inventions",
+  { id: "greece", title: "A Greek computer from 2,000 years ago", era: "Ancient Greece", theme: "Inventions",
     intro: "A computer, a steam engine and the size of the Earth, all worked out more than two thousand years ago.",
     cards: [
       card("Antikythera mechanism", "A computer from a shipwreck",
@@ -152,7 +152,7 @@ window.TOPICS = [
         "The tomb in Alexandria drew visitors for centuries, Julius Caesar among them. Then the records stop. Nobody knows where it is, and more than a hundred searches have failed to find it.")
     ] },
 
-  { id: "pirates", title: "Pirates, the real story", era: "The age of pirates", theme: "Strange but true",
+  { id: "pirates", title: "Pirates with injury insurance", era: "The age of pirates", theme: "Strange but true",
     intro: "The most successful pirate in history was a woman, pirates had injury insurance, and almost nobody walked the plank.",
     cards: [
       card("Zheng Yi Sao", "The most successful pirate was a woman",
@@ -175,7 +175,7 @@ window.TOPICS = [
         "Only a few cases were ever recorded, all long after the great age of piracy. The image comes from later stories such as Treasure Island and Peter Pan.")
     ] },
 
-  { id: "rome-built", title: "Rome was stranger than you think", era: "Ancient Rome", theme: "Strange but true",
+  { id: "rome-built", title: "Fast food on every Roman corner", era: "Ancient Rome", theme: "Strange but true",
     intro: "A hill made of rubbish, a birthday invitation, and fast food on every corner.",
     cards: [
       card("Monte Testaccio", "A hill made of broken jars",
@@ -336,7 +336,7 @@ window.TOPICS = [
         "Legend says the funeral escort killed anyone they met on the road, and that horses were driven over the grave to hide it.")
     ] },
 
-  { id: "caesar", title: "Julius Caesar, the real story", era: "Ancient Rome", theme: "Conquerors",
+  { id: "caesar", title: "Julius Caesar, kidnapped by pirates", era: "Ancient Rome", theme: "Conquerors",
     intro: "Kidnapped by pirates, 23 stab wounds, and a calendar you are still using.",
     cards: [
       card("Cilician pirates", "He told his kidnappers to ask for more",
@@ -405,7 +405,7 @@ window.TOPICS = [
         "It had the hallmarks expected of a signal from another world, and it has never been heard again. In 2024 researchers proposed a natural cause: a hydrogen cloud suddenly lit up by a star.")
     ] },
 
-  { id: "napoleon", title: "Napoleon was not who you think", era: "The age of Napoleon", theme: "Conquerors",
+  { id: "napoleon", title: "Napoleon was not short", era: "The age of Napoleon", theme: "Conquerors",
     intro: "He was not short, he was not born French, and he lies inside six coffins.",
     cards: [
       card("Maison Bonaparte", "He was barely born French",
@@ -428,7 +428,7 @@ window.TOPICS = [
         "His body was brought back to Paris in 1840. It lies under the dome of Les Invalides inside six coffins, one within another, in a tomb of red stone.")
     ] },
 
-  { id: "ww2-machines", title: "The war that was stranger than fiction", era: "World War II", theme: "Strange but true",
+  { id: "ww2-machines", title: "The dead man who fooled Hitler", era: "World War II", theme: "Strange but true",
     intro: "A dead man who fooled Hitler, a bear in the army and a soldier who fought on for 29 years.",
     cards: [
       card("Operation Mincemeat", "The corpse that fooled Hitler",
@@ -451,7 +451,7 @@ window.TOPICS = [
         "He held out in the jungle for 29 years, dismissing leaflets as tricks. He gave up in 1974 only when his former commander flew in to relieve him of duty.")
     ] },
 
-  { id: "ww1-front", title: "The First World War up close", era: "World War I", theme: "Horrors",
+  { id: "ww1-front", title: "The pigeon that saved 194 men", era: "World War I", theme: "Horrors",
     intro: "A truce nobody ordered, a pigeon that saved 194 men, and a battlefield that is still deadly.",
     cards: [
       card("Christmas truce", "The day the shooting stopped",
@@ -520,7 +520,7 @@ window.TOPICS = [
         "His return lasted about a hundred days. It ended on 18 June 1815 at Waterloo, in what is now Belgium. Teeth pulled from the dead were sold to denture makers, and were known as Waterloo teeth.")
     ] },
 
-  { id: "medieval", title: "The Middle Ages were wild", era: "The Middle Ages", theme: "Strange but true",
+  { id: "medieval", title: "The year they put a dead pope on trial", era: "The Middle Ages", theme: "Strange but true",
     intro: "A dead pope on trial, a pig in court, and a war named after a bucket.",
     cards: [
       card("Cadaver Synod", "The pope who put a corpse on trial",
@@ -566,7 +566,7 @@ window.TOPICS = [
         "In 1271 the sultan Baibars besieged it. He is said to have won with a forged letter, supposedly from the knights' own commander, telling them to surrender.")
     ] },
 
-  { id: "vietnam", title: "The Vietnam War up close", era: "The Cold War", theme: "Horrors",
+  { id: "vietnam", title: "Vietnam, the war underground", era: "The Cold War", theme: "Horrors",
     intro: "A battlefield underground, ghost voices in the jungle, and a lottery of birthdays.",
     cards: [
       card("Củ Chi tunnels", "A battlefield underground",
@@ -589,7 +589,7 @@ window.TOPICS = [
         "So many aircraft arrived at the ships offshore that crews shoved helicopters overboard to make room for the next ones to land.")
     ] },
 
-  { id: "inventions", title: "Inventions with strange beginnings", era: "Across the ages", theme: "Inventions",
+  { id: "inventions", title: "The chainsaw began in surgery", era: "Across the ages", theme: "Inventions",
     intro: "The chainsaw began in surgery, the treadmill was a punishment, and bubble wrap was meant to be wallpaper.",
     cards: [
       card("Chainsaw", "The chainsaw started as a surgeon's tool",
@@ -635,7 +635,7 @@ window.TOPICS = [
         "It fell to Hernán Cortés and his local allies in 1521 after a siege of nearly three months. Mexico City was founded on its ruins.")
     ] },
 
-  { id: "egypt", title: "Egypt is older than you can picture", era: "Ancient Egypt", theme: "Lost relics",
+  { id: "egypt", title: "Mammoths and pyramids at the same time", era: "Ancient Egypt", theme: "Lost relics",
     intro: "Mammoths were still alive, the pyramids were already ancient to the pharaohs, and workers went on strike.",
     cards: [
       card("Great Pyramid of Giza", "Cleopatra is closer to you than to this",
@@ -681,7 +681,7 @@ window.TOPICS = [
         "Telegraph lines sparked and some operators got electric shocks. Others found they could send messages with their batteries disconnected.")
     ] },
 
-  { id: "vikings", title: "The Vikings were not what you think", era: "The Vikings", theme: "Strange but true",
+  { id: "vikings", title: "Vikings without the horned helmets", era: "The Vikings", theme: "Strange but true",
     intro: "No horned helmets, a parliament, graffiti in Istanbul, and a landing in America dated to the exact year.",
     cards: [
       card("L'Anse aux Meadows", "In America, dated to the exact year",
@@ -773,7 +773,7 @@ window.TOPICS = [
         "Her family was Greek and had ruled Egypt for nearly 300 years. The ancient writer Plutarch says she was the first of them to bother learning Egyptian.")
     ] },
 
-  { id: "sparta", title: "Sparta, the real story", era: "Ancient Greece", theme: "Strange but true",
+  { id: "sparta", title: "Sparta had two kings at once", era: "Ancient Greece", theme: "Strange but true",
     intro: "Two kings at once, a school that starved its pupils, and the shortest reply in history.",
     cards: [
       card("Sparta", "A city with two kings",
@@ -796,7 +796,7 @@ window.TOPICS = [
         "He never invaded. The region around Sparta was called Laconia, which is why a short, dry answer is called laconic.")
     ] },
 
-  { id: "gladiators", title: "Gladiators, the real story", era: "Ancient Rome", theme: "Strange but true",
+  { id: "gladiators", title: "Gladiators ate beans and mostly lived", era: "Ancient Rome", theme: "Strange but true",
     intro: "Most fights were not to the death, the fighters ate beans, and the thumb signal is a guess.",
     cards: [
       card("Gladiator", "Most fights were not to the death",
@@ -1049,7 +1049,7 @@ window.TOPICS = [
         "The son of a farm labourer, he was so careful a mapmaker that some of his charts were still in use in the 1900s. He was killed in Hawaii in 1779.")
     ] },
 
-  { id: "renaissance-art", title: "The Renaissance up close", era: "The Renaissance", theme: "Strange but true",
+  { id: "renaissance-art", title: "A dome nobody knew how to build", era: "The Renaissance", theme: "Strange but true",
     intro: "Mirror writing, a ceiling painted standing up, and a dome nobody knew how to build.",
     cards: [
       card("Leonardo da Vinci", "He hardly finished anything",
@@ -1072,7 +1072,7 @@ window.TOPICS = [
         "The family also produced popes and two queens of France.")
     ] },
 
-  { id: "american-revolution", title: "The American Revolution up close", era: "Revolutionary America", theme: "Great wars",
+  { id: "american-revolution", title: "The Revolution's strangest statue is a boot", era: "Revolutionary America", theme: "Great wars",
     intro: "Tea in the harbour, a river crossed on Christmas night, and a hero whose statue is only a boot.",
     cards: [
       card("Boston Tea Party", "Forty-six tonnes of tea",
@@ -1095,8 +1095,8 @@ window.TOPICS = [
         "The British commander said he was ill and sent his deputy to hand over his sword.")
     ] },
 
-  { id: "civil-war", title: "The Civil War up close", era: "The American Civil War", theme: "Great wars",
-    intro: "A war that began in one man's garden and ended in his front room.",
+  { id: "civil-war", title: "The man the Civil War followed home", era: "The American Civil War", theme: "Great wars",
+    intro: "A first battle that killed nobody, wooden warships made useless in a day, and a surrender in one man's front room.",
     cards: [
       card("Battle of Fort Sumter", "The first battle killed nobody",
         "The war began on 12 April 1861 when Southern guns opened fire on Fort Sumter in Charleston harbour. They pounded it for 34 hours.",
@@ -1118,7 +1118,7 @@ window.TOPICS = [
         "As soon as the generals left, Union officers carried off the furniture from the room as souvenirs. Some paid. Some did not.")
     ] },
 
-  { id: "wild-west", title: "The Wild West was not like the films", era: "The Wild West", theme: "Strange but true",
+  { id: "wild-west", title: "The gunfight that missed the O.K. Corral", era: "The Wild West", theme: "Strange but true",
     intro: "A gunfight that lasted thirty seconds, a mail service that lasted eighteen months, and the wrong hat.",
     cards: [
       card("Gunfight at the O.K. Corral", "Thirty seconds, and not at the corral",
@@ -1141,7 +1141,7 @@ window.TOPICS = [
         "He is said to have been holding two pairs: black aces and black eights. Card players have called it the dead man's hand ever since.")
     ] },
 
-  { id: "french-revolution", title: "The French Revolution was stranger than that", era: "The age of Napoleon", theme: "Strange but true",
+  { id: "french-revolution", title: "Seven prisoners in the Bastille", era: "The age of Napoleon", theme: "Strange but true",
     intro: "Seven prisoners in the Bastille, a ten-day week, and a quote the queen never said.",
     cards: [
       card("Storming of the Bastille", "Seven prisoners",
@@ -1164,7 +1164,7 @@ window.TOPICS = [
         "The job had been in his family since 1688 and stayed in it until 1847. Six generations of Sansons held it.")
     ] },
 
-  { id: "victorians", title: "The Victorians were stranger than that", era: "The Victorian age", theme: "Strange but true",
+  { id: "victorians", title: "The wallpaper that poisoned Victorians", era: "The Victorian age", theme: "Strange but true",
     intro: "Poisonous wallpaper, a smell that shut down parliament, and an engineer with a coin stuck in his chest.",
     cards: [
       card("Queen Victoria", "Eight attempts on her life",
@@ -1463,7 +1463,7 @@ window.TOPICS = [
         "Its stones fit so tightly, with no mortar, that the walls have ridden out centuries of earthquakes.")
     ] },
 
-  { id: "china-inventions", title: "China got there first", era: "Imperial China", theme: "Inventions",
+  { id: "china-inventions", title: "Paper money, centuries before Europe", era: "Imperial China", theme: "Inventions",
     intro: "Paper, printing, gunpowder and paper money, each of them centuries before Europe.",
     cards: [
       card("Cai Lun", "Paper",
@@ -1555,7 +1555,7 @@ window.TOPICS = [
         "So he had about 70 ships hauled overland on greased logs and launched behind it. The city fell after 53 days, and the Roman Empire was finally over.")
     ] },
 
-  { id: "castles-knights", title: "Knights and castles, the real version", era: "The Middle Ages", theme: "Strange but true",
+  { id: "castles-knights", title: "The castle taken through the toilet", era: "The Middle Ages", theme: "Strange but true",
     intro: "Armour you could do a cartwheel in, a catapult too good not to use, and a castle taken through the toilet.",
     cards: [
       card("Motte-and-bailey castle", "The first castles were wood",
@@ -1992,7 +1992,7 @@ window.TOPICS = [
         "After that the meaning was lost for about 1,400 years, until Jean-François Champollion worked it out in 1822.")
     ] },
 
-  { id: "greek-thinkers", title: "The philosophers were odd", era: "Ancient Greece", theme: "Strange but true",
+  { id: "greek-thinkers", title: "The philosopher who lived in a jar", era: "Ancient Greece", theme: "Strange but true",
     intro: "One lived in a jar, one banned beans, and one ran through the streets with no clothes on.",
     cards: [
       card("Diogenes", "The philosopher in the jar",
@@ -2038,7 +2038,7 @@ window.TOPICS = [
         "For 250 years nobody could unroll them without destroying them. In 2023, X-ray scans and computer software read the first words inside a sealed scroll.")
     ] },
 
-  { id: "maya", title: "The Maya worked it out first", era: "The ancient Americas", theme: "Inventions",
+  { id: "maya", title: "Zero, the Maya and a hidden city", era: "The ancient Americas", theme: "Inventions",
     intro: "Zero, a calendar more accurate than Europe's, and thousands of buildings still hidden in the jungle.",
     cards: [
       card("Maya numerals", "They had zero",
@@ -2544,7 +2544,7 @@ window.TOPICS = [
         "After her death, DNA tests showed she was a Polish factory worker named Franziska Schanzkowska. The real Anastasia died with her family.")
     ] },
 
-  { id: "ancient-india", title: "India got there first", era: "Empires of the East", theme: "Inventions",
+  { id: "ancient-india", title: "The iron pillar that will not rust", era: "Empires of the East", theme: "Inventions",
     intro: "City drains 4,500 years ago, an emperor sickened by his own war, zero as a number, and iron that will not rust.",
     cards: [
       card("Mohenjo-daro", "Drains, 4,500 years ago",
@@ -2567,7 +2567,7 @@ window.TOPICS = [
         "It spread through Persia to the Arab world and then to Europe. Along the way the elephant became the bishop.")
     ] },
 
-  { id: "money", title: "Money was always strange", era: "Across the ages", theme: "Strange but true",
+  { id: "money", title: "Stone coins too heavy to move", era: "Across the ages", theme: "Strange but true",
     intro: "Stone coins too heavy to move, a flower bulb worth a fortune, and banknotes worth less than the paper.",
     cards: [
       card("Lydia", "The first coins",
@@ -2590,7 +2590,7 @@ window.TOPICS = [
         "At the worst point, in late 2008, prices were doubling roughly every day. The country soon stopped using its own currency.")
     ] },
 
-  { id: "olympics-weird", title: "The Olympics used to be weird", era: "1800s and 1900s", theme: "Strange but true",
+  { id: "olympics-weird", title: "The Olympic marathon won by car", era: "1800s and 1900s", theme: "Strange but true",
     intro: "A marathon won by car, gold medals for painting, and a tug of war for the podium.",
     cards: [
       card("Spyridon Louis", "The first marathon",
@@ -2613,7 +2613,7 @@ window.TOPICS = [
         "He ran in spikes made by Adi Dassler, a German shoemaker who later founded Adidas.")
     ] },
 
-  { id: "food", title: "Food had a strange past", era: "Across the ages", theme: "Everyday life",
+  { id: "food", title: "When carrots were purple", era: "Across the ages", theme: "Everyday life",
     intro: "Ketchup with no tomatoes, carrots that were purple, and a soft drink that really did contain cocaine.",
     cards: [
       card("Carrot", "Carrots were not orange",
@@ -2636,7 +2636,7 @@ window.TOPICS = [
         "The cocaine was taken out in the early 1900s. The drink still uses coca leaf flavouring, made from leaves with the drug removed.")
     ] },
 
-  { id: "korea", title: "Korea did it first", era: "Empires of the East", theme: "Inventions",
+  { id: "korea", title: "The king who invented an alphabet", era: "Empires of the East", theme: "Inventions",
     intro: "A stone observatory, books printed with metal before Gutenberg, an alphabet invented by a king, and armoured warships.",
     cards: [
       card("Cheomseongdae", "An observatory from the 600s",
@@ -3802,7 +3802,7 @@ window.TOPICS = [
         "Cleopatra died in Alexandria in August 30 BC, aged 39. Popular belief says she let an asp bite her, but ancient writers also describe a poisoned ointment or a sharp pin.",
         "Antony had stabbed himself with his sword. It is recorded that Octavian let the two be buried together. Where their tomb lies is unknown."),
       card("Caesarion", "Too many Caesars",
-        "Cleopatra's eldest son was Caesarion, the only known child of Julius Caesar. For a few days after she died he was, in name, sole pharaoh of Egypt, the last after more than 3,000 years.",
+        "Cleopatra's eldest son was Caesarion. She said his father was Julius Caesar. For a few days after she died he was, in name, sole pharaoh of Egypt, the last after more than 3,000 years.",
         "Octavian, Caesar's adopted heir, had the teenager executed. A companion had advised him: too many Caesars is not good."),
       card("Cleopatra Selene II", "The daughter who became a queen",
         "The twin children of Antony and Cleopatra were paraded through Rome in Octavian's triumph, dressed as the sun and the moon and weighed down with heavy golden chains.",
@@ -7213,7 +7213,7 @@ window.TOPICS = [
         "The motive was life insurance. Suspicion fell on her when she reported the boy's death days after failing to have him sent to a workhouse.")
     ] },
 
-  { id: "brands-strange-origins", title: "Brands with strange beginnings", era: "1800s and 1900s", theme: "Strange but true",
+  { id: "brands-strange-origins", title: "The tractor maker's grudge", era: "1800s and 1900s", theme: "Strange but true",
     intro: "A mascot who toasts with broken glass, a drink born in wartime Germany, and a tractor maker's grudge.",
     cards: [
       card("Michelin Man", "Why the Michelin Man is white",
@@ -7581,7 +7581,7 @@ window.TOPICS = [
         "Of her crew, 396 were killed or missing and 264 were wounded. She stayed afloat and was still under repair when the war ended.")
     ] },
 
-  { id: "pearl-harbor", title: "Pearl Harbor up close", era: "World War II", theme: "Great wars",
+  { id: "pearl-harbor", title: "The radar warning at Pearl Harbor", era: "World War II", theme: "Great wars",
     intro: "A radar warning waved away, a pilot in tuxedo trousers, and an island that fought its own battle.",
     cards: [
       card("USS Ward", "America fired first",
@@ -8207,7 +8207,7 @@ window.TOPICS = [
     cards: [
       card("Hannibal", "A boy's promise against Rome",
         "Hannibal's father, Hamilcar Barca, was a Carthaginian general who had lost a war to Rome. The story goes that the young Hannibal pledged to him never to be a friend of Rome.",
-        "He kept it. His army fought in Italy for 16 years. After the war was lost, Carthage still elected him its chief magistrate."),
+        "He kept it. His army fought in Italy for about 15 years. After the war was lost, Carthage still elected him its chief magistrate."),
       card("Battle of Lake Trasimene", "An army hidden in the morning mist",
         "On 21 June 217 BC Hannibal set an ambush on the north shore of Lake Trasimene, and a Roman army marched straight into it. Ancient accounts say a thick morning mist hid his men.",
         "About 15,000 Romans were killed in three hours of fighting. Rome was so shaken that it named a dictator to run the war."),
@@ -8220,8 +8220,8 @@ window.TOPICS = [
       card("Prusias I of Bithynia", "Pots of snakes as a naval weapon",
         "In exile, Hannibal served King Prusias of Bithynia in a war against the king of Pergamon. He won a sea battle by having clay pots full of venomous snakes thrown onto the enemy ships.",
         "Bithynia, in what is now Turkey, was where his long flight from Rome came to an end."),
-      card("Libyssa", "Poison rather than Rome",
-        "Hannibal was betrayed to the Romans at the court of Bithynia. He poisoned himself before they could take him. He died between 183 and 181 BC.",
+      card("Libyssa", "Poison rather than Rome, or so it is said",
+        "Bithynia agreed to hand Hannibal to the Romans. Most ancient writers say he took poison first, but how he died is not certain. It was between 183 and 181 BC.",
         "Ancient writers put his tomb at Libyssa, in modern Turkey. Atatürk, founder of the Turkish republic, admired him and gave him a symbolic tomb near where he died.")
     ] },
 
@@ -9168,7 +9168,7 @@ window.TOPICS = [
         "He is honorary director of the ninja museum in Iga, which opened in 1964, and in 2011 became a professor researching ninjutsu. In 2012 he decided to name no successor.")
     ] },
 
-  { id: "tokugawa-shoguns", title: "The Tokugawa shoguns up close", era: "Samurai Japan", theme: "Rulers",
+  { id: "tokugawa-shoguns", title: "The shogun who protected dogs", era: "Samurai Japan", theme: "Rulers",
     intro: "A shogun who protected dogs, one who fathered over 75 children, and the last one, who took up cycling.",
     cards: [
       card("Nikkō Tōshō-gū", "A shrine for the first shogun",
@@ -9260,7 +9260,7 @@ window.TOPICS = [
         "Much of it ended up in Taiwan. The National Palace Museum in Taipei now holds nearly 700,000 pieces, among them a cabbage carved from jade.")
     ] },
 
-  { id: "opium-wars", title: "The Opium Wars up close", era: "The Victorian age", theme: "Great wars",
+  { id: "opium-wars", title: "The Opium Wars and a looted dog", era: "The Victorian age", theme: "Great wars",
     intro: "The richest man in the world, an iron warship called the devil ship, and a looted dog given to a queen.",
     cards: [
       card("Howqua", "The richest man in the world lived in Canton",
@@ -10295,7 +10295,7 @@ window.TOPICS = [
         "Her one condition was that no part of it could ever be removed from Florence. The contents of the Uffizi and the Pitti Palace were part of the gift.")
     ] },
 
-  { id: "peter-the-great", title: "Peter the Great up close", era: "Across the ages", theme: "Rulers",
+  { id: "peter-the-great", title: "Peter the Great and his drinking club", era: "Across the ages", theme: "Rulers",
     intro: "A boat that started a navy, a drinking club with its own pope, and a servant who became empress.",
     cards: [
       card("Botik of Peter the Great", "The little boat that started a navy",
@@ -10755,7 +10755,7 @@ window.TOPICS = [
         "The penny bought a clean seat, a towel, a comb and a shoe shine. To spend a penny became the polite British phrase for going to the toilet.")
     ] },
 
-  { id: "beds-and-sleep", title: "Beds were stranger than you think", era: "Across the ages", theme: "Everyday life",
+  { id: "beds-and-sleep", title: "The bed with a fire inside", era: "Across the ages", theme: "Everyday life",
     intro: "A 77,000-year-old mattress, a bed with a fire inside and a cupboard to keep out wolves.",
     cards: [
       card("Sibudu Cave", "A mattress 77,000 years old",
@@ -11859,7 +11859,7 @@ window.TOPICS = [
         "His fame grew from a tongue-in-cheek biography of 1969. Manhole covers bearing his firm's name can still be seen in Westminster Abbey.")
     ] },
 
-  { id: "shakespeare-stage", title: "Shakespeare's theatre up close", era: "The Renaissance", theme: "Everyday life",
+  { id: "shakespeare-stage", title: "The cannon that burned down the Globe", era: "The Renaissance", theme: "Everyday life",
     intro: "A theatre built from the timbers of another, a cannon that burned it down, and a clown who danced 110 miles.",
     cards: [
       card("Globe Theatre", "The Globe was built from another theatre",

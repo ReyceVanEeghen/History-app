@@ -9,7 +9,8 @@ The name lives in `topics.js` (`APP_NAME`), the `<title>` of `index.html` and `m
 - `index.html`: the page.
 - `styles.css`: the whole look. The six colours and the font at the top are the design system.
 - `topics.js`: the content. Each topic is six written cards, each tied to a Wikipedia article; add a topic by copying a block.
-- `photos.js`: each card's photograph, its author and its licence. Made by `node tools/build-photos.mjs`; run that after changing `topics.js`.
+- `photos.js`: each card's photograph: its file on Wikimedia Commons, size, author and licence. Chosen once and fixed, so a picture never changes under a card.
+- `tools/check.mjs`: run `node tools/check.mjs` after any change to the content. It fails on duplicates, missing quiz questions, missing or unlicensed photographs and text that is too long.
 - `app.js`: the app logic.
 - `config.js`: account keys, the links used when sharing, and the contact address for the legal pages.
 - `privacy.html`, `terms.html`: the privacy policy and terms, linked from the You page.
@@ -17,9 +18,9 @@ The name lives in `topics.js` (`APP_NAME`), the `<title>` of `index.html` and `m
 
 ## Where the photos and text come from
 
-The words on the cards are written for the app. The photographs are from Wikimedia Commons. `tools/build-photos.mjs` looks each one up once and writes its address, author and licence into `photos.js`, so a card needs nothing from Wikipedia to appear. The tool only accepts freely licensed pictures and lists any card left without one; give such a card another article to borrow from in `PHOTOS` at the bottom of `topics.js`.
+The words on the cards are written for the app. The photographs are from Wikimedia Commons. A row in `photos.js` is all a card needs to show its picture; the app works out the address from it. `tools/build-photos.mjs` can look up rows for new articles.
 
-Every card shows a credit line (author and licence) that opens the photograph's own page. "Read more" opens the Wikipedia article in a sheet inside the app. Wikipedia text is CC BY-SA 4.0 and the sheet says so.
+The About button on a card shows the author and licence, and opens the photograph's own page or the full Wikipedia article inside the app. Wikipedia text is CC BY-SA 4.0 and the sheet says so.
 
 Free licences still carry conditions, usually naming the author and the licence, which the credit line does. Before a commercial release, read through the list the tool prints under "Worth a look" and spot-check the credits.
 

@@ -4,6 +4,7 @@
 // article to borrow a picture from in PHOTOS, at the bottom of topics.js.
 import fs from "node:fs";
 import path from "node:path";
+import { createHash } from "node:crypto";
 import { fileURLToPath } from "node:url";
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -69,7 +70,7 @@ for (const group of chunks(files, 12)) {
 
 const out = {}, without = [], check = [];
 for (const t of titles) {
-  if (known[t]) { out[t] = known[t]; if (!known[t].src) without.push(t + "  (" + (known[t].why || "no free picture") + ")"); continue; }
+  if (known[t]) { out[t] = known[t]; continue; }
   const page = pages[t];
   if (!page || page.missing) { without.push(t + "  (no such article)"); continue; }
   const entry = { t: page.title };
@@ -92,18 +93,15 @@ for (const t of titles) {
 }
 // Wikimedia serves thumbnails in a few standard widths freely, but limits requests for full-size originals.
 // So a picture too small for the 960px version is shown as the largest standard thumbnail that fits inside it.
-for (const e of Object.values(out)) {
-  const m = e.src && e.src.match(/^(https:\/\/upload\.wikimedia\.org\/wikipedia\/[a-z]+)\/([0-9a-f]\/[0-9a-f]{2})\/([^/]+\.(?:jpe?g|png|gif))$/i);
-  if (!m) continue;
-  const size = [960, 500, 330, 250].find((n) => n <= e.w); if (!size) continue;
-  const at = (n) => m[1] + "/thumb/" + m[2] + "/" + m[3] + "/" + n + "px-" + m[3];
-  e.h = Math.round(e.h * size / e.w); e.w = size; e.src = at(size); e.sm = at(Math.min(size, 330));
+const rows = {};
+for (const [t, e] of Object.entries(out)) {
+  if (Array.isArray(e)) { rows[t] = e; continue; }
+  if (!e.src || !/commons/.test(e.page)) continue;
+  const file = decodeURIComponent(e.page.match(/File:(.+)$/)[1]).replace(/ /g, "_"), w = [960, 500, 330, 250].find((n) => n <= e.w); if (!w) continue;
+  rows[t] = [createHash("md5").update(file).digest("hex").slice(0, 2), file, w, Math.round(e.h * w / e.w), e.by || "", e.lic, ...(e.t !== t ? [e.t] : [])];
 }
-fs.writeFileSync(path.join(root, "photos.js"),
-  "// Made by tools/build-photos.mjs. Do not edit by hand: change topics.js and run the tool again.\n" +
-  "// For each article: t its real title, src the photograph (960px wide at most), sm a small version,\n" +
-  "// w and h its size, by its author, lic its licence, page where the picture and its licence are described.\n" +
-  "window.PHOTO_DATA = " + JSON.stringify(out, null, 0).replace(/\},"/g, '},\n"') + ";\n");
-console.log(titles.length + " articles (" + wanted.length + " looked up now), " + Object.values(out).filter((e) => e.src).length + " with a photograph.");
+const head = fs.readFileSync(path.join(root, "photos.js"), "utf8").split("window.PHOTO_DATA")[0];
+fs.writeFileSync(path.join(root, "photos.js"), head + "window.PHOTO_DATA = {\n" + Object.keys(rows).sort().map((k) => JSON.stringify(k) + ":" + JSON.stringify(rows[k])).join(",\n") + "\n};\n");
+console.log(titles.length + " articles (" + wanted.length + " looked up now), " + Object.keys(rows).length + " with a photograph.");
 if (without.length) console.log("\nWithout a usable photograph:\n  " + without.join("\n  "));
 if (check.length) console.log("\nWorth a look (may be a map, flag or drawing):\n  " + check.join("\n  "));

@@ -51,7 +51,7 @@
       <h1>History, one photograph at a time.</h1>
       <ul class="gestures">
         <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15M6 13l6 6 6-6"/></svg><span>Scroll down for a new topic.</span></li>
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg><span>Swipe sideways for the six photographs that tell it.</span></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg><span>Swipe sideways for its six cards, then one question.</span></li>
       </ul>
     </div>
     <div class="onboard-actions">
@@ -89,30 +89,24 @@
     <label class="field"><span>Search topics</span>
       <input id="search" name="search" type="search" placeholder="Rome, shipwrecks, Enigma…" autocomplete="off" spellcheck="false">
     </label>
-    <div class="chips" id="era-chips"></div>
+    <div class="chips" id="era-chips" role="group" aria-label="Filter by era"></div>
+    <p class="count" id="explore-count" role="status"></p>
     <ul class="rows" id="explore-list"></ul>
     <p class="empty" id="explore-empty" hidden>Nothing matches that search. Try a shorter word.</p>
   </section>
 
   <section id="you" class="view page" hidden>
-    <h1>Your collection</h1>
+    <h1>You</h1>
+    <ul class="stats" id="stats"></ul>
     <div class="week-block">
-      <p class="streak" id="streak-line"></p>
       <ol class="week" id="week" aria-label="Days you opened History Lane this week"></ol>
+      <p class="streak" id="streak-line"></p>
       <p class="today-line" id="today-line"></p>
     </div>
     <div class="block" id="log-block">
-      <h2>Reading log</h2>
+      <h2>Carry on reading</h2>
       <p class="interests" id="log-line"></p>
       <ul class="rows" id="log-list"></ul>
-    </div>
-    <div class="block" id="badges-block">
-      <h2>Badges</h2>
-      <p class="interests" id="badge-count"></p>
-      <ul class="badges" id="badge-list"></ul>
-      <h3 class="sub">Kinds of story</h3>
-      <p class="interests">Finish every topic of one kind, in any era, to earn its badge.</p>
-      <ul class="badges" id="collection-list"></ul>
     </div>
     <div class="block">
       <h2>Saved topics</h2>
@@ -122,6 +116,19 @@
         <a class="btn" href="#feed">Go to the feed</a>
       </div>
     </div>
+    <div class="block" id="badges-block">
+      <h2>Badges</h2>
+      <p class="interests" id="badge-count"></p>
+      <ul class="badges" id="badge-near"></ul>
+      <details class="fold" id="badge-all">
+        <summary>All badges</summary>
+        <h3 class="sub">Eras</h3>
+        <ul class="badges" id="badge-list"></ul>
+        <h3 class="sub">Kinds of story</h3>
+        <p class="interests">Finish every topic of one kind, in any era.</p>
+        <ul class="badges" id="collection-list"></ul>
+      </details>
+    </div>
     <div class="block">
       <h2>Your interests</h2>
       <p class="interests" id="interests"></p>
@@ -130,10 +137,12 @@
     <div class="block" id="reminder-block">
       <h2>Daily reminder</h2>
       <p class="interests" id="reminder-line"></p>
-      <label class="field time-field"><span>Time of day</span>
-        <input id="reminder-time" name="reminder-time" type="time" value="09:00">
-      </label>
-      <button class="btn" id="reminder-set" type="button">Remind me every day</button>
+      <div class="reminder-row">
+        <label class="field time-field"><span>Time of day</span>
+          <input id="reminder-time" name="reminder-time" type="time" value="09:00">
+        </label>
+        <button class="btn" id="reminder-set" type="button">Remind me every day</button>
+      </div>
       <button class="btn quiet" id="reminder-off" type="button" hidden>Turn the reminder off</button>
     </div>
     <div class="block" id="plan-block" hidden>
@@ -150,7 +159,7 @@
     </div>
     <div class="block">
       <h2>About</h2>
-      <p class="interests">The words are written for History Lane. The photographs come from Wikimedia Commons, and each card names its author and licence.</p>
+      <p class="interests">The words are written for History Lane. The photographs come from Wikimedia Commons, and the About button on each card names its author and licence.</p>
       <p class="legal"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="support.html">Help</a></p>
     </div>
   </section>
@@ -198,6 +207,18 @@
       <button class="btn danger" type="submit" id="delete-go">Delete my account</button>
       <button class="btn" type="button" id="delete-cancel">Keep my account</button>
     </form>
+  </dialog>
+
+  <!-- About a card: its article, the photograph's credit, and a way to report a mistake -->
+  <dialog id="info" class="sheet" aria-labelledby="info-title">
+    <h2 id="info-title" tabindex="-1"></h2>
+    <p class="sheet-lede" id="info-credit"></p>
+    <ul class="menu">
+      <li><a id="info-read" href="#" target="_blank" rel="noopener">Read the full article</a></li>
+      <li><a id="info-photo" href="#" target="_blank" rel="noopener">See the photograph and its licence</a></li>
+      <li><a id="info-report" href="support.html">Report a mistake</a></li>
+    </ul>
+    <button class="btn" id="info-close" type="button">Close</button>
   </dialog>
 
   <!-- Read more: the article opens here, inside the app -->
