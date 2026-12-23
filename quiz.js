@@ -707,5 +707,15 @@ window.QUIZ = {
   "sherlock-holmes-conan-doyle": ["What made Conan Doyle doubt that George Edalji attacked a pony at night?", "He held a newspaper very close", "He was afraid of horses", "He had mud on only one boot"],
   "suez-canal": ["What did the young Sa'id fill up on at the French consul's house?", "Spaghetti", "Chocolate", "Oysters"],
   "jack-the-ripper": ["Who did the police think had written the Dear Boss letter?", "A journalist", "A doctor", "A policeman"],
-  "great-stink-sewers": ["Why did Victorian planners build London's great sewers?", "To get rid of bad smells", "To hide the Underground", "To heat the river in winter"]
+  "great-stink-sewers": ["Why did Victorian planners build London's great sewers?", "To get rid of bad smells", "To hide the Underground", "To heat the river in winter"],
+  "socrates": ["What did the oracle at Delphi say about Socrates?", "No one was wiser", "He would die at sea", "He should leave Athens"],
+  "philip-of-macedon": ["How did Olympias probably get her name?", "Philip's horse won at Olympia", "She was born on Mount Olympus", "She raced in the Games"],
+  "parthenon": ["What were the Ottomans storing in the Parthenon in 1687?", "Gunpowder", "Grain", "Gold"],
+  "peloponnesian-war": ["What shocked Greece about the fight on Sphacteria?", "Spartans surrendered", "The island sank", "Athens changed sides"],
+  "colosseum": ["How did the fight between Verus and Priscus end?", "Both were declared winners", "Both were killed", "Verus ran away"],
+  "ides-of-march": ["Why was the poet Helvius Cinna killed?", "He was mistaken for someone else", "He stabbed Caesar", "He stole Caesar's will"],
+  "caligula": ["What does the name Caligula mean?", "Little boot", "Young lion", "Mad king"],
+  "trajan-dacia": ["Where can a giant face of King Decebalus be seen?", "On a cliff by the Danube", "On Trajan's Column", "In the Colosseum"],
+  "herculaneum": ["What did Antonio Piaggio invent?", "A machine to unroll burnt scrolls", "A pump to drain tunnels", "A camera for dark rooms"],
+  "roman-roads-and-travel": ["What was engraved on the four Vicarello Cups?", "A route from Cadiz to Rome", "A love poem", "The laws of Rome"]
 };
