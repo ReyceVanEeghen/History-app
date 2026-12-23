@@ -338,7 +338,7 @@ window.QUIZ = {
   "ww2-snipers": ["What kind of sights did the Finnish sniper Simo Häyhä prefer?", "Plain iron sights", "A telescopic sight", "A captured German scope"],
   "wonder-weapons": ["What warned people that a V-1 flying bomb was about to fall?", "Its engine went silent", "It sounded a siren", "It let off a flare"],
   "bletchley": ["Why did Alan Turing cycle to work in a gas mask?", "To keep out pollen", "He feared a gas attack", "To win a bet"],
-  "verdun": ["How did German soldiers get into Fort Douaumont in 1916?", "Through an open window", "Through a secret tunnel", "Disguised as French troops"],
+  "verdun": ["How did German soldiers get into Fort Douaumont in 1916?", "Through a gun opening in the wall", "Through a secret tunnel", "Disguised as French troops"],
   "somme-1916": ["Which scene in the 1916 film of the Somme was staged?", "Troops going over the top", "The mine exploding", "Wounded men being treated"],
   "gallipoli": ["What pulled the trigger of the self-firing rifles at Gallipoli?", "The weight of dripping water", "A burning candle", "A clockwork timer"],
   "arab-revolt-lawrence": ["What did the surgeon who treated Lawrence go on to bring about?", "Motorcycle crash helmets", "Seat belts in cars", "Army field hospitals"],

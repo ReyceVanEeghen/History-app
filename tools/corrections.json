@@ -8131,5 +8131,844 @@
 "src": [
 "https://www.citynewsservice.cn/shine/a705cdf7-fe46-4c6d-88dd-bb45d4f291b9"
 ]
+},
+{
+"id": "calendars-time",
+"card": 3,
+"field": "title",
+"old": "The only 30 February",
+"new": "When February had 30 days",
+"why": "Timeanddate says 30 February has turned up at least twice, so it is not the only one.",
+"src": [
+"https://www.timeanddate.com/date/february-30.html"
+]
+},
+{
+"id": "calendars-time",
+"card": 5,
+"field": "bottom",
+"old": "No country adopted it. George Eastman brought it in at his Kodak company in 1928, and Kodak kept using it until 1989.",
+"new": "No country adopted it. George Eastman brought it in at his Kodak company in the 1920s, and Kodak kept using it until 1989.",
+"why": "Slate says 1924, the card says 1928.",
+"src": [
+"https://slate.com/life/2015/04/year-day-10-day-weeks-and-other-failed-attempts-to-redesign-the-calendar.html"
+]
+},
+{
+"id": "baseball-us-sport",
+"card": 2,
+"field": "title",
+"old": "Written by men who had never seen a game",
+"new": "Its writers said they had never seen a game",
+"why": "The Hall of Fame says both men claimed not to have seen a big league game, and only thinks it probably true of Von Tilzer.",
+"src": [
+"https://baseballhall.org/discover/baseballs-anthem-began-as-tin-pan-alley-hit"
+]
+},
+{
+"id": "baseball-us-sport",
+"card": 2,
+"field": "top",
+"old": "Take Me Out to the Ball Game was written in 1908 by Jack Norworth and Albert Von Tilzer. Neither of them had ever been to a baseball game.",
+"new": "Take Me Out to the Ball Game was written in 1908 by Jack Norworth and Albert Von Tilzer. Both said they had never seen a big league game.",
+"why": "As above. It is their own claim.",
+"src": [
+"https://baseballhall.org/discover/baseballs-anthem-began-as-tin-pan-alley-hit"
+]
+},
+{
+"id": "baseball-us-sport",
+"card": 2,
+"field": "intro",
+"old": "An anthem by men who had never seen a game, a rookie aged 42, and a batter who wore the number 1/8.",
+"new": "An anthem by men who said they had never seen a big league game, a rookie aged 42, and a batter who wore the number 1/8.",
+"why": "To match card 2.",
+"src": [
+"https://baseballhall.org/discover/baseballs-anthem-began-as-tin-pan-alley-hit"
+]
+},
+{
+"id": "habsburgs",
+"card": 6,
+"field": "top",
+"old": "Under a church in Vienna lie the bones of 145 Habsburgs, including 12 emperors and 18 empresses. A few are present only as a heart in an urn.",
+"new": "Under a church in Vienna lie the bones of about 150 Habsburgs, including 12 emperors. A few are present only as a heart in an urn.",
+"why": "The Vienna tourist board and the National Catholic Reporter both say 150.",
+"src": [
+"https://www.ncronline.org/news/royal-tomb-guardians-capuchin-monks-guard-austrias-imperial-crypt",
+"https://www.wien.info/en/art-culture/imperial-sights/imperial-crypt-341952"
+]
+},
+{
+"id": "ww1-end",
+"card": 1,
+"field": "title",
+"old": "Killed at 10:59",
+"new": "Killed minutes before the peace",
+"why": "The war diary at the National Archives gives 10:58, not 10:59.",
+"src": [
+"https://www.archives.gov/news/articles/last-american-death-wwi"
+]
+},
+{
+"id": "ww1-end",
+"card": 1,
+"field": "bottom",
+"old": "At 10:59 an American soldier, Henry Gunther, charged a German machine-gun post. The gunners tried to wave him back. He was possibly the last soldier killed in the war.",
+"new": "With a minute or two to go, an American soldier, Henry Gunther, charged a German machine-gun post. The gunners tried to wave him back. He was possibly the last soldier killed in the war.",
+"why": "As above.",
+"src": [
+"https://www.archives.gov/news/articles/last-american-death-wwi"
+]
+},
+{
+"id": "ww1-end",
+"card": 1,
+"field": "intro",
+"old": "A soldier killed one minute before the end, a flu that may have been deadlier than the war, and a debt paid off in 2010.",
+"new": "A soldier killed just before the end, a flu that may have been deadlier than the war, and a debt paid off in 2010.",
+"why": "To match card 1.",
+"src": [
+"https://www.archives.gov/news/articles/last-american-death-wwi"
+]
+},
+{
+"id": "roaring-twenties",
+"card": 3,
+"field": "title",
+"old": "She beat the record by nearly two hours",
+"new": "She beat the record by about two hours",
+"why": "History.com gives 14 hours 31 minutes, the card 14 hours 45.",
+"src": [
+"https://www.history.com/this-day-in-history/august-6/gertrude-ederle-becomes-first-woman-to-swim-english-channel"
+]
+},
+{
+"id": "roaring-twenties",
+"card": 3,
+"field": "top",
+"old": "On 6 August 1926 Gertrude Ederle became the first woman to swim the English Channel. Her time of 14 hours 45 minutes beat the existing record, set by a man, by 1 hour 48 minutes.",
+"new": "On 6 August 1926 Gertrude Ederle became the first woman to swim the English Channel. Her time of about 14 and a half hours beat the existing record, set by a man, by about two hours.",
+"why": "As above.",
+"src": [
+"https://www.history.com/this-day-in-history/august-6/gertrude-ederle-becomes-first-woman-to-swim-english-channel"
+]
+},
+{
+"id": "roaring-twenties",
+"card": 6,
+"field": "top",
+"old": "Dance marathons began in the 1920s as contests to see which couple could keep going longest. Every few hours a klaxon sounded and the dancers got 15 minutes of rest.",
+"new": "Dance marathons began in the 1920s as contests to see which couple could keep going longest. Every hour a horn sounded and the dancers got 15 minutes of rest.",
+"why": "HistoryLink says the 15 minute rest came every hour.",
+"src": [
+"https://www.historylink.org/file/5534"
+]
+},
+{
+"id": "verdun",
+"card": 1,
+"field": "title",
+"old": "The fort taken through a window",
+"new": "The fort taken through a gun opening",
+"why": "HistoryNet says the first Germans climbed in through a gun embrasure 12 feet up, not a window.",
+"src": [
+"https://historynet.com/verdun-tale-two-forts/"
+]
+},
+{
+"id": "verdun",
+"card": 1,
+"field": "top",
+"old": "Fort Douaumont was the largest of the forts around Verdun. On 25 February 1916 a German party of 19 officers and 79 men got in through an open window and took it without a fight.",
+"new": "Fort Douaumont was the largest of the forts around Verdun. On 25 February 1916 a German party of 19 officers and 79 men got in through a gun opening and took it without a fight.",
+"why": "As above.",
+"src": [
+"https://historynet.com/verdun-tale-two-forts/"
+]
+},
+{
+"id": "verdun",
+"card": 1,
+"field": "intro",
+"old": "A fort taken through an open window, a truck every 14 seconds, and a village with a council but no people.",
+"new": "A fort taken through a gun opening, a truck every 14 seconds, and a village with a council but no people.",
+"why": "To match card 1.",
+"src": [
+"https://historynet.com/verdun-tale-two-forts/"
+]
+},
+{
+"id": "verdun",
+"card": 1,
+"field": "quiz",
+"old": [
+"How did German soldiers get into Fort Douaumont in 1916?",
+"Through an open window",
+"Through a secret tunnel",
+"Disguised as French troops"
+],
+"new": [
+"How did German soldiers get into Fort Douaumont in 1916?",
+"Through a gun opening in the wall",
+"Through a secret tunnel",
+"Disguised as French troops"
+],
+"why": "To match card 1.",
+"src": [
+"https://historynet.com/verdun-tale-two-forts/"
+]
+},
+{
+"id": "the-motor-car",
+"card": 2,
+"field": "bottom",
+"old": "The flag was dropped in 1878 but the crawl stayed. Only in 1896 was the limit raised to 14 miles per hour.",
+"new": "In 1878 the walker was allowed closer. Only in 1896 did the law drop him and raise the limit to 14 miles per hour.",
+"why": "The Institution of Engineering and Technology says the flag carrier went in 1896. Roads.org.uk says 1878 only moved him closer.",
+"src": [
+"https://engx.theiet.org/b/blogs/posts/the-not-quite-so-fast-and-the-furious",
+"https://www.roads.org.uk/articles/limit/not-so-fast"
+]
+},
+{
+"id": "the-motor-car",
+"card": 3,
+"field": "bottom",
+"old": "She insulated a broken wire with her garter and invented the brake lining on the way. The trip brought the car its first sales.",
+"new": "She insulated a broken wire with her garter and invented the brake lining on the way. The trip is said to have made the car known, but it did not lift sales much.",
+"why": "The Linda Hall Library says the trip did not noticeably increase sales.",
+"src": [
+"https://www.lindahall.org/about/news/scientist-of-the-day/bertha-benz/"
+]
+},
+{
+"id": "gandhi",
+"card": 1,
+"field": "top",
+"old": "Gandhi trained as a barrister in London and qualified at 22. Back in India he could not get a law practice going. In 1893 he took work on a merchant's lawsuit in South Africa.",
+"new": "Gandhi trained as a barrister in London and qualified at 21. Back in India he could not get a law practice going. In 1893 he took work on a merchant's lawsuit in South Africa.",
+"why": "South African History Online: born 2 October 1869, called to the Bar 10 June 1891. That is 21.",
+"src": [
+"https://sahistory.org.za/people/mohandas-karamchand-gandhi"
+]
+},
+{
+"id": "gandhi",
+"card": 1,
+"field": "bottom",
+"old": "He stayed for 21 years. It was there, in 1914, that he was first called Mahatma, which means great-souled.",
+"new": "He stayed for 21 years. By 1915 people were calling him Mahatma, which means great-souled.",
+"why": "South African History Online says the title came in 1915, back in India.",
+"src": [
+"https://sahistory.org.za/people/mohandas-karamchand-gandhi"
+]
+},
+{
+"id": "medieval-arms-armour",
+"card": 2,
+"field": "top",
+"old": "A manuscript made in Franconia around 1300 is the earliest known surviving European combat manual. On its last two pages the pupil is replaced by a woman called Walpurgis.",
+"new": "A manuscript made in Germany in the early 1300s is the earliest known surviving European combat manual. On its last two pages the pupil is replaced by a woman called Walpurgis.",
+"why": "Hamburg University dates it to about 1330 and says Thuringia, Franconia or Bohemia.",
+"src": [
+"https://www.csmc.uni-hamburg.de/about/blog/2022-04-22-sword-fighting.html"
+]
+},
+{
+"id": "magna-carta",
+"card": 4,
+"field": "top",
+"old": "The rebel barons invited Prince Louis of France to take John's crown. He landed in May 1216, was proclaimed king in London on 2 June and came to hold about a third of the kingdom.",
+"new": "The rebel barons invited Prince Louis of France to take John's crown. He landed in May 1216, was proclaimed king in London on 2 June and came to hold a large part of the kingdom.",
+"why": "Historic UK says roughly half.",
+"src": [
+"https://www.historic-uk.com/HistoryUK/HistoryofEngland/Forgotten-Invasion-Of-England-1216/"
+]
+},
+{
+"id": "roman-engineering",
+"card": 2,
+"field": "title",
+"old": "A slope of 2.5 centimetres",
+"new": "A drop of 25 centimetres per kilometre",
+"why": "No page found gives 2.5 centimetres. The Pont du Gard site gives 25 centimetres per kilometre.",
+"src": [
+"https://pontdugard.fr/en/discover/monument",
+"https://www.france.fr/en/article/pont-gard-0/"
+]
+},
+{
+"id": "roman-engineering",
+"card": 2,
+"field": "top",
+"old": "The Pont du Gard in southern France is part of an aqueduct that carried water more than 50 kilometres to Nîmes. Along the bridge's 456 metres, the channel drops just 2.5 centimetres.",
+"new": "The Pont du Gard in southern France is part of an aqueduct that carried water about 50 kilometres to Nîmes. On average the channel drops just 25 centimetres in each kilometre.",
+"why": "As above.",
+"src": [
+"https://pontdugard.fr/en/discover/monument",
+"https://www.france.fr/en/article/pont-gard-0/"
+]
+},
+{
+"id": "roman-engineering",
+"card": 2,
+"field": "bottom",
+"old": "That is a gradient of 1 in 18,241, set out in the first century AD. The bridge is one of the best preserved the Romans left.",
+"new": "It was built in the first century AD, and the water ran for about five centuries. The bridge is one of the best preserved the Romans left.",
+"why": "As above. The site says five centuries.",
+"src": [
+"https://pontdugard.fr/en/discover/monument"
+]
+},
+{
+"id": "roman-engineering",
+"card": 2,
+"field": "intro",
+"old": "Concrete that mends its own cracks, a mountain washed away for gold, and a channel that drops 2.5 centimetres.",
+"new": "Concrete that mends its own cracks, a mountain washed away for gold, and a channel that drops 25 centimetres in a kilometre.",
+"why": "To match card 2.",
+"src": [
+"https://pontdugard.fr/en/discover/monument"
+]
+},
+{
+"id": "sea-kingdoms",
+"card": 3,
+"field": "title",
+"old": "Ten thousand temples on one plain",
+"new": "Thousands of temples on one plain",
+"why": "UNESCO lists 3,595 monuments. Neither UNESCO nor National Geographic gives 10,000.",
+"src": [
+"https://whc.unesco.org/en/list/1588"
+]
+},
+{
+"id": "sea-kingdoms",
+"card": 3,
+"field": "top",
+"old": "Between the 1000s and the 1200s more than 10,000 Buddhist temples, pagodas and monasteries were built on the plain of Bagan, in what is now Myanmar.",
+"new": "Between the 1000s and the 1200s thousands of Buddhist temples, pagodas and monasteries were built on the plain of Bagan, in what is now Myanmar.",
+"why": "As above.",
+"src": [
+"https://whc.unesco.org/en/list/1588"
+]
+},
+{
+"id": "sea-kingdoms",
+"card": 3,
+"field": "bottom",
+"old": "The remains of over 2,300 still stand, in an earthquake zone that recorded more than 400 quakes between 1904 and 1975.",
+"new": "UNESCO counts 3,595 recorded monuments there, in an earthquake zone that recorded more than 400 quakes between 1904 and 1975.",
+"why": "As above.",
+"src": [
+"https://whc.unesco.org/en/list/1588"
+]
+},
+{
+"id": "sea-kingdoms",
+"card": 3,
+"field": "intro",
+"old": "An empire nobody remembered, 10,000 temples on one plain, and a Greek who ran Siam.",
+"new": "An empire nobody remembered, thousands of temples on one plain, and a Greek who ran Siam.",
+"why": "To match card 3.",
+"src": [
+"https://whc.unesco.org/en/list/1588"
+]
+},
+{
+"id": "ww2-home-front",
+"card": 2,
+"field": "title",
+"old": "Bombed 56 nights out of 57",
+"new": "Bombed night after night for eight weeks",
+"why": "The Imperial War Museums say 57 nights in a row, not 56 of 57.",
+"src": [
+"https://www.iwm.org.uk/history/second-world-war/blitz/blitz-around-britain"
+]
+},
+{
+"id": "ww2-home-front",
+"card": 2,
+"field": "top",
+"old": "From 7 September 1940 London was bombed on 56 of the next 57 days and nights. The Blitz went on for eight months.",
+"new": "From 7 September 1940 London was bombed night after night for about eight weeks. The Blitz went on for eight months.",
+"why": "As above.",
+"src": [
+"https://www.iwm.org.uk/history/second-world-war/blitz/blitz-around-britain"
+]
+},
+{
+"id": "mongol-conquests",
+"card": 3,
+"field": "title",
+"old": "The first great defeat",
+"new": "The battle that halted the Mongols",
+"why": "World History Encyclopedia lists an earlier Mongol defeat in Vietnam in January 1258.",
+"src": [
+"https://www.worldhistory.org/Mongol_Warfare/",
+"https://www.worldhistory.org/Mongol_Empire/",
+"https://www.worldhistory.org/Ilkhanate/"
+]
+},
+{
+"id": "mongol-conquests",
+"card": 3,
+"field": "bottom",
+"old": "It was the first time a Mongol army had been stopped for good in open battle. The empire never pushed further into Africa.",
+"new": "The Mongol force was a small one, but their advance stopped there. The empire never pushed further into Africa.",
+"why": "As above. It also says the army left in Syria was small.",
+"src": [
+"https://www.worldhistory.org/Mongol_Warfare/",
+"https://www.worldhistory.org/Ilkhanate/"
+]
+},
+{
+"id": "vanished-explorers",
+"card": 5,
+"field": "top",
+"old": "In July 1897 three Swedes led by S. A. Andrée set off for the North Pole in a hydrogen balloon. It leaked and came down on the pack ice after only two days. They were unhurt.",
+"new": "In July 1897 three Swedes led by S. A. Andrée set off for the North Pole in a hydrogen balloon. It leaked and came down on the pack ice after less than three days. They were unhurt.",
+"why": "The Svalbard Museum says about 65 hours in the air.",
+"src": [
+"https://svalbardmuseum.no/en/the-andre-expedition"
+]
+},
+{
+"id": "soviet-afghan-war",
+"card": 6,
+"field": "bottom",
+"old": "In 1989 it became the way out. General Boris Gromov, last commander of the Soviet 40th Army, crossed it on foot as the last Soviet soldier to leave.",
+"new": "In 1989 it became the way out. General Boris Gromov, last commander of the Soviet 40th Army, rode halfway across, then walked the rest as the last Soviet soldier to leave.",
+"why": "Deseret News reported that he rode halfway across on an armoured carrier and walked the rest.",
+"src": [
+"https://www.deseret.com/1989/2/15/18795267/soviet-commander-bids-farewell-to-afghanistan/"
+]
+},
+{
+"id": "hawaii-kingdom",
+"card": 4,
+"field": "top",
+"old": "In 1881 King Kalākaua spent 281 days travelling around the globe, the first monarch ever to do so. He had been elected to the throne in 1874.",
+"new": "In 1881 King Kalākaua spent about nine months travelling around the globe, the first monarch ever to do so. He had been elected to the throne in 1874.",
+"why": "The Library of Congress gives 285 days, so an exact 281 is too precise.",
+"src": [
+"https://blogs.loc.gov/maps/2024/08/have-crown-will-travel-the-circumnavigation-of-king-kalakaua/"
+]
+},
+{
+"id": "gurkhas",
+"card": 1,
+"field": "title",
+"old": "600 held off 5,000 for a month",
+"new": "600 held a hill fort for a month",
+"why": "The Gurkha Museum puts the besiegers at about 1,600, not 5,000.",
+"src": [
+"https://thegurkhamuseum.co.uk/blog/battle-of-kalunga/"
+]
+},
+{
+"id": "gurkhas",
+"card": 1,
+"field": "top",
+"old": "In 1814 the East India Company besieged the hill fort of Nalapani in its war with Nepal. A garrison of about 600 held out against more than 5,000 troops for a month.",
+"new": "In 1814 the East India Company besieged the hill fort of Nalapani in its war with Nepal. A garrison of about 600 held out against a much larger army for a month.",
+"why": "The Gurkha Museum puts the besiegers at about 1,600, nearly three to one.",
+"src": [
+"https://thegurkhamuseum.co.uk/blog/battle-of-kalunga/"
+]
+},
+{
+"id": "gurkhas",
+"card": null,
+"field": "intro",
+"old": "600 men against 5,000, a monument built by the enemy, and Everest climbed on two artificial legs.",
+"new": "600 men against a much larger army, a monument built by the enemy, and Everest climbed on two artificial legs.",
+"why": "Agrees with the corrected card.",
+"src": [
+"https://thegurkhamuseum.co.uk/blog/battle-of-kalunga/"
+]
+},
+{
+"id": "everest",
+"card": 1,
+"field": "top",
+"old": "In 1852 the Indian mathematician Radhanath Sikdar became the first person to work out the height of a Himalayan summit then known only as Peak XV. It came to 29,002 feet, about 8,840 metres.",
+"new": "In 1852 the Indian mathematician Radhanath Sikdar is said to have been the first person to work out the height of a Himalayan summit then known only as Peak XV. It came to 29,002 feet, about 8,840 metres.",
+"why": "Live History India says that Sikdar's exact part in the measurement is still debated.",
+"src": [
+"https://www.livehistoryindia.com/story/people/the-mystery-man-who-measured-mount-everest"
+]
+},
+{
+"id": "everest",
+"card": 2,
+"field": "title",
+"old": "Everest never saw Everest",
+"new": "Everest did not want the honour",
+"why": "History.com says it is not known whether he ever glimpsed the mountain.",
+"src": [
+"https://www.history.com/articles/who-is-mount-everest-named-after"
+]
+},
+{
+"id": "everest",
+"card": 2,
+"field": "top",
+"old": "The mountain was named in 1865 after Sir George Everest, a British surveyor of India who never saw it and had nothing to do with finding it. At first he objected to the honour.",
+"new": "The mountain was named in 1865 after Sir George Everest, a British surveyor of India who may never have seen it and had nothing to do with finding it. At first he objected to the honour.",
+"why": "History.com says it is not known whether he ever glimpsed the mountain.",
+"src": [
+"https://www.history.com/articles/who-is-mount-everest-named-after"
+]
+},
+{
+"id": "everest",
+"card": null,
+"field": "intro",
+"old": "Named after a man who never saw it, climbed on a coronation morning, then climbed alone with no oxygen.",
+"new": "Named after a man who may never have seen it, climbed on a coronation morning, then climbed alone with no oxygen.",
+"why": "Agrees with the corrected card.",
+"src": [
+"https://www.livehistoryindia.com/story/people/the-mystery-man-who-measured-mount-everest"
+]
+},
+{
+"id": "gulf-war-1991",
+"card": 6,
+"field": "title",
+"old": "28 tanks in 23 minutes",
+"new": "At least 28 tanks in 23 minutes",
+"why": "The commander's own account in HistoryNet gives about 50 tanks.",
+"src": [
+"https://historynet.com/learned-battle-73-easting/"
+]
+},
+{
+"id": "gulf-war-1991",
+"card": 6,
+"field": "top",
+"old": "On 26 February 1991, at the Battle of 73 Easting, the tanks of one American cavalry troop destroyed 28 Iraqi tanks, 16 personnel carriers and 30 trucks in 23 minutes.",
+"new": "On 26 February 1991, at the Battle of 73 Easting, the tanks of one American cavalry troop destroyed at least 28 Iraqi tanks, 16 personnel carriers and 30 trucks in 23 minutes.",
+"why": "The commander's own account in HistoryNet gives about 50 tanks, 25 carriers and 40 trucks.",
+"src": [
+"https://historynet.com/learned-battle-73-easting/"
+]
+},
+{
+"id": "tibet",
+"card": 5,
+"field": "title",
+"old": "The spy who counted 3 million steps",
+"new": "The spy who counted millions of steps",
+"why": "The Whipple Museum gives 2.5 million paces, not 3,160,000.",
+"src": [
+"https://www.whipplemuseum.cam.ac.uk/explore-whipple-collections/astronomy-and-empire/local-knowledge/pundits-and-great-game"
+]
+},
+{
+"id": "tibet",
+"card": 5,
+"field": "top",
+"old": "Britain employed the Indian explorer Nain Singh to survey Tibet in secret. He walked 1,580 miles and counted every pace, 3,160,000 of them, on a string of prayer beads.",
+"new": "Britain employed the Indian explorer Nain Singh to survey Tibet in secret. He walked 1,580 miles and counted every pace, millions of them, on a string of prayer beads.",
+"why": "The Whipple Museum gives 2.5 million paces, not 3,160,000.",
+"src": [
+"https://www.whipplemuseum.cam.ac.uk/explore-whipple-collections/astronomy-and-empire/local-knowledge/pundits-and-great-game"
+]
+},
+{
+"id": "maori-nz",
+"card": 1,
+"field": "title",
+"old": "Birds 3.6 metres tall, gone in a century",
+"new": "Giant birds, hunted out in about 200 years",
+"why": "Te Ara says that people came around 1250 to 1300 and that moa died out about 500 years ago. It gives the height as over 2 metres.",
+"src": [
+"https://teara.govt.nz/en/moa/print"
+]
+},
+{
+"id": "maori-nz",
+"card": 1,
+"field": "bottom",
+"old": "Until then their only hunter had been a giant eagle. Within 100 years of people arriving every moa was gone, mainly through overhunting.",
+"new": "Until then their only hunter had been a giant eagle. Within about 200 years of people arriving every moa was gone, mainly through overhunting.",
+"why": "Te Ara says that people came around 1250 to 1300 and that moa died out about 500 years ago.",
+"src": [
+"https://teara.govt.nz/en/moa/print"
+]
+},
+{
+"id": "colonial-america",
+"card": 1,
+"field": "top",
+"old": "Jamestown, founded in 1607, was England's first lasting colony in America. In the winter of 1609 about 500 colonists were trapped inside its fort.",
+"new": "Jamestown, founded in 1607, was England's first lasting colony in America. In the winter of 1609 about 240 colonists were trapped inside its fort.",
+"why": "Encyclopedia Virginia says about 60 out of 240 lived through the siege of the fort.",
+"src": [
+"https://encyclopediavirginia.org/entries/jane-d-1609-or-1610/"
+]
+},
+{
+"id": "stalingrad-city",
+"card": 2,
+"field": "bottom",
+"old": "Surrounded at Stalingrad, he was forbidden by Hitler to break out or give in. He surrendered on 31 January 1943. Most of the 265,000-strong force was killed or captured.",
+"new": "Surrounded at Stalingrad, he was forbidden by Hitler to break out or give in. He surrendered on 31 January 1943. Most of his trapped army, well over 200,000 men, was killed or captured.",
+"why": "The German Historical Museum gives 220,000 men surrounded, so an exact 265,000 is too precise.",
+"src": [
+"https://www.dhm.de/lemo/biografie/friedrich-paulus"
+]
+},
+{
+"id": "heavy-bombers",
+"card": 2,
+"field": "bottom",
+"old": "Another bomber had reached 25 earlier, in February 1943, and went on to 31. It crashed in Iceland on 3 May 1943 on its way back to America.",
+"new": "Another bomber had reached 25 earlier, in February 1943, and went on to at least 30. It crashed in Iceland on 3 May 1943 on its way back to America.",
+"why": "Vintage Aviation News counts at least 30 missions.",
+"src": [
+"https://vintageaviationnews.com/warbird-articles/wwii-b-24-liberator-hot-stuff-setting-record-straight.html"
+]
+},
+{
+"id": "war-in-asia",
+"card": 2,
+"field": "top",
+"old": "In February 1942 about 85,000 Allied troops in Singapore surrendered to a Japanese force of around 30,000. The fighting on the island had lasted a week.",
+"new": "In February 1942 about 85,000 Allied troops in Singapore surrendered to a Japanese force of around 35,000. The fighting on the island had lasted a week.",
+"why": "Sky History says that the Japanese landed with 35,000 men.",
+"src": [
+"https://www.history.co.uk/articles/world-war-ii-fall-of-singapore"
+]
+},
+{
+"id": "spitfire-aces",
+"card": 4,
+"field": "top",
+"old": "Eric Lock was so short that he was nicknamed Sawn Off Lockie. He shot down 21 German aircraft in the Battle of Britain, more than any other RAF pilot.",
+"new": "Eric Lock was so short that he was nicknamed Sawn Off Lockie. He is often counted the top British-born ace of the Battle of Britain, with 16 to 21 German aircraft shot down.",
+"why": "Forces News gives 21 in the battle. The RAF100 schools site gives 16 and calls him the most successful British-born pilot, so other nationalities may have scored more.",
+"src": [
+"https://www.raf100schools.org.uk/resource/49/eric-lock",
+"https://www.forcesnews.com/heritage/wwii/sawn-lockie-our-greatest-ace"
+]
+},
+{
+"id": "spitfire-aces",
+"card": 4,
+"field": "bottom",
+"old": "His 26 victories came in 25 weeks of flying, split by six months in hospital. On 3 August 1941, aged 22, he went missing in his Spitfire and was never seen again.",
+"new": "Counts of his victories run from 22 to 26, in 25 weeks of flying split by six months in hospital. On 3 August 1941, aged 22, he went missing in his Spitfire and was never seen again.",
+"why": "The RAF100 schools site gives 22 in all, Forces News 26.",
+"src": [
+"https://www.raf100schools.org.uk/resource/49/eric-lock",
+"https://www.forcesnews.com/heritage/wwii/sawn-lockie-our-greatest-ace"
+]
+},
+{
+"id": "airborne",
+"card": 1,
+"field": "title",
+"old": "71 men against 1,200",
+"new": "71 men against a fortress",
+"why": "The fort was meant for about 1,200 men, but HistoryNet says only about 750 were inside.",
+"src": [
+"https://historynet.com/hitlers-secret-attack-on-the-worlds-largest-fort/"
+]
+},
+{
+"id": "airborne",
+"card": 1,
+"field": "top",
+"old": "Belgium's Fort Eben-Emael, finished in 1935, was reputed to be impregnable and the largest fort in the world. About 1,200 Belgian troops were stationed there.",
+"new": "Belgium's Fort Eben-Emael, finished in 1935, was reputed to be impregnable and the largest fort in the world. It was meant for about 1,200 men, though only about 750 were inside.",
+"why": "HistoryNet gives about 750 inside on the day.",
+"src": [
+"https://historynet.com/hitlers-secret-attack-on-the-worlds-largest-fort/"
+]
+},
+{
+"id": "soviet-space",
+"card": 6,
+"field": "top",
+"old": "On 15 December 1970 Venera 7 made the first successful soft landing on another planet. It was also the first craft to send data back from one.",
+"new": "On 15 December 1970 Venera 7 made the first successful soft landing on another planet. It was also the first craft to send data back from the surface of one.",
+"why": "Venera 4 had already sent data from the atmosphere of Venus in 1967.",
+"src": [
+"https://blog.sciencemuseum.org.uk/how-to-land-on-venus/"
+]
+},
+{
+"id": "soviet-space",
+"card": 6,
+"field": "bottom",
+"old": "It transmitted for about 20 minutes from the ground. The surface temperature it found was about 475 degrees Celsius.",
+"new": "It transmitted for about 20 minutes from the ground. The surface temperature it found was more than 460 degrees Celsius.",
+"why": "The Science Museum gives 465 degrees.",
+"src": [
+"https://blog.sciencemuseum.org.uk/how-to-land-on-venus/"
+]
+},
+{
+"id": "stalin-ussr",
+"card": 2,
+"field": "top",
+"old": "The White Sea Canal, 227 kilometres long, opened in 1933 and carried Stalin's name. It was built by the forced labour of Gulag prisoners, with a workforce of about 126,000.",
+"new": "The White Sea Canal, 227 kilometres long, opened in 1933 and carried Stalin's name. It was built by the forced labour of more than 100,000 Gulag prisoners.",
+"why": "EBSCO gives about 170,000 prisoners, well above the figure on the card.",
+"src": [
+"https://www.ebsco.com/research-starters/history/soviets-open-white-sea-baltic-canal/"
+]
+},
+{
+"id": "stalin-ussr",
+"card": 2,
+"field": "bottom",
+"old": "Between 12,000 and 25,000 of them died, by official records. The canal is only 3.5 metres deep at its shallowest, too little for most seagoing ships.",
+"new": "Estimates of the dead run from 12,000 to more than 25,000. The canal is only 3.5 metres deep at its shallowest, too little for most seagoing ships.",
+"why": "EBSCO says that more than 25,000 died and that the true number was probably much higher.",
+"src": [
+"https://www.ebsco.com/research-starters/history/soviets-open-white-sea-baltic-canal/"
+]
+},
+{
+"id": "ww1-front",
+"card": 5,
+"field": "title",
+"old": "Killed in the last minute",
+"new": "Killed in the last minutes",
+"why": "The US National Archives puts the death of Henry Gunther at 10:58, not 10:59.",
+"src": [
+"https://www.archives.gov/news/articles/last-american-death-wwi",
+"https://www.voanews.com/a/in-the-final-hours-of-worldwi-a-terrible-toll/4650039.html"
+]
+},
+{
+"id": "ww1-front",
+"card": 5,
+"field": "bottom",
+"old": "More than 2,700 men died on that last day. The American Henry Gunther was killed at 10:59, one minute before the end.",
+"new": "More than 2,700 men died on that last day. The American Henry Gunther was killed a minute or two before the end.",
+"why": "The US National Archives says 10:58. Other accounts say 10:59.",
+"src": [
+"https://www.archives.gov/news/articles/last-american-death-wwi",
+"https://www.voanews.com/a/in-the-final-hours-of-worldwi-a-terrible-toll/4650039.html"
+]
+},
+{
+"id": "ming-china",
+"card": 5,
+"field": "bottom",
+"old": "It was the largest general encyclopedia in the world until Wikipedia overtook it in 2007. Fewer than 400 volumes survive.",
+"new": "It was the largest general encyclopedia in the world until Wikipedia overtook it in 2007. Only about 4 per cent of it survives, in a later copy.",
+"why": "The Library of Congress counts about 420 surviving volumes, about 4 per cent, all from the copy made in the 1560s.",
+"src": [
+"https://blogs.loc.gov/loc/2021/11/chinas-colossal-encyclopedia/"
+]
+},
+{
+"id": "reconquista",
+"card": 3,
+"field": "top",
+"old": "The Song of my Cid is the oldest Castilian epic to survive. It exists in a single manuscript from the 1300s, with the first page and two others missing.",
+"new": "The Song of my Cid is the oldest Castilian epic to survive. It exists in a single manuscript from the 1300s, with its first page and a few others missing.",
+"why": "Columbia University says that four leaves are missing, the first among them.",
+"src": [
+"https://edblogs.columbia.edu/worldepics/project/poema-del-mio-cid/"
+]
+},
+{
+"id": "old-vietnam",
+"card": 4,
+"field": "bottom",
+"old": "Eighty-two stone slabs, set on carved stone turtles, name 1,307 graduates of the royal exams. The temple is on the 100,000 dong note.",
+"new": "Eighty-two stone slabs, set on carved stone turtles, name more than a thousand graduates of the royal exams. The temple is on the 100,000 dong note.",
+"why": "VietNamNet gives 2,313 names, not 1,307.",
+"src": [
+"https://vietnamnet.vn/en/stele-records-enrich-memory-of-the-world-E8243.html"
+]
+},
+{
+"id": "deadly-beauty",
+"card": 6,
+"field": "top",
+"old": "Max Factor, a Polish-born wig maker, landed in America in 1904 with 400 dollars. In Hollywood in 1914 he created the first cosmetic made for film, a thin greasepaint in 12 shades.",
+"new": "Max Factor, a Polish-born wig maker, landed in America in 1904 with 400 dollars. In Hollywood he made his name with a thin, flexible greasepaint for film actors.",
+"why": "The specialist history Cosmetics and Skin confirms the 400 dollars. It dates the film greasepaint to either 1914 or 1923, says that cream greasepaints already existed, and has him using the word make-up through the 1920s, not from 1920.",
+"src": [
+"https://www.cosmeticsandskin.com/companies/max-factor.php"
+]
+},
+{
+"id": "deadly-beauty",
+"card": 6,
+"field": "bottom",
+"old": "Until 1920 his firm said cosmetics. Make-up was a word for theatre people and those of doubtful reputation. Then he put it on his products, and it stuck.",
+"new": "Make-up was then a word for theatre people and those of doubtful reputation. In the 1920s he put it on his products, and it stuck.",
+"why": "The specialist history Cosmetics and Skin confirms the 400 dollars. It dates the film greasepaint to either 1914 or 1923, says that cream greasepaints already existed, and has him using the word make-up through the 1920s, not from 1920.",
+"src": [
+"https://www.cosmeticsandskin.com/companies/max-factor.php"
+]
+},
+{
+"id": "switzerland",
+"card": 5,
+"field": "title",
+"old": "The civil war that lasted 26 days",
+"new": "The civil war that lasted under a month",
+"why": "The Historical Dictionary of Switzerland counts 25 days, not 26.",
+"src": [
+"https://hls-dhs-dss.ch/fr/articles/017241/2012-12-20/"
+]
+},
+{
+"id": "bank-robbers",
+"card": 1,
+"field": "top",
+"old": "On 26 June 1907 Bolsheviks attacked a bank cash shipment in Tiflis with bombs and guns. Official records say 40 people were killed and 50 injured. The robbers took 241,000 roubles.",
+"new": "On 26 June 1907 Bolsheviks attacked a bank cash shipment in Tiflis with bombs and guns. Counts of the dead run from six to 40, with dozens more hurt. The robbers took about 250,000 roubles.",
+"why": "Giles Milton gives six dead and 40 wounded. Indiana University Press gives 260,000 roubles.",
+"src": [
+"https://aspectsofhistory.com/when-stalin-robbed-a-bank/",
+"https://publish.iupress.indiana.edu/read/the-other-bolsheviks/section/65ad53b0-c52c-4df6-a19e-317fea6980f8"
+]
+},
+{
+"id": "mongols",
+"card": 3,
+"field": "title",
+"old": "Mail at 200 kilometres a day",
+"new": "Fresh horses all the way across Asia",
+"why": "Columbia University confirms stations about every 20 miles, and World History Encyclopedia says that messages crossed Asia at unprecedented speed. No page opened gives a daily distance.",
+"src": [
+"https://afe.easia.columbia.edu/mongols/history/history4_a.htm",
+"https://www.worldhistory.org/Pax_Mongolica/"
+]
+},
+{
+"id": "mongols",
+"card": 3,
+"field": "bottom",
+"old": "A messenger could cover 200 to 300 kilometres in a day, across an empire that spanned a continent.",
+"new": "A message could cross Asia faster and more safely than ever before, in an empire that spanned a continent.",
+"why": "Columbia University confirms stations about every 20 miles, and World History Encyclopedia says that messages crossed Asia at unprecedented speed. No page opened gives a daily distance.",
+"src": [
+"https://afe.easia.columbia.edu/mongols/history/history4_a.htm",
+"https://www.worldhistory.org/Pax_Mongolica/"
+]
+},
+{
+"id": "mongols",
+"card": null,
+"field": "intro",
+"old": "The largest land empire in history, mail that covered 200 kilometres a day, and a tomb nobody can find.",
+"new": "The largest land empire in history, a horse relay that carried mail across Asia, and a tomb nobody can find.",
+"why": "Columbia University confirms stations about every 20 miles, and World History Encyclopedia says that messages crossed Asia at unprecedented speed. No page opened gives a daily distance.",
+"src": [
+"https://afe.easia.columbia.edu/mongols/history/history4_a.htm",
+"https://www.worldhistory.org/Pax_Mongolica/"
+]
 }
 ]

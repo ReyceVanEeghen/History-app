@@ -492,7 +492,7 @@
  {
   "id": "ww1-end",
   "title": "How the Great War ended",
-  "fact": "Killed at 10:59"
+  "fact": "Killed minutes before the peace"
  },
  {
   "id": "ww2-spies",
@@ -1002,7 +1002,7 @@
  {
   "id": "maori-nz",
   "title": "New Zealand, the last land found",
-  "fact": "Birds 3.6 metres tall, gone in a century"
+  "fact": "Giant birds, hunted out in about 200 years"
  },
  {
   "id": "darwin-beagle",
@@ -1662,7 +1662,7 @@
  {
   "id": "airborne",
   "title": "Soldiers from the sky",
-  "fact": "71 men against 1,200"
+  "fact": "71 men against a fortress"
  },
  {
   "id": "ww2-snipers",
@@ -1682,7 +1682,7 @@
  {
   "id": "verdun",
   "title": "Verdun, ten months on one hillside",
-  "fact": "The fort taken through a window"
+  "fact": "The fort taken through a gun opening"
  },
  {
   "id": "somme-1916",
@@ -2077,7 +2077,7 @@
  {
   "id": "gurkhas",
   "title": "Why armies want the Gurkhas",
-  "fact": "600 held off 5,000 for a month"
+  "fact": "600 held a hill fort for a month"
  },
  {
   "id": "lewis-clark-crew",
