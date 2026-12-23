@@ -2021,5 +2021,421 @@
 "src": [
 "https://en.wikipedia.org/wiki/Roger_Fenton"
 ]
+},
+{
+"id": "nuclear-accidents",
+"card": 4,
+"field": "top",
+"old": "On 15 March 1979 a film about a nuclear plant accident, The China Syndrome, opened in America. Twelve days later a reactor at Three Mile Island in Pennsylvania partly melted down.",
+"new": "On 16 March 1979 a film about a nuclear plant accident, The China Syndrome, opened in America. Twelve days later a reactor at Three Mile Island in Pennsylvania partly melted down.",
+"why": "The film opened on 16 March, twelve days before the accident, not 15 March.",
+"src": [
+"https://en.wikipedia.org/wiki/The_China_Syndrome"
+]
+},
+{
+"id": "mao-china",
+"card": 2,
+"field": "top",
+"old": "In 1958 China set out to wipe out four pests: rats, flies, mosquitoes and sparrows. Tree sparrows all but vanished from the country. The insects they had eaten then multiplied.",
+"new": "In 1958 China set out to wipe out four pests: rats, flies, mosquitoes and sparrows. Officials reported nearly 2 billion sparrows killed that year. Sparrows, it turned out, also ate a great many insects.",
+"why": "'All but vanished' could not be confirmed; replaced with the reported figure in the article.",
+"src": [
+"https://en.wikipedia.org/wiki/Four_Pests_campaign"
+]
+},
+{
+"id": "mao-china",
+"card": 2,
+"field": "bottom",
+"old": "Locusts destroyed crops, one of the causes of a famine that killed tens of millions. China later imported 250,000 sparrows from the Soviet Union.",
+"new": "The damage to nature was one of the causes of a famine that killed tens of millions. In 1960 China called off the war on sparrows and put bed bugs on the list instead.",
+"why": "The import of 250,000 Soviet sparrows and the locust detail could not be confirmed; replaced with what the article says.",
+"src": [
+"https://en.wikipedia.org/wiki/Four_Pests_campaign"
+]
+},
+{
+"id": "books-and-writing",
+"card": 1,
+"field": "top",
+"old": "Johannes Gutenberg printed either 158 or 180 Bibles in Mainz in the 1450s, the first major book made in Europe with movable metal type. Only 49 survive, and just 21 of those are complete.",
+"new": "Johannes Gutenberg printed either 158 or 180 Bibles in Mainz in the 1450s, the first major book made in Europe with movable metal type. Only 49 survive, and just 25 of those are complete.",
+"why": "The article gives 25 complete copies, not 21.",
+"src": [
+"https://en.wikipedia.org/wiki/Gutenberg_Bible"
+]
+},
+{
+"id": "map-mistakes",
+"card": 2,
+"field": "bottom",
+"old": "It came from a tale of voyages that two men named Zeno were said to have made in the 1390s. Mercator put it on his map. It may have been a muddled Iceland, Greenland or the Faroes.",
+"new": "It came from a tale of voyages that two men named Zeno were said to have made in the 1390s. Mercator put it on his map. It may have been a muddled Iceland or Greenland.",
+"why": "The article offers Iceland or Greenland, not the Faroes.",
+"src": [
+"https://en.wikipedia.org/wiki/Frisland"
+]
+},
+{
+"id": "cuba-revolution",
+"card": 3,
+"field": "top",
+"old": "The CIA's schemes to kill Castro included an exploding cigar, a booby-trapped seashell on the sea bed and a diving suit infected with tuberculosis.",
+"new": "The CIA's schemes to kill Castro included an exploding cigar, a booby-trapped seashell on the sea bed and a diving suit infected with a fungus.",
+"why": "The diving suit was infected with a fungus.",
+"src": [
+"https://en.wikipedia.org/wiki/CIA_assassination_attempts_on_Fidel_Castro"
+]
+},
+{
+"id": "impostors",
+"card": 3,
+"field": "bottom",
+"old": "He was killed in a Moscow uprising in 1606. His body was burned and the ashes fired from a cannon towards Poland. At least two more false Dmitrys followed.",
+"new": "He was killed in a Moscow uprising in 1606. His body was burned and the ashes were reportedly fired from a cannon towards Poland. At least two more false Dmitrys followed.",
+"why": "The source says 'reportedly'.",
+"src": [
+"https://en.wikipedia.org/wiki/Polish%E2%80%93Russian_War_(1609%E2%80%931618)"
+]
+},
+{
+"id": "impostors",
+"card": null,
+"field": "intro",
+"old": "A fake tsar fired from a cannon, a boy king sent to the kitchens, and a princess from nowhere.",
+"new": "A fake tsar said to have been fired from a cannon, a boy king sent to the kitchens, and a princess from nowhere.",
+"why": "Matches the softened card 3.",
+"src": [
+"https://en.wikipedia.org/wiki/Polish%E2%80%93Russian_War_(1609%E2%80%931618)"
+]
+},
+{
+"id": "cia-operations",
+"card": 5,
+"field": "top",
+"old": "The Soviet Union refused to publish Boris Pasternak's novel Doctor Zhivago. In 1958 the CIA had 1,000 copies printed in Russian, to be given out at the Vatican pavilion of the Brussels world's fair.",
+"new": "The Soviet Union refused to publish Boris Pasternak's novel Doctor Zhivago. In 1958 the CIA had 1,000 copies printed in Russian. Of these, 365 went to the Vatican pavilion at the Brussels world's fair.",
+"why": "Only 365 of the 1,000 copies were for the Vatican pavilion.",
+"src": [
+"https://en.wikipedia.org/wiki/Doctor_Zhivago_(novel)"
+]
+},
+{
+"id": "castaways",
+"card": 3,
+"field": "bottom",
+"old": "She lived on alone for eight months. When a rescuer asked where the others were, she answered: 'I am alone here.'",
+"new": "The last man with her died in June 1923, and she held out alone until a ship came in August. When a rescuer asked where the others were, she answered: 'I am alone here.'",
+"why": "She was not alone for eight months: the sick Lorne Knight died on 23 June and rescue came on 19 August",
+"src": [
+"https://en.wikipedia.org/wiki/Ada_Blackjack"
+]
+},
+{
+"id": "bridges-towers",
+"card": 3,
+"field": "bottom",
+"old": "Before the opening in 1883 she was the first to cross, carrying a rooster as a sign of victory. A year later 21 circus elephants paraded over it.",
+"new": "Before the opening in 1883 she was the first to cross by carriage, carrying a rooster as a sign of victory. A year later 21 circus elephants paraded over it.",
+"why": "The article says first by carriage; workers had crossed earlier",
+"src": [
+"https://en.wikipedia.org/wiki/Emily_Warren_Roebling"
+]
+},
+{
+"id": "showmen-circus",
+"card": null,
+"field": "intro",
+"old": "An omelette cooked on a tightrope, an elephant that gave us a word, and a cigarette shot from a kaiser's hand.",
+"new": "An omelette cooked on a tightrope, an elephant that gave us a word, and a cigarette said to be shot from a kaiser's hand.",
+"why": "The source says only that she supposedly did it",
+"src": [
+"https://en.wikipedia.org/wiki/Annie_Oakley"
+]
+},
+{
+"id": "showmen-circus",
+"card": 5,
+"field": "top",
+"old": "Annie Oakley learned to hunt as a child to feed her poor family in Ohio. At 15 she beat an experienced marksman, Frank Butler, in a shooting contest. She later married him.",
+"new": "Annie Oakley learned to hunt as a child to feed her poor family in Ohio. She beat an experienced marksman, Frank Butler, in a shooting contest, by tradition when she was 15. She later married him.",
+"why": "The date was never recorded; a biographer puts the match in 1881",
+"src": [
+"https://en.wikipedia.org/wiki/Annie_Oakley"
+]
+},
+{
+"id": "showmen-circus",
+"card": 6,
+"field": "bottom",
+"old": "He made a crusade of exposing fake spiritualists. He died on 31 October 1926. Years later his widow Bess said ten years was long enough to wait for any man.",
+"new": "He made a crusade of exposing fake spiritualists. He died on 31 October 1926. Years later his widow Bess is said to have remarked that ten years was long enough to wait for any man.",
+"why": "The quote has no firm source",
+"src": [
+"https://en.wikipedia.org/wiki/Harry_Houdini"
+]
+},
+{
+"id": "composers",
+"card": 2,
+"field": "title",
+"old": "The boy who carried a secret out by ear",
+"new": "Did Mozart steal a secret by ear?",
+"why": "The card itself says historians doubt the tale, so the title should not state it as fact",
+"src": [
+"https://en.wikipedia.org/wiki/Miserere_(Allegri)"
+]
+},
+{
+"id": "writers",
+"card": 1,
+"field": "bottom",
+"old": "He and Cervantes are both said to have died on 23 April 1616. It was not the same day, because England still used the older Julian calendar.",
+"new": "He and Cervantes are often said to have died on the same day, 23 April 1616. In fact England's older calendar was ten days behind Spain's, and Cervantes probably died on the 22nd.",
+"why": "Cervantes probably died on 22 April",
+"src": [
+"https://en.wikipedia.org/wiki/Miguel_de_Cervantes",
+"https://en.wikipedia.org/wiki/William_Shakespeare"
+]
+},
+{
+"id": "writers",
+"card": 3,
+"field": "bottom",
+"old": "He went on to write 15 novels and campaigned for children's rights for the rest of his life.",
+"new": "He went on to write 15 novels and campaigned vigorously for children's rights.",
+"why": "'For the rest of his life' is not in the source",
+"src": [
+"https://en.wikipedia.org/wiki/Charles_Dickens"
+]
+},
+{
+"id": "writers",
+"card": 5,
+"field": "bottom",
+"old": "He never explained what had happened. The night before he died he is said to have called out the name Reynolds, again and again.",
+"new": "He never explained what had happened. His doctor, whose accounts are considered unreliable, said he called out the name Reynolds again and again the night before he died.",
+"why": "The story rests on one doctor whose accounts are considered unreliable",
+"src": [
+"https://en.wikipedia.org/wiki/Death_of_Edgar_Allan_Poe"
+]
+},
+{
+"id": "bad-popes",
+"card": null,
+"field": "intro",
+"old": "A man who was pope three times, seven popes in a French fortress, and three rival popes at once.",
+"new": "A man who was pope three times, seven popes in a row in France, and three rival popes at once.",
+"why": "The palace was built from the 1330s, so not all seven lived in it",
+"src": [
+"https://en.wikipedia.org/wiki/Palais_des_Papes"
+]
+},
+{
+"id": "bad-popes",
+"card": 3,
+"field": "bottom",
+"old": "Their fortress home, the Palais des Papes, is one of the largest medieval Gothic buildings in Europe. Six popes were elected inside it.",
+"new": "The later ones lived in the fortress-like Palais des Papes, one of the largest medieval Gothic buildings in Europe. Six popes were elected inside it.",
+"why": "The first Avignon pope lived as a guest of the Dominicans; the palace was mainly built from Benedict XII on",
+"src": [
+"https://en.wikipedia.org/wiki/Palais_des_Papes"
+]
+},
+{
+"id": "legends",
+"card": 6,
+"field": "title",
+"old": "The apple shot came from Denmark",
+"new": "Did the apple shot come from Denmark?",
+"why": "The Danish origin is an argument made in a 1760 tract, not an established fact",
+"src": [
+"https://en.wikipedia.org/wiki/William_Tell"
+]
+},
+{
+"id": "women-warriors",
+"card": null,
+"field": "intro",
+"old": "A general buried with her weapons, a princess no man could out-wrestle, and a sniper invited to the White House.",
+"new": "A general buried with her weapons, a princess said to out-wrestle every suitor, and a sniper invited to the White House.",
+"why": "Only some chronicles tell it, and the card calls the story fanciful",
+"src": [
+"https://en.wikipedia.org/wiki/Khutulun"
+]
+},
+{
+"id": "women-warriors",
+"card": 3,
+"field": "title",
+"old": "The princess nobody could out-wrestle",
+"new": "The princess said to out-wrestle every suitor",
+"why": "Same as the intro: told by Marco Polo, not established",
+"src": [
+"https://en.wikipedia.org/wiki/Khutulun"
+]
+},
+{
+"id": "women-warriors",
+"card": 1,
+"field": "top",
+"old": "Around 1200 BC Fu Hao, a wife of the Shang king Wu Ding, led up to 13,000 soldiers into battle. She was also a high priestess.",
+"new": "Around 1200 BC Fu Hao, a wife of the Shang king Wu Ding, is said to have led up to 13,000 soldiers into battle. She was also a high priestess.",
+"why": "The figure is reported without firm support",
+"src": [
+"https://en.wikipedia.org/wiki/Fu_Hao",
+"https://en.wikipedia.org/wiki/Wu_Ding"
+]
+},
+{
+"id": "volcanoes-earthquakes",
+"card": 6,
+"field": "bottom",
+"old": "On 18 May the mountain's north face collapsed. Truman and his 16 cats died almost at once, and the site of his lodge lies under 46 metres of debris.",
+"new": "On 18 May the mountain's north face collapsed. Truman and his 16 cats probably died almost at once, and the site of his lodge lies under 46 metres of debris.",
+"why": "The source says probably",
+"src": [
+"https://en.wikipedia.org/wiki/Harry_R._Truman"
+]
+},
+{
+"id": "crime-punishment",
+"card": null,
+"field": "intro",
+"old": "A bishop's escape by wine barrel, a writer pelted with flowers, and a prison run as a business.",
+"new": "A bishop's escape by wine barrel, a writer said to have been pelted with flowers, and a prison run as a business.",
+"why": "Most scholars question the story",
+"src": [
+"https://en.wikipedia.org/wiki/Daniel_Defoe"
+]
+},
+{
+"id": "crime-punishment",
+"card": 4,
+"field": "title",
+"old": "The crowd threw flowers at him",
+"new": "Flowers for a man in the pillory?",
+"why": "Most scholars question the story",
+"src": [
+"https://en.wikipedia.org/wiki/Daniel_Defoe",
+"https://en.wikipedia.org/wiki/Pillory"
+]
+},
+{
+"id": "crime-punishment",
+"card": 4,
+"field": "bottom",
+"old": "The crowd decided he was a hero. Instead of abuse, they pelted him with flowers.",
+"new": "Legend says the crowd took his side, threw flowers instead of filth and drank his health. Most scholars doubt it.",
+"why": "The Defoe article calls it a legend that most scholars question",
+"src": [
+"https://en.wikipedia.org/wiki/Daniel_Defoe",
+"https://en.wikipedia.org/wiki/Pillory"
+]
+},
+{
+"id": "crime-punishment",
+"card": null,
+"field": "quiz",
+"old": null,
+"new": [
+"According to legend, what did the crowd throw at Daniel Defoe in the pillory?",
+"Flowers",
+"Rotten eggs",
+"Stones"
+],
+"why": "The story is a legend that most scholars question",
+"src": [
+"https://en.wikipedia.org/wiki/Daniel_Defoe"
+]
+},
+{
+"id": "spies-before-1945",
+"card": 2,
+"field": "top",
+"old": "The Chevalier d'Éon was a French soldier, diplomat and spy who entered the Russian empress's court presenting as a woman. In London, a betting pool opened on the Stock Exchange over d'Éon's sex.",
+"new": "The Chevalier d'Éon was a French soldier, diplomat and spy whose tale of entering the Russian court disguised as a woman is now doubted. In London, a betting pool opened on the Stock Exchange over d'Éon's sex.",
+"why": "The article says there is little or no evidence and it is commonly accepted to be a story",
+"src": [
+"https://en.wikipedia.org/wiki/Chevali%C3%A8re_d%27%C3%89on"
+]
+},
+{
+"id": "spies-before-1945",
+"card": 5,
+"field": "title",
+"old": "Mata Hari blew the firing squad a kiss",
+"new": "Did Mata Hari blow the firing squad a kiss?",
+"why": "It rests on one reporter's account, as the card says",
+"src": [
+"https://en.wikipedia.org/wiki/Mata_Hari"
+]
+},
+{
+"id": "codes-ciphers",
+"card": null,
+"field": "intro",
+"old": "Caesar's shifted alphabet, a queen undone by a beer barrel, and a CIA sculpture nobody can finish.",
+"new": "Caesar's shifted alphabet, a queen undone by a beer barrel, and a CIA sculpture with one code still uncracked.",
+"why": "Its last text was found in the artist's papers in 2025, though nobody has broken the code",
+"src": [
+"https://en.wikipedia.org/wiki/Kryptos"
+]
+},
+{
+"id": "codes-ciphers",
+"card": 6,
+"field": "bottom",
+"old": "A computer scientist, Jim Gillogly, announced solutions to the first three in 1999. The fourth is still unbroken, even after four clues from the artist.",
+"new": "A computer scientist, Jim Gillogly, announced solutions to the first three in 1999. In 2025 the text of the fourth was found among the artist's papers, but nobody has yet broken the code itself.",
+"why": "Out of date: two journalists found the text in 2025 and the artist confirmed it",
+"src": [
+"https://en.wikipedia.org/wiki/Kryptos"
+]
+},
+{
+"id": "great-sieges",
+"card": null,
+"field": "intro",
+"old": "Two walls round one town, wives carrying their husbands to safety, and batteries that could not burn.",
+"new": "Two walls round one town, wives said to have carried their husbands to safety, and batteries that could not burn.",
+"why": "It is uncertain whether it happened",
+"src": [
+"https://en.wikipedia.org/wiki/Siege_of_Weinsberg"
+]
+},
+{
+"id": "great-sieges",
+"card": 3,
+"field": "title",
+"old": "The wives who carried their husbands out",
+"new": "Did wives carry their husbands to safety?",
+"why": "It is uncertain whether it happened",
+"src": [
+"https://en.wikipedia.org/wiki/Siege_of_Weinsberg"
+]
+},
+{
+"id": "great-sieges",
+"card": 3,
+"field": "bottom",
+"old": "They left their household goods behind, the chronicle goes on, and came down carrying the men on their shoulders.",
+"new": "They left their household goods, the chronicle goes on, and came down carrying the men on their shoulders. It is not certain this happened, and the Brothers Grimm included it among their legends.",
+"why": "The card did not say that the story is of uncertain truth",
+"src": [
+"https://en.wikipedia.org/wiki/Siege_of_Weinsberg"
+]
+},
+{
+"id": "stalin-ussr",
+"card": 3,
+"field": "bottom",
+"old": "He became a celebrity, and the Stakhanovite movement was launched to raise output and to show that the socialist economy was superior.",
+"new": "He became a celebrity, and the Stakhanovite movement was launched to raise output. In 1988 the Soviet press reported that helpers had done the support work while he alone got the credit.",
+"why": "The record is disputed and the card gave it without saying so",
+"src": [
+"https://en.wikipedia.org/wiki/Alexei_Stakhanov"
+]
 }
 ]

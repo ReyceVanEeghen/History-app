@@ -280,7 +280,7 @@ window.QUIZ = {
   "weather": ["What animal was led across the frozen Thames in 1814?", "An elephant", "A camel", "A bear"],
   "volcanoes-earthquakes": ["What did Harry R. Truman refuse to do in 1980?", "Leave Mount St Helens", "Sell his lodge", "Speak to reporters"],
   "sports-origins": ["What did James Naismith nail up as the first basketball goals?", "Peach baskets", "Fishing nets", "Milk churns"],
-  "crime-punishment": ["What did the crowd throw at Daniel Defoe in the pillory?", "Flowers", "Rotten eggs", "Stones"],
+  "crime-punishment": ["According to legend, what did the crowd throw at Daniel Defoe in the pillory?", "Flowers", "Rotten eggs", "Stones"],
   "spies-before-1945": ["Which fictional spy was partly modelled on Sidney Reilly?", "James Bond", "Sherlock Holmes", "George Smiley"],
   "codes-ciphers": ["Where were Mary, Queen of Scots' coded letters hidden?", "In the cork of a beer barrel", "In a hollow prayer book", "In the heel of a shoe"],
   "great-sieges": ["How long did the siege of Candia last?", "21 years", "21 months", "7 years"],
