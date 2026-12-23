@@ -1336,5 +1336,353 @@
 "src": [
 "https://en.wikipedia.org/wiki/Zimmermann_telegram"
 ]
+},
+{
+"id": "great-escapes",
+"card": 1,
+"field": "top",
+"old": "After losing a battle in 1651 the young King Charles II spent six weeks on the run across England with a huge reward on his head. He was nearly two metres tall and hard to disguise.",
+"new": "After losing a battle in 1651 the young King Charles II spent six weeks on the run across England with a £1,000 reward on his head. He was 1.88 metres tall and hard to disguise.",
+"why": "He was six feet two inches, about 1.88 m, not nearly two metres",
+"src": [
+"https://en.wikipedia.org/wiki/Escape_of_Charles_II"
+]
+},
+{
+"id": "great-escapes",
+"card": 3,
+"field": "top",
+"old": "In 1755 Giacomo Casanova was locked in the cells under the lead roof of the Doge's Palace in Venice. Nobody was known to have escaped from them.",
+"new": "In 1755 Giacomo Casanova was locked in the cells under the lead roof of the Doge's Palace in Venice, for offences against religion and morals.",
+"why": "'Nobody was known to have escaped' could not be supported; replaced with the charge against him",
+"src": [
+"https://en.wikipedia.org/wiki/Giacomo_Casanova"
+]
+},
+{
+"id": "great-escapes",
+"card": 3,
+"field": "bottom",
+"old": "After fifteen months he broke through the ceiling, climbed across the roof, got back inside by a window and walked out through the main door.",
+"new": "By his own account, after fifteen months he broke through the ceiling, climbed across the roof, got back inside by a window and walked out through the main door.",
+"why": "The details rest on Casanova's own memoir, so say so",
+"src": [
+"https://en.wikipedia.org/wiki/Giacomo_Casanova"
+]
+},
+{
+"id": "seven-wonders",
+"card": 4,
+"field": "bottom",
+"old": "Every grand tomb since has been called a mausoleum. Earthquakes brought it down, and crusader knights used its stones to build a castle.",
+"new": "Large tombs have been called mausoleums ever since. Earthquakes brought it down, and crusader knights used its stones to build a castle.",
+"why": "'Every grand tomb since' was an overstatement",
+"src": [
+"https://en.wikipedia.org/wiki/Mausoleum_at_Halicarnassus"
+]
+},
+{
+"id": "seven-wonders",
+"card": 5,
+"field": "top",
+"old": "The Colossus was a bronze statue of the sun god about 33 metres tall, roughly the height of the Statue of Liberty without its base.",
+"new": "The Colossus was a bronze statue of the sun god about 33 metres tall, the tallest statue in the ancient world.",
+"why": "Comparison was wrong: the Statue of Liberty without its base is about 46 m to the torch, and the article puts the Colossus at two thirds of its height",
+"src": [
+"https://en.wikipedia.org/wiki/Colossus_of_Rhodes"
+]
+},
+{
+"id": "seven-wonders",
+"card": 6,
+"field": "title",
+"old": "The longest-lived of the lost wonders",
+"new": "A tower that stood for 1,500 years",
+"why": "The Mausoleum outlasted it: the lighthouse was third longest-lived, after the Great Pyramid and the Mausoleum",
+"src": [
+"https://en.wikipedia.org/wiki/Lighthouse_of_Alexandria",
+"https://en.wikipedia.org/wiki/Mausoleum_at_Halicarnassus"
+]
+},
+{
+"id": "seven-wonders",
+"card": 6,
+"field": "top",
+"old": "The lighthouse at Alexandria stood more than 100 metres tall on an island called Pharos. It guided ships for about 1,500 years, until earthquakes ruined it.",
+"new": "The lighthouse at Alexandria stood about 100 metres tall on an island called Pharos. It stood for about 1,500 years, until earthquakes ruined it.",
+"why": "Height is an estimate of at least 100 m; how long it worked as a light is not known, only how long it stood",
+"src": [
+"https://en.wikipedia.org/wiki/Lighthouse_of_Alexandria"
+]
+},
+{
+"id": "angkor",
+"card": 2,
+"field": "top",
+"old": "At its height Angkor spread over about 1,000 square kilometres, which may have made it the largest city anywhere before the industrial age.",
+"new": "At its height Angkor spread over about 1,000 square kilometres, which may have made it the largest city by area anywhere before the industrial age.",
+"why": "The claim is about surface area, not population",
+"src": [
+"https://en.wikipedia.org/wiki/Angkor"
+]
+},
+{
+"id": "angkor",
+"card": 3,
+"field": "bottom",
+"old": "Nine hundred years later it still holds water.",
+"new": "Nearly a thousand years later its western end still holds water all year round.",
+"why": "Built in the 11th century, so nearly 1,000 years, and only the western end keeps water all year",
+"src": [
+"https://en.wikipedia.org/wiki/West_Baray"
+]
+},
+{
+"id": "polynesia",
+"card": null,
+"field": "intro",
+"old": "No compass, no charts, no metal tools. They still found almost every island in the largest ocean on Earth.",
+"new": "No compass, no charts, no metal tools. They still found nearly every island across a vast triangle of the Pacific.",
+"why": "Overstated: Polynesians reached nearly every island within the Polynesian Triangle, not the whole Pacific",
+"src": [
+"https://en.wikipedia.org/wiki/Polynesian_navigation"
+]
+},
+{
+"id": "polynesia",
+"card": 6,
+"field": "top",
+"old": "Wooden tablets from Easter Island are covered in rows of small signs, a script called rongorongo.",
+"new": "Wooden tablets from Easter Island are covered in rows of small signs called rongorongo. They look like writing, but nobody has proved that they are.",
+"why": "It is not established that rongorongo is a script",
+"src": [
+"https://en.wikipedia.org/wiki/Rongorongo"
+]
+},
+{
+"id": "polynesia",
+"card": 6,
+"field": "bottom",
+"old": "About two dozen objects with the writing survive. Nobody has been able to read it.",
+"new": "About two dozen objects with the signs survive, and none of them is still on the island. Nobody has been able to read them.",
+"why": "Same point: writing is unproven",
+"src": [
+"https://en.wikipedia.org/wiki/Rongorongo"
+]
+},
+{
+"id": "polynesia",
+"card": 6,
+"field": "title",
+"old": "A script nobody can read",
+"new": "The signs nobody can read",
+"why": "Same point: writing is unproven",
+"src": [
+"https://en.wikipedia.org/wiki/Rongorongo"
+]
+},
+{
+"id": "flight",
+"card": 4,
+"field": "title",
+"old": "The flyer who made men wear wristwatches",
+"new": "The flyer with a watch on his wrist",
+"why": "Overstated: one man's watch did not make men wear wristwatches",
+"src": [
+"https://en.wikipedia.org/wiki/Alberto_Santos-Dumont",
+"https://en.wikipedia.org/wiki/Cartier_(brand)"
+]
+},
+{
+"id": "tsars",
+"card": 1,
+"field": "title",
+"old": "Ivan killed his own heir",
+"new": "Ivan is thought to have killed his heir",
+"why": "Historians generally believe it, but it is not certain",
+"src": [
+"https://en.wikipedia.org/wiki/Ivan_the_Terrible"
+]
+},
+{
+"id": "tsars",
+"card": 1,
+"field": "bottom",
+"old": "In 1581, in a rage, he struck his eldest son with his staff and killed him. The throne passed to a younger son who was not fit to rule.",
+"new": "In 1581, historians generally believe, he struck his eldest son in a rage and killed him. The throne passed to a younger son who was not fit to rule.",
+"why": "Historians generally believe it, but it is not certain",
+"src": [
+"https://en.wikipedia.org/wiki/Ivan_the_Terrible"
+]
+},
+{
+"id": "tsars",
+"card": 4,
+"field": "bottom",
+"old": "Critics in America mocked it as 'Seward's Folly', after the man who arranged it. It stayed almost empty until the Klondike gold rush of the 1890s sent crowds north.",
+"new": "Some critics mocked it as 'Seward's Folly', after the man who arranged it, though most Americans liked the deal. Few settlers came until the Klondike gold rush of the 1890s.",
+"why": "Reaction was mostly positive, and Alaska was not almost empty: Alaska Natives lived there",
+"src": [
+"https://en.wikipedia.org/wiki/Alaska_Purchase"
+]
+},
+{
+"id": "money",
+"card": 1,
+"field": "title",
+"old": "The first coins",
+"new": "Some of the first coins",
+"why": "Lydian coins are among the oldest; early Chinese coinage is hard to date",
+"src": [
+"https://en.wikipedia.org/wiki/Lydia",
+"https://en.wikipedia.org/wiki/Coinage_of_Asia"
+]
+},
+{
+"id": "money",
+"card": 1,
+"field": "top",
+"old": "The first coins were made in Lydia, in what is now Turkey, around 600 BC, from electrum, a natural mix of gold and silver.",
+"new": "Some of the oldest coins in the world were made in Lydia, in what is now Turkey, around 600 BC, from electrum, a natural mix of gold and silver.",
+"why": "Lydian coins are among the oldest; early Chinese coinage is hard to date",
+"src": [
+"https://en.wikipedia.org/wiki/Lydia",
+"https://en.wikipedia.org/wiki/Coinage_of_Asia"
+]
+},
+{
+"id": "food",
+"card": 1,
+"field": "bottom",
+"old": "Orange carrots were bred in the Netherlands in the 1600s. A popular story says it was in honour of William of Orange, but there is no evidence for it.",
+"new": "Dutch growers made orange carrots the standard in the 1500s to 1700s. A popular story says it was in honour of William of Orange, but there is little evidence for it.",
+"why": "The Western orange carrot dates from the 16th or 17th century and the stable variety from the early 18th; evidence for the story is little, not none",
+"src": [
+"https://en.wikipedia.org/wiki/Carrot"
+]
+},
+{
+"id": "korea",
+"card": 4,
+"field": "bottom",
+"old": "The shapes of its consonants were drawn from the shape of the mouth and tongue as each sound is made. South Korea celebrates it with a national holiday.",
+"new": "The shapes of its five basic consonants were drawn from the mouth, tongue and throat as each sound is made. South Korea celebrates it with a national holiday.",
+"why": "Only the five basic consonants copy the speech organs; the others are built from them",
+"src": [
+"https://en.wikipedia.org/wiki/Hangul"
+]
+},
+{
+"id": "messages",
+"card": 2,
+"field": "bottom",
+"old": "He turned to inventing a faster way to send news. In 1844 he sent the first long-distance telegraph message in his code, from Washington to Baltimore.",
+"new": "He later turned to inventing a faster way to send news. In 1844 he opened a telegraph line from Washington to Baltimore with a message in his code.",
+"why": "Not the first long-distance telegraph message: Cooke and Wheatstone had a working 13-mile line earlier, and Morse's line carried news on 1 May 1844",
+"src": [
+"https://en.wikipedia.org/wiki/Samuel_Morse",
+"https://www.smithsonianmag.com/smithsonian-institution/how-samuel-morse-got-his-big-idea-16403094/"
+]
+},
+{
+"id": "assyrians",
+"card": 1,
+"field": "title",
+"old": "An aqueduct 500 years before Rome's",
+"new": "An aqueduct centuries before Rome's",
+"why": "Rome's first aqueduct dates from 312 BC, under 400 years after about 690 BC, not 500",
+"src": [
+"https://en.wikipedia.org/wiki/Jerwan",
+"https://en.wikipedia.org/wiki/Aqua_Appia"
+]
+},
+{
+"id": "babylon",
+"card": 3,
+"field": "top",
+"old": "A tablet gives the height of Etemenanki, Babylon's great temple tower, as 91 metres on a base 91 metres square. Some scholars think it lies behind the Bible's Tower of Babel.",
+"new": "A tablet gives Etemenanki, Babylon's great temple tower, a height of 91 metres. Modern scholars doubt it was so tall. Some think it lies behind the Bible's Tower of Babel.",
+"why": "The 91 m height is disputed on structural grounds; one estimate is 66 m",
+"src": [
+"https://en.wikipedia.org/wiki/Etemenanki"
+]
+},
+{
+"id": "troy",
+"card": 2,
+"field": "top",
+"old": "Frank Calvert, an English consular official, was digging at Hisarlik seven years before Heinrich Schliemann arrived. His family owned land that took in the mound.",
+"new": "Frank Calvert, an English consular official, was digging at Hisarlik seven years before Heinrich Schliemann arrived. He owned the eastern half of the mound.",
+"why": "The Calverts owned half the mound, the Turkish government the other half",
+"src": [
+"https://archive.archaeology.org/9601/newsbriefs/calvert.html",
+"https://en.wikipedia.org/wiki/Frank_Calvert"
+]
+},
+{
+"id": "celts",
+"card": 1,
+"field": "title",
+"old": "A wine bowl taller than most people",
+"new": "A wine bowl as tall as a person",
+"why": "At 1.64 m it is not taller than most people",
+"src": [
+"https://en.wikipedia.org/wiki/Vix_Grave"
+]
+},
+{
+"id": "scythians",
+"card": 3,
+"field": "bottom",
+"old": "Many of the women were of high rank. Scholars have concluded that the myth grew out of real horsewomen of the steppe.",
+"new": "Many of the women were of high rank. Scholars think it likely that real horsewomen of the steppe inspired the myth.",
+"why": "Overstated: the article says they likely inspired it",
+"src": [
+"https://en.wikipedia.org/wiki/Amazons"
+]
+},
+{
+"id": "han-dynasty",
+"card": 3,
+"field": "top",
+"old": "The emperor sent Zhang Qian west with about a hundred men to learn what lay beyond China. The Xiongnu nomads captured him and held him for more than ten years.",
+"new": "The emperor sent Zhang Qian west with about a hundred men to find allies against the Xiongnu nomads. The Xiongnu captured him and held him for more than ten years.",
+"why": "The mission was to seek a military alliance with the Yuezhi, not simply to explore",
+"src": [
+"https://en.wikipedia.org/wiki/Zhang_Qian"
+]
+},
+{
+"id": "han-dynasty",
+"card": 4,
+"field": "bottom",
+"old": "The rules set the thread by rank: gold for an emperor, silver for princes and dukes, copper for their children.",
+"new": "The written rules set the thread by rank: gold for an emperor, silver for princes and dukes, copper for their children. They were not always followed.",
+"why": "The card contradicted itself: Liu Sheng was a prince with gold thread. The article says the rules were not always followed",
+"src": [
+"https://en.wikipedia.org/wiki/Jade_burial_suit"
+]
+},
+{
+"id": "tang-dynasty",
+"card": 3,
+"field": "top",
+"old": "The Leshan Giant Buddha was cut out of a river cliff between 712 and 804. It is 71 metres tall, the largest stone Buddha in the world.",
+"new": "The Leshan Giant Buddha was cut out of a river cliff between about 713 and 803. It is 71 metres tall, the tallest stone Buddha in the world.",
+"why": "Dates are 713 (traditional) to 803; the record is for height",
+"src": [
+"https://en.wikipedia.org/wiki/Leshan_Giant_Buddha"
+]
+},
+{
+"id": "tang-dynasty",
+"card": 3,
+"field": "bottom",
+"old": "Its builders gave it a drainage system, with pipes carved into the statue to carry rain away. It still works.",
+"new": "It has a drainage system, with channels cut into its hair, chest and robes to carry rain away. Weather has damaged some of them.",
+"why": "'It still works' is overstated: a 2018 report found some channels damaged",
+"src": [
+"https://en.wikipedia.org/wiki/Leshan_Giant_Buddha"
+]
 }
 ]
