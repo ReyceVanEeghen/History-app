@@ -537,5 +537,15 @@ window.QUIZ = {
   "yorktown": ["Which city raised 500,000 pesos in hours to help pay for the Yorktown campaign?", "Havana", "Madrid", "Philadelphia"],
   "women-of-the-revolution": ["Why did Deborah Sampson take out the bullet in her leg herself?", "To hide that she was a woman", "No doctor was in camp", "To avoid being sent home early"],
   "benjamin-franklin": ["Who was Silence Dogood, the widow whose letters amused Boston in 1722?", "Benjamin Franklin, aged 16", "The wife of a Boston printer", "A preacher's daughter from Salem"],
-  "constitution-convention": ["What was Jacob Shallus paid for writing out the US Constitution?", "30 dollars", "300 dollars", "Nothing at all"]
+  "constitution-convention": ["What was Jacob Shallus paid for writing out the US Constitution?", "30 dollars", "300 dollars", "Nothing at all"],
+  "bull-run-picnic": ["How did Senator Henry Wilson get away from the battle of Bull Run?", "On a stray mule", "In a hot air balloon", "On a hospital train"],
+  "antietam": ["What was General Lee's lost order wrapped around when a Union corporal found it?", "Some cigars", "A pistol", "A loaf of bread"],
+  "gettysburg-three-days": ["What helped to identify the dead soldier Amos Humiston?", "A photograph of his children", "A name sewn into his coat", "A letter from his mother"],
+  "vicksburg-siege": ["What did a Vicksburg newspaper use when it ran out of paper in 1863?", "Wallpaper", "Bed sheets", "Old maps"],
+  "monitor-merrimack": ["What did critics of the USS Monitor say she looked like?", "A cheesebox on a raft", "A kettle on a plank", "A top hat on a tray"],
+  "hunley-submarine": ["What did George Dixon, captain of the submarine Hunley, carry as a lucky charm?", "A gold coin bent by a bullet", "A silver watch that had stopped", "A brass button from his first coat"],
+  "civil-war-spies": ["How did Elizabeth Van Lew smuggle messages out of Richmond?", "Inside hollowed-out eggs", "Under a horse's saddle", "In a doll's clothes"],
+  "civil-war-medicine": ["What else did I.C., the initials of the Invalid Corps, stand for in the Union army?", "Inspected and Condemned", "Issued to Cavalry", "In Camp"],
+  "black-regiments": ["What did the 54th Massachusetts do when offered less pay than white soldiers?", "Refused to take any pay at all", "Went home to Boston", "Took the money and complained"],
+  "fort-sumter": ["Who fired on the supply ship Star of the West in January 1861?", "Military cadets", "A Union warship", "Pirates"]
 };

@@ -2678,5 +2678,55 @@
   "id": "constitution-convention",
   "title": "The summer of the US Constitution",
   "fact": "The secretary destroyed the papers"
+ },
+ {
+  "id": "bull-run-picnic",
+  "title": "The battle that drew a picnic crowd",
+  "fact": "Senators came to watch"
+ },
+ {
+  "id": "antietam",
+  "title": "Antietam: a cigar wrapper and a coffee run",
+  "fact": "The battle plan wrapped round cigars"
+ },
+ {
+  "id": "gettysburg-three-days",
+  "title": "Gettysburg: a silk hat and a lost leg",
+  "fact": "The old man in the silk hat"
+ },
+ {
+  "id": "vicksburg-siege",
+  "title": "Vicksburg, the city that moved underground",
+  "fact": "Sunk in twelve minutes"
+ },
+ {
+  "id": "monitor-merrimack",
+  "title": "Monitor and Virginia, the iron duel",
+  "fact": "Built on a burned wreck"
+ },
+ {
+  "id": "hunley-submarine",
+  "title": "The submarine that sank three times",
+  "fact": "The Union had one first"
+ },
+ {
+  "id": "civil-war-spies",
+  "title": "Secrets hidden in eggs and shoes",
+  "fact": "A telegram from the sky"
+ },
+ {
+  "id": "civil-war-medicine",
+  "title": "A wooden leg and a hospital afloat",
+  "fact": "He built himself a better leg"
+ },
+ {
+  "id": "black-regiments",
+  "title": "They fought before they were paid",
+  "fact": "The stand at Fort Africa"
+ },
+ {
+  "id": "fort-sumter",
+  "title": "Fort Sumter, the slow start of a war",
+  "fact": "The first shots came from students"
  }
 ]
