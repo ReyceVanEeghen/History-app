@@ -304,7 +304,7 @@ window.QUIZ = {
   "strange-taxes": ["What did British India build to protect its salt tax?", "A hedge over 4,000 km long", "A canal over 4,000 km long", "A chain of 4,000 forts"],
   "children-in-history": ["Whose newspapers did New York's newsboys strike against in 1899?", "Pulitzer and Hearst", "Rockefeller and Carnegie", "Edison and Ford"],
   "war-animals": ["What was unusual about Judy, a Royal Navy ship's dog?", "She was a registered prisoner of war", "She was promoted to sergeant", "She carried messages by air"],
-  "plants-changed-history": ["How many rubber seeds did Henry Wickham smuggle to Kew?", "About 70,000", "About 700", "About 7 million"],
+  "plants-changed-history": ["How many rubber seeds did Henry Wickham take to Kew?", "About 70,000", "About 700", "About 7 million"],
   "famous-jewels": ["How did Harry Winston send the Hope Diamond to the Smithsonian?", "By registered mail", "By armoured train", "By naval warship"],
   "royal-deaths": ["What animal bite led to the death of King Alexander of Greece?", "A monkey's", "A snake's", "A horse's"],
   "famous-body-parts": ["Which part of Galileo is kept in a gilded glass egg in Florence?", "His middle finger", "His heart", "His skull"],

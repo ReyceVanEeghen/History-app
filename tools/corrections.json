@@ -3369,5 +3369,260 @@
 "src": [
 "https://en.wikipedia.org/wiki/Swiss_mercenaries"
 ]
+},
+{
+"id": "lewis-clark-crew",
+"card": 2,
+"field": "top",
+"old": "The expedition carried an Austrian air rifle. It was one of the first repeating rifles, designed around 1779 by a watchmaker and gunsmith, Bartolomeo Girardoni.",
+"new": "The expedition carried an air rifle, very probably an Austrian Girardoni. It was one of the first repeating rifles, designed around 1779 by a watchmaker and gunsmith, Bartolomeo Girardoni.",
+"why": "The maker of the expedition's gun has been disputed; a Girardoni is very likely but not certain.",
+"src": [
+"https://en.wikipedia.org/wiki/Girardoni_air_rifle"
+]
+},
+{
+"id": "lewis-clark-crew",
+"card": 5,
+"field": "bottom",
+"old": "He spent months alone in the wilderness, and was also the first to see the Teton mountains. He is widely called the first mountain man.",
+"new": "He spent months alone in the wilderness, and was also the first known European American to see the Teton mountains. He is widely called the first mountain man.",
+"why": "Native people already knew the Tetons; Colter was the first known person of European descent to see them.",
+"src": [
+"https://en.wikipedia.org/wiki/John_Colter"
+]
+},
+{
+"id": "little-bighorn",
+"card": 6,
+"field": "title",
+"old": "A mountain for the man with no photograph",
+"new": "A mountain for a man with no sure photograph",
+"why": "One disputed photograph exists, so 'no photograph' is too firm.",
+"src": [
+"https://en.wikipedia.org/wiki/Crazy_Horse"
+]
+},
+{
+"id": "little-bighorn",
+"card": 6,
+"field": "top",
+"old": "Crazy Horse, the Lakota war leader who helped defeat Custer, avoided being photographed all his life. A mountain in the Black Hills is being carved to show him on horseback.",
+"new": "Most sources doubt that Crazy Horse, the Lakota war leader who helped defeat Custer, was ever photographed. A mountain in the Black Hills is being carved to show him on horseback.",
+"why": "The article says most sources question whether he was ever photographed; it does not state as fact that he avoided it all his life.",
+"src": [
+"https://en.wikipedia.org/wiki/Crazy_Horse",
+"https://en.wikipedia.org/wiki/Crazy_Horse_Memorial"
+]
+},
+{
+"id": "salem-people",
+"card": 6,
+"field": "bottom",
+"old": "In 1956 Miller was questioned by a committee of Congress himself. He was convicted of contempt for refusing to name others who had been at meetings he attended.",
+"new": "In 1956 Miller was questioned by a committee of Congress himself. He was convicted of contempt for refusing to name others at meetings he had attended. An appeals court overturned it in 1958.",
+"why": "The conviction was overturned on appeal in August 1958; leaving that out misleads.",
+"src": [
+"https://en.wikipedia.org/wiki/Arthur_Miller"
+]
+},
+{
+"id": "spanish-american-war",
+"card": 1,
+"field": "top",
+"old": "On 15 February 1898 the American warship Maine blew up in Havana harbour, killing 261 sailors. American newspapers said Spain had done it.",
+"new": "On 15 February 1898 the American warship Maine blew up in Havana harbour, killing more than 260 sailors. American newspapers said Spain had done it.",
+"why": "The article gives both 261 and 268 dead.",
+"src": [
+"https://en.wikipedia.org/wiki/USS_Maine_(1890)"
+]
+},
+{
+"id": "spanish-american-war",
+"card": 1,
+"field": "bottom",
+"old": "War followed in April, to the cry of Remember the Maine. The evidence points to an accident, a fire in one of the ship's own coal bunkers.",
+"new": "War followed in April, to the cry of Remember the Maine. Much of the evidence points to an accident, a fire in one of the ship's own coal bunkers, but the cause is still debated.",
+"why": "Inquiries have disagreed (coal bunker fire or mine) and the cause remains debated.",
+"src": [
+"https://en.wikipedia.org/wiki/USS_Maine_(1890)"
+]
+},
+{
+"id": "spanish-american-war",
+"card": null,
+"field": "intro",
+"old": "A ship that blew itself up, an island that mistook an attack for a salute, and cavalry with no horses.",
+"new": "A ship that may have blown itself up, an island that mistook an attack for a salute, and cavalry with no horses.",
+"why": "Follows card 1: an accident on board is likely but not settled.",
+"src": [
+"https://en.wikipedia.org/wiki/USS_Maine_(1890)"
+]
+},
+{
+"id": "titanic-people",
+"card": 3,
+"field": "top",
+"old": "The chief baker, Charles Joughin, said he spent over two hours in the freezing water before he was pulled onto an overturned lifeboat. He had been drinking before the ship went down.",
+"new": "The chief baker, Charles Joughin, said he spent about two hours in the freezing water before he reached an overturned lifeboat. He had been drinking before the ship went down.",
+"why": "He was not pulled onto the overturned boat: there was no room, and he held on at its side.",
+"src": [
+"https://en.wikipedia.org/wiki/Charles_Joughin"
+]
+},
+{
+"id": "titanic-people",
+"card": 3,
+"field": "bottom",
+"old": "By his own account he suffered almost no ill effects. He lived until 1956.",
+"new": "There was no room on it, so he held on until another boat took him in. He said he hardly felt the cold and put it down to the drink. He lived until 1956.",
+"why": "Adds how he was really rescued; he did have swollen feet, so 'almost no ill effects' was too strong.",
+"src": [
+"https://en.wikipedia.org/wiki/Charles_Joughin"
+]
+},
+{
+"id": "chicago-fire",
+"card": 5,
+"field": "bottom",
+"old": "It was the first tall building supported inside and out by a fireproof steel frame. It was demolished in 1931.",
+"new": "It was one of the first tall buildings held up by a fireproof metal frame, mostly of iron, instead of by its walls. It was demolished in 1931.",
+"why": "The frame was mostly iron with some steel, and its claim to be the first is disputed.",
+"src": [
+"https://en.wikipedia.org/wiki/Home_Insurance_Building"
+]
+},
+{
+"id": "amazon-explorers",
+"card": 4,
+"field": "top",
+"old": "Henry Wickham, paid by Kew Gardens, smuggled a large shipment of rubber seeds out of Brazil and went with them to Kew.",
+"new": "In 1876 Henry Wickham, who had been commissioned to collect rubber seeds, took about 70,000 out of Brazil, falsely declared as academic specimens, and went with them to Kew Gardens.",
+"why": "The article does not state payment by Kew as settled fact, and the seeds were declared, though falsely, so 'smuggled' is loose.",
+"src": [
+"https://en.wikipedia.org/wiki/Henry_Wickham_(explorer)"
+]
+},
+{
+"id": "northwest-passage",
+"card": 4,
+"field": "title",
+"old": "Six men finally did it",
+"new": "Seven men finally did it",
+"why": "Amundsen plus a crew of six makes seven, as the card's own text says.",
+"src": [
+"https://en.wikipedia.org/wiki/Gjøa"
+]
+},
+{
+"id": "northwest-passage",
+"card": 4,
+"field": "bottom",
+"old": "She was a sailing vessel, and she survives today as a museum ship.",
+"new": "She was a former herring boat with a small engine, and she survives today as a museum ship.",
+"why": "She was fitted with an engine, so not purely a sailing vessel.",
+"src": [
+"https://en.wikipedia.org/wiki/Gjøa"
+]
+},
+{
+"id": "elizabeth-private",
+"card": 4,
+"field": "top",
+"old": "In August 1588 Elizabeth rode among her troops at Tilbury on a grey horse, dressed in white with a silver breastplate. She told them she had 'the heart and stomach of a king'.",
+"new": "In August 1588 Elizabeth rode among her troops at Tilbury on a grey horse, dressed in white with a silver breastplate. She is said to have told them she had 'the heart and stomach of a king'.",
+"why": "Some historians question whether the words that survive are what she said.",
+"src": [
+"https://en.wikipedia.org/wiki/Speech_to_the_Troops_at_Tilbury"
+]
+},
+{
+"id": "gunpowder-plot",
+"card": 6,
+"field": "title",
+"old": "Bonfires were once the law",
+"new": "Giving thanks was once the law",
+"why": "The Act required a church thanksgiving each year, not bonfires.",
+"src": [
+"https://en.wikipedia.org/wiki/Observance_of_5th_November_Act_1605",
+"https://en.wikipedia.org/wiki/Guy_Fawkes_Night"
+]
+},
+{
+"id": "toilet-history",
+"card": 4,
+"field": "bottom",
+"old": "The post was later renamed Groom of the Stole. By then it was a title of honour, and it lasted in that form into the 1800s.",
+"new": "The post was later renamed Groom of the Stole. In time it became a title of honour, and it lasted in that form into the 1800s.",
+"why": "the change came gradually, not at the renaming",
+"src": [
+"https://en.wikipedia.org/wiki/Groom_of_the_Stool"
+]
+},
+{
+"id": "indus-cities",
+"card": 2,
+"field": "bottom",
+"old": "Within a few years they were dug up for bricks to lay under the Lahore to Multan railway. The ancient city supplied about 100 miles of track.",
+"new": "Within a few years they were dug up for bricks to lay under the Lahore to Multan railway. By one estimate the ancient city supplied enough for about 100 miles of track.",
+"why": "the figure is an estimate",
+"src": [
+"https://en.wikipedia.org/wiki/Harappa"
+]
+},
+{
+"id": "marcus-aurelius",
+"card": 0,
+"field": "bottom",
+"old": "The wars outlasted him. They ended in 180, the year he died.",
+"new": "The wars ended in 180, the year he died. His son Commodus made peace soon after he took over.",
+"why": "the old text contradicted itself",
+"src": [
+"https://en.wikipedia.org/wiki/Marcomannic_Wars"
+]
+},
+{
+"id": "saladin",
+"card": 6,
+"field": "bottom",
+"old": "The wooden one is said to contain his remains. The marble one was given in the late 1800s by the Ottoman sultan Abdulhamid II and later restored by the German emperor Wilhelm II.",
+"new": "The wooden one is said to contain his remains. The marble one was a gift from the late 1800s. Some sources credit the Ottoman sultan Abdulhamid II, others the German emperor Wilhelm II.",
+"why": "sources disagree on who gave it",
+"src": [
+"https://en.wikipedia.org/wiki/Mausoleum_of_Saladin",
+"https://en.wikipedia.org/wiki/Saladin"
+]
+},
+{
+"id": "plants-changed-history",
+"card": 0,
+"field": "top",
+"old": "The rubber tree is native to the Amazon. In 1875 Henry Wickham smuggled about 70,000 of its seeds to Kew Gardens in London, in the service of the British Empire.",
+"new": "The rubber tree is native to the Amazon. In 1876 Henry Wickham took about 70,000 of its seeds to Kew Gardens in London, falsely declared to Brazil as academic specimens.",
+"why": "agrees with the Wickham card: 1876, declared but falsely",
+"src": [
+"https://en.wikipedia.org/wiki/Henry_Wickham_(explorer)"
+]
+},
+{
+"id": "plants-changed-history",
+"card": null,
+"field": "quiz",
+"old": [
+"How many rubber seeds did Henry Wickham smuggle to Kew?",
+"About 70,000",
+"About 700",
+"About 7 million"
+],
+"new": [
+"How many rubber seeds did Henry Wickham take to Kew?",
+"About 70,000",
+"About 700",
+"About 7 million"
+],
+"why": "agrees with the card",
+"src": [
+"https://en.wikipedia.org/wiki/Henry_Wickham_(explorer)"
+]
 }
 ]
