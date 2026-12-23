@@ -2437,5 +2437,126 @@
 "src": [
 "https://en.wikipedia.org/wiki/Alexei_Stakhanov"
 ]
+},
+{
+"id": "stalingrad-city",
+"card": 3,
+"field": "title",
+"old": "The sniper and the duel",
+"new": "Did the snipers' duel ever happen?",
+"why": "The title presented the duel as an event; historians doubt it.",
+"src": [
+"https://en.wikipedia.org/wiki/Vasily_Zaitsev_(sniper)"
+]
+},
+{
+"id": "stalingrad-city",
+"card": 3,
+"field": "bottom",
+"old": "The 2001 film Enemy at the Gates shows him duelling a German sniper instructor, Major König. The account of that three-day duel comes from Zaitsev's own memoirs.",
+"new": "The 2001 film Enemy at the Gates shows him duelling a German sniper instructor. The story comes from Zaitsev's memoirs. Historian Antony Beevor says Russian archives contradict it and calls it propaganda.",
+"why": "The card gave the source of the duel but not that Beevor found the archives contradict it.",
+"src": [
+"https://en.wikipedia.org/wiki/Vasily_Zaitsev_(sniper)"
+]
+},
+{
+"id": "d-day-details",
+"card": 2,
+"field": "bottom",
+"old": "The one off Omaha Beach was destroyed sooner than expected. The one off Gold Beach, known as Port Winston, was damaged by a storm but worked for ten months.",
+"new": "The one off Omaha Beach was wrecked by a storm that began on 19 June, before it was finished, and was abandoned. The one off Gold Beach, known as Port Winston, worked for ten months.",
+"why": "'Destroyed sooner than expected' hid the cause: the storm of 19 June wrecked the unfinished Omaha harbour.",
+"src": [
+"https://en.wikipedia.org/wiki/Mulberry_harbours"
+]
+},
+{
+"id": "kamikaze",
+"card": 2,
+"field": "top",
+"old": "Vice Admiral Takijirō Ōnishi planned the first kamikaze attack, flown in the Philippines in October 1944. He came to be known as the father of the kamikaze.",
+"new": "Vice Admiral Takijirō Ōnishi launched the kamikaze attacks in the Philippines in October 1944 and became known as their father. The idea was older, and at first he had called it heresy.",
+"why": "The idea predated Ōnishi, who had opposed it at first.",
+"src": [
+"https://en.wikipedia.org/wiki/Takijir%C5%8D_%C5%8Cnishi"
+]
+},
+{
+"id": "verdun",
+"card": 3,
+"field": "top",
+"old": "A single road, 72 kilometres long, kept Verdun supplied. From March 1916 a truck passed along it every 14 seconds, day and night. Horses and marching men were ordered off it.",
+"new": "One road, 72 kilometres long, and a narrow railway beside it kept Verdun supplied. From March 1916 a truck passed along it every 14 seconds, day and night. Horses and marching men were ordered off it.",
+"why": "A narrow-gauge railway also carried a large daily tonnage, so not 'a single road'.",
+"src": [
+"https://en.wikipedia.org/wiki/Voie_Sacr%C3%A9e"
+]
+},
+{
+"id": "slave-revolts",
+"card": 2,
+"field": "bottom",
+"old": "Spanish troops attacked in 1609 and could not win outright. A treaty in 1618 recognised a free, self-ruled town. In 1932 it was renamed Yanga.",
+"new": "Spanish troops attacked in 1609 and could not win outright. A treaty, usually dated to 1618, recognised a free, self-ruled town. In 1932 it was renamed Yanga.",
+"why": "The treaty date is disputed: the source gives a range from 1618 to 1641.",
+"src": [
+"https://en.wikipedia.org/wiki/Gaspar_Yanga"
+]
+},
+{
+"id": "slave-revolts",
+"card": 5,
+"field": "bottom",
+"old": "The rising lasted eleven days and about 500 rebels were killed. It played a major part in ending slavery across the British Empire.",
+"new": "The rising lasted eleven days. About 500 rebels died, most of them executed afterwards. It played a major part in ending slavery across the British Empire.",
+"why": "About 207 died in the revolt itself; 310 to 340 were executed after it.",
+"src": [
+"https://en.wikipedia.org/wiki/Baptist_War"
+]
+},
+{
+"id": "brands-strange-origins",
+"card": 6,
+"field": "bottom",
+"old": "He went to see Enzo Ferrari about it and was dismissed as a mere tractor manufacturer. In 1963 he founded his own sports car company.",
+"new": "He went to see Enzo Ferrari about it and was brushed off. In 1963 he founded his own sports car company.",
+"why": "The source says only that Ferrari dismissed him; the tractor remark is not supported there.",
+"src": [
+"https://en.wikipedia.org/wiki/Ferruccio_Lamborghini"
+]
+},
+{
+"id": "wonder-weapons",
+"card": 6,
+"field": "bottom",
+"old": "Its rocket ran for seven and a half minutes at most. After landing on a skid it could not move, and Allied fighters strafed it. It shot down very few aircraft for the ten that were lost.",
+"new": "Its rocket ran for seven and a half minutes at most. After landing on a skid it could not move, and Allied fighters strafed it. It is credited with 9 to 18 Allied aircraft, for ten lost.",
+"why": "The source credits it with 9 to 18 victories against 10 losses.",
+"src": [
+"https://en.wikipedia.org/wiki/Messerschmitt_Me_163_Komet"
+]
+},
+{
+"id": "kursk-1943",
+"card": 3,
+"field": "top",
+"old": "Konstantin Rokossovsky was arrested in Stalin's purge of 1937 and branded a traitor. He was tortured, with teeth pulled, fingers broken and mock executions.",
+"new": "Konstantin Rokossovsky was arrested in Stalin's purge of 1937 and branded a traitor. He was beaten, and later accounts tell of pulled teeth, broken fingers and mock executions.",
+"why": "A cellmate confirms beatings; the details come from relatives and later writers.",
+"src": [
+"https://en.wikipedia.org/wiki/Konstantin_Rokossovsky"
+]
+},
+{
+"id": "ww2-snipers",
+"card": 1,
+"field": "top",
+"old": "Simo Häyhä, a Finnish sniper, is believed to have killed more than 500 Soviet soldiers in the Winter War of 1939 to 1940. He wore all white and preferred plain iron sights to a telescope.",
+"new": "Simo Häyhä, a Finnish sniper, is believed to have killed more than 500 Soviet soldiers in the Winter War, though one historian says only over 200. He wore all white and preferred iron sights to a telescope.",
+"why": "The 500 figure is disputed: the National Biography of Finland estimates more than two hundred.",
+"src": [
+"https://en.wikipedia.org/wiki/Simo_H%C3%A4yh%C3%A4"
+]
 }
 ]

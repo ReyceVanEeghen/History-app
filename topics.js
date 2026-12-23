@@ -7233,7 +7233,7 @@ window.TOPICS = [
         "In 1948 they went their separate ways. Adi founded Adidas and Rudolf founded Puma. When Adi died in 1978, Adidas had 17 factories."),
       card("Ferruccio Lamborghini", "Lamborghini made tractors first",
         "Ferruccio Lamborghini, born to grape farmers, built up a tractor business in Italy from 1948. He owned a Ferrari, and its clutch kept giving him trouble.",
-        "He went to see Enzo Ferrari about it and was dismissed as a mere tractor manufacturer. In 1963 he founded his own sports car company.")
+        "He went to see Enzo Ferrari about it and was brushed off. In 1963 he founded his own sports car company.")
     ] },
 
   { id: "slave-revolts", title: "Revolts against slavery", era: "Across the ages", theme: "Heroes",
@@ -7244,7 +7244,7 @@ window.TOPICS = [
         "Freed slaves and free men joined them, and the revolt lasted until 883. It cost tens of thousands of lives."),
       card("Gaspar Yanga", "A free town won from Spain",
         "Around 1570 Gaspar Yanga escaped from a sugar plantation in Mexico and led a community of fugitives in the highlands near Veracruz. It was left alone for 30 years.",
-        "Spanish troops attacked in 1609 and could not win outright. A treaty in 1618 recognised a free, self-ruled town. In 1932 it was renamed Yanga."),
+        "Spanish troops attacked in 1609 and could not win outright. A treaty, usually dated to 1618, recognised a free, self-ruled town. In 1932 it was renamed Yanga."),
       card("1811 German Coast uprising", "The largest slave revolt in US history",
         "In January 1811 enslaved people from plantations near New Orleans marched some 20 miles towards the city, armed mostly with improvised weapons. Accounts put their number at 200 to 500.",
         "They killed two white people. Fighting with militia and soldiers, and the executions that followed, left 95 of the rebels dead."),
@@ -7253,7 +7253,7 @@ window.TOPICS = [
         "In retaliation soldiers and mobs killed as many as 120 Black people, many of whom had taken no part. Turner was captured in October and executed in November."),
       card("Baptist War", "A planned strike that became a rising",
         "On 25 December 1831 up to 60,000 of Jamaica's 300,000 slaves rose, led by the Baptist deacon Samuel Sharpe. The original plan had been a peaceful general strike.",
-        "The rising lasted eleven days and about 500 rebels were killed. It played a major part in ending slavery across the British Empire."),
+        "The rising lasted eleven days. About 500 rebels died, most of them executed afterwards. It played a major part in ending slavery across the British Empire."),
       card("Creole mutiny", "The ship that reached free soil",
         "In November 1841 enslaved people being shipped along the American coast, led by Madison Washington, seized the brig Creole. It reached Nassau in the British Bahamas with 128 of them aboard.",
         "Slavery had been abolished there, and officials ruled that those who chose to stay were free. It has been called the most successful slave revolt in US history.")
@@ -7337,9 +7337,9 @@ window.TOPICS = [
       card("Friedrich Paulus", "He had never led more than a battalion",
         "Friedrich Paulus was a staff officer who had helped plan the invasion of the Soviet Union. Before he got the 6th Army in 1942 he had never commanded anything larger than a battalion.",
         "Surrounded at Stalingrad, he was forbidden by Hitler to break out or give in. He surrendered on 31 January 1943. Most of the 265,000-strong force was killed or captured."),
-      card("Vasily Zaitsev (sniper)", "The sniper and the duel",
+      card("Vasily Zaitsev (sniper)", "Did the snipers' duel ever happen?",
         "The Soviet sniper Vasily Zaitsev is credited with killing 265 enemy soldiers at Stalingrad between 22 September and 17 December 1942.",
-        "The 2001 film Enemy at the Gates shows him duelling a German sniper instructor, Major König. The account of that three-day duel comes from Zaitsev's own memoirs."),
+        "The 2001 film Enemy at the Gates shows him duelling a German sniper instructor. The story comes from Zaitsev's memoirs. Historian Antony Beevor says Russian archives contradict it and calls it propaganda."),
       card("Stalingrad Madonna", "A Madonna drawn on a Russian map",
         "At Christmas 1942 Kurt Reuber, a German army doctor and pastor trapped at Stalingrad, drew a mother and child in charcoal on a Russian map and hung it in his bunker.",
         "It left on the last transport plane out. Reuber died a prisoner in 1944. The drawing hangs in a Berlin church, with copies in Coventry and Volgograd."),
@@ -7361,7 +7361,7 @@ window.TOPICS = [
         "The Panther was Germany's answer to the T-34. It was rushed into battle at Kursk with many technical faults still unsolved.",
         "Later it proved a strong design, with a harder-hitting gun than the Tiger at a far lower cost. It never fully replaced the older tanks it was meant to."),
       card("Konstantin Rokossovsky", "Tortured by Stalin, then given an army",
-        "Konstantin Rokossovsky was arrested in Stalin's purge of 1937 and branded a traitor. He was tortured, with teeth pulled, fingers broken and mock executions.",
+        "Konstantin Rokossovsky was arrested in Stalin's purge of 1937 and branded a traitor. He was beaten, and later accounts tell of pulled teeth, broken fingers and mock executions.",
         "Freed in 1940, he went back to command. He played a vital part at Kursk, became a Marshal of the Soviet Union and later served as Poland's defence minister."),
       card("Pavel Rotmistrov", "Tanks at a hundred metres",
         "On 12 July 1943 Pavel Rotmistrov sent the 5th Guards Tank Army straight at German armour near Prokhorovka, closing to 100 or 200 metres to cancel out the better German guns.",
@@ -7382,7 +7382,7 @@ window.TOPICS = [
         "At least 749 American servicemen died. With the invasion weeks away the disaster was kept secret, and little was reported about it afterwards."),
       card("Mulberry harbours", "They brought their own harbours",
         "The Allies built two floating harbours in secret in under a year. Within hours of the landings the pieces were being towed across the Channel, with old ships to sink as breakwaters.",
-        "The one off Omaha Beach was destroyed sooner than expected. The one off Gold Beach, known as Port Winston, was damaged by a storm but worked for ten months."),
+        "The one off Omaha Beach was wrecked by a storm that began on 19 June, before it was finished, and was abandoned. The one off Gold Beach, known as Port Winston, worked for ten months."),
       card("Hobart's Funnies", "Tanks that swam and tanks with chains",
         "After the failed raid on Dieppe, Britain built special tanks for the beaches. Some could swim ashore. The Crab spun a drum of weighted chains to set off mines in its path.",
         "They were nicknamed Hobart's Funnies after their commander, Major-General Percy Hobart. They are the forerunners of the modern combat engineering vehicle."),
@@ -7565,7 +7565,7 @@ window.TOPICS = [
         "Kamikaze means divine wind. The word had long been used for the typhoons that scattered the Mongol fleets invading Japan in 1274 and 1281.",
         "About 3,800 kamikaze pilots died in the closing stages of the war. Their attacks killed more than 7,000 Allied naval personnel. About 19 per cent of attacks succeeded."),
       card("Takijirō Ōnishi", "The admiral who apologised",
-        "Vice Admiral Takijirō Ōnishi planned the first kamikaze attack, flown in the Philippines in October 1944. He came to be known as the father of the kamikaze.",
+        "Vice Admiral Takijirō Ōnishi launched the kamikaze attacks in the Philippines in October 1944 and became known as their father. The idea was older, and at first he had called it heresy.",
         "He killed himself on 16 August 1945, the day after Japan's surrender was announced. His note apologised to the roughly 4,000 pilots he had sent to their deaths."),
       card("Yukio Seki", "He did not want to go",
         "Lieutenant Yukio Seki, 23, had been married less than five months when he was asked to lead a suicide squadron. He is said to have thought for ten seconds, then accepted.",
@@ -7677,7 +7677,7 @@ window.TOPICS = [
     intro: "A Finn dressed in white, a rifle designed in 1891, and a school that trained a thousand women.",
     cards: [
       card("Simo Häyhä", "The White Death",
-        "Simo Häyhä, a Finnish sniper, is believed to have killed more than 500 Soviet soldiers in the Winter War of 1939 to 1940. He wore all white and preferred plain iron sights to a telescope.",
+        "Simo Häyhä, a Finnish sniper, is believed to have killed more than 500 Soviet soldiers in the Winter War, though one historian says only over 200. He wore all white and preferred iron sights to a telescope.",
         "In March 1940 a bullet shattered his jaw and he was taken for dead. He lived until 2002, aged 96. His own war memoir, hidden for decades, was found in 2017."),
       card("Mosin–Nagant", "A rifle from 1891",
         "Häyhä's rifle was a Finnish-made version of a Russian design from 1891, the five-shot, bolt-action Mosin-Nagant. The Soviet army he faced used the same design.",
@@ -7716,7 +7716,7 @@ window.TOPICS = [
         "Built to smash France's Maginot Line, it was not ready in time. At Sevastopol 4,000 men needed five weeks to set it up. It fired 47 rounds and wore out its barrel."),
       card("Messerschmitt Me 163 Komet", "The rocket fighter",
         "The Me 163 Komet is the only rocket-powered fighter ever to go into service. It was also the first piloted aircraft to pass 1,000 kilometres per hour in level flight.",
-        "Its rocket ran for seven and a half minutes at most. After landing on a skid it could not move, and Allied fighters strafed it. It shot down very few aircraft for the ten that were lost.")
+        "Its rocket ran for seven and a half minutes at most. After landing on a skid it could not move, and Allied fighters strafed it. It is credited with 9 to 18 Allied aircraft, for ten lost.")
     ] },
 
   { id: "bletchley", title: "The codebreakers of Bletchley Park", era: "World War II", theme: "Spies",
@@ -7752,7 +7752,7 @@ window.TOPICS = [
         "Émile Driant wrote novels about future wars with Germany. As a member of parliament in 1915 he warned that guns were being taken out of Verdun's forts. The army's chief denied any danger.",
         "When the attack came on 21 February 1916, Driant and his 1,200 men held a wood until the next afternoon. He was killed as they pulled back."),
       card("Voie Sacrée", "One truck every 14 seconds",
-        "A single road, 72 kilometres long, kept Verdun supplied. From March 1916 a truck passed along it every 14 seconds, day and night. Horses and marching men were ordered off it.",
+        "One road, 72 kilometres long, and a narrow railway beside it kept Verdun supplied. From March 1916 a truck passed along it every 14 seconds, day and night. Horses and marching men were ordered off it.",
         "Any truck that broke down was moved straight to the roadside. The French named it the Sacred Way. It is now numbered RD1916."),
       card("Fort Vaux", "This is my last pigeon",
         "In June 1916 Major Raynal's garrison fought German troops inside the corridors of Fort Vaux with grenades and bayonets. His final message out read: 'This is my last pigeon.'",
