@@ -607,5 +607,15 @@ window.QUIZ = {
   "pirate-ship-rules": ["What did a red flag mean when pirates raised it?", "No mercy would be shown", "The ship had plague", "They wanted to trade"],
   "henry-every": ["What did Emperor Aurangzeb do after the Ganj-i-Sawai was robbed?", "He shut English trading posts", "He sent a fleet to London", "He paid a ransom"],
   "wokou": ["Who were most of the 'Japanese pirates' of the 1550s?", "Chinese", "Portuguese", "Mongols"],
-  "tortuga-buccaneers": ["Where does the word buccaneer come from?", "A frame for smoking meat", "A type of ship", "A Spanish curse"]
+  "tortuga-buccaneers": ["Where does the word buccaneer come from?", "A frame for smoking meat", "A type of ship", "A Spanish curse"],
+  "oda-nobunaga": ["What did Nobunaga's sister Oichi send him as a secret warning, in the story?", "A bag of beans tied at both ends", "A folding fan with a torn edge", "A sword with no blade"],
+  "toyotomi-hideyoshi": ["How did Hideyoshi attack Takamatsu Castle in 1582?", "He flooded it with a river", "He tunnelled under the keep", "He built a taller castle beside it"],
+  "sekigahara": ["How did Ukita Hideie end up after the battle?", "Exiled to a small island", "Made shogun for a year", "Sent as envoy to Rome"],
+  "miyamoto-musashi": ["What was the Yoshioka family known for besides swords?", "A dark blue dye", "Fine tea bowls", "Paper lanterns"],
+  "william-adams": ["Why do hundreds of people in a Spanish town have the surname Japón?", "Samurai may have settled there", "They sold Japanese silk", "A priest renamed the town"],
+  "samurai-swords-and-armour": ["Where was the famous Honjo Masamune sword last seen?", "At a Tokyo police station", "In a Kyoto temple", "On a ship to London"],
+  "japanese-castles": ["What did a thief steal from the roof of Nagoya Castle in 1937?", "Golden scales", "A bronze bell", "A silk banner"],
+  "edo-city-life": ["How did Edo's fire brigades usually stop a fire?", "By pulling down buildings", "By pumping river water", "By throwing wet sand"],
+  "satsuma-rebellion": ["What stopped the rebels' guns from working at Tabaruzaka?", "Heavy rain", "Fake gunpowder", "Freezing cold"],
+  "yasuke": ["What did Anjiro do that made early Japanese converts think Christianity was Buddhism?", "He used a Buddha's name for God", "He wore a monk's robe", "He preached only in temples"]
 };

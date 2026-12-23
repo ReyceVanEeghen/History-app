@@ -3028,5 +3028,55 @@
   "id": "tortuga-buccaneers",
   "title": "The buccaneers of Tortuga",
   "fact": "An island shaped like a turtle"
+ },
+ {
+  "id": "oda-nobunaga",
+  "title": "Friends and enemies of Oda Nobunaga",
+  "fact": "He took shouting soldiers for drunks"
+ },
+ {
+  "id": "toyotomi-hideyoshi",
+  "title": "Hideyoshi, peasant to ruler of Japan",
+  "fact": "The fort he built in one night"
+ },
+ {
+  "id": "sekigahara",
+  "title": "Six people caught up in Sekigahara",
+  "fact": "The hostage who would not be taken"
+ },
+ {
+  "id": "miyamoto-musashi",
+  "title": "The men who fought Miyamoto Musashi",
+  "fact": "The sword school run by cloth dyers"
+ },
+ {
+  "id": "william-adams",
+  "title": "Shipmates of the first English samurai",
+  "fact": "Five ships left and one arrived"
+ },
+ {
+  "id": "samurai-swords-and-armour",
+  "title": "Samurai weapons with strange histories",
+  "fact": "The sword said to have killed a demon"
+ },
+ {
+  "id": "japanese-castles",
+  "title": "Japanese castles that nearly vanished",
+  "fact": "The mother in the castle wall"
+ },
+ {
+  "id": "edo-city-life",
+  "title": "Famous faces of old Edo",
+  "fact": "Firemen who hardly used water"
+ },
+ {
+  "id": "satsuma-rebellion",
+  "title": "1877, when the samurai rose up",
+  "fact": "The row over Korea that began it"
+ },
+ {
+  "id": "yasuke",
+  "title": "The Jesuits who brought Yasuke to Japan",
+  "fact": "The killer who guided a saint"
  }
 ]
