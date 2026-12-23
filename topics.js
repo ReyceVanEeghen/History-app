@@ -12445,7 +12445,7 @@ window.TOPICS = [
         "The navy refused, so he took command of the Virginia. In her first battle he climbed on deck to fire a rifle at the shore and was shot in the leg. He missed the duel with the Monitor."),
       card("USS Cumberland (1842)", "The wooden ship that hurt her most",
         "On 8 March 1862 the Virginia rammed and sank the Cumberland, a wooden sailing ship. The blow broke the Virginia's iron ram, and she lost two guns in the fight.",
-        "Congress later recognised that the Cumberland had done her more damage than the ironclad Monitor managed in four hours the next day."),
+        "Congress later recognised that the Cumberland had done her more damage than the ironclad Monitor managed in hours of firing the next day."),
       card("USS Monitor", "A cheesebox on a raft",
         "The Monitor had one turning gun turret on a deck almost level with the water. Critics called her a cheesebox on a raft. The builders had to promise a full refund if she failed.",
         "At her launch in January 1862 people had placed bets that she would go straight to the bottom. Five weeks later she fought the Virginia to a draw."),
