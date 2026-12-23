@@ -527,5 +527,15 @@ window.QUIZ = {
   "viking-burials": ["What did DNA show about the famous warrior grave at Birka?", "The dead person was a woman", "The dead person was a child", "The bones came from two men"],
   "viking-daily-life": ["What did a traveller say both men and women wore at Hedeby?", "Eye make-up", "Silver bells", "Fur masks"],
   "cnut-the-great": ["What is the point of the story of Cnut and the tide?", "That a king's power is limited", "That Cnut could command the sea", "That England needed sea walls"],
-  "runes-and-sagas": ["Why did the Codex Regius go home to Iceland by ship?", "Flying was not trusted", "It was too heavy to fly", "The airport was closed"]
+  "runes-and-sagas": ["Why did the Codex Regius go home to Iceland by ship?", "Flying was not trusted", "It was too heavy to fly", "The airport was closed"],
+  "boston-tea-party": ["What earned George Hewes the job of boatswain at the Boston Tea Party?", "His loud whistle", "His years at sea", "His skill with an axe"],
+  "lexington-concord": ["What was the Minute Man statue at Concord cast from?", "Ten Civil War cannons", "British muskets from 1775", "Church bells from Boston"],
+  "declaration-signers": ["Which signer of the Declaration was probably poisoned by a relative?", "George Wythe", "Stephen Hopkins", "Charles Carroll"],
+  "valley-forge": ["When did most of the deaths at Valley Forge happen?", "March to May", "The week of Christmas", "January and February"],
+  "benedict-arnold": ["Where had Major John André hidden the plans of West Point?", "In his stocking", "Inside his hat", "Under his saddle"],
+  "culper-ring": ["When did a historian work out who the spy Samuel Culper Junior was?", "1930", "1783", "1838"],
+  "yorktown": ["Which city raised 500,000 pesos in hours to help pay for the Yorktown campaign?", "Havana", "Madrid", "Philadelphia"],
+  "women-of-the-revolution": ["Why did Deborah Sampson take out the bullet in her leg herself?", "To hide that she was a woman", "No doctor was in camp", "To avoid being sent home early"],
+  "benjamin-franklin": ["Who was Silence Dogood, the widow whose letters amused Boston in 1722?", "Benjamin Franklin, aged 16", "The wife of a Boston printer", "A preacher's daughter from Salem"],
+  "constitution-convention": ["What was Jacob Shallus paid for writing out the US Constitution?", "30 dollars", "300 dollars", "Nothing at all"]
 };

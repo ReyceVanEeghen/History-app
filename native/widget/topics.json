@@ -2628,5 +2628,55 @@
   "id": "runes-and-sagas",
   "title": "Carved in runes, told in sagas",
   "fact": "A father's riddle in 760 runes"
+ },
+ {
+  "id": "boston-tea-party",
+  "title": "Boston tea, before and after the party",
+  "fact": "The governor was in the tea trade"
+ },
+ {
+  "id": "lexington-concord",
+  "title": "One day at Lexington and Concord",
+  "fact": "The captain had five months to live"
+ },
+ {
+  "id": "declaration-signers",
+  "title": "Six men who signed the Declaration",
+  "fact": "A night ride to break a tie"
+ },
+ {
+  "id": "valley-forge",
+  "title": "The six months at Valley Forge",
+  "fact": "Spring killed more men than the snow"
+ },
+ {
+  "id": "benedict-arnold",
+  "title": "The treason of Benedict Arnold",
+  "fact": "His sunken gunboat is in a museum"
+ },
+ {
+  "id": "culper-ring",
+  "title": "Spies in British New York",
+  "fact": "A spy with his own name on him"
+ },
+ {
+  "id": "yorktown",
+  "title": "Behind the surrender at Yorktown",
+  "fact": "Cuba helped to pay for Yorktown"
+ },
+ {
+  "id": "women-of-the-revolution",
+  "title": "Women of the American Revolution",
+  "fact": "The wrong skeleton in her grave"
+ },
+ {
+  "id": "benjamin-franklin",
+  "title": "The hoaxes of Benjamin Franklin",
+  "fact": "The widow who was a boy of 16"
+ },
+ {
+  "id": "constitution-convention",
+  "title": "The summer of the US Constitution",
+  "fact": "The secretary destroyed the papers"
  }
 ]
