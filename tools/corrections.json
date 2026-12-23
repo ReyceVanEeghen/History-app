@@ -5948,5 +5948,134 @@
 "src": [
 "https://en.wikipedia.org/wiki/Bertram_Freeman-Mitford,_1st_Baron_Redesdale"
 ]
+},
+{
+"id": "code-talkers",
+"card": 1,
+"field": "bottom",
+"old": "Choctaw had no term for a machine gun, so the men used little gun shoot fast. Artillery was simply big gun. A captured German officer said the calls had baffled them.",
+"new": "Choctaw had no term for a machine gun, so in training later on the men chose little gun shoot fast. Artillery was simply big gun. A captured German officer said that the messages had baffled his side.",
+"why": "The code words were made up in a training session after the October attack, and the war ended before they could be used in battle. The old text read as if they were used in the fighting.",
+"src": [
+"https://en.wikipedia.org/wiki/Choctaw_code_talkers",
+"https://www.history.com/articles/world-war-is-native-american-code-talkers"
+]
+},
+{
+"id": "code-talkers",
+"card": 6,
+"field": "top",
+"old": "Charles Chibitty was one of 13 Comanche code talkers who landed at Utah Beach on D-Day. His first message, in Comanche, said the fighting was fierce and that they needed help.",
+"new": "Charles Chibitty was one of more than a dozen Comanche code talkers who landed at Utah Beach on D-Day. His first message, in Comanche, said the fighting was fierce and that they needed help.",
+"why": "Sources differ: Wikipedia says 13 landed, the US Army's article says 14.",
+"src": [
+"https://en.wikipedia.org/wiki/Charles_Chibitty",
+"https://www.army.mil/article/90294/charles_chibitty_comanche_code_talker"
+]
+},
+{
+"id": "code-talkers",
+"card": 6,
+"field": "bottom",
+"old": "Several of the Comanche men were wounded, but none was killed. Chibitty, the last of them, died in 2005. Pictured: Comanche code talkers of the 4th Signal Company.",
+"new": "Some of the Comanche men were wounded, but none was killed. Chibitty, the last of them, died in 2005. Pictured: Comanche code talkers of the 4th Signal Company.",
+"why": "Wikipedia says several were wounded, the US Army's article says two.",
+"src": [
+"https://en.wikipedia.org/wiki/Charles_Chibitty",
+"https://www.army.mil/article/90294/charles_chibitty_comanche_code_talker"
+]
+},
+{
+"id": "tuskegee-airmen",
+"card": 5,
+"field": "bottom",
+"old": "Their silver trophy then sat in museum storage for 55 years. It went on show in 2004. A plaque at the base followed in 2022.",
+"new": "Their silver trophy then sat in museum storage for more than half a century. It is now on show. A plaque at the base followed in 2022.",
+"why": "Sources differ on the date: Wikipedia has the trophy on show in 2004, but CBS News has it found in storage in 2005.",
+"src": [
+"https://en.wikipedia.org/wiki/James_H._Harvey",
+"https://www.cbsnews.com/news/tuskegee-airmen-top-gun-competition-trophy/"
+]
+},
+{
+"id": "iwo-jima-okinawa",
+"card": 2,
+"field": "bottom",
+"old": "The Americans called on him by name to surrender. He did not answer. How he died is not known. Uranus died in Tokyo about a week later.",
+"new": "It is said that the Americans called on him by name to surrender, and that he did not answer. How he died is not known. Uranus died in Tokyo about a week later.",
+"why": "Olympedia treats the surrender appeals as one of many stories in circulation about his last days, so the card should not state them flatly.",
+"src": [
+"https://en.wikipedia.org/wiki/Takeichi_Nishi",
+"https://www.olympedia.org/athletes/12499"
+]
+},
+{
+"id": "iwo-jima-okinawa",
+"card": 5,
+"field": "bottom",
+"old": "One by one he lowered them down the cliff on a rope. He is credited with saving 75 to 100 men. He was the first conscientious objector to receive the Medal of Honor.",
+"new": "One by one he lowered them down the cliff on a rope. He is credited with saving about 75 men. He was the first conscientious objector to receive the Medal of Honor.",
+"why": "The upper figure of 100 could not be found. The National WWII Museum gives 75.",
+"src": [
+"https://en.wikipedia.org/wiki/Desmond_Doss",
+"https://www.nationalww2museum.org/war/articles/private-first-class-desmond-thomas-doss-medal-of-honor"
+]
+},
+{
+"id": "dutch-golden-age",
+"card": 5,
+"field": "top",
+"old": "In June 1667 a Dutch fleet sailed up the River Medway to the English navy's anchorage at Chatham. It burned or captured 13 warships and towed away the flagship, the Royal Charles.",
+"new": "In June 1667 a Dutch fleet sailed up the River Medway to the English navy's anchorage at Chatham. It destroyed 13 ships and carried off two more, among them the flagship, the Royal Charles.",
+"why": "Wikipedia's box gives 13 ships destroyed and 2 captured. The two captured ships were not part of the 13.",
+"src": [
+"https://en.wikipedia.org/wiki/Raid_on_the_Medway"
+]
+},
+{
+"id": "war-in-asia",
+"card": 1,
+"field": "bottom",
+"old": "They copied the shark faces on their fighters from German pilots. Delays meant they first fought only after the US was at war.",
+"new": "They copied the shark faces on their fighters from a photo of a British squadron's plane. The British had taken the idea from the Germans. Delays meant they first fought only after the US was at war.",
+"why": "The pilots saw a photograph of a plane of No. 112 Squadron RAF. It was that squadron which had copied the Germans.",
+"src": [
+"https://en.wikipedia.org/wiki/Flying_Tigers"
+]
+},
+{
+"id": "war-in-asia",
+"card": 3,
+"field": "bottom",
+"old": "More than 90,000 of the civilians and about 12,000 Allied soldiers died building it. Some civilian survivors were still in the camps in 1947.",
+"new": "More than 90,000 of the civilians and about 12,000 Allied soldiers died building it.",
+"why": "The line about survivors still living in the camps in 1947 is marked on Wikipedia as not borne out by its source. Dropped.",
+"src": [
+"https://en.wikipedia.org/wiki/Burma_Railway"
+]
+},
+{
+"id": "assassinations",
+"card": 2,
+"field": "bottom",
+"old": "Gérard was only the second person recorded to kill a head of state with a firearm. The revolt went on, and William's descendants still reign in the Netherlands.",
+"new": "William was shot at his home in Delft. The revolt went on, and his descendants still reign in the Netherlands.",
+"why": "The claim about the second killing with a firearm is marked as unsourced on Wikipedia. Dropped.",
+"src": [
+"https://en.wikipedia.org/wiki/Balthasar_Gérard",
+"https://en.wikipedia.org/wiki/William_the_Silent"
+]
+},
+{
+"id": "siam",
+"card": 5,
+"field": "bottom",
+"old": "She later lectured, campaigned for votes for women and helped found an art college in Nova Scotia.",
+"new": "She later moved to Canada, where in 1887 she helped to found an art school in Nova Scotia. It is now a university.",
+"why": "The passage on her votes for women campaign is marked as unsourced on Wikipedia. The art school of 1887 is stated plainly.",
+"src": [
+"https://en.wikipedia.org/wiki/Anna_Leonowens",
+"https://en.wikipedia.org/wiki/NSCAD_University"
+]
 }
 ]
