@@ -11,7 +11,7 @@ const PHOTO_ROWS = window.PHOTO_DATA;
     return { t: real || key, src: at(w), sm: at(Math.min(w, 330)), w, h, by, lic, page: "https://commons.wikimedia.org/wiki/File:" + name };
   }
 const p=+(new URLSearchParams(location.search).get("p")||1),per=48,all=[],g=document.getElementById("g");
-TOPICS.forEach(t=>t.cards.forEach((c,i)=>all.push([t.id+" "+(i+1),c.wiki])));
+TOPICS.forEach(t=>t.cards.forEach((c,i)=>all.push([t.id+" "+(i+1),c.photo||c.wiki])));
 document.title="Photo check "+p+" of "+Math.ceil(all.length/per);
 all.slice((p-1)*per,p*per).forEach(([n,k])=>{const r=photoRow(k),f=document.createElement("figure"),m=document.createElement("img");m.alt="";
 m.onerror=()=>{f.style.background="#f66"};if(r)m.src=r.sm||r.src;f.append(m,n+" | "+k+(r?"":" (NO PHOTO SAVED)"));g.append(f)});
