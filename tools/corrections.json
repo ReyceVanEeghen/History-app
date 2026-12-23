@@ -1,0 +1,435 @@
+[
+{
+"id": "lost-landmarks",
+"card": 1,
+"field": "title",
+"old": "The densest place there has ever been",
+"new": "One of the most crowded places ever",
+"why": "Superlative not established; the article says one of the most densely populated places",
+"src": [
+"https://en.wikipedia.org/wiki/Kowloon_Walled_City"
+]
+},
+{
+"id": "lost-landmarks",
+"card": 1,
+"field": "bottom",
+"old": "Some 300 towers grew into each other until sunlight never reached the lower alleys. It was torn down in 1993 and 1994. The site is now a park.",
+"new": "Some 300 towers grew into each other until sunlight rarely reached the lower alleys. It was torn down in 1993 and 1994. The site is now a park.",
+"why": "Overstated: near-total lack of sunlight, not none",
+"src": [
+"https://en.wikipedia.org/wiki/Kowloon_Walled_City"
+]
+},
+{
+"id": "lost-landmarks",
+"card": 2,
+"field": "top",
+"old": "In 1962 a rubbish fire in Centralia, Pennsylvania, lit a coal seam under the town. It has been burning ever since.",
+"new": "In 1962 a rubbish fire in Centralia, Pennsylvania, is thought to have lit a coal seam under the town. It has been burning ever since.",
+"why": "The cause is the leading theory but still debated",
+"src": [
+"https://en.wikipedia.org/wiki/Centralia_mine_fire"
+]
+},
+{
+"id": "lost-landmarks",
+"card": null,
+"field": "quiz",
+"old": [
+"What started the fire that still burns under Centralia?",
+"A rubbish fire",
+"A lightning strike",
+"A mine explosion"
+],
+"new": [
+"What is thought to have started the fire that still burns under Centralia?",
+"A rubbish fire",
+"A lightning strike",
+"A mine explosion"
+],
+"why": "Match the hedged card: the cause is debated",
+"src": [
+"https://en.wikipedia.org/wiki/Centralia_mine_fire"
+]
+},
+{
+"id": "lost-landmarks",
+"card": 6,
+"field": "bottom",
+"old": "It burned down in a single night in 1936. The glow could be seen across eight counties.",
+"new": "It was later rebuilt in south London, where it burned down in a single night in 1936. The glow could be seen across eight counties.",
+"why": "Card implied the Hyde Park building burned; it had been moved and rebuilt in 1854",
+"src": [
+"https://en.wikipedia.org/wiki/The_Crystal_Palace"
+]
+},
+{
+"id": "last-of-kind",
+"card": null,
+"field": "intro",
+"old": "Six animals, and the exact moment each one ran out.",
+"new": "Six animals, and how each one ran out.",
+"why": "The exact moment is not known for the sea cow or the wren",
+"src": [
+"https://en.wikipedia.org/wiki/Steller's_sea_cow",
+"https://en.wikipedia.org/wiki/Lyall's_wren"
+]
+},
+{
+"id": "last-of-kind",
+"card": 1,
+"field": "title",
+"old": "Five billion birds, then zero",
+"new": "Billions of birds, then zero",
+"why": "Estimate is around 3 billion, possibly up to 5 billion",
+"src": [
+"https://en.wikipedia.org/wiki/Passenger_pigeon"
+]
+},
+{
+"id": "last-of-kind",
+"card": 2,
+"field": "bottom",
+"old": "The clone was born alive and died within minutes. It is the only animal ever to be brought back from extinction, and the only one to go extinct twice.",
+"new": "The clone was born alive and died within minutes. It was the first animal ever brought back from extinction by cloning, and the only one to go extinct twice.",
+"why": "The source says first by cloning, not the only one ever",
+"src": [
+"https://en.wikipedia.org/wiki/Pyrenean_ibex"
+]
+},
+{
+"id": "last-of-kind",
+"card": 4,
+"field": "top",
+"old": "In 1741 shipwrecked sailors found a sea mammal up to nine metres long, a giant relative of the manatee, grazing on kelp near Alaska.",
+"new": "In 1741 shipwrecked sailors found a sea mammal up to nine metres long, a giant relative of the manatee, grazing on kelp around a remote island in the Bering Sea.",
+"why": "Bering Island lies off Russia's Kamchatka, not near Alaska",
+"src": [
+"https://en.wikipedia.org/wiki/Steller's_sea_cow"
+]
+},
+{
+"id": "greece",
+"card": null,
+"field": "intro",
+"old": "A computer, a steam engine and the size of the Earth, all worked out more than two thousand years ago.",
+"new": "A computer, a steam engine and the size of the Earth, all worked out about two thousand years ago or more.",
+"why": "Hero's steam device dates to the 1st century AD, less than 2,000 years ago",
+"src": [
+"https://en.wikipedia.org/wiki/Aeolipile"
+]
+},
+{
+"id": "greece",
+"card": 3,
+"field": "bottom",
+"old": "His answer was within a few per cent of the real figure. He never left Egypt to do it.",
+"new": "How close he came depends on how long his unit, the stadion, was. He may have been within about 2 per cent, or as much as 15 per cent out.",
+"why": "Accuracy depends on the disputed length of the stadion: error from about -2.4% to 15%",
+"src": [
+"https://en.wikipedia.org/wiki/Earth's_circumference"
+]
+},
+{
+"id": "alexander",
+"card": null,
+"field": "intro",
+"old": "A king at 20, ruler of the known world by 30, dead at 32. Nobody knows where he is buried.",
+"new": "A king at 20, ruler of a vast empire by 30, dead at 32. Nobody knows where he is buried.",
+"why": "He never ruled the known world; the source says one of the largest empires in history",
+"src": [
+"https://en.wikipedia.org/wiki/Alexander_the_Great"
+]
+},
+{
+"id": "pirates",
+"card": null,
+"field": "intro",
+"old": "The most successful pirate in history was a woman, pirates had injury insurance, and almost nobody walked the plank.",
+"new": "One of the most successful pirates in history was a woman, pirates had injury insurance, and almost nobody walked the plank.",
+"why": "Source: most successful female pirate and among the most successful overall",
+"src": [
+"https://en.wikipedia.org/wiki/Zheng_Yi_Sao"
+]
+},
+{
+"id": "pirates",
+"card": 1,
+"field": "title",
+"old": "The most successful pirate was a woman",
+"new": "A woman ran one of the biggest pirate fleets",
+"why": "Superlative overstated, see intro",
+"src": [
+"https://en.wikipedia.org/wiki/Zheng_Yi_Sao"
+]
+},
+{
+"id": "rome-built",
+"card": 1,
+"field": "bottom",
+"old": "Used oil jars could not be cleaned and refilled, so they were smashed. Romans stacked the pieces in neat terraces for well over a century.",
+"new": "Old oil jars were greasy and hard to reuse, so they were smashed. Romans stacked the pieces in neat terraces for well over a century.",
+"why": "Flat 'could not' overstated: the article gives several possible reasons and says it is not certain",
+"src": [
+"https://en.wikipedia.org/wiki/Monte_Testaccio"
+]
+},
+{
+"id": "punic-wars",
+"card": 1,
+"field": "bottom",
+"old": "By his account they built 120 ships in two months, while the crews practised rowing on benches set up on dry land. The war lasted 23 years.",
+"new": "Polybius counts 120 new ships. A later writer, Florus, says a fleet was ready within 60 days. The crews practised rowing on benches set up on dry land. The war lasted 23 years.",
+"why": "The two-month figure is not from Polybius; it comes from later writers such as Florus",
+"src": [
+"https://en.wikipedia.org/wiki/Ships_of_ancient_Rome",
+"https://dcc.dickinson.edu/node/29361"
+]
+},
+{
+"id": "punic-wars",
+"card": 4,
+"field": "title",
+"old": "Rome's worst day",
+"new": "One of Rome's worst days",
+"why": "Source calls it one of the worst defeats in Roman history",
+"src": [
+"https://en.wikipedia.org/wiki/Battle_of_Cannae"
+]
+},
+{
+"id": "animals",
+"card": 2,
+"field": "title",
+"old": "The most decorated dog of the war",
+"new": "Called the most decorated dog of the war",
+"why": "An attributed claim, not an established record",
+"src": [
+"https://en.wikipedia.org/wiki/Sergeant_Stubby"
+]
+},
+{
+"id": "animals",
+"card": 4,
+"field": "bottom",
+"old": "Hachikō went back to the station to wait for him every day for more than nine years, until his own death. A statue of him stands there now.",
+"new": "Hachikō went back to the station to wait for him almost every day for more than nine years, until his own death. A statue of him stands there now.",
+"why": "Source says almost every day",
+"src": [
+"https://en.wikipedia.org/wiki/Hachik%C5%8D"
+]
+},
+{
+"id": "voyages",
+"card": 3,
+"field": "top",
+"old": "The Dutch ship Batavia was wrecked off Australia in 1629. Most of the 300 or so on board reached small islands alive.",
+"new": "The Dutch ship Batavia was wrecked off Australia in 1629. About 300 of the 341 people on board reached small islands alive.",
+"why": "341 were aboard; about 300 is the number who got ashore",
+"src": [
+"https://en.wikipedia.org/wiki/Batavia_(1628_ship)"
+]
+},
+{
+"id": "voyages",
+"card": 6,
+"field": "top",
+"old": "In 1915 Antarctic ice crushed Ernest Shackleton's ship Endurance. His 28 men lived on drifting ice and a barren island for more than a year.",
+"new": "In 1915 Antarctic ice crushed Ernest Shackleton's ship Endurance. The 28 men on board, Shackleton included, then lived on drifting ice and a barren island for months.",
+"why": "28 includes Shackleton; from the crushing (27 October 1915) to rescue (30 August 1916) was ten months",
+"src": [
+"https://en.wikipedia.org/wiki/Endurance_(1912_ship)"
+]
+},
+{
+"id": "vanished-relics",
+"card": null,
+"field": "intro",
+"old": "A whole room, half a billion dollars of paintings and the bones of our ancestors. All gone, and nobody knows where.",
+"new": "A whole room, half a billion dollars of paintings and the bones of early humans. All gone, and nobody knows where.",
+"why": "Peking Man is now seen as an offshoot rather than a direct ancestor",
+"src": [
+"https://en.wikipedia.org/wiki/Peking_Man"
+]
+},
+{
+"id": "vanished-relics",
+"card": 1,
+"field": "bottom",
+"old": "The trail goes cold there in 1944. Nobody has found a trace of it since. The room in the palace today is a copy that took 24 years to make.",
+"new": "There the trail goes cold. One of its stone mosaics turned up in Germany in 1997, but the amber panels are still missing. The room in the palace today is a copy that took 24 years to make.",
+"why": "'Nobody has found a trace' is false: an original mosaic was recovered in 1997; the last record is January 1945, not 1944",
+"src": [
+"https://en.wikipedia.org/wiki/Amber_Room",
+"https://www.gia.edu/articles/winter-2018-history-and-reconstruction-of-amber-room"
+]
+},
+{
+"id": "vanished-relics",
+"card": 5,
+"field": "top",
+"old": "In 1941 scientists in China packed fossils of Peking Man, some of the most important human ancestors ever found, to ship them to safety in the United States.",
+"new": "In 1941 scientists in China packed fossils of Peking Man, some of the most important early human fossils ever found, to ship them to safety in the United States.",
+"why": "Peking Man is now described as an offshoot in human evolution",
+"src": [
+"https://en.wikipedia.org/wiki/Peking_Man"
+]
+},
+{
+"id": "vanished-relics",
+"card": 6,
+"field": "top",
+"old": "In 1907 the jewelled regalia known as the Irish Crown Jewels disappeared from a safe in Dublin Castle, one of the most heavily guarded buildings in Ireland.",
+"new": "In 1907 the jewelled regalia known as the Irish Crown Jewels disappeared from a safe in Dublin Castle, the seat of British government in Ireland.",
+"why": "Guarding superlative not supported by the source",
+"src": [
+"https://en.wikipedia.org/wiki/Irish_Crown_Jewels",
+"https://en.wikipedia.org/wiki/Dublin_Castle"
+]
+},
+{
+"id": "mongols",
+"card": 1,
+"field": "bottom",
+"old": "Genghis Khan founded it in 1206. His whole army is thought to have numbered no more than about 75,000.",
+"new": "Genghis Khan founded it in 1206. He organised his followers into 95 units, each of about a thousand.",
+"why": "75,000 not supported; the 1206 organisation was 95 units of a thousand",
+"src": [
+"https://en.wikipedia.org/wiki/Genghis_Khan"
+]
+},
+{
+"id": "mongols",
+"card": 2,
+"field": "bottom",
+"old": "That points to about 16 million descendants of one male line, around one person in every 200 on Earth. The line is widely attributed to Genghis Khan and his family.",
+"new": "That points to about 16 million men, around one in every 200 men on Earth. The study linked the line to Genghis Khan's family, but later research has questioned that.",
+"why": "0.5% is of the world's men, not of all people; the link to Genghis Khan is an inference that later studies dispute",
+"src": [
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC1180246/",
+"https://en.wikipedia.org/wiki/Genetic_descent_from_Genghis_Khan"
+]
+},
+{
+"id": "mongols",
+"card": 5,
+"field": "top",
+"old": "Kublai Khan sent huge fleets to invade Japan in 1274 and again in 1281. Both times storms wrecked his ships.",
+"new": "Kublai Khan sent huge fleets to invade Japan in 1274 and again in 1281. Both times storms are said to have wrecked his ships, though historians disagree about the first.",
+"why": "The 1274 storm is disputed; the 1281 typhoon is accepted",
+"src": [
+"https://www.nippon.com/en/japan-topics/g01214/",
+"https://en.wikipedia.org/wiki/Mongol_invasions_of_Japan"
+]
+},
+{
+"id": "medicine",
+"card": 1,
+"field": "bottom",
+"old": "He survived, and was talking within minutes. He lived another 12 years. Friends said his personality had changed, and his case reshaped what doctors knew about the brain.",
+"new": "He survived, and was talking within minutes. He lived another 12 years. Friends said his personality had changed, and his case fed the debate about how the brain works.",
+"why": "Overstated: it influenced debate, and accounts of his change are often exaggerated",
+"src": [
+"https://en.wikipedia.org/wiki/Phineas_Gage"
+]
+},
+{
+"id": "unsolved",
+"card": 3,
+"field": "bottom",
+"old": "The houses had been taken down. The only clue was a word carved into a post: CROATOAN.",
+"new": "The houses had been taken down. The only clues were carved in wood: CRO on a tree and CROATOAN, the name of a nearby island, on a post.",
+"why": "There were two carvings, not one",
+"src": [
+"https://en.wikipedia.org/wiki/Roanoke_Colony"
+]
+},
+{
+"id": "ww2-machines",
+"card": 6,
+"field": "top",
+"old": "Japanese officer Hiroo Onoda was sent to a Philippine island in 1944 with orders never to surrender. Nobody told him the war had ended.",
+"new": "Japanese officer Hiroo Onoda was sent to a Philippine island in 1944 with orders never to surrender. In 1945 he saw a leaflet saying the war was over, and took it for a trick.",
+"why": "False: he saw leaflets from October 1945 and did not believe them",
+"src": [
+"https://en.wikipedia.org/wiki/Hiroo_Onoda"
+]
+},
+{
+"id": "ww2-machines",
+"card": 6,
+"field": "bottom",
+"old": "He held out in the jungle for 29 years, dismissing leaflets as tricks. He gave up in 1974 only when his former commander flew in to relieve him of duty.",
+"new": "He held out in the jungle for 29 years, and is said to have killed up to 30 islanders. He gave up in 1974 only when his former commander flew in to relieve him of duty.",
+"why": "Leaflets now in the top text; adds the reported killings the card left out",
+"src": [
+"https://en.wikipedia.org/wiki/Hiroo_Onoda"
+]
+},
+{
+"id": "samurai",
+"card": 2,
+"field": "top",
+"old": "The swordsman Miyamoto Musashi is credited with 62 duels and no defeats. He won his first at about 13.",
+"new": "The swordsman Miyamoto Musashi said he fought more than 60 duels and never lost. He won his first at about 13.",
+"why": "The record is his own uncorroborated claim of more than sixty",
+"src": [
+"https://en.wikipedia.org/wiki/Miyamoto_Musashi"
+]
+},
+{
+"id": "samurai",
+"card": null,
+"field": "quiz",
+"old": [
+"How many duels is Miyamoto Musashi credited with, without a defeat?",
+"62",
+"7",
+"300"
+],
+"new": [
+"How many duels did Miyamoto Musashi say he fought without a defeat?",
+"More than 60",
+"About 7",
+"About 300"
+],
+"why": "Match the corrected card",
+"src": [
+"https://en.wikipedia.org/wiki/Miyamoto_Musashi"
+]
+},
+{
+"id": "napoleonic-wars",
+"card": 4,
+"field": "top",
+"old": "Napoleon's armies were hard to feed, and the French government offered 12,000 francs to anyone who could keep food from spoiling. A Paris confectioner, Nicolas Appert, won it in 1810.",
+"new": "Napoleon's armies were hard to feed. In 1795 the French army had offered 12,000 francs for a way to keep food from spoiling. In 1810 the state paid that sum to a Paris confectioner, Nicolas Appert.",
+"why": "He did not win the prize: the 1810 money was a payment for making his method public",
+"src": [
+"https://en.wikipedia.org/wiki/Nicolas_Appert"
+]
+},
+{
+"id": "crusades",
+"card": 4,
+"field": "title",
+"old": "Monks who invented the bank",
+"new": "Monks who ran an early bank",
+"why": "Source says an early form of banking, not its invention",
+"src": [
+"https://en.wikipedia.org/wiki/Knights_Templar"
+]
+},
+{
+"id": "inventions",
+"card": 6,
+"field": "bottom",
+"old": "That mould gave the world penicillin, the first true antibiotic. It went into mass production in time for the Second World War.",
+"new": "That mould gave the world penicillin, one of the first antibiotics. It went into mass production during the Second World War, in time for D-Day.",
+"why": "Mass production began in 1943, during the war; 'first true antibiotic' not supported by the source",
+"src": [
+"https://en.wikipedia.org/wiki/Penicillin"
+]
+}
+]

@@ -1,13 +1,13 @@
 [
  {
   "id": "time-collisions",
-  "title": "Time is closer than you think",
-  "fact": "Oxford is older than the Aztecs"
+  "title": "Oxford is older than the Aztec capital",
+  "fact": "Oxford is older than the Aztec capital"
  },
  {
   "id": "lost-landmarks",
   "title": "Places wiped off the map",
-  "fact": "The densest place there has ever been"
+  "fact": "One of the most crowded places ever"
  },
  {
   "id": "heists",
@@ -17,11 +17,11 @@
  {
   "id": "last-of-kind",
   "title": "The last of their kind",
-  "fact": "Five billion birds, then zero"
+  "fact": "Billions of birds, then zero"
  },
  {
   "id": "greece",
-  "title": "The Greeks got there first",
+  "title": "A Greek computer from 2,000 years ago",
   "fact": "A computer from a shipwreck"
  },
  {
@@ -31,12 +31,12 @@
  },
  {
   "id": "pirates",
-  "title": "Pirates, the real story",
-  "fact": "The most successful pirate was a woman"
+  "title": "Pirates with injury insurance",
+  "fact": "A woman ran one of the biggest pirate fleets"
  },
  {
   "id": "rome-built",
-  "title": "Rome was stranger than you think",
+  "title": "Fast food on every Roman corner",
   "fact": "A hill made of broken jars"
  },
  {
@@ -71,7 +71,7 @@
  },
  {
   "id": "caesar",
-  "title": "Julius Caesar, the real story",
+  "title": "Julius Caesar, kidnapped by pirates",
   "fact": "He told his kidnappers to ask for more"
  },
  {
@@ -86,17 +86,17 @@
  },
  {
   "id": "napoleon",
-  "title": "Napoleon was not who you think",
+  "title": "Napoleon was not short",
   "fact": "He was barely born French"
  },
  {
   "id": "ww2-machines",
-  "title": "The war that was stranger than fiction",
+  "title": "The dead man who fooled Hitler",
   "fact": "The corpse that fooled Hitler"
  },
  {
   "id": "ww1-front",
-  "title": "The First World War up close",
+  "title": "The pigeon that saved 194 men",
   "fact": "The day the shooting stopped"
  },
  {
@@ -111,7 +111,7 @@
  },
  {
   "id": "medieval",
-  "title": "The Middle Ages were wild",
+  "title": "The year they put a dead pope on trial",
   "fact": "The pope who put a corpse on trial"
  },
  {
@@ -121,12 +121,12 @@
  },
  {
   "id": "vietnam",
-  "title": "The Vietnam War up close",
+  "title": "Vietnam, the war underground",
   "fact": "A battlefield underground"
  },
  {
   "id": "inventions",
-  "title": "Inventions with strange beginnings",
+  "title": "The chainsaw began in surgery",
   "fact": "The chainsaw started as a surgeon's tool"
  },
  {
@@ -136,7 +136,7 @@
  },
  {
   "id": "egypt",
-  "title": "Egypt is older than you can picture",
+  "title": "Mammoths and pyramids at the same time",
   "fact": "Cleopatra is closer to you than to this"
  },
  {
@@ -146,7 +146,7 @@
  },
  {
   "id": "vikings",
-  "title": "The Vikings were not what you think",
+  "title": "Vikings without the horned helmets",
   "fact": "In America, dated to the exact year"
  },
  {
@@ -166,12 +166,12 @@
  },
  {
   "id": "sparta",
-  "title": "Sparta, the real story",
+  "title": "Sparta had two kings at once",
   "fact": "A city with two kings"
  },
  {
   "id": "gladiators",
-  "title": "Gladiators, the real story",
+  "title": "Gladiators ate beans and mostly lived",
   "fact": "Most fights were not to the death"
  },
  {
@@ -226,32 +226,32 @@
  },
  {
   "id": "renaissance-art",
-  "title": "The Renaissance up close",
+  "title": "A dome nobody knew how to build",
   "fact": "He hardly finished anything"
  },
  {
   "id": "american-revolution",
-  "title": "The American Revolution up close",
+  "title": "The Revolution's strangest statue is a boot",
   "fact": "Forty-six tonnes of tea"
  },
  {
   "id": "civil-war",
-  "title": "The Civil War up close",
+  "title": "The man the Civil War followed home",
   "fact": "The first battle killed nobody"
  },
  {
   "id": "wild-west",
-  "title": "The Wild West was not like the films",
+  "title": "The gunfight that missed the O.K. Corral",
   "fact": "Thirty seconds, and not at the corral"
  },
  {
   "id": "french-revolution",
-  "title": "The French Revolution was stranger than that",
+  "title": "Seven prisoners in the Bastille",
   "fact": "Seven prisoners"
  },
  {
   "id": "victorians",
-  "title": "The Victorians were stranger than that",
+  "title": "The wallpaper that poisoned Victorians",
   "fact": "Eight attempts on her life"
  },
  {
@@ -316,7 +316,7 @@
  },
  {
   "id": "china-inventions",
-  "title": "China got there first",
+  "title": "Paper money, centuries before Europe",
   "fact": "Paper"
  },
  {
@@ -336,7 +336,7 @@
  },
  {
   "id": "castles-knights",
-  "title": "Knights and castles, the real version",
+  "title": "The castle taken through the toilet",
   "fact": "The first castles were wood"
  },
  {
@@ -431,7 +431,7 @@
  },
  {
   "id": "greek-thinkers",
-  "title": "The philosophers were odd",
+  "title": "The philosopher who lived in a jar",
   "fact": "The philosopher in the jar"
  },
  {
@@ -441,7 +441,7 @@
  },
  {
   "id": "maya",
-  "title": "The Maya worked it out first",
+  "title": "Zero, the Maya and a hidden city",
   "fact": "They had zero"
  },
  {
@@ -551,27 +551,27 @@
  },
  {
   "id": "ancient-india",
-  "title": "India got there first",
+  "title": "The iron pillar that will not rust",
   "fact": "Drains, 4,500 years ago"
  },
  {
   "id": "money",
-  "title": "Money was always strange",
+  "title": "Stone coins too heavy to move",
   "fact": "The first coins"
  },
  {
   "id": "olympics-weird",
-  "title": "The Olympics used to be weird",
+  "title": "The Olympic marathon won by car",
   "fact": "The first marathon"
  },
  {
   "id": "food",
-  "title": "Food had a strange past",
+  "title": "When carrots were purple",
   "fact": "Carrots were not orange"
  },
  {
   "id": "korea",
-  "title": "Korea did it first",
+  "title": "The king who invented an alphabet",
   "fact": "An observatory from the 600s"
  },
  {
@@ -1566,7 +1566,7 @@
  },
  {
   "id": "brands-strange-origins",
-  "title": "Brands with strange beginnings",
+  "title": "The tractor maker's grudge",
   "fact": "Why the Michelin Man is white"
  },
  {
@@ -1646,7 +1646,7 @@
  },
  {
   "id": "pearl-harbor",
-  "title": "Pearl Harbor up close",
+  "title": "The radar warning at Pearl Harbor",
   "fact": "America fired first"
  },
  {
@@ -1991,7 +1991,7 @@
  },
  {
   "id": "tokugawa-shoguns",
-  "title": "The Tokugawa shoguns up close",
+  "title": "The shogun who protected dogs",
   "fact": "A shrine for the first shogun"
  },
  {
@@ -2011,7 +2011,7 @@
  },
  {
   "id": "opium-wars",
-  "title": "The Opium Wars up close",
+  "title": "The Opium Wars and a looted dog",
   "fact": "The richest man in the world lived in Canton"
  },
  {
@@ -2236,7 +2236,7 @@
  },
  {
   "id": "peter-the-great",
-  "title": "Peter the Great up close",
+  "title": "Peter the Great and his drinking club",
   "fact": "The little boat that started a navy"
  },
  {
@@ -2336,7 +2336,7 @@
  },
  {
   "id": "beds-and-sleep",
-  "title": "Beds were stranger than you think",
+  "title": "The bed with a fire inside",
   "fact": "A mattress 77,000 years old"
  },
  {
@@ -2576,7 +2576,57 @@
  },
  {
   "id": "shakespeare-stage",
-  "title": "Shakespeare's theatre up close",
+  "title": "The cannon that burned down the Globe",
   "fact": "The Globe was built from another theatre"
+ },
+ {
+  "id": "viking-longships",
+  "title": "Longships raised from mud and clay",
+  "fact": "A tall man, his ship and a peacock"
+ },
+ {
+  "id": "great-heathen-army",
+  "title": "On the trail of the Great Heathen Army",
+  "fact": "A king, a snake pit and two endings"
+ },
+ {
+  "id": "harald-hardrada",
+  "title": "Harald Hardrada, soldier of fortune",
+  "fact": "Wounded at fifteen beside his brother"
+ },
+ {
+  "id": "leif-erikson-vinland",
+  "title": "Vinland, its settlers and its fakes",
+  "fact": "He saw America and did not stop"
+ },
+ {
+  "id": "varangian-guard",
+  "title": "Axes for hire in Constantinople",
+  "fact": "Six thousand warriors for a bride"
+ },
+ {
+  "id": "norse-gods",
+  "title": "Tales the Norse told of their gods",
+  "fact": "Odin's name on a disc of gold"
+ },
+ {
+  "id": "viking-burials",
+  "title": "How the Vikings buried their dead",
+  "fact": "Four brothers in a beached warship"
+ },
+ {
+  "id": "viking-daily-life",
+  "title": "An ordinary day in the Viking world",
+  "fact": "A chieftain's house 83 metres long"
+ },
+ {
+  "id": "cnut-the-great",
+  "title": "Cnut and the taking of England",
+  "fact": "The killings of 13 November 1002"
+ },
+ {
+  "id": "runes-and-sagas",
+  "title": "Carved in runes, told in sagas",
+  "fact": "A father's riddle in 760 runes"
  }
 ]

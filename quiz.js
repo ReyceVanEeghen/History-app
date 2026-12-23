@@ -3,7 +3,7 @@
 // Order: the question, the right answer, then two wrong ones. The app shuffles the three answers.
 window.QUIZ = {
   "time-collisions": ["What did Nintendo make when it was founded in 1889?", "Playing cards", "Wooden toys", "Music boxes"],
-  "lost-landmarks": ["What started the fire that still burns under Centralia?", "A rubbish fire", "A lightning strike", "A mine explosion"],
+  "lost-landmarks": ["What is thought to have started the fire that still burns under Centralia?", "A rubbish fire", "A lightning strike", "A mine explosion"],
   "heists": ["Who lifted the Mona Lisa off the wall in 1911?", "A former Louvre worker", "A rival museum's director", "A travelling magician"],
   "last-of-kind": ["How long after the thylacine won legal protection did the last known one die?", "59 days", "5 years", "20 years"],
   "greece": ["What did Eratosthenes work out from the length of two shadows?", "The size of the Earth", "The distance to the Moon", "The length of a year"],
@@ -22,7 +22,7 @@ window.QUIZ = {
   "napoleon": ["How tall was Napoleon for a Frenchman of his day?", "Average or a little above", "Unusually short", "Unusually tall"],
   "ww2-machines": ["How did Polish soldiers get their bear onto a ship to Italy?", "They gave him a rank, a number and a paybook", "They hid him in a supply crate", "They said he was a large dog"],
   "ww1-front": ["How many casualties did the British Army suffer on the first day of the Somme?", "57,470", "5,740", "574,000"],
-  "samurai": ["How many duels is Miyamoto Musashi credited with, without a defeat?", "62", "7", "300"],
+  "samurai": ["How many duels did Miyamoto Musashi say he fought without a defeat?", "More than 60", "About 7", "About 300"],
   "napoleonic-wars": ["How many ships did Nelson's fleet lose at Trafalgar?", "None", "Nine", "Half of them"],
   "medieval": ["The story goes that a battle in 1325 with about 2,000 dead began with what?", "A stolen bucket", "A stolen horse", "An insulted bride"],
   "crusades": ["Which city did the Fourth Crusade attack, never reaching the Holy Land?", "Constantinople", "Cairo", "Venice"],
@@ -517,5 +517,15 @@ window.QUIZ = {
   "odd-museums": ["Why did Sir John Soane have his museum set up by Act of Parliament?", "To disinherit his son", "To avoid paying tax", "To outdo the British Museum"],
   "libraries": ["What protects the books of the Joanina Library in Portugal from insects?", "A colony of bats", "A team of cats", "Sheets of cedar wood"],
   "word-origins": ["What did OK originally stand for?", "Oll korrect", "Old Kinderhook only", "Order known"],
-  "shakespeare-stage": ["What started the fire that destroyed the Globe in 1613?", "A cannon fired as a stage effect", "A candle left in the gallery", "Lightning striking the flagpole"]
+  "shakespeare-stage": ["What started the fire that destroyed the Globe in 1613?", "A cannon fired as a stage effect", "A candle left in the gallery", "Lightning striking the flagpole"],
+  "viking-longships": ["Where was the great warship found in Roskilde Fjord built?", "Near Dublin", "Near Bergen", "Near Stockholm"],
+  "great-heathen-army": ["Why did early tests make some Repton bones look too old?", "The dead had eaten seafood", "The bones had been burnt", "The river had flooded the grave"],
+  "harald-hardrada": ["What was Harald said to be offered in England in 1066?", "Six or seven feet of ground", "The city of York", "A chest of silver"],
+  "leif-erikson-vinland": ["What in the ink showed that the Vinland Map was a fake?", "Titanium", "Gunpowder", "Coal tar"],
+  "varangian-guard": ["What did King Sigurd give the emperor before riding home?", "All of his ships", "His crown jewels", "Half of his kingdom"],
+  "norse-gods": ["Who gave birth to Odin's eight-legged horse?", "Loki", "Freyja", "Frigg"],
+  "viking-burials": ["What did DNA show about the famous warrior grave at Birka?", "The dead person was a woman", "The dead person was a child", "The bones came from two men"],
+  "viking-daily-life": ["What did a traveller say both men and women wore at Hedeby?", "Eye make-up", "Silver bells", "Fur masks"],
+  "cnut-the-great": ["What is the point of the story of Cnut and the tide?", "That a king's power is limited", "That Cnut could command the sea", "That England needed sea walls"],
+  "runes-and-sagas": ["Why did the Codex Regius go home to Iceland by ship?", "Flying was not trusted", "It was too heavy to fly", "The airport was closed"]
 };
