@@ -6602,7 +6602,7 @@ window.TOPICS = [
         "On 24 August 1814 British troops burned the White House and the Capitol. Within hours a violent storm put out the flames. It spun off a tornado that lifted two cannons.",
         "The British held the city for about 26 hours. The raid was partly revenge for American troops burning York, in Canada, the year before."),
       card("Dolley Madison", "Who saved George Washington's portrait",
-        "As the British marched on Washington, Dolley Madison saw to it that the White House portrait of George Washington was saved. She directed Paul Jennings, a man she enslaved, to get it out.",
+        "As the British marched on Washington, Dolley Madison gave orders to save the White House portrait of George Washington. Paul Jennings, a man she enslaved, is said to have helped to get it out.",
         "Jennings later tried to buy his freedom from her. She died in 1849, having spent much of her widowhood in poverty."),
       card("Star-Spangled Banner (flag)", "The flag that became an anthem",
         "The flag over Fort McHenry in September 1814 measured 30 by 42 feet and weighed about 50 pounds. Seeing it still flying after the British attack, Francis Scott Key wrote a poem.",
@@ -6612,7 +6612,7 @@ window.TOPICS = [
         "News of it took about a month to reach America. The treaty began more than two centuries of peace between Britain and the United States."),
       card("Battle of New Orleans", "A battle fought after the peace",
         "On 8 January 1815, 15 days after the treaty was signed, a British army attacked New Orleans. It was beaten in little more than 30 minutes.",
-        "The British lost 2,459 men killed, wounded or missing. The Americans lost 333. Their general, Andrew Jackson, later became president.")
+        "The British lost more than 2,000 men killed, wounded or missing. The Americans lost 71. Their general, Andrew Jackson, later became president.")
     ] },
 
   { id: "portugal-empire", title: "Portugal's empire by sea", era: "The age of exploration", theme: "Explorers",
@@ -6781,7 +6781,7 @@ window.TOPICS = [
     cards: [
       card("Neanderthal 1", "Mistaken for a cave bear",
         "In August 1856 bones turned up in a cave in Germany's Neander Valley. The quarry owner who collected them assumed they belonged to a cave bear.",
-        "They gave the Neanderthals their name. In 2010 their DNA showed they had interbred with modern humans. Most people today carry a few per cent of it."),
+        "They gave the Neanderthals their name. In 2010 DNA showed that Neanderthals had interbred with modern humans. People from outside Africa were found to carry 1 to 4 per cent of it."),
       card("Lucy (hominid)", "Named after a Beatles song",
         "In 1974 a team in Ethiopia found 40 per cent of a skeleton 3.2 million years old. They named her Lucy after 'Lucy in the Sky with Diamonds', played loudly in camp all that evening.",
         "She stood 1.1 metres tall and weighed about 29 kg. Her skull was small like an ape's, but she walked upright."),
@@ -6872,7 +6872,7 @@ window.TOPICS = [
     intro: "A lake under Chinatown, a village under Central Park, and cowboys who rode in front of the trains.",
     cards: [
       card("Collect Pond", "The lake buried under Chinatown",
-        "For about two centuries a freshwater pond in lower Manhattan was New York's main water supply. In 1796 John Fitch tested an early paddle-wheel steamboat on it.",
+        "For about two centuries a freshwater pond in lower Manhattan was New York's main water supply. In 1796 John Fitch is said to have tested an early paddle-wheel steamboat on it.",
         "By 1811 the city had filled it in. A jail known as the Tombs was later built on the spot, and a small park marks it today."),
       card("Five Points, Manhattan", "The slum built on a filled-in lake",
         "Middle-class homes went up on the buried pond, but the landfill was poorly made. The district that grew there, Five Points, became a crowded, disease-ridden slum.",
@@ -6901,7 +6901,7 @@ window.TOPICS = [
         "From 1696 homes in England were taxed by their number of windows. Some owners bricked windows up, and the blank spaces can still be seen on houses of the period.",
         "The tax lasted until 1851. Many people believe the phrase daylight robbery comes from it, but that is only a popular belief."),
       card("Ace of spades", "Why the ace of spades is so fancy",
-        "England taxed playing cards from the 1600s, and the ace of spades came to carry the proof that duty was paid. That is where its ornate design comes from.",
+        "In the 1600s English law made the ace of spades carry its printer's mark. Stamp duty reached playing cards in 1711, and the ace came to show it was paid. That is where its ornate design comes from.",
         "Richard Harding was hanged in 1805 after a conviction over the aces. In 1828 an official ace called Old Frizzle showed a shilling had been paid."),
       card("Top hat", "Death for forging a hat stamp",
         "From 1784 to 1811 Britain taxed men's hats. Every hat needed a revenue stamp pasted inside its lining, at a cost of threepence to two shillings.",
@@ -6925,7 +6925,7 @@ window.TOPICS = [
         "Henry VIII abolished the custom in England in 1542. Mary I revived it in 1553, and Elizabeth I ended it again."),
       card("Chimney sweep", "Boys of four sent up chimneys",
         "In Britain, master sweeps sent small boys up hot flues that could be only 23 centimetres square. Some were as young as four. Many came from workhouses or were orphans.",
-        "In 1875 George Brewster, aged twelve, stuck in a hospital chimney and died. A law passed that year finally stopped the practice."),
+        "In 1875 George Brewster, aged eleven or twelve, stuck in a hospital chimney and died. A law passed that year finally stopped the practice."),
       card("Orphan Train", "200,000 children sent away by train",
         "Between 1854 and 1929 about 200,000 children from crowded cities in the eastern United States were put on trains and sent to foster homes in farm country.",
         "Many were not orphans at all, but children of poor immigrant families. Checks on the new homes were weak, and many children were simply put to work."),
@@ -7045,7 +7045,7 @@ window.TOPICS = [
         "Lenin's preserved body has been on show in Red Square since his death in 1924. In 1941, when Moscow seemed likely to fall, it was evacuated to Tyumen in Siberia.",
         "It came back after the war. From 1953 to 1961 the building was named for both Lenin and Stalin."),
       card("Albert Einstein", "Einstein's brain in 240 pieces",
-        "Einstein, who died in 1955, wanted his ashes scattered in secret. Instead the pathologist Thomas Harvey removed his brain, without permission from him or his family.",
+        "Einstein, who died in 1955, wanted his ashes scattered in secret. Instead the pathologist Thomas Harvey removed his brain, it seems without permission from him or his family.",
         "Einstein's elder son endorsed it afterwards. Harvey cut the brain into about 240 blocks. A Philadelphia museum holds 46 small pieces."),
       card("Eva Perón", "Evita's missing body",
         "Eva Perón died in 1952 and her body was put on display. After a coup in 1955 Argentina's new rulers removed it, and for 16 years its whereabouts were unknown.",

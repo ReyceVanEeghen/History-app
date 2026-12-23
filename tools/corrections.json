@@ -2558,5 +2558,83 @@
 "src": [
 "https://en.wikipedia.org/wiki/Simo_H%C3%A4yh%C3%A4"
 ]
+},
+{
+"id": "war-of-1812",
+"card": 3,
+"field": "top",
+"old": "As the British marched on Washington, Dolley Madison saw to it that the White House portrait of George Washington was saved. She directed Paul Jennings, a man she enslaved, to get it out.",
+"new": "As the British marched on Washington, Dolley Madison gave orders to save the White House portrait of George Washington. Paul Jennings, a man she enslaved, is said to have helped to get it out.",
+"why": "Jennings's part is described as reported or legend, and his own memoir says a French cook and one other person took the painting down.",
+"src": [
+"https://en.wikipedia.org/wiki/Paul_Jennings_(abolitionist)"
+]
+},
+{
+"id": "war-of-1812",
+"card": 6,
+"field": "bottom",
+"old": "The British lost 2,459 men killed, wounded or missing. The Americans lost 333. Their general, Andrew Jackson, later became president.",
+"new": "The British lost more than 2,000 men killed, wounded or missing. The Americans lost 71. Their general, Andrew Jackson, later became president.",
+"why": "2,459 and 333 are totals for the whole campaign, not for the battle of 8 January.",
+"src": [
+"https://en.wikipedia.org/wiki/Battle_of_New_Orleans"
+]
+},
+{
+"id": "human-origins",
+"card": 1,
+"field": "bottom",
+"old": "They gave the Neanderthals their name. In 2010 their DNA showed they had interbred with modern humans. Most people today carry a few per cent of it.",
+"new": "They gave the Neanderthals their name. In 2010 DNA showed that Neanderthals had interbred with modern humans. People from outside Africa were found to carry 1 to 4 per cent of it.",
+"why": "The 2010 finding was about modern people outside Africa, not most people everywhere.",
+"src": [
+"https://en.wikipedia.org/wiki/Neanderthal_genome_project"
+]
+},
+{
+"id": "new-york",
+"card": 1,
+"field": "top",
+"old": "For about two centuries a freshwater pond in lower Manhattan was New York's main water supply. In 1796 John Fitch tested an early paddle-wheel steamboat on it.",
+"new": "For about two centuries a freshwater pond in lower Manhattan was New York's main water supply. In 1796 John Fitch is said to have tested an early paddle-wheel steamboat on it.",
+"why": "The Fitch test is often repeated, but the article notes a park plaque saying no evidence for it has been found.",
+"src": [
+"https://en.wikipedia.org/wiki/Collect_Pond"
+]
+},
+{
+"id": "strange-taxes",
+"card": 3,
+"field": "top",
+"old": "England taxed playing cards from the 1600s, and the ace of spades came to carry the proof that duty was paid. That is where its ornate design comes from.",
+"new": "In the 1600s English law made the ace of spades carry its printer's mark. Stamp duty reached playing cards in 1711, and the ace came to show it was paid. That is where its ornate design comes from.",
+"why": "Stamp duty was extended to cards in 1711. The 1600s laws were about the printer's mark.",
+"src": [
+"https://en.wikipedia.org/wiki/Ace_of_spades"
+]
+},
+{
+"id": "children-in-history",
+"card": 3,
+"field": "bottom",
+"old": "In 1875 George Brewster, aged twelve, stuck in a hospital chimney and died. A law passed that year finally stopped the practice.",
+"new": "In 1875 George Brewster, aged eleven or twelve, stuck in a hospital chimney and died. A law passed that year finally stopped the practice.",
+"why": "Sources differ on his age.",
+"src": [
+"https://en.wikipedia.org/wiki/Chimney_sweep",
+"https://en.wikipedia.org/wiki/Chimney_Sweepers_Act_1875"
+]
+},
+{
+"id": "famous-body-parts",
+"card": 5,
+"field": "top",
+"old": "Einstein, who died in 1955, wanted his ashes scattered in secret. Instead the pathologist Thomas Harvey removed his brain, without permission from him or his family.",
+"new": "Einstein, who died in 1955, wanted his ashes scattered in secret. Instead the pathologist Thomas Harvey removed his brain, it seems without permission from him or his family.",
+"why": "Whether there was consent is a matter of dispute.",
+"src": [
+"https://en.wikipedia.org/wiki/Brain_of_Albert_Einstein"
+]
 }
 ]
