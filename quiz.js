@@ -371,7 +371,7 @@ window.QUIZ = {
   "tut-tomb": ["What did Carter's team use to free Tutankhamun's head from the gold mask?", "Hot knives", "Cold water", "A steam hose"],
   "ramesses-great": ["In which city does one of Ramesses II's Luxor obelisks now stand?", "Paris", "London", "Rome"],
   "hatshepsut": ["What was used to link a mummy from tomb KV60 to Hatshepsut?", "A single tooth", "A gold ring", "A lock of hair"],
-  "amarna": ["Which part of the Nefertiti bust is missing?", "The left eye", "The nose", "The crown"],
+  "amarna": ["What is missing from the Nefertiti bust?", "The inlay of the left eye", "The nose", "The crown"],
   "mummy-makers": ["What was a heart scarab meant to do?", "Keep the heart silent at judgement", "Start the heart beating again", "Frighten off tomb robbers"],
   "valley-kings": ["Who bought the sarcophagus of Seti I after the British Museum turned it down?", "The architect Sir John Soane", "Lord Carnarvon", "Napoleon Bonaparte"],
   "kush": ["How were the horses at the royal cemetery of El-Kurru buried?", "Standing upright", "Lying in stone coffins", "Burned on a pyre"],

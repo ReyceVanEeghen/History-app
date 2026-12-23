@@ -2636,5 +2636,270 @@
 "src": [
 "https://en.wikipedia.org/wiki/Brain_of_Albert_Einstein"
 ]
+},
+{
+"id": "chariot-racing",
+"card": 1,
+"field": "bottom",
+"old": "Hittite spies had fooled him into thinking the enemy was far away. It ended in a draw. The two powers later signed the earliest international peace treaty known.",
+"new": "Hittite spies had fooled him into thinking the enemy was far away. It ended in a draw. About 15 years later the two powers signed one of the oldest peace treaties that survive.",
+"why": "an older treaty, between Ebla and Abarsal, is known",
+"src": [
+"https://en.wikipedia.org/wiki/Egyptian–Hittite_peace_treaty",
+"https://en.wikipedia.org/wiki/Battle_of_Kadesh"
+]
+},
+{
+"id": "chariot-racing",
+"card": 5,
+"field": "bottom",
+"old": "As many as 30,000 people were killed. The empress Theodora refused to flee, saying that royalty is a fine burial shroud. Justinian later rebuilt Hagia Sophia.",
+"new": "As many as 30,000 people were killed. The empress Theodora is said to have refused to flee, quoting a saying that royalty is a fine burial shroud. Justinian later rebuilt Hagia Sophia.",
+"why": "the speech is reported, and the saying was an old one she quoted",
+"src": [
+"https://en.wikipedia.org/wiki/Nika_riots"
+]
+},
+{
+"id": "ramesses-great",
+"card": 1,
+"field": "top",
+"old": "Ramesses called his favourite wife, Nefertari, 'the one for whom the sun shines'. Her tomb was found in 1904. Everything that could be carried had been looted.",
+"new": "Ramesses called his favourite wife, Nefertari, 'the one for whom the sun shines'. Her tomb was found in 1904. Almost everything that could be carried had been looted.",
+"why": "some objects, such as shabti figures, were left",
+"src": [
+"https://en.wikipedia.org/wiki/Tomb_of_Nefertari"
+]
+},
+{
+"id": "hatshepsut",
+"card": 5,
+"field": "top",
+"old": "Tomb KV20 was probably the first royal tomb cut in the Valley of the Kings. It was made for Hatshepsut's father, Thutmose I, and she adapted it to hold them both.",
+"new": "Tomb KV20 was probably the first royal tomb cut in the Valley of the Kings. It is generally thought to have been made for Hatshepsut's father, Thutmose I, and she adapted it to hold them both.",
+"why": "who the tomb was first cut for is disputed",
+"src": [
+"https://en.wikipedia.org/wiki/KV20",
+"https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut"
+]
+},
+{
+"id": "amarna",
+"card": 1,
+"field": "bottom",
+"old": "The left eye is missing. The bust has been kept in a bank cellar and a salt mine. It is now in Berlin, and Egypt has called for its return.",
+"new": "The left eye has no inlay. The bust has been kept in a bank cellar and a salt mine. It is now in Berlin, and Egypt has called for its return.",
+"why": "the eye is there; it lacks the inlay",
+"src": [
+"https://en.wikipedia.org/wiki/Nefertiti_Bust"
+]
+},
+{
+"id": "amarna",
+"card": null,
+"field": "quiz",
+"old": [
+"Which part of the Nefertiti bust is missing?",
+"The left eye",
+"The nose",
+"The crown"
+],
+"new": [
+"What is missing from the Nefertiti bust?",
+"The inlay of the left eye",
+"The nose",
+"The crown"
+],
+"why": "same point as card 1",
+"src": [
+"https://en.wikipedia.org/wiki/Nefertiti_Bust"
+]
+},
+{
+"id": "amarna",
+"card": 4,
+"field": "bottom",
+"old": "It is still debated. Gold bands on Tutankhamun's mummy were first made for her, and one Egyptologist argues the name on his mask was altered from hers.",
+"new": "It is still debated. Gold bands on Tutankhamun's mummy were first made for her. One Egyptologist argues the name on his mask was altered from hers, but a metal expert found no sign of it.",
+"why": "the claim about the mask is disputed",
+"src": [
+"https://en.wikipedia.org/wiki/Mask_of_Tutankhamun"
+]
+},
+{
+"id": "amarna",
+"card": 6,
+"field": "title",
+"old": "Tutankhamun's parents were siblings",
+"new": "Tutankhamun's parents may have been siblings",
+"why": "the reading of the DNA is disputed",
+"src": [
+"https://en.wikipedia.org/wiki/The_Younger_Lady"
+]
+},
+{
+"id": "megaliths",
+"card": 3,
+"field": "title",
+"old": "A settlement of 4,000 next door",
+"new": "Perhaps 4,000 people lived next door",
+"why": "the figure is only a suggestion",
+"src": [
+"https://en.wikipedia.org/wiki/Durrington_Walls"
+]
+},
+{
+"id": "indus-cities",
+"card": 1,
+"field": "title",
+"old": "Dental drilling 9,000 years ago",
+"new": "Dental drilling 7,000 years ago",
+"why": "the graves were redated in 2025",
+"src": [
+"https://en.wikipedia.org/wiki/Mehrgarh"
+]
+},
+{
+"id": "indus-cities",
+"card": 1,
+"field": "top",
+"old": "Mehrgarh in Pakistan was a farming village long before the Indus cities. In its graveyard archaeologists found eleven drilled molars from nine adults, buried 7,500 to 9,000 years ago.",
+"new": "Mehrgarh in Pakistan was a farming village long before the Indus cities. In its graveyard archaeologists found eleven drilled molars from nine adults, first dated to 7,500 to 9,000 years ago.",
+"why": "the graves were redated in 2025",
+"src": [
+"https://en.wikipedia.org/wiki/Mehrgarh"
+]
+},
+{
+"id": "indus-cities",
+"card": 1,
+"field": "bottom",
+"old": "The discovery was announced in 2006. It is evidence of a long tradition of early dentistry among the first farmers of the region.",
+"new": "The find was announced in 2006 as evidence of early dentistry among the first farmers of the region. New dating in 2025 makes the graves younger, from about 5200 BC.",
+"why": "the graves were redated in 2025",
+"src": [
+"https://en.wikipedia.org/wiki/Mehrgarh"
+]
+},
+{
+"id": "indus-cities",
+"card": null,
+"field": "intro",
+"old": "A city dug up for railway ballast, dentistry 9,000 years ago, and a script of five signs at a time.",
+"new": "A city dug up for railway ballast, dentistry 7,000 years ago, and a script of five signs at a time.",
+"why": "the graves were redated in 2025",
+"src": [
+"https://en.wikipedia.org/wiki/Mehrgarh"
+]
+},
+{
+"id": "first-temples",
+"card": 1,
+"field": "bottom",
+"old": "The beer is uncertain. The traces may come from natural fermentation. The same cave holds graves that seem to have been lined with flowering plants.",
+"new": "The beer is uncertain. One critic argues the stone mortars were used to grind barley for bread. The same cave holds graves that seem to have been lined with flowering plants.",
+"why": "the reason given in the card is not in the source",
+"src": [
+"https://en.wikipedia.org/wiki/Raqefet_Cave"
+]
+},
+{
+"id": "delphi-oracle",
+"card": 2,
+"field": "bottom",
+"old": "She spoke in a trance, long put down to vapours rising from the rock. Some researchers suggest ethylene, a gas once used as an anaesthetic.",
+"new": "Later writers say she spoke in a trance caused by vapours from the rock, but scholars disagree. Some researchers suggest ethylene, a gas once used as an anaesthetic.",
+"why": "the trance and vapours are disputed",
+"src": [
+"https://en.wikipedia.org/wiki/Pythia"
+]
+},
+{
+"id": "delphi-oracle",
+"card": null,
+"field": "intro",
+"old": "The centre of the world, a priestess in a trance, and an answer that ruined the richest king alive.",
+"new": "The centre of the world, a priestess said to speak in a trance, and an answer that ruined the richest king alive.",
+"why": "the trance is disputed",
+"src": [
+"https://en.wikipedia.org/wiki/Pythia"
+]
+},
+{
+"id": "delphi-oracle",
+"card": 3,
+"field": "top",
+"old": "Croesus of Lydia, famous for his riches, asked the oracle whether to attack Persia. He was told that if he did, he would destroy a great empire.",
+"new": "Herodotus tells how Croesus of Lydia, famous for his riches, asked the oracle whether to attack Persia. He was told that if he did, he would destroy a great empire. The tale is probably legend.",
+"why": "the source calls the story likely legendary",
+"src": [
+"https://en.wikipedia.org/wiki/Croesus"
+]
+},
+{
+"id": "nero",
+"card": 6,
+"field": "top",
+"old": "Nero killed himself in June 68. From the autumn of 69 impostors began to appear claiming to be him. Most scholars count two or three.",
+"new": "Nero killed himself in June 68. From late 68 or 69 impostors began to appear claiming to be him. Most scholars count two or three.",
+"why": "the source gives both dates",
+"src": [
+"https://en.wikipedia.org/wiki/Pseudo-Nero"
+]
+},
+{
+"id": "marcus-aurelius",
+"card": 5,
+"field": "title",
+"old": "A war story 112 metres long",
+"new": "A war story over 200 metres long",
+"why": "the source gives about 213 metres",
+"src": [
+"https://en.wikipedia.org/wiki/Column_of_Marcus_Aurelius"
+]
+},
+{
+"id": "marcus-aurelius",
+"card": 5,
+"field": "top",
+"old": "A column in Rome tells the story of his wars in a carved band about 112 metres long that winds round it 21 times. It was probably begun after he died.",
+"new": "A column in Rome tells the story of his wars in a carved band about 213 metres long that winds round it 21 times. It was probably begun after he died.",
+"why": "the source gives about 213 metres",
+"src": [
+"https://en.wikipedia.org/wiki/Column_of_Marcus_Aurelius"
+]
+},
+{
+"id": "saladin",
+"card": 6,
+"field": "bottom",
+"old": "The wooden one is said to contain his remains. The marble one came centuries later from the German emperor Wilhelm II.",
+"new": "The wooden one is said to contain his remains. The marble one was given in the late 1800s by the Ottoman sultan Abdulhamid II and later restored by the German emperor Wilhelm II.",
+"why": "the marble tomb was the sultan's gift, not the emperor's",
+"src": [
+"https://en.wikipedia.org/wiki/Mausoleum_of_Saladin"
+]
+},
+{
+"id": "medieval-arms-armour",
+"card": 4,
+"field": "top",
+"old": "The destrier is the best-known warhorse of the Middle Ages. Yet it stood only about 152 to 163 centimetres high, the size and build of an ordinary riding horse today.",
+"new": "The destrier is the best-known warhorse of the Middle Ages. Yet modern studies put it at no more than about 163 centimetres high, roughly the size of an ordinary riding horse today.",
+"why": "the source gives a higher upper limit",
+"src": [
+"https://en.wikipedia.org/wiki/Destrier"
+]
+},
+{
+"id": "medieval-arms-armour",
+"card": 6,
+"field": "bottom",
+"old": "Genuine examples are scarce and the art showing them looks unrealistic. Flails were also hard to control and awkward to use in close ranks.",
+"new": "Later studies showed that it did exist, though it was never common. Flails were hard to control and awkward to use in close ranks.",
+"why": "softened to what the source says",
+"src": [
+"https://en.wikipedia.org/wiki/Flail_(weapon)"
+]
 }
 ]

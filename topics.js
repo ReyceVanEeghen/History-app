@@ -8391,7 +8391,7 @@ window.TOPICS = [
     cards: [
       card("Battle of Kadesh", "The biggest chariot battle ever fought",
         "Around 1274 BC the Egyptian pharaoh Ramesses II fought the Hittites at Kadesh, near today's border of Lebanon and Syria. Between 5,000 and 6,000 chariots are believed to have taken part.",
-        "Hittite spies had fooled him into thinking the enemy was far away. It ended in a draw. The two powers later signed the earliest international peace treaty known."),
+        "Hittite spies had fooled him into thinking the enemy was far away. It ended in a draw. About 15 years later the two powers signed one of the oldest peace treaties that survive."),
       card("Charioteer of Delphi", "Saved by an earthquake",
         "A life-size bronze charioteer was set up at Delphi around 470 BC to mark a victory in the chariot race. An earthquake in 373 BC buried it, which kept it from being looted or destroyed.",
         "It was found in 1896. It is one of the few Greek bronzes to survive with its inlaid glass eyes."),
@@ -8403,7 +8403,7 @@ window.TOPICS = [
         "Nobody recorded how, but a crash is likely. Roman drivers wrapped the reins round their waists and carried a curved knife to cut themselves free."),
       card("Nika riots", "The racing fans who burned a capital",
         "In 532 the racing factions of Constantinople, the Blues and the Greens, turned on the emperor Justinian. In a week nearly half the city was burned or destroyed, including the church of Hagia Sophia.",
-        "As many as 30,000 people were killed. The empress Theodora refused to flee, saying that royalty is a fine burial shroud. Justinian later rebuilt Hagia Sophia."),
+        "As many as 30,000 people were killed. The empress Theodora is said to have refused to flee, quoting a saying that royalty is a fine burial shroud. Justinian later rebuilt Hagia Sophia."),
       card("Horses of Saint Mark", "Four horses, stolen twice",
         "Four ancient metal horses, once part of a monument showing a four-horse chariot, stood at the racetrack of Constantinople. The Venetians took them in 1204 and set them on St Mark's Basilica.",
         "Napoleon carried them off to Paris in 1797. They came back in 1815. Their collars were added to hide where the heads had been cut off for the voyage to Venice.")
@@ -8459,7 +8459,7 @@ window.TOPICS = [
     intro: "A capital that lost its river, a tomb of 130 rooms for his sons, and a statue driven through Cairo upright.",
     cards: [
       card("Tomb of Nefertari", "'The one for whom the sun shines'",
-        "Ramesses called his favourite wife, Nefertari, 'the one for whom the sun shines'. Her tomb was found in 1904. Everything that could be carried had been looted.",
+        "Ramesses called his favourite wife, Nefertari, 'the one for whom the sun shines'. Her tomb was found in 1904. Almost everything that could be carried had been looted.",
         "The walls were the treasure. About two thirds of some 480 square metres of painting survive, in one of the most spectacular tombs in the Valley of the Queens."),
       card("KV5", "A tomb of 130 rooms for his sons",
         "Howard Carter looked into tomb KV5 in 1902, saw a few choked rooms and used it as a dump. In 1995 Kent Weeks dug further and found corridors lined with about 70 chambers.",
@@ -8494,7 +8494,7 @@ window.TOPICS = [
         "Hatshepsut built a shrine at Karnak with walls of red quartzite on a base of black stone. It was later pulled down and its blocks were reused in other buildings.",
         "The blocks came to light again in modern times. In 1997 the Red Chapel was put back together from its original stones."),
       card("KV20", "She moved her father into her tomb",
-        "Tomb KV20 was probably the first royal tomb cut in the Valley of the Kings. It was made for Hatshepsut's father, Thutmose I, and she adapted it to hold them both.",
+        "Tomb KV20 was probably the first royal tomb cut in the Valley of the Kings. It is generally thought to have been made for Hatshepsut's father, Thutmose I, and she adapted it to hold them both.",
         "Its corridors curve round clockwise, which is unusual for the valley. Howard Carter cleared it in 1903 and 1904."),
       card("KV60", "Named by a single tooth",
         "In 1903 Howard Carter found a small tomb, KV60, holding an unnamed woman's mummy. A wooden box marked with Hatshepsut's name, found in another tomb, held a molar with one root missing.",
@@ -8506,7 +8506,7 @@ window.TOPICS = [
     cards: [
       card("Nefertiti Bust", "Found in a sculptor's workshop",
         "In 1912 German archaeologists at Amarna found the painted bust of Nefertiti in the ruined workshop of the sculptor Thutmose. His name was on an ivory horse blinker in the rubbish pit.",
-        "The left eye is missing. The bust has been kept in a bank cellar and a salt mine. It is now in Berlin, and Egypt has called for its return."),
+        "The left eye has no inlay. The bust has been kept in a bank cellar and a salt mine. It is now in Berlin, and Egypt has called for its return."),
       card("Amarna letters", "Kings who wrote to 'my brother'",
         "In 1887 people living near Amarna dug up clay tablets written in cuneiform. About 350 are known. They are the foreign post of Akhenaten and his father.",
         "The great kings of Babylon, Assyria and the Hittites called the pharaoh 'my brother'. Their letters mostly haggle over gifts and royal brides."),
@@ -8515,11 +8515,11 @@ window.TOPICS = [
         "It bears a notable resemblance to Psalm 104 in the Bible. The Aten was drawn as a disc whose rays end in human hands."),
       card("Neferneferuaten", "The woman who ruled near the end",
         "Near the end of the Amarna years Egypt had a female pharaoh called Neferneferuaten. Her titles show she was a woman. Nefertiti is often proposed as the person behind the name.",
-        "It is still debated. Gold bands on Tutankhamun's mummy were first made for her, and one Egyptologist argues the name on his mask was altered from hers."),
+        "It is still debated. Gold bands on Tutankhamun's mummy were first made for her. One Egyptologist argues the name on his mask was altered from hers, but a metal expert found no sign of it."),
       card("KV55", "The coffin with its face torn off",
         "In 1907 a tomb in the Valley of the Kings gave up a royal coffin. Its gold face had been ripped away and the name that identified its owner removed.",
         "Tests published in 2010 suggest the body was a son of Amenhotep III and the father of Tutankhamun. Many take it for Akhenaten. Others dispute that."),
-      card("The Younger Lady", "Tutankhamun's parents were siblings",
+      card("The Younger Lady", "Tutankhamun's parents may have been siblings",
         "A mummy known only as the Younger Lady was found in the Valley of the Kings in 1898. DNA tests identified her as Tutankhamun's mother.",
         "They also showed she was a full sister of her husband, the man in tomb KV55. Some researchers warn that the ancient DNA is too degraded to be certain.")
     ] },
@@ -8602,7 +8602,7 @@ window.TOPICS = [
       card("Altar Stone (Stonehenge)", "The stone nobody can place",
         "The Altar Stone, nearly five metres long, lies at the centre of Stonehenge. It is not local. It was long thought to be Welsh, and a 2024 study pointed to north-east Scotland.",
         "A 2026 study found that origin very unlikely. For now the source is unknown. It may lie elsewhere in Scotland, in northern England or in Ireland."),
-      card("Durrington Walls", "A settlement of 4,000 next door",
+      card("Durrington Walls", "Perhaps 4,000 people lived next door",
         "Two miles from Stonehenge lay a huge settlement at Durrington Walls. It may have had up to 1,000 houses and 4,000 people, perhaps the largest in northern Europe for a time.",
         "It had a circle of timber posts that faced the sunrise at midwinter. The site was lived in for about 500 years."),
       card("Avebury", "The barber under the stone",
@@ -8617,11 +8617,11 @@ window.TOPICS = [
     ] },
 
   { id: "indus-cities", title: "The puzzle of the Indus cities", era: "The first civilisations", theme: "Lost places",
-    intro: "A city dug up for railway ballast, dentistry 9,000 years ago, and a script of five signs at a time.",
+    intro: "A city dug up for railway ballast, dentistry 7,000 years ago, and a script of five signs at a time.",
     cards: [
-      card("Mehrgarh", "Dental drilling 9,000 years ago",
-        "Mehrgarh in Pakistan was a farming village long before the Indus cities. In its graveyard archaeologists found eleven drilled molars from nine adults, buried 7,500 to 9,000 years ago.",
-        "The discovery was announced in 2006. It is evidence of a long tradition of early dentistry among the first farmers of the region."),
+      card("Mehrgarh", "Dental drilling 7,000 years ago",
+        "Mehrgarh in Pakistan was a farming village long before the Indus cities. In its graveyard archaeologists found eleven drilled molars from nine adults, first dated to 7,500 to 9,000 years ago.",
+        "The find was announced in 2006 as evidence of early dentistry among the first farmers of the region. New dating in 2025 makes the graves younger, from about 5200 BC."),
       card("Harappa", "The city that became railway ballast",
         "Harappa was one of the largest Indus cities. One estimate gives it 60,000 to 80,000 people. Its mounds were still in good condition in the 1850s.",
         "Within a few years they were dug up for bricks to lay under the Lahore to Multan railway. The ancient city supplied about 100 miles of track."),
@@ -8644,7 +8644,7 @@ window.TOPICS = [
     cards: [
       card("Raqefet Cave", "Beer and bread before farming",
         "In Raqefet Cave in Israel, hunter-gatherers may have brewed beer about 13,000 years ago. In Jordan, others made a kind of bread 14,400 years ago, 4,000 years before farming.",
-        "The beer is uncertain. The traces may come from natural fermentation. The same cave holds graves that seem to have been lined with flowering plants."),
+        "The beer is uncertain. One critic argues the stone mortars were used to grind barley for bread. The same cave holds graves that seem to have been lined with flowering plants."),
       card("Klaus Schmidt (archaeologist)", "'First came the temple, then the city'",
         "The German archaeologist Klaus Schmidt led the dig at Göbekli Tepe in Turkey from the mid 1990s. He summed up his view in a title: first came the temple, then the city.",
         "He bought a house in nearby Urfa and dug every spring and autumn. He died in 2014 of a heart attack while swimming."),
@@ -8709,16 +8709,16 @@ window.TOPICS = [
     ] },
 
   { id: "delphi-oracle", title: "The oracle at Delphi", era: "Ancient Greece", theme: "Mysteries",
-    intro: "The centre of the world, a priestess in a trance, and an answer that ruined the richest king alive.",
+    intro: "The centre of the world, a priestess said to speak in a trance, and an answer that ruined the richest king alive.",
     cards: [
       card("Omphalos of Delphi", "The navel of the world",
         "In Greek myth Zeus released two eagles from opposite ends of the world. They met above Delphi, so he marked the spot with a stone called the omphalos, the navel.",
         "Greeks treated Delphi as the centre of the world from then on. A marble version of the stone is in the museum there."),
       card("Pythia", "The oracle dressed as a girl",
         "Apollo's priestess at Delphi, the Pythia, was at first a young virgin. The historian Diodorus says the job later went to women of fifty, who still wore a maiden's dress.",
-        "She spoke in a trance, long put down to vapours rising from the rock. Some researchers suggest ethylene, a gas once used as an anaesthetic."),
+        "Later writers say she spoke in a trance caused by vapours from the rock, but scholars disagree. Some researchers suggest ethylene, a gas once used as an anaesthetic."),
       card("Croesus", "The answer that ruined a king",
-        "Croesus of Lydia, famous for his riches, asked the oracle whether to attack Persia. He was told that if he did, he would destroy a great empire.",
+        "Herodotus tells how Croesus of Lydia, famous for his riches, asked the oracle whether to attack Persia. He was told that if he did, he would destroy a great empire. The tale is probably legend.",
         "He attacked. The empire that fell was his own. Cyrus the Great took his capital, Sardis, and Croesus was the last king of Lydia."),
       card("Delphic maxims", "Advice carved at the door",
         "Three sayings were cut at the entrance to Apollo's temple: Know thyself, Nothing in excess, and Surety is ruin. They were said to be the work of the Seven Sages, or of Apollo.",
@@ -8750,7 +8750,7 @@ window.TOPICS = [
         "In AD 67 Nero began a canal through the Isthmus of Corinth. He broke the ground himself with a pickaxe and carried off the first basket of soil.",
         "The digging was done by Jewish prisoners of war and stopped soon after he died. The canal was finally finished in 1893."),
       card("Pseudo-Nero", "The dead emperor kept coming back",
-        "Nero killed himself in June 68. From the autumn of 69 impostors began to appear claiming to be him. Most scholars count two or three.",
+        "Nero killed himself in June 68. From late 68 or 69 impostors began to appear claiming to be him. Most scholars count two or three.",
         "One, Terentius Maximus, performed as a singer. A later one had the backing of the Parthians. Belief that Nero would return lasted for centuries.")
     ] },
 
@@ -8815,8 +8815,8 @@ window.TOPICS = [
       card("Theriac", "The emperor's regular dose",
         "Marcus regularly took theriac, a mixture believed to protect against poisons and cure almost anything. It very often contained opium.",
         "Its name comes from the Greek for wild beasts. One modern historian argues that it really did dull pain and ease coughing."),
-      card("Column of Marcus Aurelius", "A war story 112 metres long",
-        "A column in Rome tells the story of his wars in a carved band about 112 metres long that winds round it 21 times. It was probably begun after he died.",
+      card("Column of Marcus Aurelius", "A war story over 200 metres long",
+        "A column in Rome tells the story of his wars in a carved band about 213 metres long that winds round it 21 times. It was probably begun after he died.",
         "One scene shows the rain miracle, when a god was said to have answered a prayer for the army in enemy country."),
       card("Equestrian statue of Marcus Aurelius", "Saved by mistaken identity",
         "A bronze statue of Marcus on horseback, over four metres tall, still exists in Rome. It is thought to have survived because people took it for Constantine, the Christian emperor.",
@@ -8935,7 +8935,7 @@ window.TOPICS = [
         "He had given his great wealth away. He was a Sunni Muslim of Kurdish origin who had first come to Egypt in 1164 with his uncle."),
       card("Mausoleum of Saladin", "A tomb with two coffins",
         "Saladin's mausoleum stands beside the Umayyad Mosque in Damascus. It was built in 1196, three years after his death, and holds two sarcophagi.",
-        "The wooden one is said to contain his remains. The marble one came centuries later from the German emperor Wilhelm II.")
+        "The wooden one is said to contain his remains. The marble one was given in the late 1800s by the Ottoman sultan Abdulhamid II and later restored by the German emperor Wilhelm II.")
     ] },
 
   { id: "medieval-arms-armour", title: "Swords, mail and myths", era: "The Middle Ages", theme: "Great wars",
@@ -8951,14 +8951,14 @@ window.TOPICS = [
         "Sword cuts were useless against plate armour. German fencing taught the Mordhau, or murder-stroke: grip the blade with both hands and hit the enemy with the pommel or crossguard.",
         "It turned a sword into a hammer or mace. A right-hander usually held the left hand towards the tip."),
       card("Destrier", "The great warhorse was no giant",
-        "The destrier is the best-known warhorse of the Middle Ages. Yet it stood only about 152 to 163 centimetres high, the size and build of an ordinary riding horse today.",
+        "The destrier is the best-known warhorse of the Middle Ages. Yet modern studies put it at no more than about 163 centimetres high, roughly the size of an ordinary riding horse today.",
         "It was also uncommon. Most knights and mounted men-at-arms rode other warhorses, called coursers and rounceys."),
       card("Battle of Visby", "Buried in their armour",
         "In 1361 the army of the Danish king beat the farmers of Gotland near the town of Visby. Many of the dead defenders were buried still in their armour, which was unusual.",
         "The historian John Keegan linked it to the hot weather at the time."),
       card("Flail (weapon)", "The flail that historians doubted",
         "A flail is a striking head swinging from a handle on a chain, strap or hinge. In the 2000s some historians came to doubt that one well-known type had ever existed.",
-        "Genuine examples are scarce and the art showing them looks unrealistic. Flails were also hard to control and awkward to use in close ranks.")
+        "Later studies showed that it did exist, though it was never common. Flails were hard to control and awkward to use in close ranks.")
     ] },
 
   { id: "tournaments-jousting", title: "Tournaments, the sport of knights", era: "The Middle Ages", theme: "Strange but true",
