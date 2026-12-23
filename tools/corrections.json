@@ -5586,5 +5586,172 @@
 "src": [
 "https://en.wikipedia.org/wiki/Frederick_Douglass"
 ]
+},
+{
+"id": "ghost-ships",
+"card": 1,
+"field": "title",
+"old": "A future king logged a sighting",
+"new": "Two princes' log records a sighting",
+"why": "The log cannot be tied to the future George V alone: it was written up from two princes' journals and edited before it was printed.",
+"src": [
+"https://en.wikipedia.org/wiki/Flying_Dutchman"
+]
+},
+{
+"id": "ghost-ships",
+"card": 1,
+"field": "top",
+"old": "The Flying Dutchman is a legendary ghost ship doomed to sail for ever. An account of a voyage by the future King George V records it crossing his ship's bows at 4 a.m. on 11 July 1881.",
+"new": "The Flying Dutchman is a legendary ghost ship doomed to sail for ever. The published log of a voyage by two princes, one the future King George V, has it crossing their bows at 4 a.m. on 11 July 1881.",
+"why": "The log cannot be tied to the future George V alone: it was written up from two princes' journals and edited before it was printed.",
+"src": [
+"https://en.wikipedia.org/wiki/Flying_Dutchman"
+]
+},
+{
+"id": "ghost-ships",
+"card": null,
+"field": "intro",
+"old": "A future king logged the Flying Dutchman, and one empty steamer was seen drifting for 38 years.",
+"new": "A royal log records the Flying Dutchman, and one empty steamer was seen drifting for 38 years.",
+"why": "The log cannot be tied to the future George V alone: it was written up from two princes' journals and edited before it was printed.",
+"src": [
+"https://en.wikipedia.org/wiki/Flying_Dutchman"
+]
+},
+{
+"id": "cossacks",
+"card": 1,
+"field": "top",
+"old": "The Zaporozhian Cossacks lived below the rapids of the River Dnieper, in what is now Ukraine. Their base, the Sich, grew fast in the 1400s as serfs fled there from Polish and Lithuanian rule.",
+"new": "The Zaporozhian Cossacks lived below the rapids of the River Dnieper, in what is now Ukraine. Their base, the Sich, was first built around 1552. Serfs fled there from Polish and Lithuanian rule.",
+"why": "The first Sich was founded about 1552 by Dmytro Vyshnevetsky, so it cannot have grown in the 1400s.",
+"src": [
+"https://www.encyclopediaofukraine.com/pages%5CZ%5CA%5CZaporozhianSich.htm",
+"https://en.wikipedia.org/wiki/Zaporozhian_Sich"
+]
+},
+{
+"id": "court-jesters",
+"card": 1,
+"field": "bottom",
+"old": "The record is the Book of Fees, from the 1200s. Roland may be fictional, but the entry is real.",
+"new": "The record is the Book of Fees, from the 1200s. Roland's manor later passed to his son Hubert.",
+"why": "No source found calls Roland fictional. The records follow his manor down to his son and grandchildren.",
+"src": [
+"https://en.wikipedia.org/wiki/Roland_the_Farter"
+]
+},
+{
+"id": "child-prodigies",
+"card": 2,
+"field": "top",
+"old": "Jean-Philippe Baratier, also born in 1721, was taught by his father. By five he reportedly spoke French, Latin and Dutch and read Greek. At seven he knew all the Psalms by heart.",
+"new": "Jean-Philippe Baratier, also born in 1721, was taught by his father. By five he reportedly spoke French, Latin and German and read Greek. At seven he knew all the Psalms by heart.",
+"why": "German was a home language in the family; 'Dutch' is the old English word for German.",
+"src": [
+"https://en.wikipedia.org/wiki/Jean-Philippe_Baratier"
+]
+},
+{
+"id": "great-rivalries",
+"card": 6,
+"field": "top",
+"old": "In 1971 Joe Frazier became the first boxer to beat Muhammad Ali, in a bout billed as the Fight of the Century. Their third and final meeting was the Thrilla in Manila in 1975.",
+"new": "In 1971 Joe Frazier became the first professional to beat Muhammad Ali, in a bout billed as the Fight of the Century. Their third and final meeting was the Thrilla in Manila in 1975.",
+"why": "Ali had lost several amateur bouts in the 1950s. Frazier gave him his first defeat as a professional.",
+"src": [
+"https://boxrec.com/wiki/index.php/Muhammad_Ali"
+]
+},
+{
+"id": "cats-with-jobs",
+"card": 3,
+"field": "top",
+"old": "Mike kept watch at the gates of the British Museum from about 1908 until his death in January 1929. Time magazine ran two articles about him when he died.",
+"new": "Mike kept watch at the gates of the British Museum from February 1909 until his death in January 1929. Time magazine ran two articles about him when he died.",
+"why": "His tombstone gives February 1909 for the start of his gate duty. In 1908 he was a newly arrived kitten.",
+"src": [
+"https://en.wikipedia.org/wiki/Mike_(cat)"
+]
+},
+{
+"id": "whaling-days",
+"card": 5,
+"field": "top",
+"old": "At Eden in Australia, a pod of orcas led by one called Old Tom herded big whales into Twofold Bay for the human whalers to kill.",
+"new": "At Eden in Australia, a pod of orcas, thought to be led by one called Old Tom, herded big whales into Twofold Bay for the human whalers to kill.",
+"why": "His leadership was a belief and is debated, because orca pods are normally led by a female.",
+"src": [
+"https://en.wikipedia.org/wiki/Old_Tom_(orca)"
+]
+},
+{
+"id": "whaling-days",
+"card": 6,
+"field": "bottom",
+"old": "She has been a museum ship since the 1940s, at Mystic Seaport in Connecticut. She is the oldest merchant vessel still in existence anywhere.",
+"new": "She has been a museum ship since the 1940s, at Mystic Seaport in Connecticut. The museum calls her America's oldest commercial ship still afloat.",
+"why": "'Anywhere' is too strong, as much older merchant hulls survive as recovered wrecks. Her own museum claims only the oldest American commercial ship afloat.",
+"src": [
+"https://mysticseaport.org/explore/morgan/",
+"https://en.wikipedia.org/wiki/The_Kyrenia_Ship"
+]
+},
+{
+"id": "cities-of-the-dead",
+"card": 6,
+"field": "top",
+"old": "Wadi-us-Salaam, in the Iraqi city of Najaf, is the largest cemetery in the world. It covers about six square kilometres and holds more than six million bodies.",
+"new": "Wadi-us-Salaam, in the Iraqi city of Najaf, is the largest cemetery in the world. It covers at least six square kilometres and is said to hold more than six million bodies.",
+"why": "Sources differ on the area: about 6 square kilometres, or 917 hectares in Iraq's UNESCO filing, which says only 'millions' of dead.",
+"src": [
+"https://whc.unesco.org/en/tentativelists/5578",
+"https://en.wikipedia.org/wiki/Wadi-us-Salaam"
+]
+},
+{
+"id": "word-origins",
+"card": null,
+"field": "quiz",
+"old": [
+"What did OK originally stand for?",
+"Oll korrect",
+"Old Kinderhook only",
+"Order known"
+],
+"new": [
+"What did OK originally stand for?",
+"Oll korrect",
+"Order known",
+"Oh, certainly"
+],
+"why": "The wrong answer Old Kinderhook only read oddly, and Old Kinderhook really was an OK slogan in 1840, so it could mislead.",
+"src": [
+"https://en.wikipedia.org/wiki/OK"
+]
+},
+{
+"id": "slave-soldiers",
+"card": 6,
+"field": "top",
+"old": "On 15 June 1826 Sultan Mahmud II forcibly disbanded the Janissary corps, which was centuries old. Most of its 135,000 men revolted, and the revolt was put down.",
+"new": "In June 1826 Sultan Mahmud II forcibly disbanded the Janissary corps, which was centuries old. Many of its men revolted, and cannon were turned on their barracks.",
+"why": "the figure of 135,000 rests on one source",
+"src": [
+"https://en.wikipedia.org/wiki/Auspicious_Incident"
+]
+},
+{
+"id": "slave-soldiers",
+"card": 6,
+"field": "bottom",
+"old": "At least 6,000 were executed and others were exiled or jailed. In Constantinople it was named the Auspicious Incident. A more modern army took their place.",
+"new": "Thousands are thought to have been killed, and others were exiled or jailed. In Constantinople it was named the Auspicious Incident. A more modern army took their place.",
+"why": "the figure of 6,000 rests on one source",
+"src": [
+"https://en.wikipedia.org/wiki/Auspicious_Incident"
+]
 }
 ]

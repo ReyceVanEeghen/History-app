@@ -11377,10 +11377,10 @@ window.TOPICS = [
     ] },
 
   { id: "ghost-ships", title: "Ghost ships, legend and fact", era: "Across the ages", theme: "Mysteries",
-    intro: "A future king logged the Flying Dutchman, and one empty steamer was seen drifting for 38 years.",
+    intro: "A royal log records the Flying Dutchman, and one empty steamer was seen drifting for 38 years.",
     cards: [
-      card("Flying Dutchman", "A future king logged a sighting",
-        "The Flying Dutchman is a legendary ghost ship doomed to sail for ever. An account of a voyage by the future King George V records it crossing his ship's bows at 4 a.m. on 11 July 1881.",
+      card("Flying Dutchman", "Two princes' log records a sighting",
+        "The Flying Dutchman is a legendary ghost ship doomed to sail for ever. The published log of a voyage by two princes, one the future King George V, has it crossing their bows at 4 a.m. on 11 July 1881.",
         "The oldest known version of the legend dates only from the late 1700s."),
       card("Carroll A. Deering", "Aground with nobody aboard",
         "In January 1921 the five-masted schooner Carroll A. Deering was found run aground off Cape Hatteras, North Carolina. Her crew were gone.",
@@ -11441,15 +11441,15 @@ window.TOPICS = [
         "Ottoman military bands are the first recorded military marching bands. Janissaries formed the core of them, so western Europe came to call the sound Janissary music.",
         "Haydn, Mozart and Beethoven all wrote pieces inspired by it."),
       card("Auspicious Incident", "The end of the Janissaries",
-        "On 15 June 1826 Sultan Mahmud II forcibly disbanded the Janissary corps, which was centuries old. Most of its 135,000 men revolted, and the revolt was put down.",
-        "At least 6,000 were executed and others were exiled or jailed. In Constantinople it was named the Auspicious Incident. A more modern army took their place.")
+        "In June 1826 Sultan Mahmud II forcibly disbanded the Janissary corps, which was centuries old. Many of its men revolted, and cannon were turned on their barracks.",
+        "Thousands are thought to have been killed, and others were exiled or jailed. In Constantinople it was named the Auspicious Incident. A more modern army took their place.")
     ] },
 
   { id: "cossacks", title: "The Cossacks, riders of the frontier", era: "Across the ages", theme: "Conquerors",
     intro: "Runaway serfs with a parliament, 840 men against a khanate, and a strait found 80 years before Bering.",
     cards: [
       card("Zaporozhian Cossacks", "A republic of runaways",
-        "The Zaporozhian Cossacks lived below the rapids of the River Dnieper, in what is now Ukraine. Their base, the Sich, grew fast in the 1400s as serfs fled there from Polish and Lithuanian rule.",
+        "The Zaporozhian Cossacks lived below the rapids of the River Dnieper, in what is now Ukraine. Their base, the Sich, was first built around 1552. Serfs fled there from Polish and Lithuanian rule.",
         "The loosely controlled steppe around them was called the Wild Fields. Their host ran itself through a parliamentary system and became a respected power."),
       card("Yermak Timofeyevich", "840 men against a khanate",
         "In 1582 the Cossack leader Yermak set out with 840 men, recruited by the Stroganov merchant family, to attack the Khanate of Sibir. That October he overthrew its khan at Qashliq.",
@@ -11496,7 +11496,7 @@ window.TOPICS = [
     cards: [
       card("Jester", "A manor for a jump, a whistle and a fart",
         "A medieval English record lists Roland the Farter, jester to Henry II. He held a manor and 30 acres in Suffolk. In return, each Christmas he had to perform a jump, a whistle and a fart all at once.",
-        "The record is the Book of Fees, from the 1200s. Roland may be fictional, but the entry is real."),
+        "The record is the Book of Fees, from the 1200s. Roland's manor later passed to his son Hubert."),
       card("Triboulet", "The fool behind Rigoletto",
         "Triboulet, born in 1479, was jester to King Francis I of France. At least three French court jesters went by that name, and later writers mixed them up.",
         "Victor Hugo put him in a play, and Verdi turned the play into the opera Rigoletto. He is also a joker card in the 2024 video game Balatro."),
@@ -11590,7 +11590,7 @@ window.TOPICS = [
         "Christian Heineken was born in Lübeck in 1721. It is said that he spoke German at ten months and had read the first five books of the Bible by the age of one.",
         "At three he is said to have recited his own history of Denmark to the Danish king. He died at four, of coeliac disease. The philosopher Kant later cited him as a case of early genius."),
       card("Jean-Philippe Baratier", "A master's degree at 14",
-        "Jean-Philippe Baratier, also born in 1721, was taught by his father. By five he reportedly spoke French, Latin and Dutch and read Greek. At seven he knew all the Psalms by heart.",
+        "Jean-Philippe Baratier, also born in 1721, was taught by his father. By five he reportedly spoke French, Latin and German and read Greek. At seven he knew all the Psalms by heart.",
         "At 14 he became a Master of Arts at Halle and joined the Prussian Academy of Sciences. His weak health gave way and he died at 19. Samuel Johnson wrote an account of his life."),
       card("Maria Anna Mozart", "The other Mozart",
         "Maria Anna Mozart, known as Nannerl, was a celebrated child prodigy at the keyboard. She toured much of Europe with her parents and her younger brother Wolfgang.",
@@ -11625,7 +11625,7 @@ window.TOPICS = [
         "In 1972 the American Bobby Fischer challenged the Soviet world champion Boris Spassky in Reykjavik. Play began on 11 July. Along the way Fischer lost one game by forfeit.",
         "Fischer still won, 12.5 to 8.5. Spassky resigned the last game without resuming it. The result broke, for a short time, 24 years of Soviet hold on the title."),
       card("Joe Frazier", "Ali and Frazier, three fights",
-        "In 1971 Joe Frazier became the first boxer to beat Muhammad Ali, in a bout billed as the Fight of the Century. Their third and final meeting was the Thrilla in Manila in 1975.",
+        "In 1971 Joe Frazier became the first professional to beat Muhammad Ali, in a bout billed as the Fight of the Century. Their third and final meeting was the Thrilla in Manila in 1975.",
         "After 14 brutal rounds Frazier's own corner asked for it to be stopped. Ali had won the rivalry two fights to one.")
     ] },
 
@@ -11708,7 +11708,7 @@ window.TOPICS = [
         "In the Middle Ages the people of Ypres, in Belgium, are said to have thrown live cats from the belfry of the Cloth Hall into the square below.",
         "Since 1955 the town has held a cat parade, usually every three years in May. A jester now throws plush toy cats from the tower instead."),
       card("Mike (cat)", "The cat who guarded the British Museum",
-        "Mike kept watch at the gates of the British Museum from about 1908 until his death in January 1929. Time magazine ran two articles about him when he died.",
+        "Mike kept watch at the gates of the British Museum from February 1909 until his death in January 1929. Time magazine ran two articles about him when he died.",
         "An older museum cat, Black Jack, taught him to stalk pigeons by pointing like a dog. The scholar E. A. Wallis Budge wrote an account of his life."),
       card("Hermitage cats", "A palace museum with a cat press officer",
         "A colony of working cats lives in the basement of the Hermitage Museum in Saint Petersburg. The museum has a press secretary just for the cats, and three people look after them.",
@@ -11737,11 +11737,11 @@ window.TOPICS = [
         "Ambergris is a waxy grey lump made in the digestive system of sperm whales. Fresh, it smells of the sea and of dung. As it ages the smell turns sweet and earthy.",
         "Perfume makers prized it because it makes a scent last much longer. A synthetic has mostly replaced it. Dogs like the smell and are sometimes used to find it."),
       card("Old Tom (orca)", "The killer whales that helped the whalers",
-        "At Eden in Australia, a pod of orcas led by one called Old Tom herded big whales into Twofold Bay for the human whalers to kill.",
+        "At Eden in Australia, a pod of orcas, thought to be led by one called Old Tom, herded big whales into Twofold Bay for the human whalers to kill.",
         "The orcas ate the tongue and lips and left the rest. Old Tom was found dead in the bay in September 1930. His skeleton is in the town's museum."),
       card("Charles W. Morgan (ship)", "The last of 2,700 wooden whalers",
         "America's whaling fleet once numbered an estimated 2,700 wooden ships. One from the 1800s survives: the Charles W. Morgan, built in 1841.",
-        "She has been a museum ship since the 1940s, at Mystic Seaport in Connecticut. She is the oldest merchant vessel still in existence anywhere.")
+        "She has been a museum ship since the 1940s, at Mystic Seaport in Connecticut. The museum calls her America's oldest commercial ship still afloat.")
     ] },
 
   { id: "zoos-menageries", title: "Zoos before they were zoos", era: "Across the ages", theme: "Animals",
@@ -11786,7 +11786,7 @@ window.TOPICS = [
         "Colma, near San Francisco, was founded in 1924 as a town of cemeteries. It has about 1,500 living residents and, by one guess, around 1.5 million dead.",
         "The town's website once carried a humorous motto: 'It's great to be alive in Colma'."),
       card("Wadi-us-Salaam", "The largest cemetery on Earth",
-        "Wadi-us-Salaam, in the Iraqi city of Najaf, is the largest cemetery in the world. It covers about six square kilometres and holds more than six million bodies.",
+        "Wadi-us-Salaam, in the Iraqi city of Najaf, is the largest cemetery in the world. It covers at least six square kilometres and is said to hold more than six million bodies.",
         "It lies beside the shrine of Ali, the first Shia imam. Many Shia Muslims from Iraq and far beyond ask to be buried there.")
     ] },
 

@@ -516,7 +516,7 @@ window.QUIZ = {
   "cities-of-the-dead": ["Where is Wadi-us-Salaam, the world's largest cemetery?", "Najaf, Iraq", "Cairo, Egypt", "Rome, Italy"],
   "odd-museums": ["Why did Sir John Soane have his museum set up by Act of Parliament?", "To disinherit his son", "To avoid paying tax", "To outdo the British Museum"],
   "libraries": ["What protects the books of the Joanina Library in Portugal from insects?", "A colony of bats", "A team of cats", "Sheets of cedar wood"],
-  "word-origins": ["What did OK originally stand for?", "Oll korrect", "Old Kinderhook only", "Order known"],
+  "word-origins": ["What did OK originally stand for?", "Oll korrect", "Order known", "Oh, certainly"],
   "shakespeare-stage": ["What started the fire that destroyed the Globe in 1613?", "A cannon fired as a stage effect", "A candle left in the gallery", "Lightning striking the flagpole"],
   "viking-longships": ["Where was the great warship found in Roskilde Fjord built?", "Near Dublin", "Near Bergen", "Near Stockholm"],
   "great-heathen-army": ["Why did early tests make some Repton bones look too old?", "The dead had eaten seafood", "The bones had been burnt", "The river had flooded the grave"],
