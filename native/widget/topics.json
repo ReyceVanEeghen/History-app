@@ -3428,5 +3428,55 @@
   "id": "suleiman",
   "title": "The court of Suleiman the Magnificent",
   "fact": "The knights who marched out in armour"
+ },
+ {
+  "id": "christmas-truce",
+  "title": "Men of the Christmas truce",
+  "fact": "A brass tin for every soldier"
+ },
+ {
+  "id": "harlem-hellfighters",
+  "title": "The regiment that marched up Fifth Avenue",
+  "fact": "A lawyer builds a regiment"
+ },
+ {
+  "id": "lusitania",
+  "title": "Six lives tied to the Lusitania",
+  "fact": "The millionaire who could not swim"
+ },
+ {
+  "id": "tuskegee-airmen",
+  "title": "Tuskegee: six fights for the sky",
+  "fact": "The teacher behind the pilots"
+ },
+ {
+  "id": "code-talkers",
+  "title": "Choctaw, Comanche, Navajo",
+  "fact": "Little gun shoot fast"
+ },
+ {
+  "id": "monuments-men",
+  "title": "Hidden art, hidden heroes",
+  "fact": "She never let on that she knew German"
+ },
+ {
+  "id": "anne-frank",
+  "title": "The people around Anne Frank",
+  "fact": "The letter that came for Margot"
+ },
+ {
+  "id": "iwo-jima-okinawa",
+  "title": "On Iwo Jima and Okinawa",
+  "fact": "The general who had crossed America by car"
+ },
+ {
+  "id": "ghost-army",
+  "title": "The Ghost Army's cast and crew",
+  "fact": "The newspaper man's idea"
+ },
+ {
+  "id": "warsaw-uprisings",
+  "title": "Warsaw rose twice",
+  "fact": "The doctor who stayed with the children"
  }
 ]

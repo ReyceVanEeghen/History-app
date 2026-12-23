@@ -687,5 +687,15 @@ window.QUIZ = {
   "mary-queen-of-scots": ["How did Mary get out of Lochleven Castle in 1568?", "Dressed as a servant", "Hidden in a wine barrel", "Down a rope from a window"],
   "spanish-armada": ["What reason did the Duke of Medina Sidonia give for not leading the Armada?", "He was often seasick", "He was too old to fight", "He was a friend of Elizabeth"],
   "galileo": ["Who gave Jupiter's moons Io, Europa, Ganymede and Callisto their names?", "Simon Marius", "Galileo Galilei", "Thomas Harriot"],
-  "suleiman": ["What was turned into a mosque in Toulon in the winter of 1543?", "The city's cathedral", "The king's castle", "The fish market"]
+  "suleiman": ["What was turned into a mosque in Toulon in the winter of 1543?", "The city's cathedral", "The king's castle", "The fish market"],
+  "christmas-truce": ["What did Bruce Bairnsfather cut from a German officer during the truce?", "His coat buttons", "His moustache", "His medal ribbon"],
+  "harlem-hellfighters": ["What did Horace Pippin use to burn pictures into wood after the war?", "A hot poker", "A soldering iron", "A magnifying glass"],
+  "lusitania": ["What mistake on Karl Goetz's Lusitania medal did British Intelligence exploit?", "The wrong date", "The wrong ship", "The wrong flag"],
+  "tuskegee-airmen": ["Who went flying with Chief Anderson at Tuskegee in 1941?", "Eleanor Roosevelt", "Amelia Earhart", "Bessie Coleman"],
+  "code-talkers": ["What did Choctaw code talkers call a machine gun?", "Little gun shoot fast", "Iron rain", "Angry woodpecker"],
+  "monuments-men": ["What did Rose Valland hide from the Germans at the Jeu de Paume?", "That she understood German", "That she could paint", "That she was English"],
+  "anne-frank": ["Where did Miep Gies keep Anne Frank's papers until the war was over?", "In her desk drawer", "Under the floorboards", "In a bank"],
+  "iwo-jima-okinawa": ["What did Takeichi Nishi win at the 1932 Olympics in Los Angeles?", "Gold in show jumping", "Silver in fencing", "Gold in the marathon"],
+  "ghost-army": ["How many dummies did the Ghost Army use in its last big trick, by the Rhine?", "About 600", "About 60", "About 6,000"],
+  "warsaw-uprisings": ["What did the Ringelblum group use to bury part of its secret archive?", "Milk cans", "Wine barrels", "Coffins"]
 };
