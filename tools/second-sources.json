@@ -1,4 +1,9 @@
 {
+"accidental-discoveries": {
+"2": [
+"https://www.sciencehistory.org/education/scientific-biographies/william-henry-perkin/"
+]
+},
 "airborne": {
 "1": [
 "https://historynet.com/hitlers-secret-attack-on-the-worlds-largest-fort/"
@@ -59,6 +64,9 @@
 ]
 },
 "archaeology-finds": {
+"3": [
+"https://www.deadseascrolls.org.il/learn-about-the-scrolls/discovery-and-publication"
+],
 "6": [
 "https://www.medievalists.net/2009/11/how-the-staffordshire-hoard-was-discovered/"
 ]
@@ -104,6 +112,11 @@
 "https://aspectsofhistory.com/when-stalin-robbed-a-bank/"
 ]
 },
+"barbary-corsairs": {
+"5": [
+"https://www.newadvent.org/cathen/10197b.htm"
+]
+},
 "baseball-us-sport": {
 "2": [
 "https://baseballhall.org/discover/baseballs-anthem-began-as-tin-pan-alley-hit"
@@ -128,6 +141,11 @@
 "berlin-airlift": {
 "4": [
 "https://corporate.berlin-airport.de/en/company-media/history/berlin-tegel-airport.html"
+]
+},
+"body-snatchers": {
+"6": [
+"https://historicengland.org.uk/listing/what-is-designation/heritage-highlights/cemetery-railway-line"
 ]
 },
 "boer-war": {
@@ -185,6 +203,14 @@
 "https://www.worldhistory.org/article/2957/battle-of-the-coral-sea/"
 ]
 },
+"castaways": {
+"4": [
+"https://www.irishtimes.com/life-and-style/people/she-fell-3km-out-of-the-sky-and-walked-away-1.4600329"
+],
+"6": [
+"https://maritime-executive.com/article/Homecoming-for-Celebrity-Castaway-2014-02-12"
+]
+},
 "cathedrals": {
 "1": [
 "https://www.historyhit.com/locations/lincoln-cathedral/"
@@ -211,6 +237,11 @@
 "child-rulers": {
 "3": [
 "https://www.worldbook.com/behind-the-headlines/An-Infant-King-Turns-700"
+]
+},
+"cia-operations": {
+"5": [
+"https://www.cbsnews.com/news/cia-used-dr-zhivago-to-subvert-soviet-union-during-cold-war-newly-declassified-documents-show/"
 ]
 },
 "civil-war": {
@@ -262,7 +293,15 @@
 "https://snl.no/Cuauht%C3%A9moc"
 ]
 },
+"crime-punishment": {
+"2": [
+"https://www.hrp.org.uk/tower-of-london/history-and-stories/tower-of-london-prison/"
+]
+},
 "crimean-war": {
+"1": [
+"https://www.nam.ac.uk/explore/their-own-words-captain-louis-nolan"
+],
 "6": [
 "https://gulfnews.com/world/europe/timothy-the-tortoise-dies-aged-160-1.318762"
 ]
@@ -296,8 +335,24 @@
 ]
 },
 "decolonisation": {
+"2": [
+"https://countrystudies.us/ghana/13.htm"
+],
+"5": [
+"https://www.npr.org/2022/06/21/1106280226/belgium-colonialism-democratic-republic-congo-lumumba-tooth"
+],
 "6": [
 "https://unric.org/en/dag-hammarskjold-65-years-of-un-remembrance/"
+]
+},
+"disasters": {
+"4": [
+"https://thecanadianencyclopedia.ca/en/article/halifax-explosion"
+]
+},
+"duels-feuds": {
+"2": [
+"https://www.gov.uk/government/history/past-prime-ministers/arthur-wellesley-1st-duke-of-wellington"
 ]
 },
 "dunkirk-boats": {
@@ -337,6 +392,9 @@
 "ellis-island": {
 "2": [
 "https://www.irishtimes.com/life-and-style/abroad/the-cork-girl-who-was-first-through-ellis-island-s-gates-1.2958208"
+],
+"4": [
+"https://www.smithsonianmag.com/history/a-stay-at-ellis-island-hospital-could-determine-whether-an-immigrant-had-a-chance-to-start-a-new-life-in-america-180988202/"
 ]
 },
 "enterprise-cv6": {
@@ -353,6 +411,9 @@
 ],
 "5": [
 "https://www.ebsco.com/research-starters/womens-studies-and-feminism/junko-tabei/"
+],
+"6": [
+"https://www.guinnessworldrecords.com/news/2015/8/60/1980-first-solo-summit-of-mount-everest-392928"
 ]
 },
 "famous-ships": {
@@ -419,6 +480,11 @@
 "https://historynet.com/war-list-significant-sieges/"
 ]
 },
+"greece": {
+"2": [
+"https://mathshistory.st-andrews.ac.uk/Biographies/Heron/"
+]
+},
 "greek-independence": {
 "5": [
 "https://www.rmg.co.uk/collections/objects/rmgc-object-12114"
@@ -428,6 +494,12 @@
 ]
 },
 "greek-theatre": {
+"1": [
+"https://www.pbs.org/empires/thegreeks/keyevents/534_c.html"
+],
+"2": [
+"https://www.whitman.edu/theatre/theatretour/dionysos/dionysos.htm"
+],
 "6": [
 "https://kvl.cch.kcl.ac.uk/THEATRON/biographys/biosophocles.html"
 ]
@@ -458,6 +530,9 @@
 "hadrian": {
 "1": [
 "https://www.english-heritage.org.uk/visit/places/hadrians-wall/hadrians-wall-history-and-stories/hadrian/"
+],
+"5": [
+"https://www.worldhistory.org/article/815/temple-of-olympian-zeus-athens/"
 ]
 },
 "hawaii-kingdom": {
@@ -514,7 +589,15 @@
 "https://www.historyofwar.org/articles/battles_castillon.html"
 ]
 },
+"iceland-greenland": {
+"2": [
+"https://whc.unesco.org/en/list/1152"
+]
+},
 "india-partition": {
+"1": [
+"https://southasia.ucla.edu/history-politics/gandhi/dandi-march/"
+],
 "4": [
 "https://www.aljazeera.com/news/2017/8/17/how-were-the-india-pakistan-partition-borders-drawn"
 ]
@@ -529,9 +612,35 @@
 "https://www.irishtimes.com/business/st-james-s-gate-a-brief-history-1.1308346"
 ]
 },
+"japan-opens": {
+"6": [
+"https://afe.easia.columbia.edu/special/japan_1750_meiji.htm"
+]
+},
+"kamikaze": {
+"2": [
+"https://ethicsofsuicide.lib.utah.edu/selections/japanese-naval-special-attack-force/"
+],
+"4": [
+"https://www.nationalww2museum.org/war/articles/eyewitness-battle-samar-and-loss-uss-st-lo"
+],
+"5": [
+"https://www.si.edu/object/nasm_A19480180000"
+]
+},
+"kennedys": {
+"5": [
+"https://www.historynewsnetwork.org/article/sorensen-finally-admits-collaborating-on-jfks-prof"
+]
+},
 "killed-by-own-invention": {
 "1": [
 "https://www.guinnessworldrecords.com/world-records/381509-first-ballooning-fatalities"
+]
+},
+"korean-war": {
+"5": [
+"https://www.nhm.ac.uk/discover/news/2023/february/rare-look-at-the-wildlife-thriving-in-north-koreas-dmz.html"
 ]
 },
 "last-of-kind": {
@@ -632,9 +741,19 @@
 "https://www.scientificamerican.com/article/why-this-great-mathematician-wanted-a-heptadecagon-on-his-tombstone/"
 ]
 },
+"mauryas": {
+"2": [
+"https://www.worldhistory.org/image/1411/ashokas-pillar/"
+]
+},
 "medical-breakthroughs": {
 "4": [
 "https://www.historytoday.com/archive/lister-pioneers-antiseptic-surgery-glasgow"
+]
+},
+"medicine": {
+"6": [
+"https://www.worldhistory.org/Trephination/"
 ]
 },
 "medieval-arms-armour": {
@@ -650,6 +769,14 @@
 "meiji-japan": {
 "6": [
 "https://pages.uoregon.edu/jsmacollections/home/artists/utagawa-kuniteru-iii-act-c-1886-1895/tokyo-asakusa-park-picture-of-the-29b6fd148ff6eaa1.html"
+]
+},
+"micronations": {
+"3": [
+"https://www.maastrichtuniversity.nl/blog/2022/12/fluke-international-law-led-accidental-condominium"
+],
+"6": [
+"https://www.visitemiliaromagna.com/en/blog/rose-island-a-true-italian-story"
 ]
 },
 "middle-east-1900s": {
@@ -688,9 +815,22 @@
 "https://afe.easia.columbia.edu/mongols/history/history4_a.htm"
 ]
 },
+"mountain-men": {
+"2": [
+"https://museumofthemountainman.com/hugh-glass/"
+],
+"3": [
+"https://historytogo.utah.gov/post/smith-jedediah/"
+]
+},
 "mughals": {
 "2": [
 "https://www.ebsco.com/research-starters/history/akbar/"
+]
+},
+"mummy-makers": {
+"1": [
+"https://britishmuseum.iro.bl.uk/entities/publication/efc34950-4376-4b12-9df9-a2412dc23f8a"
 ]
 },
 "napoleon-in-exile": {
@@ -714,6 +854,9 @@
 ]
 },
 "normans": {
+"4": [
+"https://www.nationalarchives.gov.uk/explore-the-collection/explore-by-time-period/medieval/domesday/"
+],
 "5": [
 "https://factumfoundation.org/our-projects/digital-restorations/re-creating-the-lost-map-of-al-idrisi/al-idrisi-and-roger-ii-mapping-the-world-in-the-twelfth-century/"
 ]
@@ -766,6 +909,11 @@
 "https://www.awm.gov.au/visit/exhibitions/alliesinadversity/australia/crijnssen"
 ]
 },
+"odd-wars": {
+"1": [
+"https://www.historytoday.com/archive/months-past/anglo-zanzibar-war"
+]
+},
 "old-vietnam": {
 "4": [
 "https://vietnamnet.vn/en/stele-records-enrich-memory-of-the-world-E8243.html"
@@ -792,6 +940,11 @@
 "https://collections.museumsvictoria.com.au/articles/3620"
 ]
 },
+"pearl-harbor": {
+"2": [
+"https://www.nps.gov/articles/opana-radar-site.htm"
+]
+},
 "petra": {
 "5": [
 "https://acorjordan.org/papyri-at-the-petra-church/"
@@ -813,6 +966,14 @@
 "poland-lithuania": {
 "5": [
 "https://artsandculture.google.com/story/GAUBxqydkc8F0A"
+]
+},
+"public-enemies": {
+"5": [
+"https://thecanadianencyclopedia.ca/en/article/alvin-karpis"
+],
+"6": [
+"https://www.fbi.gov/news/stories/ten-most-wanted-fugitives-list-turns-70-031220"
 ]
 },
 "radio-tv": {
@@ -841,6 +1002,11 @@
 "https://theconversation.com/these-are-the-keys-of-this-paradise-how-700-years-of-muslim-rule-in-spain-came-to-an-end-78359"
 ]
 },
+"reformation": {
+"6": [
+"https://wwwe.lib.cam.ac.uk/CUL/exhibitions/KJV/bibleinen.html"
+]
+},
 "renaissance-art": {
 "4": [
 "https://www.pbs.org/empires/medici/renaissance/brunelleschi.html"
@@ -849,6 +1015,9 @@
 "rise-of-hitler": {
 "5": [
 "https://www.bundestag.de/dokumente/textarchiv/1933-03-23-ermaechtigungsgesetz-938540"
+],
+"6": [
+"https://encyclopedia.ushmm.org/content/en/article/roehm-purge"
 ]
 },
 "roaring-twenties": {
@@ -867,6 +1036,19 @@
 "roman-engineering": {
 "2": [
 "https://pontdugard.fr/en/discover/monument"
+]
+},
+"ronin-47": {
+"6": [
+"https://www.tcm.com/articles/1251083/the-47-ronin"
+]
+},
+"royal-favourites": {
+"1": [
+"https://www.eurekalert.org/news-releases/804981"
+],
+"5": [
+"https://en.chateauversailles.fr/discover/history/great-characters/madame-pompadour"
 ]
 },
 "russian-revolution": {
@@ -936,6 +1118,11 @@
 "https://www.citynewsservice.cn/shine/a705cdf7-fe46-4c6d-88dd-bb45d4f291b9"
 ]
 },
+"songhai-empire": {
+"1": [
+"https://www.worldhistory.org/Songhai_Empire/"
+]
+},
 "soviet-afghan-war": {
 "3": [
 "https://time.com/archive/6700715/afghanistan-tunnel-tragedy/"
@@ -945,6 +1132,9 @@
 ]
 },
 "soviet-space": {
+"3": [
+"https://www.lindahall.org/experience/digital-exhibitions/mapping-the-moon/04-soviet-lunar-probes/"
+],
 "5": [
 "https://www.space.com/35090-lunokhod-1.html"
 ],
@@ -958,8 +1148,25 @@
 ]
 },
 "space-shuttle": {
+"1": [
+"https://www.popsci.com/science/star-trek-space-shuttle-enterprise/"
+],
 "3": [
 "https://www.nasa.gov/mission/sts-1/"
+],
+"5": [
+"https://www.nasa.gov/mission/sts-70/"
+],
+"6": [
+"https://www.nasa.gov/mission/sts-135/"
+]
+},
+"spain-golden-age": {
+"3": [
+"https://www.ebsco.com/research-starters/history/el-escorial/"
+],
+"4": [
+"https://www.money.org/money-museum/virtual-exhibits-moe-case2/"
 ]
 },
 "spanish-american-war": {
@@ -1032,6 +1239,17 @@
 "tang-dynasty": {
 "6": [
 "https://www.smithsonianmag.com/smart-news/Five-things-to-know-about-diamond-sutra-worlds-oldest-dated-printed-book-180959052/"
+]
+},
+"telescopes": {
+"1": [
+"https://www.lindahall.org/about/news/scientist-of-the-day/hans-lipperhey/"
+],
+"4": [
+"https://mathshistory.st-andrews.ac.uk/Gaz/Birr/"
+],
+"6": [
+"https://www.jb.man.ac.uk/history/mk1.html"
 ]
 },
 "the-motor-car": {
@@ -1156,6 +1374,9 @@
 ]
 },
 "victorians": {
+"1": [
+"https://www.historic-uk.com/HistoryUK/HistoryofBritain/Queen-Victoria-Eight-Assassination-Attempts/"
+],
 "5": [
 "https://hd.housedivided.dickinson.edu/node/41456"
 ]
@@ -1235,6 +1456,14 @@
 "https://www.si.edu/object/messerschmitt-me-163b-1a-komet:nasm_A19530072000"
 ]
 },
+"word-origins": {
+"1": [
+"https://www.smithsonianmag.com/smart-news/how-one-man-discovered-the-obscure-origins-of-the-word-ok-180953258/"
+],
+"3": [
+"https://blogs.loc.gov/law/2017/02/elbridge-gerry-and-the-monstrous-gerrymander/"
+]
+},
 "worlds-fairs": {
 "1": [
 "https://www.history.com/articles/american-centennial-1876-celebrations"
@@ -1296,7 +1525,18 @@
 "https://theculturetrip.com/europe/finland/articles/story-simo-hayha-white-death-finland"
 ]
 },
+"yamato-musashi": {
+"2": [
+"https://www.pbs.org/wgbh/nova/supership/expl-03.html"
+]
+},
 "zeppelin-raids": {
+"3": [
+"https://www.westernfrontassociation.com/world-war-i-articles/2024/may/the-fear-of-the-zepp-and-the-king-stephen-case/"
+],
+"4": [
+"https://www.rafmuseum.org.uk/blog/for-valour-lieutenant-william-leefe-robinson-vc/"
+],
 "6": [
 "https://www.guinnessworldrecords.com/world-records/382340-first-naval-airstrikes"
 ]

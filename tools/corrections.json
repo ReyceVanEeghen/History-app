@@ -8630,7 +8630,7 @@
 "new": "Named after a man who may never have seen it, climbed on a coronation morning, then climbed alone with no oxygen.",
 "why": "Agrees with the corrected card.",
 "src": [
-"https://www.livehistoryindia.com/story/people/the-mystery-man-who-measured-mount-everest"
+"https://www.history.com/articles/who-is-mount-everest-named-after"
 ]
 },
 {
@@ -8993,6 +8993,171 @@
 "src": [
 "https://restaurant-ingthroughhistory.com/2013/04/30/before-horn-hardart-european-automats-2",
 "https://en.wikipedia.org/wiki/Automat"
+]
+},
+{
+"id": "space-shuttle",
+"card": 5,
+"field": "title",
+"old": "Woodpeckers made 71 holes in a shuttle",
+"new": "Woodpeckers pecked holes in a shuttle",
+"why": "NASA gives about 200 holes, not 71.",
+"src": [
+"https://www.nasa.gov/mission/sts-70/"
+]
+},
+{
+"id": "space-shuttle",
+"card": 5,
+"field": "top",
+"old": "In 1995 nesting flicker woodpeckers left about 71 holes in the external fuel tank of the shuttle Discovery before mission STS-70.",
+"new": "In 1995 nesting flicker woodpeckers left about 200 holes in the external fuel tank of the shuttle Discovery before mission STS-70.",
+"why": "NASA gives about 200 holes, not 71.",
+"src": [
+"https://www.nasa.gov/mission/sts-70/"
+]
+},
+{
+"id": "space-shuttle",
+"card": 5,
+"field": "bottom",
+"old": "Discovery launched on 13 July 1995, six days after Atlantis had landed. That was the fastest turnaround between flights in the whole programme.",
+"new": "Discovery launched on 13 July 1995, six days after Atlantis had landed. That was the fastest turnaround between flights up to then.",
+"why": "NASA calls it the quickest turnaround to date, not of the whole programme.",
+"src": [
+"https://www.nasa.gov/mission/sts-70/"
+]
+},
+{
+"id": "hadrian",
+"card": 5,
+"field": "title",
+"old": "The temple that took 638 years",
+"new": "The temple that took over 600 years",
+"why": "World History Encyclopedia gives 515 BC to AD 131, about 645 years, so an exact 638 is too precise.",
+"src": [
+"https://www.worldhistory.org/article/815/temple-of-olympian-zeus-athens/"
+]
+},
+{
+"id": "hadrian",
+"card": 5,
+"field": "top",
+"old": "Athens began a giant temple to Zeus in the 500s BC. It was Hadrian who finished it, some 638 years after work began.",
+"new": "Athens began a giant temple to Zeus in the 500s BC. It was Hadrian who finished it, more than 600 years after work began.",
+"why": "World History Encyclopedia gives 515 BC to AD 131, about 645 years, so an exact 638 is too precise.",
+"src": [
+"https://www.worldhistory.org/article/815/temple-of-olympian-zeus-athens/"
+]
+},
+{
+"id": "hadrian",
+"card": null,
+"field": "intro",
+"old": "The first bearded emperor, a lost favourite turned into a god, and a temple that took 638 years to finish.",
+"new": "The first bearded emperor, a lost favourite turned into a god, and a temple that took over 600 years to finish.",
+"why": "Agrees with the corrected card.",
+"src": [
+"https://www.worldhistory.org/article/815/temple-of-olympian-zeus-athens/"
+]
+},
+{
+"id": "public-enemies",
+"card": 6,
+"field": "top",
+"old": "In late 1949 Hoover and a news editor talked over ways to help catch the FBI's toughest fugitives. The article that followed was so well received that the FBI launched a list.",
+"new": "In early 1949 a reporter asked the FBI for the names of the toughest men it wanted to catch. The news story that followed was so popular that the FBI launched a list.",
+"why": "The FBI dates the news story to 7 February 1949 and says that a reporter asked for the names.",
+"src": [
+"https://www.fbi.gov/news/stories/ten-most-wanted-fugitives-list-turns-70-031220"
+]
+},
+{
+"id": "telescopes",
+"card": 6,
+"field": "top",
+"old": "The radio telescope at Jodrell Bank in England, completed in 1957, has a dish 76 metres across. Its builders bought drive gear cheaply in 1950 from 15-inch gun turrets.",
+"new": "The radio telescope at Jodrell Bank in England, completed in 1957, has a dish 76 metres across. The gear that tips it came from the gun turrets of two battleships.",
+"why": "Jodrell Bank says the gear came from 18-inch turrets, not 15-inch, so the size is left out.",
+"src": [
+"https://www.jb.man.ac.uk/history/mk1.html"
+]
+},
+{
+"id": "disasters",
+"card": 4,
+"field": "title",
+"old": "The biggest blast before the atomic bomb",
+"new": "One of the biggest blasts before the atomic bomb",
+"why": "The Canadian Encyclopedia says one of the largest.",
+"src": [
+"https://thecanadianencyclopedia.ca/en/article/halifax-explosion"
+]
+},
+{
+"id": "disasters",
+"card": 4,
+"field": "bottom",
+"old": "It was the largest man-made explosion the world had yet seen. Almost 1,800 people were killed.",
+"new": "It was one of the largest man-made explosions before the atomic bomb. Nearly 2,000 people were killed.",
+"why": "The Canadian Encyclopedia says one of the largest, with nearly 2,000 killed.",
+"src": [
+"https://thecanadianencyclopedia.ca/en/article/halifax-explosion"
+]
+},
+{
+"id": "songhai-empire",
+"card": 1,
+"field": "top",
+"old": "In the late 1400s Sonni Ali built Songhai into one of the largest empires Africa has known. His forces took Timbuktu in 1468 and Djenné in 1475, and he formed a navy on the Niger River.",
+"new": "In the late 1400s Sonni Ali built Songhai into one of the largest empires Africa has known. His forces took Timbuktu in the late 1460s and Djenné in the 1470s, and he formed a navy on the Niger River.",
+"why": "World History Encyclopedia gives 1469 and 1473, so the exact years are not agreed.",
+"src": [
+"https://www.worldhistory.org/Songhai_Empire/"
+]
+},
+{
+"id": "greek-theatre",
+"card": 2,
+"field": "title",
+"old": "A theatre for 25,000",
+"new": "A theatre for 17,000 or more",
+"why": "Whitman College gives 17,000 seats.",
+"src": [
+"https://www.whitman.edu/theatre/theatretour/dionysos/dionysos.htm"
+]
+},
+{
+"id": "greek-theatre",
+"card": 2,
+"field": "top",
+"old": "Plays were staged in Athens on the south slope of the Acropolis. At its largest, in the 300s BC, the Theatre of Dionysus could hold up to 25,000 people.",
+"new": "Plays were staged in Athens on the south slope of the Acropolis. At its largest, in the 300s BC, the Theatre of Dionysus could hold 17,000 people or more.",
+"why": "Whitman College gives 17,000 seats.",
+"src": [
+"https://www.whitman.edu/theatre/theatretour/dionysos/dionysos.htm"
+]
+},
+{
+"id": "ellis-island",
+"card": 4,
+"field": "top",
+"old": "Ellis Island had its own hospital from 1902 to 1951. It treated more than 360,000 patients, and 399 babies were born there.",
+"new": "Ellis Island had its own hospital from 1902 to 1951. It treated hundreds of thousands of patients, and 399 babies were born there.",
+"why": "Smithsonian magazine gives about 276,000 patients from 1892 to 1951.",
+"src": [
+"https://www.smithsonianmag.com/history/a-stay-at-ellis-island-hospital-could-determine-whether-an-immigrant-had-a-chance-to-start-a-new-life-in-america-180988202/"
+]
+},
+{
+"id": "ellis-island",
+"card": 4,
+"field": "bottom",
+"old": "About 3,000 patients died there. People with conditions the law barred were often treated until stable, then sent back home.",
+"new": "Thousands of patients died there. People with conditions the law barred were often treated until stable, then sent back home.",
+"why": "Smithsonian magazine gives 4,963 deaths, not 3,000.",
+"src": [
+"https://www.smithsonianmag.com/history/a-stay-at-ellis-island-hospital-could-determine-whether-an-immigrant-had-a-chance-to-start-a-new-life-in-america-180988202/"
 ]
 }
 ]
