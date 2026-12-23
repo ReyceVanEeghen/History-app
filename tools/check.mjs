@@ -6,7 +6,7 @@ import { fileURLToPath } from "node:url";
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), ".."), w = {}, bad = [], soft = process.argv.includes("--allow-missing-photos");
 for (const f of ["topics.js", "quiz.js", "photos.js"]) new Function("window", fs.readFileSync(path.join(root, f), "utf8"))(w);
 const T = w.TOPICS, Q = w.QUIZ, P = w.PHOTO_DATA, ids = new Set(), titles = new Set(), arts = new Set(), heads = new Map(), eras = new Set(w.ERA_GROUPS.flatMap((g) => g.eras)), missing = [];
-const FREE = /^(cc|public domain|pd|no restrictions|gfdl|fal|copyrighted free use|attribution|ogl|kogl|gpl|lgpl|mit|open government)/i;
+const FREE = /^(cc|public domain|pd|no restrictions|gfdl|fal|copyrighted free use|attribution|ogl|kogl|godl|gpl|lgpl|mit|open government)/i;
 for (const t of T) {
   if (ids.has(t.id)) bad.push("two topics with id " + t.id); ids.add(t.id);
   if (titles.has(t.title.toLowerCase())) bad.push("two topics called " + t.title); titles.add(t.title.toLowerCase());

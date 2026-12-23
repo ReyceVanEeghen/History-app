@@ -3578,5 +3578,1005 @@
   "id": "roman-roads-and-travel",
   "title": "On the road in the Roman world",
   "fact": "Silver cups with directions to Rome"
+ },
+ {
+  "id": "agatha-christie",
+  "title": "Agatha Christie's own mysteries",
+  "fact": "The missing writer in the Yorkshire hotel"
+ },
+ {
+  "id": "olympic-runners",
+  "title": "Runners who made Olympic legend",
+  "fact": "He won the marathon and lost the medal"
+ },
+ {
+  "id": "olympic-oddities",
+  "title": "The Olympics before they were slick",
+  "fact": "The Games that shot live pigeons"
+ },
+ {
+  "id": "chess-masters",
+  "title": "Chess, played by odd geniuses",
+  "fact": "He gave away his queen and still won"
+ },
+ {
+  "id": "football-stories",
+  "title": "Football's great dramas",
+  "fact": "53,000 came, so the women were banned"
+ },
+ {
+  "id": "tennis-golf",
+  "title": "Tennis, golf and the men who made balls",
+  "fact": "The game that killed two kings"
+ },
+ {
+  "id": "boxing-champions",
+  "title": "Six champions of the ring",
+  "fact": "The last of the bare-knuckle champions"
+ },
+ {
+  "id": "cycling-legends",
+  "title": "The Tour de France and its hard men",
+  "fact": "A race invented to sell newspapers"
+ },
+ {
+  "id": "racing-drivers",
+  "title": "The first heroes of motor racing",
+  "fact": "The world's first track with banked corners"
+ },
+ {
+  "id": "american-sport-drama",
+  "title": "America's wildest sporting moments",
+  "fact": "The iceman who filled a stadium"
+ },
+ {
+  "id": "theatre-dramas",
+  "title": "Riots, fires and fame on the stage",
+  "fact": "A drink by his own fireside"
+ },
+ {
+  "id": "shakespeare-circle",
+  "title": "The people around Shakespeare",
+  "fact": "The second-best bed"
+ },
+ {
+  "id": "dance-legends",
+  "title": "Dancers people could not forget",
+  "fact": "The ballet shoes that were eaten"
+ },
+ {
+  "id": "jazz-blues-legends",
+  "title": "The founders of jazz and blues",
+  "fact": "The first king of jazz left no recordings"
+ },
+ {
+  "id": "swing-era",
+  "title": "When the world danced to swing",
+  "fact": "A dance floor as long as the block"
+ },
+ {
+  "id": "rock-pioneers",
+  "title": "The people who started rock and roll",
+  "fact": "25,000 people bought tickets to her wedding"
+ },
+ {
+  "id": "instrument-makers",
+  "title": "The odd history of musical instruments",
+  "fact": "An organ that ran on water"
+ },
+ {
+  "id": "silent-comedians",
+  "title": "The clowns of silent film",
+  "fact": "The first star to take a pie in the face"
+ },
+ {
+  "id": "monster-movies",
+  "title": "How the first monster films were made",
+  "fact": "The vampire a court ordered destroyed"
+ },
+ {
+  "id": "hollywood-classics",
+  "title": "Behind the scenes of great films",
+  "fact": "The Tin Man's make-up put him in hospital"
+ },
+ {
+  "id": "childrens-writers",
+  "title": "The people who wrote for children",
+  "fact": "He gave Peter Pan to a hospital"
+ },
+ {
+  "id": "science-fiction-writers",
+  "title": "The people who imagined the future",
+  "fact": "The lost novel about modern Paris"
+ },
+ {
+  "id": "great-novelists",
+  "title": "Great novelists, odd lives",
+  "fact": "The grandson of an enslaved woman"
+ },
+ {
+  "id": "gothic-writers",
+  "title": "The birth of the horror story",
+  "fact": "The first Gothic novel was a hoax"
+ },
+ {
+  "id": "russian-writers",
+  "title": "Russian writers against the odds",
+  "fact": "Tolstoy challenged him to a duel"
+ },
+ {
+  "id": "fairy-tale-origins",
+  "title": "Where fairy tales really came from",
+  "fact": "Her first slipper was a sandal in Egypt"
+ },
+ {
+  "id": "impressionist-lives",
+  "title": "The painters everyone laughed at",
+  "fact": "The exhibition of rejects"
+ },
+ {
+  "id": "modern-artists",
+  "title": "Modern art, stranger than it looks",
+  "fact": "The most famous urinal in the world"
+ },
+ {
+  "id": "dutch-masters",
+  "title": "The Dutch and Flemish masters",
+  "fact": "The painter sent on secret missions"
+ },
+ {
+  "id": "famous-statues",
+  "title": "The secret lives of famous statues",
+  "fact": "Her hand is in a separate case"
+ },
+ {
+  "id": "snack-origins",
+  "title": "How our snacks were really invented",
+  "fact": "The angry-customer story is not true"
+ },
+ {
+  "id": "sweet-inventions",
+  "title": "Sweets with a surprising past",
+  "fact": "A general's failed plan for rubber"
+ },
+ {
+  "id": "soft-drink-stories",
+  "title": "What was in those soft drinks",
+  "fact": "A wounded soldier's painkiller"
+ },
+ {
+  "id": "famous-cooks",
+  "title": "The cooks who changed our kitchens",
+  "fact": "The oldest cookbook from Rome"
+ },
+ {
+  "id": "dishes-of-the-world",
+  "title": "Where famous dishes came from",
+  "fact": "Marco Polo did not bring it home"
+ },
+ {
+  "id": "fruit-with-a-past",
+  "title": "Fruit with a strange past",
+  "fact": "A fruit made for giants"
+ },
+ {
+  "id": "desk-drawer",
+  "title": "The stories in your desk drawer",
+  "fact": "Lead that was never lead"
+ },
+ {
+  "id": "home-inventions",
+  "title": "Inventions hiding in your home",
+  "fact": "The fork that shocked Venice"
+ },
+ {
+  "id": "women-inventors",
+  "title": "Inventions by women, and who took credit",
+  "fact": "She sued the man who stole her machine"
+ },
+ {
+  "id": "black-inventors",
+  "title": "Black inventors who changed America",
+  "fact": "He kept the trains from stopping"
+ },
+ {
+  "id": "women-flyers",
+  "title": "Women who took to the air",
+  "fact": "Napoleon's balloonist, killed by fireworks"
+ },
+ {
+  "id": "aircraft-milestones",
+  "title": "Aircraft that shrank the world",
+  "fact": "He crossed the Channel without a compass"
+ },
+ {
+  "id": "daredevils",
+  "title": "People who risked it for the crowd",
+  "fact": "The first parachute had no hole"
+ },
+ {
+  "id": "railway-legends",
+  "title": "Legends of the railway",
+  "fact": "A goose dinner burned the first engine"
+ },
+ {
+  "id": "two-wheels",
+  "title": "The strange road to the bicycle",
+  "fact": "The first two-wheeler had no pedals"
+ },
+ {
+  "id": "car-stories",
+  "title": "The cars and signs of the road",
+  "fact": "The first traffic light blew up"
+ },
+ {
+  "id": "ocean-liners",
+  "title": "The great liners and their fates",
+  "fact": "The ship that answered the Titanic"
+ },
+ {
+  "id": "shipwreck-tales",
+  "title": "Shipwrecks that people remember",
+  "fact": "Only a butcher survived"
+ },
+ {
+  "id": "clock-stories",
+  "title": "How we learned to keep time",
+  "fact": "Time measured in drops"
+ },
+ {
+  "id": "weather-and-measures",
+  "title": "The names on the thermometer",
+  "fact": "Orphaned by mushrooms"
+ },
+ {
+  "id": "physicists",
+  "title": "The odd lives of great physicists",
+  "fact": "A physicist with a prize for chemistry"
+ },
+ {
+  "id": "life-scientists",
+  "title": "They worked out how life works",
+  "fact": "The scientist with no face"
+ },
+ {
+  "id": "bold-doctors",
+  "title": "Doctors who broke the rules",
+  "fact": "He stole a skeleton from the gallows"
+ },
+ {
+  "id": "saving-lives",
+  "title": "Small ideas that saved millions",
+  "fact": "He went looking for a witch's toad"
+ },
+ {
+  "id": "mind-experiments",
+  "title": "Strange experiments on the mind",
+  "fact": "He won his Nobel Prize for spit and stomachs"
+ },
+ {
+  "id": "fearless-reporters",
+  "title": "Reporters who would not be stopped",
+  "fact": "She pretended to be mad to get the story"
+ },
+ {
+  "id": "early-photographers",
+  "title": "The first people behind the camera",
+  "fact": "Photography was a gift to the world"
+ },
+ {
+  "id": "camera-witnesses",
+  "title": "Photographers who changed minds",
+  "fact": "He lit up the slums with flash powder"
+ },
+ {
+  "id": "toy-inventors",
+  "title": "Toys that happened by accident",
+  "fact": "The spring that fell off a shelf"
+ },
+ {
+  "id": "video-game-pioneers",
+  "title": "When computers learned to play",
+  "fact": "The first tennis game was in a laboratory"
+ },
+ {
+  "id": "dictionary-makers",
+  "title": "The people who trapped every word",
+  "fact": "A dictionary with jokes in it"
+ },
+ {
+  "id": "writing-systems",
+  "title": "Clever ways to write and speak",
+  "fact": "A slave who wrote as fast as Cicero spoke"
+ },
+ {
+  "id": "computer-firsts",
+  "title": "Firsts of the computer age",
+  "fact": "The bug that was a real insect"
+ },
+ {
+  "id": "money-oddities",
+  "title": "Strange moments in money",
+  "fact": "The sticks that burned down Parliament"
+ },
+ {
+  "id": "post-stories",
+  "title": "Letters, stamps and the post",
+  "fact": "The letter she could not afford"
+ },
+ {
+  "id": "christmas-customs",
+  "title": "How Christmas got its customs",
+  "fact": "The years Christmas was against the law"
+ },
+ {
+  "id": "christmas-characters",
+  "title": "The faces of Christmas",
+  "fact": "The saint whose bones were stolen"
+ },
+ {
+  "id": "odd-festivals",
+  "title": "Festivals with odd beginnings",
+  "fact": "Romance was Chaucer's idea"
+ },
+ {
+  "id": "flags-and-anthems",
+  "title": "Flags and anthems, true and false",
+  "fact": "The flag that fell from the sky"
+ },
+ {
+  "id": "tiny-countries",
+  "title": "Tiny countries and silly borders",
+  "fact": "Captured by men dressed as monks"
+ },
+ {
+  "id": "crime-solvers",
+  "title": "The people who taught us to catch crooks",
+  "fact": "The barrel maker with the open eye"
+ },
+ {
+  "id": "west-characters",
+  "title": "Characters of the real Wild West",
+  "fact": "The gunfighter was a dentist"
+ },
+ {
+  "id": "west-stories",
+  "title": "How the West was settled and sold",
+  "fact": "He paid for his revolver with laughing gas"
+ },
+ {
+  "id": "civil-rights-voices",
+  "title": "Voices of the civil rights struggle",
+  "fact": "The rich Black district burned in a day"
+ },
+ {
+  "id": "native-leaders",
+  "title": "Native leaders who fought and bargained",
+  "fact": "A comet and an earthquake on his side"
+ },
+ {
+  "id": "american-monuments",
+  "title": "America's monuments, piece by piece",
+  "fact": "She came in 214 crates and was brown"
+ },
+ {
+  "id": "american-symbols",
+  "title": "The true stories of American symbols",
+  "fact": "He may have been a meat packer"
+ },
+ {
+  "id": "national-parks",
+  "title": "Wild tales from America's parks",
+  "fact": "The enslaved man who mapped the cave"
+ },
+ {
+  "id": "new-york-stories",
+  "title": "New York's darker corners",
+  "fact": "The governor with the silver-banded leg"
+ },
+ {
+  "id": "film-stars-lives",
+  "title": "Film stars and their other lives",
+  "fact": "The star who was never allowed to be kissed"
+ },
+ {
+  "id": "presidents-surprises",
+  "title": "Presidents caught off guard",
+  "fact": "The president who went back to work"
+ },
+ {
+  "id": "white-house-lives",
+  "title": "Life inside the White House",
+  "fact": "Washing day in the grandest room"
+ },
+ {
+  "id": "roosevelt-circle",
+  "title": "The Roosevelts and their circle",
+  "fact": "The president's daughter with a pet snake"
+ },
+ {
+  "id": "polar-survivors",
+  "title": "Survivors of the polar ice",
+  "fact": "A passport for people with no country"
+ },
+ {
+  "id": "mountain-firsts",
+  "title": "First to the top",
+  "fact": "The prize nobody won for 25 years"
+ },
+ {
+  "id": "desert-explorers",
+  "title": "Into the empty desert",
+  "fact": "He came back from the dead"
+ },
+ {
+  "id": "desert-women",
+  "title": "Women who rode into the desert",
+  "fact": "She rode into Palmyra like a queen"
+ },
+ {
+  "id": "australian-legends",
+  "title": "Australia's favourite true stories",
+  "fact": "Kidnapped, then guest of London"
+ },
+ {
+  "id": "australian-animals",
+  "title": "Animals that made Australian history",
+  "fact": "Scientists looked for the stitches"
+ },
+ {
+  "id": "new-zealand-pacific",
+  "title": "New Zealand and the wide Pacific",
+  "fact": "A stone city built on a coral reef"
+ },
+ {
+  "id": "canada-stories",
+  "title": "Canada Beyond the Maple Leaf",
+  "fact": "Terry Fox ran 143 days on one leg"
+ },
+ {
+  "id": "northern-legends",
+  "title": "Legends of the Canadian North",
+  "fact": "He was elected three times and never sat down"
+ },
+ {
+  "id": "klondike-people",
+  "title": "Who Really Got Rich in the Klondike",
+  "fact": "The strong man whose name meant wolf"
+ },
+ {
+  "id": "alaska-tales",
+  "title": "Alaska's Wildest Moments",
+  "fact": "The wave was taller than a skyscraper"
+ },
+ {
+  "id": "mexico-revolution",
+  "title": "Rebels of the Mexican Revolution",
+  "fact": "A rebel general who also starred in films"
+ },
+ {
+  "id": "south-america-tales",
+  "title": "South America's Strangest Turns",
+  "fact": "Why they still speak Welsh in Argentina"
+ },
+ {
+  "id": "central-america-tales",
+  "title": "The Banana Republics",
+  "fact": "An American made himself Nicaragua's president"
+ },
+ {
+  "id": "caribbean-heroes",
+  "title": "Rebels of the Caribbean",
+  "fact": "He would rather go to hell than meet them"
+ },
+ {
+  "id": "louisiana-characters",
+  "title": "The Big Characters of Louisiana",
+  "fact": "The pirate who helped to save New Orleans"
+ },
+ {
+  "id": "fashion-makers",
+  "title": "The People Who Changed Our Clothes",
+  "fact": "He put his name in the dress, like an artist"
+ },
+ {
+  "id": "beauty-business",
+  "title": "The Women and Men Who Sold Beauty",
+  "fact": "The first lipsticks were made of deer fat"
+ },
+ {
+  "id": "old-mexico-people",
+  "title": "From a Nun to an Empress in Mexico",
+  "fact": "She cut her hair when she learned too slowly"
+ },
+ {
+  "id": "crusader-nobles",
+  "title": "The Lords and Ladies of the Crusades",
+  "fact": "He covered a bishop in honey for the insects"
+ },
+ {
+  "id": "viking-legends",
+  "title": "Vikings With Unforgettable Names",
+  "fact": "His name means hairy trousers"
+ },
+ {
+  "id": "islamic-thinkers",
+  "title": "Great Minds of the Islamic World",
+  "fact": "The poet who measured the year"
+ },
+ {
+  "id": "stage-magicians",
+  "title": "The Masters of Stage Magic",
+  "fact": "France sent a magician to stop a revolt"
+ },
+ {
+  "id": "cartoon-pioneers",
+  "title": "How Cartoons Learned to Move",
+  "fact": "He walked into his own cartoon"
+ },
+ {
+  "id": "african-presidents",
+  "title": "Africa's Most Surprising Leaders",
+  "fact": "He gave up a throne for an English clerk"
+ },
+ {
+  "id": "african-voices",
+  "title": "African Voices That Would Not Be Silenced",
+  "fact": "She went on tour and could not come home"
+ },
+ {
+  "id": "ethiopian-emperors",
+  "title": "The Emperors of Ethiopia",
+  "fact": "She came to test a king with riddles"
+ },
+ {
+  "id": "dutch-tales",
+  "title": "Dutch Tales of Water, Ice and Fury",
+  "fact": "A mob killed and partly ate a prime minister"
+ },
+ {
+  "id": "nordic-tales",
+  "title": "Scandal and Courage in the North",
+  "fact": "Shot in the back at a masked ball"
+ },
+ {
+  "id": "finland-stories",
+  "title": "Finland, the Small Country That Said No",
+  "fact": "Soldiers on skis held off the Red Army"
+ },
+ {
+  "id": "india-people",
+  "title": "Indians Who Changed the World",
+  "fact": "He cut a road through a hill by hand"
+ },
+ {
+  "id": "indian-wonders",
+  "title": "Queens, Saints and Wonders of India",
+  "fact": "A palace with 953 windows and no peeping back"
+ },
+ {
+  "id": "space-oddities",
+  "title": "The Odd Side of the Space Age",
+  "fact": "Lightning hit the Moon rocket twice"
+ },
+ {
+  "id": "space-people",
+  "title": "Unlikely People in Space",
+  "fact": "She waited sixty years for her trip"
+ },
+ {
+  "id": "curious-lives",
+  "title": "Curious Lives You Could Not Invent",
+  "fact": "San Francisco had its own emperor"
+ },
+ {
+  "id": "ww1-remarkable-people",
+  "title": "Remarkable People of World War I",
+  "fact": "He lost an eye and a hand and enjoyed the war"
+ },
+ {
+  "id": "ww2-resisters",
+  "title": "They Said No to Hitler",
+  "fact": "He missed Hitler by 13 minutes"
+ },
+ {
+  "id": "civil-war-lives",
+  "title": "Six Wild Lives of the Civil War",
+  "fact": "The teenage spy who shot a soldier"
+ },
+ {
+  "id": "greek-lives",
+  "title": "Ancient Greeks With Stories to Tell",
+  "fact": "The fables may come from a slave"
+ },
+ {
+  "id": "greek-sages",
+  "title": "Greek Thinkers and Their Strange Ends",
+  "fact": "He got rich to prove a point"
+ },
+ {
+  "id": "roman-legends",
+  "title": "The Legends Romans Lived By",
+  "fact": "He saved Rome and went back to his plough"
+ },
+ {
+  "id": "powerful-romans",
+  "title": "Poison, Power and Pain in Rome",
+  "fact": "He took poison every day to stay alive"
+ },
+ {
+  "id": "first-writers",
+  "title": "The First Names in History",
+  "fact": "The first author we know by name is a woman"
+ },
+ {
+  "id": "stars-at-war",
+  "title": "Stars and Heroes of World War II",
+  "fact": "The Nazis wanted her back, and she said no"
+ },
+ {
+  "id": "napoleon-inner-circle",
+  "title": "The People Around Napoleon",
+  "fact": "He gave the order to shoot himself"
+ },
+ {
+  "id": "napoleon-era-people",
+  "title": "Heroes and Heartbreak in Napoleon's Day",
+  "fact": "The great admiral was seasick all his life"
+ },
+ {
+  "id": "medieval-minds",
+  "title": "The Cleverest Minds of the Middle Ages",
+  "fact": "A monk jumped off a tower and flew, a bit"
+ },
+ {
+  "id": "medieval-love-legend",
+  "title": "Love and Legend in the Middle Ages",
+  "fact": "The dead woman who was made a queen"
+ },
+ {
+  "id": "saints-and-warriors",
+  "title": "Saints and Warriors of the Middle Ages",
+  "fact": "He lived on top of a pillar for 36 years"
+ },
+ {
+  "id": "cold-war-lives",
+  "title": "Lives Split by the Cold War",
+  "fact": "A ten-year-old wrote to the Kremlin"
+ },
+ {
+  "id": "eastern-bloc-leaders",
+  "title": "The Strongmen Behind the Iron Curtain",
+  "fact": "He filled his country with concrete bunkers"
+ },
+ {
+  "id": "cold-war-headlines",
+  "title": "The Headlines of the Cold War",
+  "fact": "A paper boy's coin gave away a spy"
+ },
+ {
+  "id": "soviet-voices",
+  "title": "Soviet Artists Who Took Risks",
+  "fact": "He was shot, and his papers vanished"
+ },
+ {
+  "id": "holiday-makers",
+  "title": "The People Who Invented Holidays",
+  "fact": "The first package trip had no beer"
+ },
+ {
+  "id": "drink-stories",
+  "title": "The Stories Behind Famous Drinks",
+  "fact": "He signed a lease for 9,000 years"
+ },
+ {
+  "id": "renaissance-women",
+  "title": "The Women of the Renaissance",
+  "fact": "She made Leonardo wait on her, almost"
+ },
+ {
+  "id": "renaissance-rogues",
+  "title": "The Rogues of the Renaissance",
+  "fact": "A genius goldsmith with blood on his hands"
+ },
+ {
+  "id": "renaissance-painters",
+  "title": "Surprising Painters of the Renaissance",
+  "fact": "He drew a rhino he had never seen"
+ },
+ {
+  "id": "renaissance-scholars",
+  "title": "The Big Brains of the Renaissance",
+  "fact": "A sword cut gave him his name"
+ },
+ {
+  "id": "china-poets-beauties",
+  "title": "Poets and Beauties of Old China",
+  "fact": "Did he drown while hugging the moon?"
+ },
+ {
+  "id": "china-heroes",
+  "title": "The Heroes China Remembers",
+  "fact": "The general with a promise on his back"
+ },
+ {
+  "id": "china-last-dynasty",
+  "title": "China on the Way to Revolution",
+  "fact": "He was chosen because he had been ill"
+ },
+ {
+  "id": "japan-inventors",
+  "title": "Inventors Who Built Modern Japan",
+  "fact": "He found a fifth taste in his soup"
+ },
+ {
+  "id": "japan-legends",
+  "title": "Legends of Old Japan",
+  "fact": "A woman warrior worth a thousand"
+ },
+ {
+  "id": "japan-minds",
+  "title": "The Minds Who Shaped Japan",
+  "fact": "A thousand years ago she wrote a novel"
+ },
+ {
+  "id": "revolution-characters",
+  "title": "Tough Characters of the Revolution",
+  "fact": "A bookseller dragged 60 tons of guns to Boston"
+ },
+ {
+  "id": "revolution-friends",
+  "title": "The Friends Who Helped America Win",
+  "fact": "The Swamp Fox no one could catch"
+ },
+ {
+  "id": "victorian-artists",
+  "title": "The Odd Lives of Victorian Artists",
+  "fact": "He dug up his wife's grave to get his poems"
+ },
+ {
+  "id": "poets-and-wits",
+  "title": "Poets and Wits of the 1800s",
+  "fact": "His heart was said not to burn"
+ },
+ {
+  "id": "victorian-reformers",
+  "title": "The Victorians Who Changed the Rules",
+  "fact": "She brought quilts to a prison from hell"
+ },
+ {
+  "id": "tudor-stuart-minds",
+  "title": "Bright Minds and Bad Luck",
+  "fact": "He joked with the man who cut off his head"
+ },
+ {
+  "id": "great-composers",
+  "title": "The Great Composers Behind the Music",
+  "fact": "A coat button saved his life"
+ },
+ {
+  "id": "more-composers",
+  "title": "Composers and Their Dramatic Lives",
+  "fact": "He set off to kill three people in disguise"
+ },
+ {
+  "id": "philosophers-lives",
+  "title": "The Private Lives of Great Thinkers",
+  "fact": "His neighbours set their clocks by him"
+ },
+ {
+  "id": "rebel-thinkers",
+  "title": "Thinkers Who Made Trouble",
+  "fact": "He got rich by beating the lottery"
+ },
+ {
+  "id": "egypt-stories",
+  "title": "Six Stories from Ancient Egypt",
+  "fact": "A scan solved a 3,000-year-old murder"
+ },
+ {
+  "id": "ocean-explorers",
+  "title": "The People Who Opened Up the Oceans",
+  "fact": "The fish that came back from the dead"
+ },
+ {
+  "id": "famous-buildings",
+  "title": "The Trouble Behind Famous Buildings",
+  "fact": "Ten years late and far over budget"
+ },
+ {
+  "id": "france-landmarks",
+  "title": "Secrets of the Sights of France",
+  "fact": "A novel saved the great cathedral"
+ },
+ {
+  "id": "europe-landmarks",
+  "title": "Stories Behind Europe's Great Sights",
+  "fact": "Napoleon stole the horses from the top"
+ },
+ {
+  "id": "ghost-towns",
+  "title": "Ghost Towns and Why They Emptied",
+  "fact": "A diamond town filling up with sand"
+ },
+ {
+  "id": "sunken-towns",
+  "title": "Towns Lost Under the Water",
+  "fact": "A whole Egyptian port was hiding in the sea"
+ },
+ {
+  "id": "great-routes",
+  "title": "Great Roads, Rails and Canals",
+  "fact": "They laughed at the ditch that made New York"
+ },
+ {
+  "id": "monsters-and-myths",
+  "title": "Monsters People Really Believed In",
+  "fact": "The best photo was a toy submarine"
+ },
+ {
+  "id": "stuart-kings-queens",
+  "title": "Kings, Queens and Bad Luck",
+  "fact": "He hid in a tree while soldiers searched"
+ },
+ {
+  "id": "royal-scandals",
+  "title": "Royal Scandals in Britain",
+  "fact": "The queen was locked out of the coronation"
+ },
+ {
+  "id": "windsor-family",
+  "title": "The Windsors Behind the Crown",
+  "fact": "The king who changed his family name"
+ },
+ {
+  "id": "street-food-origins",
+  "title": "Where Fast Food Really Came From",
+  "fact": "The rice used to be thrown away"
+ },
+ {
+  "id": "jar-and-tin-foods",
+  "title": "Foods in Jars and Tins",
+  "fact": "The tinned meat that fed the Red Army"
+ },
+ {
+  "id": "cheese-and-spice",
+  "title": "Tales of Cheese and Spice",
+  "fact": "A shepherd forgot his lunch for a girl"
+ },
+ {
+  "id": "machines-at-home",
+  "title": "The Machines That Changed Daily Life",
+  "fact": "He had the rope cut with himself on board"
+ },
+ {
+  "id": "helping-the-body",
+  "title": "Clever Things That Help Our Bodies",
+  "fact": "An Egyptian walked on a false toe"
+ },
+ {
+  "id": "lost-and-found-animals",
+  "title": "Animals Lost and Found",
+  "fact": "The dodo was not as silly as it looks"
+ },
+ {
+  "id": "celebrity-animals",
+  "title": "Animals That Became Celebrities",
+  "fact": "Two pigs swam a river to escape"
+ },
+ {
+  "id": "animals-on-tour",
+  "title": "Animals That Travelled the World",
+  "fact": "A giraffe walked 550 miles to Paris"
+ },
+ {
+  "id": "racehorse-legends",
+  "title": "The Racehorses Everyone Loved",
+  "fact": "The little horse that beat the champion"
+ },
+ {
+  "id": "dogs-with-stories",
+  "title": "Dogs With a Story to Tell",
+  "fact": "The dog who listened to a gramophone"
+ },
+ {
+  "id": "french-revolution-lives",
+  "title": "Lives Cut Short by the Revolution",
+  "fact": "The king who would rather fix a lock"
+ },
+ {
+  "id": "second-empire-france",
+  "title": "France's Last Kings and Emperors",
+  "fact": "The king who had been a teacher"
+ },
+ {
+  "id": "french-writers-habits",
+  "title": "The Strange Habits of French Writers",
+  "fact": "He ran on black coffee"
+ },
+ {
+  "id": "paris-art-lives",
+  "title": "Artists of Old Paris",
+  "fact": "His walking stick was full of drink"
+ },
+ {
+  "id": "modern-art-masters",
+  "title": "The Painters Who Broke the Rules",
+  "fact": "He built a garden so he could paint it"
+ },
+ {
+  "id": "american-painter-tales",
+  "title": "Six American Painters and Their Stories",
+  "fact": "The farmer in the picture was his dentist"
+ },
+ {
+  "id": "irish-lives",
+  "title": "Irish Lives Full of Trouble",
+  "fact": "The king who was killed in his tent"
+ },
+ {
+  "id": "middle-east-leaders",
+  "title": "Leaders Who Shaped the Middle East",
+  "fact": "She crossed enemy lines in disguise"
+ },
+ {
+  "id": "arab-world-lives",
+  "title": "Remarkable Lives of the Arab World",
+  "fact": "The streets emptied when she sang"
+ },
+ {
+  "id": "southeast-asia-lives",
+  "title": "Rulers and Rebels of Southeast Asia",
+  "fact": "He hid his last poem in a stove"
+ },
+ {
+  "id": "clothes-that-began",
+  "title": "How Our Clothes Got Started",
+  "fact": "High heels were made for men on horses"
+ },
+ {
+  "id": "dressed-for-history",
+  "title": "Dressed for the Occasion",
+  "fact": "Women rioted to buy stockings"
+ },
+ {
+  "id": "puzzles-and-games",
+  "title": "Puzzles and Games With a Past",
+  "fact": "It was invented to fill a newspaper page"
+ },
+ {
+  "id": "how-sports-started",
+  "title": "How Our Newer Sports Began",
+  "fact": "It began after dinner with corks and books"
+ },
+ {
+  "id": "signs-and-gestures",
+  "title": "Signs and Gestures We All Know",
+  "fact": "The smiley earned its maker 45 dollars"
+ },
+ {
+  "id": "gadgets-that-connect",
+  "title": "Gadgets That Connected the World",
+  "fact": "The first text said Merry Christmas"
+ },
+ {
+  "id": "small-inventions",
+  "title": "Small Inventions With Big Stories",
+  "fact": "A stirring stick lit the first match"
+ },
+ {
+  "id": "home-comforts",
+  "title": "The Secret Past of Things at Home",
+  "fact": "A bed so big it was a tourist sight"
+ },
+ {
+  "id": "ww1-remembered",
+  "title": "How World War I Is Remembered",
+  "fact": "The bells were ringing when the news came"
+ },
+ {
+  "id": "american-crimes",
+  "title": "Crimes That Shocked America",
+  "fact": "The rhyme says she did it, the jury did not"
  }
 ]
