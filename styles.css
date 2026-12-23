@@ -407,3 +407,13 @@ button.badge { width: 100%; padding: 0; border: 0; background: none; font: inher
 .slide.ask .text h3 { font-size: min(1.5rem, 4.3dvh); }
 .slide.ask .answer { font-size: min(1.125rem, 3.1dvh); }
 .slide.ask .ask-lead, .slide.ask .ask-note { font-size: min(1rem, 2.6dvh); }
+@media (max-height: 640px) {
+  .slide.ask .text h3 { font-size: min(1.375rem, 4dvh); }
+  .slide.ask .answer { font-size: min(1rem, 2.85dvh); }
+  .slide.ask .ask-lead, .slide.ask .ask-note { font-size: min(0.875rem, 2.5dvh); }
+}
+@media (min-height: 641px) {
+  .cover .text h2 { font-size: min(clamp(2.375rem, 11.6vw, 3.25rem), 6.6dvh); }
+  .cover .desc { font-size: min(1.125rem, 2.9dvh); }
+}
+@media (max-height: 640px) { .slide.ask .text h3 { font-size: min(1.375rem, 3.8dvh); } }

@@ -7290,5 +7290,346 @@
 "src": [
 "https://www.pref.shiga.lg.jp/sd00/2516.html"
 ]
+},
+{
+"id": "paul-revere-riders",
+"card": 3,
+"field": "title",
+"old": "Five days on the road with the news",
+"new": "The rider whose name was copied wrong",
+"why": "The Journal of the American Revolution shows the rider was Isaac Bissell, who stopped at Hartford. He did not ride for five days.",
+"src": [
+"https://allthingsliberty.com/2024/06/the-story-of-isaac-bissell-and-the-legend-of-israel-bissell/"
+]
+},
+{
+"id": "paul-revere-riders",
+"card": 3,
+"field": "top",
+"old": "After the fighting at Lexington, a post rider named Israel Bissell set off to tell the other colonies. His letter asked people to give him fresh horses. One story says his first horse dropped dead.",
+"new": "After the fighting at Lexington, a rider called Isaac Bissell set off to tell Connecticut. His letter asked people to give him fresh horses. Someone copied his name as Israel, and the slip stuck.",
+"why": "Israel was a copying slip for Isaac. The dead horse is a later tale.",
+"src": [
+"https://allthingsliberty.com/2024/06/the-story-of-isaac-bissell-and-the-legend-of-israel-bissell/"
+]
+},
+{
+"id": "paul-revere-riders",
+"card": 3,
+"field": "bottom",
+"old": "The message reached New York on 23 April and Philadelphia the next day. Whether Bissell took it the whole way, or handed it on in New York, is disputed.",
+"new": "He stopped at Hartford. Other riders took the news on, reaching New York on 23 April and Philadelphia the next day. Later stories gave Israel the whole ride, and a horse that dropped dead.",
+"why": "The news went on by relay.",
+"src": [
+"https://allthingsliberty.com/2024/06/the-story-of-isaac-bissell-and-the-legend-of-israel-bissell/"
+]
+},
+{
+"id": "golden-horde",
+"card": 3,
+"field": "bottom",
+"old": "It was Mongol against Mongol. Hulegu's forces were beaten at the River Terek in the early 1260s. Berke was also the first ruler to make Islam official in a Mongol state.",
+"new": "It was Mongol against Mongol. Hulegu's forces were beaten at the River Terek in the early 1260s. Berke was the first khan of the Golden Horde to be a Muslim.",
+"why": "Donald Ostrowski says Berke was a Muslim but did not make Islam the favoured religion of his state.",
+"src": [
+"https://donostrowski2.bitbucket.io/mm/berke.pdf"
+]
+},
+{
+"id": "pony-express",
+"card": 2,
+"field": "top",
+"old": "Alexander Majors, Russell's partner, was very religious and gave every man on the payroll a Bible. He also held six people in slavery. In 1860 they escaped, and a $1,000 reward failed to find them.",
+"new": "Alexander Majors, Russell's partner, was very religious and gave every man on the payroll a Bible. He also held people in slavery. In 1860 six of them escaped, and a $1,000 reward failed to find them.",
+"why": "The museum at his house says he held at least 22 people between 1850 and 1860. Six is the number who escaped.",
+"src": [
+"https://wornallmajors.org/enslavement-at-the-majors-house/"
+]
+},
+{
+"id": "booth-manhunt",
+"card": 4,
+"field": "bottom",
+"old": "His share of the reward was 1,653 dollars. In 1887 he waved a gun in the Kansas state legislature and was sent to an asylum. He escaped on a horse and was never seen again.",
+"new": "His share of the reward was 1,653 dollars. In 1887 he waved a gun in the Kansas state legislature and was sent to an asylum. He escaped on a horse, stayed briefly with a friend, and vanished.",
+"why": "The Kansas Historical Society says he stayed with a friend in Neodesha for a couple of days after the escape.",
+"src": [
+"https://www.kansashistory.gov/kansapedia/thomas-p-boston-corbett/15134"
+]
+},
+{
+"id": "booth-manhunt",
+"card": 6,
+"field": "top",
+"old": "Lewis Powell stabbed the secretary of state, who survived, and was hanged. In 1991 a Smithsonian researcher found his skull in the museum's Native American collection.",
+"new": "Lewis Powell stabbed the secretary of state, who survived, and was hanged. In the early 1990s a Smithsonian researcher found his skull in the museum's Native American collection.",
+"why": "WETA in Washington says 1992, so 1991 is not settled.",
+"src": [
+"https://boundarystones.weta.org/node/120"
+]
+},
+{
+"id": "mongol-queens",
+"card": 4,
+"field": "bottom",
+"old": "She was outmanoeuvred by rivals who backed Möngke as khan. After a failed coup by her son she was tried for witchcraft and drowned in 1251. The trial is seen as a sham.",
+"new": "She was outmanoeuvred by rivals who backed Möngke as khan. After a failed coup by her son she was tried for witchcraft and drowned. The trial is seen as a sham.",
+"why": "World History Encyclopedia dates the trial to December 1252, so 1251 is not settled.",
+"src": [
+"https://www.worldhistory.org/article/1466/women-in-the-mongol-empire/"
+]
+},
+{
+"id": "timbuktu-manuscripts",
+"card": 4,
+"field": "bottom",
+"old": "He got there in 1828 and stayed two weeks. The city was not the golden place of legend. He won the prize of 9,000 francs, but died at just 38.",
+"new": "He got there in 1828 and stayed two weeks. The city was not the golden place of legend. He won the society's prize, but died at just 38.",
+"why": "The sum is not agreed: Princeton gives 10,000 francs, the card said 9,000.",
+"src": [
+"https://static-prod.lib.princeton.edu/visual_materials/maps/websites/africa/caillie/caillie.html"
+]
+},
+{
+"id": "caligula",
+"card": 4,
+"field": "top",
+"old": "When Caligula fell ill in AD 37 he named his sister Drusilla as his heir, the first woman named in an emperor's will. He got better. She died the next year, aged 21.",
+"new": "When Caligula fell ill in AD 37 he named his sister Drusilla as heir to his property and his empire. He got better. She died the next year, aged 21.",
+"why": "She was not the first woman named in an emperor's will: Augustus left Livia a third of his estate (Suetonius, Augustus 101).",
+"src": [
+"https://lexundria.com/suet_aug/101/r",
+"https://cts.perseids.org/read/latinLit/phi1348/abo014/perseus-eng2/24"
+]
+},
+{
+"id": "benedict-arnold",
+"card": 4,
+"field": "top",
+"old": "John Paulding had just escaped from a British prison in a coat worn by Britain's German troops. When he stopped André on the road, André took him for a friend and said he was a British officer.",
+"new": "John Paulding wore a coat made for Britain's German troops. He is said to have just escaped from prison in it. When he stopped André, André took him for a friend and said he was a British officer.",
+"why": "No evidence for the prison escape is known, so it is now told as a story.",
+"src": [
+"https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/paulding-john"
+]
+},
+{
+"id": "jesse-james",
+"card": 6,
+"field": "bottom",
+"old": "A study of his remains in 1995 suggested the bullet never left his skull. DNA matched the body to his family at 99.7 per cent.",
+"new": "A study of his remains in 1995 suggested the bullet never left his skull. DNA from his teeth matched two relatives on his mother's side.",
+"why": "The published study gives a match with two maternal relatives, not a figure of 99.7 per cent.",
+"src": [
+"https://pubmed.ncbi.nlm.nih.gov/11210907/"
+]
+},
+{
+"id": "cattle-drives",
+"card": 6,
+"field": "top",
+"old": "In 1876 Charles Goodnight and his wife Molly set aside a small herd of wild bison on their Texas ranch. Animals said to descend from it still live in Caprock Canyons State Park.",
+"new": "In 1878 Molly Goodnight urged her husband Charles to save orphaned bison calves on their Texas ranch. Animals said to descend from that small herd still live in Caprock Canyons State Park.",
+"why": "Texas Parks and Wildlife dates the herd to 1878 and credits Molly with the idea; the card said 1876.",
+"src": [
+"https://tpwd.texas.gov/state-parks/caprock-canyons/bison/story"
+]
+},
+{
+"id": "monuments-men",
+"card": 6,
+"field": "title",
+"old": "He resigned over 200 paintings",
+"new": "The sculptor who guarded treasures",
+"why": "No source opened says that Hancock resigned over the paintings.",
+"src": [
+"https://www.mmwf.org/monuments-men-and-women/walker-hancock"
+]
+},
+{
+"id": "monuments-men",
+"card": 6,
+"field": "bottom",
+"old": "Then about 200 German-owned masterpieces were shipped to Washington. Hancock resigned in protest. In 1990 he received the Presidential Medal of Freedom.",
+"new": "That November the army ordered 202 German-owned paintings to Washington, and 32 officers signed a protest. In 1990 Hancock received the Presidential Medal of Freedom.",
+"why": "The shipment and the protest are well sourced; Hancock's resignation is not.",
+"src": [
+"https://paw.princeton.edu/article/when-art-historians-went-war",
+"https://www.mmwf.org/monuments-men-and-women/walker-hancock"
+]
+},
+{
+"id": "john-paul-jones",
+"card": 4,
+"field": "bottom",
+"old": "Alcohol fumes caught fire. After two and a half hours the flames reached the gunpowder and blew the stern off. Eight men died and 215 survived. The wreck was found in 1999.",
+"new": "Alcohol fumes caught fire. After two and a half hours the flames reached the gunpowder and blew the stern off. Eight men died and 215 survived. Divers think they have found the wreck.",
+"why": "The divers' own report calls it the suspected site; the 1999 search found no hull remains.",
+"src": [
+"https://mua.apps.uri.edu/project_journals/serapis08/report.pdf"
+]
+},
+{
+"id": "miyamoto-musashi",
+"card": 4,
+"field": "bottom",
+"old": "Then the lord had a try and did no better. He said he had never imagined that two swordsmen could be so far apart in skill.",
+"new": "Then, the story goes, the lord had a try and did no better. He said he had never imagined that two swordsmen could be so far apart in skill.",
+"why": "No independent source found for the lord's own bout; Tsukuba University gives only the win over the fencing master, as something that is said.",
+"src": [
+"https://budo-world.taiiku.tsukuba.ac.jp/en/?p=744"
+]
+},
+{
+"id": "admiral-yi",
+"card": 5,
+"field": "bottom",
+"old": "Only his son and nephew saw it. The nephew put on Yi's armour and kept beating the war drum until the battle was won. Pictured: a shrine to Yi.",
+"new": "His last order was to keep his death secret. The story goes that his nephew put on Yi's armour and kept beating the war drum until the battle was won. Pictured: a shrine to Yi.",
+"why": "The order to hide his death is sourced; no independent source found for the armour and drum.",
+"src": [
+"https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/yi-sunsin"
+]
+},
+{
+"id": "admiral-yi",
+"card": null,
+"field": "intro",
+"old": "A broken leg, a war diary, a jealous rival, and a nephew who put on a dead man's armour.",
+"new": "A broken leg, a war diary, a jealous rival, and a nephew said to have put on a dead man's armour.",
+"why": "Agrees with card 5.",
+"src": [
+"https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/yi-sunsin"
+]
+},
+{
+"id": "dickens",
+"card": 2,
+"field": "bottom",
+"old": "Residents earned marks for good conduct. The aim was a new life overseas. A report of 1853 looked at 56 residents and found that 30 had gone to Australia, where at least seven had married.",
+"new": "Residents earned marks for good conduct. The aim was a new life overseas. A report of 1853 looked at 56 residents and found that 30 had done well in Australia or elsewhere, and seven of them had married.",
+"why": "Dickens's own report says Australia or elsewhere, and counts the seven among the 30.",
+"src": [
+"https://www.victorianweb.org/victorian/authors/dickens/rogers/10.html"
+]
+},
+{
+"id": "ulysses-grant",
+"card": 5,
+"field": "top",
+"old": "After the White House, Grant put 100,000 dollars into his son's banking firm. The partner running it, Ferdinand Ward, was paying old investors with new investors' money.",
+"new": "After the White House, Grant put at least 50,000 dollars into his son's banking firm. The partner running it, Ferdinand Ward, was paying old investors with new investors' money.",
+"why": "The National Park Service says 50,000 dollars.",
+"src": [
+"https://www.nps.gov/articles/000/the-failure-of-grant-ward-a-cautionary-tale.htm"
+]
+},
+{
+"id": "loyalists",
+"card": 2,
+"field": "bottom",
+"old": "In 1773 she and her husband moved to North Carolina. This time they supported the British government, and lost their American property for it. She went home to Scotland and died there in 1790.",
+"new": "In 1774 she and her husband moved to North Carolina. This time they supported the British government, and lost their American property for it. She went home to Scotland and died there in 1790.",
+"why": "NCpedia dates the move to 1774.",
+"src": [
+"https://www.ncpedia.org/biography/macdonald-flora-0"
+]
+},
+{
+"id": "edo-city-life",
+"card": 5,
+"field": "bottom",
+"old": "Nobody knows who he was. More than 50 names have been put forward, from a Noh actor to Hokusai. He is now ranked with the greats.",
+"new": "Nobody is certain who he was. More than 50 names have been put forward, even Hokusai. Most experts now think he was a Noh actor, Saito Jurobei. He is ranked with the greats.",
+"why": "Nippon.com says he is now generally thought to have been the Noh actor Saito Jurobei.",
+"src": [
+"https://www.nippon.com/en/articles/-/13029"
+]
+},
+{
+"id": "edo-city-life",
+"card": 6,
+"field": "top",
+"old": "Nezumi Kozo means something like Rat Kid. He broke into more than 100 samurai mansions over 15 years. When he was caught in 1831 he had hardly any money, so people decided that he had given it to the poor.",
+"new": "Nezumi Kozo means something like Rat Kid. He broke into about 100 samurai mansions over ten years or more. When he was caught in 1832 he had hardly any money, so people decided that he had given it to the poor.",
+"why": "GetNavi, citing a book on Edo criminals, gives 98 mansions over more than ten years, and his execution in the third year of Tenpo, which is 1832. The page itself prints 1833 for that year.",
+"src": [
+"https://getnavi.jp/entertainment/177464/"
+]
+},
+{
+"id": "napoleon-in-egypt",
+"card": 4,
+"field": "bottom",
+"old": "In Cairo she caught Napoleon's eye, and he sent her husband away on a mission. She later went into business in Brazil, wrote two novels and lived to 91.",
+"new": "In Cairo she caught Napoleon's eye, and he sent her husband away on a mission. She later went into business in Brazil, wrote novels and lived to 91.",
+"why": "The Fondation Napoleon lists three novels.",
+"src": [
+"https://www.napoleon.org/en/history-of-the-two-empires/biographies/foures-pauline-nee-marguerite-pauline-bellisle/"
+]
+},
+{
+"id": "crusader-castles",
+"card": 3,
+"field": "bottom",
+"old": "The Hospitallers then found that more tunnels ran beneath them, and gave up after 38 days. They were allowed to leave, and the sultan repaired the castle for his own use.",
+"new": "The Hospitallers are said to have found that more tunnels ran beneath them. They gave up within weeks. They were allowed to leave, and the sultan repaired the castle for his own use.",
+"why": "Only the capture of 1285 was confirmed by a second source, not the further tunnels or the 38 days.",
+"src": [
+"https://btk.ppke.hu/en/margat-syria-2"
+]
+},
+{
+"id": "book-of-the-dead",
+"card": 1,
+"field": "bottom",
+"old": "The archaeologist Auguste Mariette did not believe pyramids had writing in them. In 1881 he was told of the finds as he lay dying, and still doubted it.",
+"new": "The archaeologist Auguste Mariette did not believe pyramids had writing in them. The story goes that he was told of the finds as he lay dying in 1881, and still doubted it.",
+"why": "No second source was found for the deathbed story.",
+"src": []
+},
+{
+"id": "sherlock-holmes-conan-doyle",
+"card": 4,
+"field": "bottom",
+"old": "Letters for Holmes poured in, so the firm paid a secretary to answer them. A museum nearby wanted the post too, and the argument went on for about 15 years.",
+"new": "Letters for Holmes poured in, so the firm paid a secretary to answer them. A museum nearby wanted the post too, and the argument went on for more than ten years.",
+"why": "Smithsonian magazine says the museum opened in 1990 and the quarrel over the post ended in 2002, more than a decade.",
+"src": [
+"https://www.smithsonianmag.com/arts-culture/the-mystery-of-221b-baker-street-3608784/"
+]
+},
+{
+"id": "boston-tea-party",
+"card": 2,
+"field": "top",
+"old": "The crowd that met before the Boston Tea Party was too big for the town hall, so it packed into a church, the Old South Meeting House. Between 5,000 and 7,000 people came.",
+"new": "The crowd that met before the Boston Tea Party was too big for the town hall, so it packed into a church, the Old South Meeting House. About 5,000 people came.",
+"why": "The National Park Service says as many as 5,000 people came.",
+"src": [
+"https://www.nps.gov/bost/learn/historyculture/osmh.htm"
+]
+},
+{
+"id": "peninsular-war",
+"card": 1,
+"field": "top",
+"old": "On 15 June 1808 the French attacked Zaragoza in Spain. Agustina had come to the walls with apples for the gunners. When they fell or fled, she ran to a cannon and fired it at close range.",
+"new": "On 2 July 1808 the French attacked Zaragoza in Spain. Agustina had come to the walls with apples for the gunners. When they fell or fled, she ran to a cannon and fired it at close range.",
+"why": "The first French attack was on 15 June. EBSCO's history reference dates the assault when Agustina fired the cannon at the Portillo gate to 2 July.",
+"src": [
+"https://www.ebsco.com/research-starters/history/la-saragossa/"
+]
+},
+{
+"id": "abu-simbel-move",
+"card": 6,
+"field": "bottom",
+"old": "It is out in the wind and rain, and critics worry about the damage. In 2020 the city council voted for it to be covered.",
+"new": "It is out in the wind and rain, and critics worry about the damage. In 2020 the city council voted for a full study of its condition. In 2025 it said that the temple would not be covered.",
+"why": "The newspaper El Independiente reports that the 2020 vote was for urgent care and a full study, not a cover, and that in February 2025 the city refused to cover it.",
+"src": [
+"https://www.elindependiente.com/tendencias/2025/02/18/madrid-lo-mata-polemica-por-el-estado-de-conservacion-del-templo-de-debod/amp/"
+]
 }
 ]

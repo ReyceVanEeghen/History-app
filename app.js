@@ -11,6 +11,10 @@
     get(key, fallback) { try { const v = JSON.parse(localStorage.getItem("bs-" + key)); return v == null ? fallback : v; } catch (e) { return fallback; } },
     set(key, value) { try { localStorage.setItem("bs-" + key, JSON.stringify(value)); } catch (e) {} }
   };
+  // Topics that have been given a new name: what was saved or read under the old one carries over.
+  const RENAMED = { "jack-the-ripper": "whitechapel-1888" };
+  ["saved", "done", "known"].forEach((k) => { const v = store.get(k, null); if (Array.isArray(v) && v.some((id) => RENAMED[id])) store.set(k, [...new Set(v.map((id) => RENAMED[id] || id))]); });
+  { const v = store.get("seen", null); if (v && typeof v === "object" && Object.keys(RENAMED).some((id) => v[id])) { Object.entries(RENAMED).forEach(([a, b]) => { if (v[a]) { v[b] = v[b] || v[a]; delete v[a]; } }); store.set("seen", v); } }
   let prefs = store.get("prefs", null);            // { eras: [], themes: [] } or null before onboarding
   let saved = new Set(store.get("saved", []));
   const seen = store.get("seen", {});               // the reading log: topic id -> { n: cards read, at: when }
@@ -1212,6 +1216,7 @@
   }
   function route() {
     let name = (location.hash || "#feed").slice(1); try { name = decodeURIComponent(name); } catch (e) {}
+    if (name.startsWith("t-") && RENAMED[name.slice(2)]) { name = "t-" + RENAMED[name.slice(2)]; history.replaceState(null, "", "#" + name); }
     // Someone who arrives by a shared link gets that topic at once. They can choose interests later, on the You page.
     if (!prefs && name.startsWith("t-") && TOPICS.some((t) => "t-" + t.id === name)) { prefs = { eras: [], themes: [] }; store.set("prefs", prefs); }
     if (!prefs) return show("welcome");
