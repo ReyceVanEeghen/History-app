@@ -2458,7 +2458,7 @@ window.PHOTO_DATA = {
 "Machine Gun Kelly (gangster)":["56","George_“Machine_Gun”_Kelly.jpg",960,1206,"United States Department of Justice","Public domain"],
 "Machine de Marly":["fe","Pierre-denis-martin-view-of-the-marly-machine-and-the-aqueduct-at-louveciennes-1722.jpg",500,351,"Pierre-Denis Martin","Public domain"],
 "Machu Picchu":["bb","Machu_Picchu,_2023_(012).jpg",960,640,"Draceane","CC BY-SA 4.0"],
-"Mack Robinson (sprinter)":["26","Bundesarchiv_B_145_Bild-P017073,_Berlin,_Olympische_Spiele_im_Olympiastadion.jpg",500,344,"A. Frankl","CC BY-SA 3.0 de"],
+"Mack Robinson (sprinter)":["95","Mack_and_Jackie_Robinson_with_their_mother_1949.jpg",960,1351,"","Public domain"],
 "Maconochie":["df","Maconochie_tin.jpg",960,720,"Mx. Granger","CC0"],
 "Madame Clicquot Ponsardin":["25","Veuve_clicquot.jpg",960,1260,"Léon Cogniet","Public domain"],
 "Madame de Pompadour":["81","Charles_André_Van_Loo_-_Madame_de_Pompadour_en_belle_jardinière_-_v.1754-1755FXD.jpg",960,1205,"Charles André van Loo","Public domain"],

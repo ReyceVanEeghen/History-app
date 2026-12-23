@@ -16206,7 +16206,7 @@ window.TOPICS = [
         "His building and spending left Egypt deep in debt to European lenders. In 1879 they had him removed, and the sultan put his son in his place.")
     ] },
 
-  { id: "jack-the-ripper", title: "Whitechapel, 1888: the women's lives", era: "The Victorian age", theme: "Everyday life",
+  { id: "whitechapel-1888", title: "Whitechapel, 1888: the women's lives", era: "The Victorian age", theme: "Everyday life",
     intro: "A hopeful letter home, a coffee shop in Poplar, and a newspaper hoax that drew attention away from the women.",
     cards: [
       card("Mary Ann Nichols", "The letter she wrote home",

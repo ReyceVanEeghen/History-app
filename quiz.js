@@ -706,7 +706,7 @@ window.QUIZ = {
   "dickens": ["What did Dickens go back into the wrecked train for at Staplehurst?", "Part of a novel", "His pet raven", "A gold watch"],
   "sherlock-holmes-conan-doyle": ["What made Conan Doyle doubt that George Edalji attacked a pony at night?", "He held a newspaper very close", "He was afraid of horses", "He had mud on only one boot"],
   "suez-canal": ["What did the young Sa'id fill up on at the French consul's house?", "Spaghetti", "Chocolate", "Oysters"],
-  "jack-the-ripper": ["Who did the police think had written the Dear Boss letter?", "A journalist", "A doctor", "A policeman"],
+  "whitechapel-1888": ["Who did the police think had written the Dear Boss letter?", "A journalist", "A doctor", "A policeman"],
   "great-stink-sewers": ["Why did Victorian planners build London's great sewers?", "To get rid of bad smells", "To hide the Underground", "To heat the river in winter"],
   "socrates": ["What did the oracle at Delphi say about Socrates?", "No one was wiser", "He would die at sea", "He should leave Athens"],
   "philip-of-macedon": ["How did Olympias probably get her name?", "Philip's horse won at Olympia", "She was born on Mount Olympus", "She raced in the Games"],
