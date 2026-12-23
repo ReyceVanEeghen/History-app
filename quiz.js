@@ -577,5 +577,15 @@ window.QUIZ = {
   "richard-the-lionheart": ["Where did Richard the Lionheart marry Berengaria?", "Cyprus", "London", "Sicily"],
   "fourth-crusade": ["Who led the Venetians on the Fourth Crusade?", "A blind, elderly doge", "A runaway monk", "The pope's nephew"],
   "crusader-castles": ["How did miners force Margat to surrender in 1285?", "They tunnelled under it", "They poisoned the wells", "They blocked the harbour"],
-  "baldwin-the-leper-king": ["What first made Baldwin's tutor suspect he was ill?", "Scratches did not hurt him", "He could not sleep", "His hair turned white"]
+  "baldwin-the-leper-king": ["What first made Baldwin's tutor suspect he was ill?", "Scratches did not hurt him", "He could not sleep", "His hair turned white"],
+  "olmecs": ["Where did police find the stolen Olmec statue from Las Limas?", "In a Texas motel room", "At a Paris auction house", "On a cargo ship"],
+  "teotihuacan-tunnels": ["What did archaeologists find in chambers under the Feathered Serpent pyramid?", "Liquid mercury", "A gold coffin", "Frozen maize"],
+  "chichen-itza-diggers": ["What did US consul Edward Thompson buy in 1894?", "The land around Chichen Itza", "A Maya manuscript", "A gold mine"],
+  "machu-picchu-visitors": ["What did Agustín Lizárraga leave on a wall at Machu Picchu in 1902?", "His name in charcoal", "A Peruvian flag", "A map of the ruins"],
+  "nazca-lines-guardians": ["What did Maria Reiche use to clean the Nazca lines from 1946?", "A broom and a rake", "A fire hose", "A team of llamas"],
+  "cahokia-life-death": ["What was a chunkey player trying to hit with a spear?", "The spot where a disc would stop", "A wooden falcon", "A moving canoe"],
+  "tenochtitlan-city": ["Why was the Coatlicue statue buried again after it was found in 1790?", "People began to worship it", "It was cracking in the sun", "The university ran out of room"],
+  "palenque-pakal": ["Who did Yuri Knorozov try to list as co-author of an article?", "His cat Asya", "A Maya priest", "His old schoolteacher"],
+  "moche-lords": ["How did Spanish colonists break into the great pyramid called Huaca del Sol?", "They turned a river onto it", "They used gunpowder", "They dug a tunnel from the sea"],
+  "ancestral-puebloans": ["What happened to Gustaf Nordenskiöld in Durango in 1891?", "He was arrested in his hotel", "He was elected mayor", "He was lost in a canyon"]
 };
