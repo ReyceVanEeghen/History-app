@@ -657,5 +657,15 @@ window.QUIZ = {
   "timbuktu-manuscripts": ["What had Alexander Gordon Laing done two days before he left for Timbuktu?", "Got married", "Fought a duel", "Buried his father"],
   "dahomey-warriors": ["What did King Béhanzin do as French troops neared Abomey in 1892?", "He set fire to the city", "He flooded the roads", "He fled dressed as a monk"],
   "queen-nzinga": ["What did the Portuguese demand in 1656 for freeing Nzinga's sister?", "130 enslaved people", "A fleet of ships", "A silver mine"],
-  "nok-and-ife-art": ["What was the ancient Nok head doing when it was found in a yam field?", "Serving as a scarecrow's head", "Propping open a gate", "Holding seeds"]
+  "nok-and-ife-art": ["What was the ancient Nok head doing when it was found in a yam field?", "Serving as a scarecrow's head", "Propping open a gate", "Holding seeds"],
+  "watergate": ["What did guard Frank Wills find on a door lock at the Watergate building?", "A strip of tape", "A broken key", "A coat of wax"],
+  "san-francisco-1906": ["How did Amadeo Giannini get his bank's money out of San Francisco?", "Under rubbish in a wagon", "In coffins on a ferry", "Inside barrels of whiskey"],
+  "hoover-dam": ["How were the bases of the Hoover Dam statues set down without scratches?", "On melting blocks of ice", "On beds of river sand", "On sacks of cotton"],
+  "route-66": ["Why did Hugh Davis build the Blue Whale of Catoosa?", "As an anniversary gift", "To advertise a circus", "To win a county bet"],
+  "woodstock": ["What did Wavy Gravy say he would use to control the Woodstock crowd?", "Cream pies and seltzer", "Whistles and flags", "Drums and flowers"],
+  "muhammad-ali": ["What theft led the 12-year-old Muhammad Ali to take up boxing?", "His bicycle was stolen", "His lunch money was stolen", "His shoes were stolen"],
+  "jackie-robinson": ["Who beat Mack Robinson to the 200 metres gold medal in 1936?", "Jesse Owens", "Ralph Metcalfe", "Larry Doby"],
+  "roswell-area-51": ["What was Project Mogul built to listen for?", "Soviet atomic bomb tests", "Radio signals from Mars", "Enemy submarines"],
+  "las-vegas": ["Which actor's complaint got the neon cowboy Vegas Vic silenced in 1966?", "Lee Marvin", "Frank Sinatra", "Dean Martin"],
+  "skyscraper-race": ["How tall is the building known as the world's littlest skyscraper?", "About 40 feet", "About 140 feet", "About 480 feet"]
 };
