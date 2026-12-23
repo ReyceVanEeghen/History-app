@@ -3128,5 +3128,55 @@
   "id": "donner-party",
   "title": "Warnings the Donner Party missed",
   "fact": "The guidebook with a bad short cut"
+ },
+ {
+  "id": "austerlitz",
+  "title": "Austerlitz and the men behind it",
+  "fact": "The unlucky general at Ulm"
+ },
+ {
+  "id": "retreat-from-moscow",
+  "title": "The long retreat from Moscow",
+  "fact": "He took the fire engines out of Moscow"
+ },
+ {
+  "id": "waterloo",
+  "title": "Waterloo before, during and after",
+  "fact": "The party before the battle"
+ },
+ {
+  "id": "trafalgar-nelson",
+  "title": "Nelson's jewel, signal and fallen pillar",
+  "fact": "Nelson's stolen diamonds"
+ },
+ {
+  "id": "josephine",
+  "title": "Josephine, from prison to palace",
+  "fact": "The friend she met in prison"
+ },
+ {
+  "id": "napoleon-in-egypt",
+  "title": "Napoleon's army stranded in Egypt",
+  "fact": "The boy on the burning deck"
+ },
+ {
+  "id": "peninsular-war",
+  "title": "The Peninsular War in Spain and Portugal",
+  "fact": "The apple seller who fired the cannon"
+ },
+ {
+  "id": "talleyrand-and-fouche",
+  "title": "Talleyrand, Fouché and the art of plotting",
+  "fact": "The bomb on Christmas Eve"
+ },
+ {
+  "id": "bonaparte-family",
+  "title": "The unruly Bonaparte family",
+  "fact": "The mother who stayed away"
+ },
+ {
+  "id": "grande-armee-life",
+  "title": "Life in Napoleon's army",
+  "fact": "The eagle stolen in Boston"
  }
 ]

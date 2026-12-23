@@ -627,5 +627,15 @@ window.QUIZ = {
   "cattle-drives": ["Who carried Charles Goodnight's money on the cattle trail?", "Bose Ikard", "Joseph McCoy", "Oliver Loving"],
   "sitting-bull-crazy-horse": ["Who sat with Crazy Horse as he lay dying?", "Touch the Clouds", "Sitting Bull", "One Bull"],
   "the-alamo": ["Why did Adina De Zavala lock herself in at the Alamo in 1908?", "To stop part of it being knocked down", "To hide from a flood", "To find buried gold"],
-  "donner-party": ["What had Lansford Hastings not done when he first recommended his short cut?", "Travelled it himself", "Seen California", "Crossed a river"]
+  "donner-party": ["What had Lansford Hastings not done when he first recommended his short cut?", "Travelled it himself", "Seen California", "Crossed a river"],
+  "austerlitz": ["How did two French marshals take a Danube bridge at Vienna in 1805?", "They claimed there was a truce", "They crossed at night in barrels", "They bribed the guards with wine"],
+  "retreat-from-moscow": ["What did General Malet tell the Paris guards in October 1812?", "Napoleon had died in Russia", "The Russians were outside Paris", "Napoleon had sent him as regent"],
+  "waterloo": ["What happened to Lord Uxbridge's leg after Waterloo?", "It was buried in a garden", "It was sent home to his wife", "It was kept by Wellington"],
+  "trafalgar-nelson": ["Why was 'confides' changed to 'expects' in Nelson's famous signal?", "It was quicker to send by flag", "The captains had asked for it", "The king disliked the first word"],
+  "josephine": ["Which animals lived in the grounds of Josephine's house at Malmaison?", "Kangaroos and emus", "Tigers and elephants", "Penguins and polar bears"],
+  "napoleon-in-egypt": ["What did Nicolas-Jacques Conté invent before he went to Egypt?", "The modern pencil", "The hot air balloon", "The tin can"],
+  "peninsular-war": ["Who cracked the Great Paris Cipher for Wellington?", "George Scovell", "Harry Smith", "Thomas Plunket"],
+  "talleyrand-and-fouche": ["What was Eugène-François Vidocq before he ran a police force?", "An escaped convict", "A village priest", "A palace cook"],
+  "bonaparte-family": ["Where did Joseph Bonaparte live after he lost his throne?", "New Jersey", "Brazil", "Scotland"],
+  "grande-armee-life": ["What was a vivandière in the French army?", "A woman who sold drink to soldiers", "A drummer who led the charge", "A nurse trained in Paris"]
 };
