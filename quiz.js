@@ -637,5 +637,15 @@ window.QUIZ = {
   "peninsular-war": ["Who cracked the Great Paris Cipher for Wellington?", "George Scovell", "Harry Smith", "Thomas Plunket"],
   "talleyrand-and-fouche": ["What was Eugène-François Vidocq before he ran a police force?", "An escaped convict", "A village priest", "A palace cook"],
   "bonaparte-family": ["Where did Joseph Bonaparte live after he lost his throne?", "New Jersey", "Brazil", "Scotland"],
-  "grande-armee-life": ["What was a vivandière in the French army?", "A woman who sold drink to soldiers", "A drummer who led the charge", "A nurse trained in Paris"]
+  "grande-armee-life": ["What was a vivandière in the French army?", "A woman who sold drink to soldiers", "A drummer who led the charge", "A nurse trained in Paris"],
+  "akhenaten-nefertiti": ["What helped identify the mummy of Queen Tiye, Akhenaten's mother?", "A lock of her hair", "A gold ring", "A letter in her coffin"],
+  "great-sphinx": ["According to the Dream Stele, what did the Sphinx promise the prince?", "The throne of Egypt", "A hidden library", "A long life"],
+  "egyptian-gods": ["In one myth, what stopped the goddess Sekhmet from killing everyone?", "Beer dyed red", "A golden cage", "A total eclipse"],
+  "book-of-the-dead": ["What did Ammit do to a heart that failed the weighing?", "She ate it", "She turned it to stone", "She threw it in the Nile"],
+  "abu-simbel-move": ["Where did the Temple of Dendur end up?", "New York", "Madrid", "London"],
+  "deir-el-medina": ["Why did Naunakhte cut four of her children out of her will?", "They had not cared for her", "They had robbed a tomb", "They had left the village"],
+  "narmer-first-pharaohs": ["What did archaeologists find buried in the desert at Abydos?", "Fourteen ships", "A stone lighthouse", "A herd of elephants"],
+  "hammurabi": ["Who carried Hammurabi's law stone off to Susa?", "A king of Elam", "A French engineer", "Alexander the Great"],
+  "gilgamesh": ["What was George Smith's trade before he read the Gilgamesh tablets?", "Banknote engraver", "Ship's surgeon", "Clock maker"],
+  "royal-tombs-of-ur": ["How did Leonard Woolley recover the shape of a rotted lyre?", "He filled the hollow with plaster", "He froze the soil", "He copied an old painting"]
 };

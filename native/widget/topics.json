@@ -3178,5 +3178,55 @@
   "id": "grande-armee-life",
   "title": "Life in Napoleon's army",
   "fact": "The eagle stolen in Boston"
+ },
+ {
+  "id": "akhenaten-nefertiti",
+  "title": "Akhenaten's family, and its fall",
+  "fact": "The mother with no royal blood"
+ },
+ {
+  "id": "great-sphinx",
+  "title": "Digging out the Sphinx, again and again",
+  "fact": "A promise made in a dream"
+ },
+ {
+  "id": "egyptian-gods",
+  "title": "Gods you could keep by the bed",
+  "fact": "The dwarf god on the bedpost"
+ },
+ {
+  "id": "book-of-the-dead",
+  "title": "The Book of the Dead, spell by spell",
+  "fact": "Spells for kings alone"
+ },
+ {
+  "id": "abu-simbel-move",
+  "title": "The race to save the Nile's temples",
+  "fact": "The curator who promised too much"
+ },
+ {
+  "id": "deir-el-medina",
+  "title": "The people who dug the kings' tombs",
+  "fact": "A foreman packs for eternity"
+ },
+ {
+  "id": "narmer-first-pharaohs",
+  "title": "Before the pyramids: Egypt's first kings",
+  "fact": "A king with a wine cellar"
+ },
+ {
+  "id": "hammurabi",
+  "title": "Hammurabi: friends, enemies and one stone",
+  "fact": "Laws from three centuries earlier"
+ },
+ {
+  "id": "gilgamesh",
+  "title": "Gilgamesh, lost, found and smuggled",
+  "fact": "The finder who got little credit"
+ },
+ {
+  "id": "royal-tombs-of-ur",
+  "title": "Ur: gold, lyres and a dark secret",
+  "fact": "Four years of waiting"
  }
 ]
