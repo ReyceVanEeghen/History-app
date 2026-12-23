@@ -547,5 +547,15 @@ window.QUIZ = {
   "civil-war-spies": ["How did Elizabeth Van Lew smuggle messages out of Richmond?", "Inside hollowed-out eggs", "Under a horse's saddle", "In a doll's clothes"],
   "civil-war-medicine": ["What else did I.C., the initials of the Invalid Corps, stand for in the Union army?", "Inspected and Condemned", "Issued to Cavalry", "In Camp"],
   "black-regiments": ["What did the 54th Massachusetts do when offered less pay than white soldiers?", "Refused to take any pay at all", "Went home to Boston", "Took the money and complained"],
-  "fort-sumter": ["Who fired on the supply ship Star of the West in January 1861?", "Military cadets", "A Union warship", "Pirates"]
+  "fort-sumter": ["Who fired on the supply ship Star of the West in January 1861?", "Military cadets", "A Union warship", "Pirates"],
+  "sherman-march": ["What did Sherman offer Lincoln as a Christmas gift in December 1864?", "The city of Savannah", "A captured Confederate flag", "The keys to Atlanta"],
+  "appomattox": ["Who wrote out the surrender terms at Appomattox?", "Ely S. Parker, a Seneca officer", "Joshua Chamberlain, a professor", "Stand Watie, a Cherokee chief"],
+  "ulysses-grant": ["Why did Grant write his memoirs in the last year of his life?", "A fraud had left his family broke", "Congress ordered him to", "He had lost a bet with Mark Twain"],
+  "robert-e-lee": ["What is on the land of Robert E. Lee's former home today?", "Arlington National Cemetery", "The Pentagon car park", "Washington and Lee University"],
+  "stonewall-jackson": ["Who shot Stonewall Jackson at Chancellorsville?", "His own side, by mistake", "A Union sniper in a tree", "A duelling fellow officer"],
+  "andersonville": ["How did 109 Union officers get out of Libby Prison in 1864?", "Through a tunnel from the cellar", "In stolen guards' uniforms", "Hidden in laundry carts"],
+  "booth-manhunt": ["What did George Atzerodt do instead of killing the vice president?", "Got drunk at the hotel bar", "Warned the White House", "Took a train to New York"],
+  "drummer-boys-mascots": ["What animal carried band instruments for a Mississippi regiment?", "A camel called Old Douglas", "A mule called Jeff Davis", "An elephant called Vicksburg"],
+  "civil-war-photographers": ["What did Gardner's team do for the famous picture of a dead sharpshooter?", "Moved the body about 40 yards", "Used a wax dummy", "Painted in the rifle later"],
+  "css-alabama": ["Where did the last Confederate warship surrender in November 1865?", "Liverpool, England", "Cape Town, South Africa", "Charleston, South Carolina"]
 };
