@@ -2683,7 +2683,7 @@ window.TOPICS = [
     ] },
 
   { id: "hittites", title: "The Hittites and the great collapse", era: "The first civilisations", theme: "Mysteries",
-    intro: "A queen begs her enemy for a husband, the oldest peace treaty, and a world that fell apart around 1200 BC.",
+    intro: "A queen begs her enemy for a husband, a peace treaty 3,200 years old, and a world that fell apart around 1200 BC.",
     cards: [
       card("Hattusa", "A capital with 30,000 clay tablets",
         "Hattusa, in what is now Turkey, was the capital of the Hittite Empire. Digs that began in 1906 have recovered about 30,000 clay tablets from its ruins.",
@@ -2691,8 +2691,8 @@ window.TOPICS = [
       card("Šuppiluliuma I", "An Egyptian queen writes to the enemy",
         "Around 1324 BC a widowed queen of Egypt wrote to the Hittite king Suppiluliuma. Her husband was dead, she had no son, and he had many. She asked him to send one to marry.",
         "He sent Prince Zannanza, who never arrived and was probably murdered. War followed, and prisoners brought a plague that ravaged the Hittites for some twenty years."),
-      card("Egyptian–Hittite peace treaty", "The oldest peace treaty hangs at the UN",
-        "Around 1259 BC Ramesses II of Egypt and the Hittite king Hattusili III made peace. It is the oldest known peace treaty to survive, and both sides' versions still exist.",
+      card("Egyptian–Hittite peace treaty", "A copy of their peace treaty hangs at the UN",
+        "Around 1259 BC Ramesses II of Egypt and the Hittite king Hattusili III made peace. It is one of the oldest peace treaties that survive, and both sides' versions still exist.",
         "The originals were silver tablets, now lost. A copy is displayed on a wall at United Nations headquarters."),
       card("Uluburun shipwreck", "A sponge diver finds a Bronze Age cargo",
         "In 1982 a Turkish sponge diver found a ship that sank in the late 1300s BC. It carried about 10 tons of copper and 1 ton of tin, the two metals that make bronze.",

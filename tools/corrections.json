@@ -2901,5 +2901,38 @@
 "src": [
 "https://en.wikipedia.org/wiki/Flail_(weapon)"
 ]
+},
+{
+"id": "hittites",
+"card": null,
+"field": "intro",
+"old": "A queen begs her enemy for a husband, the oldest peace treaty, and a world that fell apart around 1200 BC.",
+"new": "A queen begs her enemy for a husband, a peace treaty 3,200 years old, and a world that fell apart around 1200 BC.",
+"why": "an older treaty, between Ebla and Abarsal, is known",
+"src": [
+"https://en.wikipedia.org/wiki/Egyptian–Hittite_peace_treaty"
+]
+},
+{
+"id": "hittites",
+"card": 3,
+"field": "title",
+"old": "The oldest peace treaty hangs at the UN",
+"new": "A copy of their peace treaty hangs at the UN",
+"why": "not the oldest, and the UN has a copy",
+"src": [
+"https://en.wikipedia.org/wiki/Egyptian–Hittite_peace_treaty"
+]
+},
+{
+"id": "hittites",
+"card": 3,
+"field": "top",
+"old": "Around 1259 BC Ramesses II of Egypt and the Hittite king Hattusili III made peace. It is the oldest known peace treaty to survive, and both sides' versions still exist.",
+"new": "Around 1259 BC Ramesses II of Egypt and the Hittite king Hattusili III made peace. It is one of the oldest peace treaties that survive, and both sides' versions still exist.",
+"why": "an older treaty, between Ebla and Abarsal, is known",
+"src": [
+"https://en.wikipedia.org/wiki/Egyptian–Hittite_peace_treaty"
+]
 }
 ]
