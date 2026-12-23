@@ -4894,7 +4894,7 @@ window.TOPICS = [
     intro: "Farmers who gave us the word commando, a siege that inspired the Scouts, and Gandhi carrying stretchers.",
     cards: [
       card("Jameson Raid", "The raid nobody rose up for",
-        "Over New Year 1896, about 500 armed police rode into the Boer republic of Transvaal. The plan was to set off an uprising by British settlers there. Nobody rose.",
+        "Over New Year 1896, about 600 armed men, most of them police, rode into the Boer republic of Transvaal. The plan was to set off an uprising by British settlers there. Nobody rose.",
         "The raid embarrassed Britain and cost Cecil Rhodes his post as prime minister of the Cape Colony. Within four years came full war."),
       card("Boer commando", "Where the word commando comes from",
         "The Boers had no regular army. They fought in commandos, volunteer bands of mounted riflemen who struck fast and rode away.",
@@ -4923,7 +4923,7 @@ window.TOPICS = [
         "In 1836 about 200 Texan rebels held an old mission near San Antonio against the Mexican army for 13 days. On 6 March it was stormed, and nearly all the defenders were killed.",
         "The church was a roofless ruin at the time. Its famous curved gable was added by the US Army in 1849."),
       card("Davy Crockett", "You may all go to hell",
-        "Davy Crockett was a congressman from Tennessee. When he lost his seat in 1835 he said, 'You may all go to hell, and I will go to Texas.'",
+        "Davy Crockett was a congressman from Tennessee. When he lost his seat in 1835 he is famously quoted as saying, 'You may all go to hell, and I will go to Texas.'",
         "He died at the Alamo a few months later. Nobody is sure whether he fell in the fighting or was executed after capture."),
       card("Battle of San Jacinto", "Texas was won in 18 minutes",
         "Six weeks after the Alamo, Sam Houston's army attacked Santa Anna's troops at San Jacinto. The fight lasted 18 minutes.",
@@ -5274,7 +5274,7 @@ window.TOPICS = [
         "Irena Sendler, a Warsaw social worker, worked with dozens of others to smuggle Jewish children out of the ghetto. Her network is credited with saving about 2,500.",
         "The children were given false papers and hidden with families, orphanages and convents. Arrested and tortured by the Gestapo, she gave nothing away."),
       card("Rescue of the Danish Jews", "A country that hid its neighbours",
-        "In September 1943 a German diplomat leaked the plan to deport Denmark's Jews. Danes then ferried about 7,500 of the country's 8,000 Jews across the sea to neutral Sweden.",
+        "In September 1943 a German diplomat leaked the plan to deport Denmark's Jews. Danes then ferried about 7,200 of the country's nearly 8,000 Jews across the sea to neutral Sweden.",
         "They went in fishing boats, pleasure boats and ferries. In all, 99 per cent of Denmark's Jews survived the Holocaust."),
       card("Raoul Wallenberg", "The rescuer who vanished",
         "In Budapest in 1944 the Swedish envoy Raoul Wallenberg handed out protective passports and sheltered Jews in buildings he declared Swedish territory. He saved thousands.",
@@ -5300,7 +5300,7 @@ window.TOPICS = [
         "From December 1943 one in ten young British conscripts was picked by lot and sent to dig coal instead of joining the forces. Nearly 48,000 served.",
         "The public took them for cowards and draft dodgers, and police stopped them as deserters. The last were not released until March 1948."),
       card("We Can Do It!", "The poster almost nobody saw",
-        "The 'We Can Do It' poster was made in 1943 for the Westinghouse company and shown only inside its factories, for one month.",
+        "The 'We Can Do It' poster was made in 1943 for the Westinghouse company and shown only inside its factories, for two weeks.",
         "It was rediscovered in the early 1980s and became famous. It is often called Rosie the Riveter, which was a different image altogether.")
     ] },
 
@@ -6593,7 +6593,7 @@ window.TOPICS = [
     ] },
 
   { id: "war-of-1812", title: "The War of 1812", era: "The age of Napoleon", theme: "Great wars",
-    intro: "A tornado in a burning capital, a flag that became an anthem, and a battle fought after the peace.",
+    intro: "A tornado in a burning capital, a flag that became an anthem, and a battle fought after the treaty was signed.",
     cards: [
       card("Laura Secord", "The 20-mile walk that warned the British",
         "In June 1813 Laura Secord walked 20 miles out of American-held territory in Canada to warn British forces of a coming attack. Her husband was at home, still recovering from battle wounds.",
@@ -6609,8 +6609,8 @@ window.TOPICS = [
         "Set to a popular tune, it became the US national anthem in 1931. The flag is smaller now. Pieces were cut off and given away as souvenirs."),
       card("Treaty of Ghent", "The war ended exactly where it began",
         "The peace signed at Ghent on 24 December 1814 put every border back where it had been in June 1812. Neither side gained any land.",
-        "News of it took about a month to reach America. The treaty began more than two centuries of peace between Britain and the United States."),
-      card("Battle of New Orleans", "A battle fought after the peace",
+        "News of it took about seven weeks to reach America. The treaty began more than two centuries of peace between Britain and the United States."),
+      card("Battle of New Orleans", "A battle after the treaty was signed",
         "On 8 January 1815, 15 days after the treaty was signed, a British army attacked New Orleans. It was beaten in little more than 30 minutes.",
         "The British lost more than 2,000 men killed, wounded or missing. The Americans lost 71. Their general, Andrew Jackson, later became president.")
     ] },
@@ -6649,7 +6649,7 @@ window.TOPICS = [
         "For all the silver, his treasury faced bankruptcy several times. His fourth and last wife was his own niece."),
       card("El Escorial", "A palace shaped like a grill",
         "Philip II's palace and monastery of El Escorial, built from 1563 to 1584, is laid out in the form of a gridiron. Tradition says the plan honours Saint Lawrence.",
-        "It is the largest Renaissance building in the world. Most Spanish kings of the last five centuries are buried there."),
+        "It is often called the largest Renaissance building in the world. Most Spanish kings of the last five centuries are buried there."),
       card("Spanish dollar", "Pieces of eight and the dollar sign",
         "The Spanish silver dollar, worth eight reales and known as the piece of eight, became the first world currency. It stayed legal money in the United States until 1857.",
         "The first US dollar was based on it. Most theories trace the $ sign to a Spanish emblem, the Pillars of Hercules wrapped in ribbons."),
@@ -6711,7 +6711,7 @@ window.TOPICS = [
     intro: "A saint smuggled under pork, a warship a day, and a doge who married the sea.",
     cards: [
       card("Venice", "A city standing on tree trunks",
-        "Venice is built on 126 islands in a shallow lagoon, linked by 472 bridges. The lagoon's early settlers learned to build by driving closely spaced alder trunks into the ground.",
+        "Venice is built on 126 islands in a shallow lagoon, linked by 472 bridges. The lagoon's early settlers learned to build by driving closely spaced tree trunks into the ground.",
         "The city was the capital of its own republic for almost a thousand years, from 810 to 1797."),
       card("Saint Mark's relics", "A saint smuggled out under pork",
         "The story goes that in about 828 two Venetian merchants took the body of Saint Mark from Alexandria. They hid it in a basket under pork to get it past the Muslim customs officers.",
@@ -6836,13 +6836,13 @@ window.TOPICS = [
         "The question is not settled. The horse died out in the wild, and has been reintroduced to Mongolia since the 1990s."),
       card("Chicken", "Three chickens for every human",
         "More than 26 billion chickens are alive at any moment, over three for every person on Earth. All descend from the red junglefowl of Southeast Asia.",
-        "The bird was first tamed about 8,000 years ago. A modern laying hen can produce more than 300 eggs in a year."),
+        "The bird may have been tamed only about 3,500 years ago, a 2022 study found. A modern laying hen can produce more than 300 eggs in a year."),
       card("Zea (plant)", "Maize began as a wild Mexican grass",
         "Maize descends from teosinte, a wild grass of Mesoamerica. In 2004 the geneticist John Doebley traced it to one kind, which grows in the Balsas River valley of Mexico.",
         "Teosinte still grows wild there. The crop bred from it is now one of the most important in the world."),
       card("Domesticated silver fox", "The foxes bred to act like dogs",
         "In Siberia, Soviet scientists bred silver foxes for one quality only, tameness. In each generation only the tamest animals were allowed to breed.",
-        "The foxes grew friendlier, and their bodies changed as well. Some gained floppy ears, rolled tails and spotted coats, like dogs.")
+        "The foxes grew friendlier, and their bodies changed as well. Some gained floppy ears, rolled tails and spotted coats, like dogs. Critics say some of these traits were there before the experiment began.")
     ] },
 
   { id: "paris", title: "Paris, above and below", era: "1800s and 1900s", theme: "Strange but true",
@@ -6892,7 +6892,7 @@ window.TOPICS = [
     ] },
 
   { id: "strange-taxes", title: "The strangest taxes ever charged", era: "Across the ages", theme: "Strange but true",
-    intro: "A tax on windows, a death penalty for faking a hat stamp, and a hedge 4,000 kilometres long.",
+    intro: "A tax on windows, a death penalty for faking a hat stamp, and a thorn hedge 1,300 kilometres long.",
     cards: [
       card("Scutage", "Pay the king and skip the war",
         "Medieval English knights owed the king military service in return for their land. They could buy their way out by paying scutage, a word that comes from the Latin for shield.",
@@ -6910,7 +6910,7 @@ window.TOPICS = [
         "In 1791 the United States taxed whiskey, its first tax on a home product. Frontier farmers resisted, and in 1794 more than 500 armed men attacked a tax inspector's house.",
         "President Washington himself rode at the head of 13,000 militiamen to end the revolt. The tax was repealed in 1802."),
       card("Inland Customs Line", "A hedge across India to guard a salt tax",
-        "To stop smugglers dodging its salt tax, British India built a customs barrier more than 4,000 kilometres long. It grew into a living thorn hedge up to 3.7 metres high.",
+        "To stop smugglers dodging its salt tax, British India built a customs barrier more than 4,000 kilometres long. At least 1,300 kilometres of it became a living thorn hedge, in places 3.7 metres high.",
         "More than 14,000 men patrolled it in 1872. The line and the hedge were abandoned in 1879.")
     ] },
 
@@ -6961,7 +6961,7 @@ window.TOPICS = [
     ] },
 
   { id: "plants-changed-history", title: "Plants that changed history", era: "Across the ages", theme: "Strange but true",
-    intro: "A herb that vanished, 70,000 smuggled seeds, and the town Henry Ford built in the jungle.",
+    intro: "A herb that vanished, 70,000 seeds shipped to London, and the town Henry Ford built in the jungle.",
     cards: [
       card("Silphium", "The herb so prized it vanished",
         "Silphium, a plant from Cyrene in North Africa, was so valuable as a seasoning and medicine that the city put it on most of its coins. Nobody now knows for certain what it was.",
@@ -6975,7 +6975,7 @@ window.TOPICS = [
       card("Cotton gin", "The machine that deepened slavery",
         "Eli Whitney built his cotton gin in 1793 to pull the seeds from cotton quickly. He hoped it would reduce the labour that cotton needed.",
         "Cotton grew more profitable and pickers were in demand. Enslaved people in the United States rose from about 700,000 in 1790 to 3.2 million in 1850."),
-      card("Hevea brasiliensis", "70,000 seeds smuggled out of Brazil",
+      card("Hevea brasiliensis", "70,000 seeds taken out of Brazil",
         "The rubber tree is native to the Amazon. In 1876 Henry Wickham took about 70,000 of its seeds to Kew Gardens in London, falsely declared to Brazil as academic specimens.",
         "Only about 4 per cent of them sprouted. Today the tree grows right across the tropics, far from the Amazon."),
       card("Fordlândia", "Henry Ford's town in the jungle",
@@ -8099,8 +8099,8 @@ window.TOPICS = [
       card("ARA General Belgrano", "She had come through Pearl Harbor",
         "The Argentine cruiser General Belgrano began life as the American ship USS Phoenix. She came through the Japanese attack on Pearl Harbor in 1941 undamaged.",
         "On 2 May 1982 the British submarine Conqueror sank her, and 323 men died. That was just under half of all Argentine military deaths in the war."),
-      card("Avro Vulcan", "A raid flown from 6,259 kilometres away",
-        "To reach Stanley, RAF Vulcan bombers took off from Ascension Island, 6,259 kilometres away. Victor tanker aircraft made the flights possible.",
+      card("Avro Vulcan", "A raid flown from 6,000 kilometres away",
+        "To reach Stanley, RAF Vulcan bombers took off from Ascension Island, about 6,000 kilometres away. Victor tanker aircraft made the flights possible.",
         "The Vulcan had been the backbone of Britain's airborne nuclear force. These raids, called Black Buck, were conventional bombing missions. It left service in 1984."),
       card("SS Atlantic Conveyor", "The container ship full of helicopters",
         "Atlantic Conveyor was a Liverpool container ship requisitioned for the war. On 25 May 1982 two Exocet missiles hit her and twelve sailors were killed.",

@@ -6077,5 +6077,214 @@
 "https://en.wikipedia.org/wiki/Anna_Leonowens",
 "https://en.wikipedia.org/wiki/NSCAD_University"
 ]
+},
+{
+"id": "boer-war",
+"card": 1,
+"field": "top",
+"old": "Over New Year 1896, about 500 armed police rode into the Boer republic of Transvaal. The plan was to set off an uprising by British settlers there. Nobody rose.",
+"new": "Over New Year 1896, about 600 armed men, most of them police, rode into the Boer republic of Transvaal. The plan was to set off an uprising by British settlers there. Nobody rose.",
+"why": "The force was about 600: some 400 mounted police plus volunteers.",
+"src": [
+"https://en.wikipedia.org/wiki/Jameson_Raid"
+]
+},
+{
+"id": "texas-mexican-war",
+"card": 3,
+"field": "top",
+"old": "Davy Crockett was a congressman from Tennessee. When he lost his seat in 1835 he said, 'You may all go to hell, and I will go to Texas.'",
+"new": "Davy Crockett was a congressman from Tennessee. When he lost his seat in 1835 he is famously quoted as saying, 'You may all go to hell, and I will go to Texas.'",
+"why": "This is the popular wording. The 1836 newspaper version has him tell voters that they 'might go to hell, and I would go to Texas'.",
+"src": [
+"https://en.wikipedia.org/wiki/Davy_Crockett",
+"https://www.tsl.texas.gov/treasures/republic/alamo/crockett-01.html"
+]
+},
+{
+"id": "ww2-home-front",
+"card": 6,
+"field": "top",
+"old": "The 'We Can Do It' poster was made in 1943 for the Westinghouse company and shown only inside its factories, for one month.",
+"new": "The 'We Can Do It' poster was made in 1943 for the Westinghouse company and shown only inside its factories, for two weeks.",
+"why": "It was displayed for two five-day working weeks from 15 February 1943, not a month.",
+"src": [
+"https://en.wikipedia.org/wiki/We_Can_Do_It!"
+]
+},
+{
+"id": "holocaust-rescuers",
+"card": 5,
+"field": "top",
+"old": "In September 1943 a German diplomat leaked the plan to deport Denmark's Jews. Danes then ferried about 7,500 of the country's 8,000 Jews across the sea to neutral Sweden.",
+"new": "In September 1943 a German diplomat leaked the plan to deport Denmark's Jews. Danes then ferried about 7,200 of the country's nearly 8,000 Jews across the sea to neutral Sweden.",
+"why": "The US Holocaust Memorial Museum gives some 7,200 Jews, plus 680 non-Jewish relatives, out of almost 8,000 Jews in Denmark.",
+"src": [
+"https://encyclopedia.ushmm.org/content/en/article/rescue-in-denmark"
+]
+},
+{
+"id": "war-of-1812",
+"card": 5,
+"field": "bottom",
+"old": "News of it took about a month to reach America. The treaty began more than two centuries of peace between Britain and the United States.",
+"new": "News of it took about seven weeks to reach America. The treaty began more than two centuries of peace between Britain and the United States.",
+"why": "The ship carrying the treaty reached New York on 11 February 1815, seven weeks after it was signed on 24 December.",
+"src": [
+"https://en.wikipedia.org/wiki/Treaty_of_Ghent"
+]
+},
+{
+"id": "farming-domestication",
+"card": 4,
+"field": "bottom",
+"old": "The bird was first tamed about 8,000 years ago. A modern laying hen can produce more than 300 eggs in a year.",
+"new": "The bird may have been tamed only about 3,500 years ago, a 2022 study found. A modern laying hen can produce more than 300 eggs in a year.",
+"why": "A 2022 study of bones from more than 600 sites found no firm chicken remains older than about 1650 BC and doubted the earlier dates.",
+"src": [
+"https://archaeology.org/news/2022/06/07/220607-southeast-asia-chickens/"
+]
+},
+{
+"id": "farming-domestication",
+"card": 6,
+"field": "bottom",
+"old": "The foxes grew friendlier, and their bodies changed as well. Some gained floppy ears, rolled tails and spotted coats, like dogs.",
+"new": "The foxes grew friendlier, and their bodies changed as well. Some gained floppy ears, rolled tails and spotted coats, like dogs. Critics say some of these traits were there before the experiment began.",
+"why": "A 2019 paper argued that some of the traits existed before the experiment. Others dispute that, so the card should not give a settled story.",
+"src": [
+"https://en.wikipedia.org/wiki/Domesticated_silver_fox"
+]
+},
+{
+"id": "strange-taxes",
+"card": 6,
+"field": "top",
+"old": "To stop smugglers dodging its salt tax, British India built a customs barrier more than 4,000 kilometres long. It grew into a living thorn hedge up to 3.7 metres high.",
+"new": "To stop smugglers dodging its salt tax, British India built a customs barrier more than 4,000 kilometres long. At least 1,300 kilometres of it became a living thorn hedge, in places 3.7 metres high.",
+"why": "The customs line was over 4,000 km long, but the live hedge covered only about 1,300 km of it.",
+"src": [
+"https://en.wikipedia.org/wiki/Inland_Customs_Line"
+]
+},
+{
+"id": "strange-taxes",
+"card": null,
+"field": "intro",
+"old": "A tax on windows, a death penalty for faking a hat stamp, and a hedge 4,000 kilometres long.",
+"new": "A tax on windows, a death penalty for faking a hat stamp, and a thorn hedge 1,300 kilometres long.",
+"why": "Agrees with the corrected card: only the customs line was 4,000 km long.",
+"src": [
+"https://en.wikipedia.org/wiki/Inland_Customs_Line"
+]
+},
+{
+"id": "falklands-war",
+"card": 4,
+"field": "title",
+"old": "A raid flown from 6,259 kilometres away",
+"new": "A raid flown from 6,000 kilometres away",
+"why": "The exact figure could not be supported. The RAF gives a round trip of almost 6,600 nautical miles, about 6,100 km each way.",
+"src": [
+"https://www.raf.mod.uk/news/articles/40th-anniversary-of-op-black-buck/"
+]
+},
+{
+"id": "falklands-war",
+"card": 4,
+"field": "top",
+"old": "To reach Stanley, RAF Vulcan bombers took off from Ascension Island, 6,259 kilometres away. Victor tanker aircraft made the flights possible.",
+"new": "To reach Stanley, RAF Vulcan bombers took off from Ascension Island, about 6,000 kilometres away. Victor tanker aircraft made the flights possible.",
+"why": "The exact figure could not be supported. The RAF gives a round trip of almost 6,600 nautical miles, about 6,100 km each way.",
+"src": [
+"https://www.raf.mod.uk/news/articles/40th-anniversary-of-op-black-buck/"
+]
+},
+{
+"id": "plants-changed-history",
+"card": 5,
+"field": "title",
+"old": "70,000 seeds smuggled out of Brazil",
+"new": "70,000 seeds taken out of Brazil",
+"why": "There was no Brazilian rule against exporting the seeds, so 'smuggled' repeats Wickham's own tale. The card text already says 'took'.",
+"src": [
+"https://press-files.anu.edu.au/downloads/press/p20951/html/ch11.html"
+]
+},
+{
+"id": "plants-changed-history",
+"card": null,
+"field": "intro",
+"old": "A herb that vanished, 70,000 smuggled seeds, and the town Henry Ford built in the jungle.",
+"new": "A herb that vanished, 70,000 seeds shipped to London, and the town Henry Ford built in the jungle.",
+"why": "Agrees with the corrected title.",
+"src": [
+"https://press-files.anu.edu.au/downloads/press/p20951/html/ch11.html"
+]
+},
+{
+"id": "strange-taxes",
+"card": null,
+"field": "quiz",
+"old": [
+"What did British India build to protect its salt tax?",
+"A hedge over 4,000 km long",
+"A canal over 4,000 km long",
+"A chain of 4,000 forts"
+],
+"new": [
+"What did British India build to protect its salt tax?",
+"A great thorn hedge",
+"A canal over 4,000 km long",
+"A chain of 4,000 forts"
+],
+"why": "The right answer gave the length of the whole customs line to the hedge.",
+"src": [
+"https://en.wikipedia.org/wiki/Inland_Customs_Line"
+]
+},
+{
+"id": "war-of-1812",
+"card": null,
+"field": "intro",
+"old": "A tornado in a burning capital, a flag that became an anthem, and a battle fought after the peace.",
+"new": "A tornado in a burning capital, a flag that became an anthem, and a battle fought after the treaty was signed.",
+"why": "the war was not over until the treaty was ratified",
+"src": [
+"https://en.wikipedia.org/wiki/Treaty_of_Ghent"
+]
+},
+{
+"id": "war-of-1812",
+"card": 6,
+"field": "title",
+"old": "A battle fought after the peace",
+"new": "A battle after the treaty was signed",
+"why": "the war was not over until the treaty was ratified",
+"src": [
+"https://en.wikipedia.org/wiki/Treaty_of_Ghent"
+]
+},
+{
+"id": "spain-golden-age",
+"card": 3,
+"field": "bottom",
+"old": "It is the largest Renaissance building in the world. Most Spanish kings of the last five centuries are buried there.",
+"new": "It is often called the largest Renaissance building in the world. Most Spanish kings of the last five centuries are buried there.",
+"why": "seen only as a common description",
+"src": [
+"https://en.wikipedia.org/wiki/El_Escorial"
+]
+},
+{
+"id": "venice",
+"card": 1,
+"field": "top",
+"old": "Venice is built on 126 islands in a shallow lagoon, linked by 472 bridges. The lagoon's early settlers learned to build by driving closely spaced alder trunks into the ground.",
+"new": "Venice is built on 126 islands in a shallow lagoon, linked by 472 bridges. The lagoon's early settlers learned to build by driving closely spaced tree trunks into the ground.",
+"why": "the kind of wood could not be confirmed",
+"src": [
+"https://en.wikipedia.org/wiki/Venice"
+]
 }
 ]

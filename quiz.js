@@ -301,7 +301,7 @@ window.QUIZ = {
   "farming-domestication": ["Which animal did humans domesticate first?", "The dog", "The horse", "The chicken"],
   "paris": ["What did Paris police find hidden in the catacombs in 2004?", "A fully equipped cinema", "A printing press", "A wine cellar"],
   "new-york": ["What stood on the site of Central Park before it was built?", "Seneca Village", "Five Points", "The Collect Pond"],
-  "strange-taxes": ["What did British India build to protect its salt tax?", "A hedge over 4,000 km long", "A canal over 4,000 km long", "A chain of 4,000 forts"],
+  "strange-taxes": ["What did British India build to protect its salt tax?", "A great thorn hedge", "A canal over 4,000 km long", "A chain of 4,000 forts"],
   "children-in-history": ["Whose newspapers did New York's newsboys strike against in 1899?", "Pulitzer and Hearst", "Rockefeller and Carnegie", "Edison and Ford"],
   "war-animals": ["What was unusual about Judy, a Royal Navy ship's dog?", "She was a registered prisoner of war", "She was promoted to sergeant", "She carried messages by air"],
   "plants-changed-history": ["How many rubber seeds did Henry Wickham take to Kew?", "About 70,000", "About 700", "About 7 million"],
