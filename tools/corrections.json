@@ -7802,5 +7802,334 @@
 "src": [
 "https://www2.hao.ucar.edu/education/prehistoric-southwest/sun-dagger"
 ]
+},
+{
+"id": "pirates",
+"card": 1,
+"field": "top",
+"old": "In the early 1800s Zheng Yi Sao commanded a pirate confederation off the coast of China with about 400 ships and at least 40,000 pirates.",
+"new": "In the early 1800s Zheng Yi Sao commanded a pirate confederation off the coast of China with hundreds of ships and at least 40,000 pirates.",
+"why": "World History Encyclopedia gives about 600 to 800 ships at different dates, not 400, so the exact figure is dropped.",
+"src": [
+"https://www.worldhistory.org/Zheng_Yi_Sao/"
+]
+},
+{
+"id": "pirates",
+"card": 1,
+"field": "bottom",
+"old": "In 1810 she negotiated her own surrender, escaped punishment and was allowed to keep two dozen ships. She died in 1844, aged 68 or 69.",
+"new": "In 1810 she negotiated her own surrender and escaped punishment. Her partner was allowed to keep about 20 ships. She died in 1844, aged 68 or 69.",
+"why": "World History Encyclopedia says it was her partner Chang Pao who kept 20 junks.",
+"src": [
+"https://www.worldhistory.org/Zheng_Yi_Sao/"
+]
+},
+{
+"id": "odd-ships",
+"card": 2,
+"field": "bottom",
+"old": "She lay still close to shore by day and sailed only at night. She reached Australia on 20 March 1942, the last Dutch ship to escape the region. She is now a museum ship.",
+"new": "She lay still close to shore by day and sailed only at night. She reached Australia in March 1942, the last Dutch ship to escape the region. She is now a museum ship.",
+"why": "The Australian War Memorial has her reaching Geraldton on 15 March 1942, not 20 March.",
+"src": [
+"https://www.awm.gov.au/visit/exhibitions/alliesinadversity/australia/crijnssen"
+]
+},
+{
+"id": "vatican",
+"card": 1,
+"field": "title",
+"old": "A 25-metre stone moved in one day",
+"new": "A 25-metre stone on the move",
+"why": "The move took about a year, not one day.",
+"src": [
+"https://www.lindahall.org/experience/digital-exhibitions/centuries-of-civil-engineering/03-monuments/",
+"https://www.vatican.va/content/vatican/fr/ra/obelisco.html"
+]
+},
+{
+"id": "vatican",
+"card": 1,
+"field": "top",
+"old": "The obelisk in St Peter's Square was shipped from Egypt by the emperor Caligula in AD 40. It is the only ancient obelisk in Rome that has never fallen.",
+"new": "The obelisk in St Peter's Square was shipped from Egypt by the emperor Caligula around AD 40. It is the only ancient obelisk in Rome that has never fallen.",
+"why": "The Vatican gives AD 37 to 41 and the Getty AD 37.",
+"src": [
+"https://www.lindahall.org/experience/digital-exhibitions/centuries-of-civil-engineering/03-monuments/",
+"https://www.vatican.va/content/vatican/fr/ra/obelisco.html",
+"https://www.getty.edu/news/obelisks-on-the-move/"
+]
+},
+{
+"id": "vatican",
+"card": 1,
+"field": "bottom",
+"old": "In 1586 it was moved 260 metres in a single day, after thirteen months of preparation. The job took 800 men, 160 horses and 45 winches.",
+"new": "In 1586 the engineer Domenico Fontana moved it about 250 metres to its present place. The whole job took about a year. The Vatican counts 907 men, 75 horses and 44 winches.",
+"why": "Linda Hall Library says the task took a year; the Vatican gives 907 men, 75 horses and 44 winches, not 800, 160 and 45.",
+"src": [
+"https://www.lindahall.org/experience/digital-exhibitions/centuries-of-civil-engineering/03-monuments/",
+"https://www.vatican.va/content/vatican/fr/ra/obelisco.html"
+]
+},
+{
+"id": "passenger-airships",
+"card": 1,
+"field": "bottom",
+"old": "Count Zeppelin himself did not support the idea. The company's first airship was lost nine days after its first flight.",
+"new": "The company's first airship was lost nine days after its first flight, when it came down on the treetops in a storm. Nobody was killed.",
+"why": "wissen.de says Zeppelin founded DELAG to carry out his own idea, against the line that he did not support it; the way the ship was lost is from the same page.",
+"src": [
+"https://wissen.de/artikel/vor-115-jahren-erste-fluggesellschaft-der-welt-gegruendet"
+]
+},
+{
+"id": "cortes-mexico",
+"card": 6,
+"field": "title",
+"old": "The last emperor was about 25",
+"new": "The last emperor was a young man",
+"why": "Sources differ on his age: Store norske leksikon puts his birth about 1497, which makes him about 23.",
+"src": [
+"https://snl.no/Cuauht%C3%A9moc"
+]
+},
+{
+"id": "cortes-mexico",
+"card": 6,
+"field": "top",
+"old": "Moctezuma's successor Cuitláhuac ruled for only 80 days. Cuauhtémoc took the throne in 1520 aged about 25, in a city under siege and ravaged by smallpox brought by the Spanish.",
+"new": "Moctezuma's successor Cuitláhuac ruled for only about 80 days. Cuauhtémoc, probably in his twenties, then took over a city ravaged by smallpox brought by the Spanish, and led it through the siege of 1521.",
+"why": "The siege lasted nearly 80 days up to 13 August 1521, so the city was not under siege when he took the throne; his age is not certain.",
+"src": [
+"https://snl.no/Cuauht%C3%A9moc"
+]
+},
+{
+"id": "song-dynasty",
+"card": 2,
+"field": "top",
+"old": "A painted scroll by Zhang Zeduan shows daily life in the Song capital. It is 5.25 metres long and only about 25 centimetres high.",
+"new": "A painted scroll by Zhang Zeduan shows daily life in the Song capital. It is more than five metres long and only about 25 centimetres high.",
+"why": "Shanghai Daily gives 5.287 metres, not 5.25.",
+"src": [
+"https://www.citynewsservice.cn/shine/a705cdf7-fe46-4c6d-88dd-bb45d4f291b9"
+]
+},
+{
+"id": "song-dynasty",
+"card": 2,
+"field": "bottom",
+"old": "On it are 814 people, 28 boats, 60 animals and 20 vehicles. It has been called China's Mona Lisa.",
+"new": "One count finds 814 people on it, with 28 or 29 boats, more than 20 vehicles and at least 60 animals. It has been called China's Mona Lisa.",
+"why": "Shanghai Daily gives 29 boats and 73 animals and says that books differ on the numbers.",
+"src": [
+"https://www.citynewsservice.cn/shine/a705cdf7-fe46-4c6d-88dd-bb45d4f291b9"
+]
+},
+{
+"id": "meiji-japan",
+"card": 6,
+"field": "top",
+"old": "In 1890 Tokyo gained Japan's first Western-style skyscraper, the Ryōunkaku. It had twelve storeys of red brick, stood almost 69 metres tall and held the country's first electric lifts.",
+"new": "In 1890 Tokyo gained Japan's first Western-style skyscraper, the Ryōunkaku. It had twelve storeys of red brick, stood about 52 metres tall and held the country's first electric lifts.",
+"why": "The University of Oregon museum gives 170 feet and a Columbia University class page 52 metres, not almost 69.",
+"src": [
+"https://pages.uoregon.edu/jsmacollections/home/artists/utagawa-kuniteru-iii-act-c-1886-1895/tokyo-asakusa-park-picture-of-the-29b6fd148ff6eaa1.html",
+"https://edblogs.columbia.edu/hseaw4110-001-2018-1/2018/04/26/when-towers-fall/"
+]
+},
+{
+"id": "rise-of-hitler",
+"card": 5,
+"field": "bottom",
+"old": "Only the Social Democrats voted against. The Communist deputies had already been arrested.",
+"new": "Only the Social Democrats voted against. The Communists had been stripped of their seats, and many of their deputies had been arrested or had fled.",
+"why": "The Bundestag says the 81 Communist seats were cancelled and many deputies were arrested or had fled, not that all were arrested.",
+"src": [
+"https://www.bundestag.de/dokumente/textarchiv/1933-03-23-ermaechtigungsgesetz-938540"
+]
+},
+{
+"id": "new-york",
+"card": 3,
+"field": "bottom",
+"old": "It was among the first aqueducts in the United States. The old line stayed in service until 1955.",
+"new": "It was among the first aqueducts in the United States. A larger one was added in 1890, but the old line stayed in service well into the 20th century.",
+"why": "New York State Parks says the old line supplied the city until 1965, not 1955.",
+"src": [
+"https://parks.ny.gov/visit/state-parks/old-croton-aqueduct-state-historic-park"
+]
+},
+{
+"id": "victorian-crime",
+"card": 3,
+"field": "bottom",
+"old": "Nobody noticed until the safes were opened in Paris. The gang was caught only when one robber's former girlfriend, denied the money she was promised, told a prison governor.",
+"new": "One box weighed too little at Boulogne, but the lead shot inside was found only in Paris. The gang was caught when one robber's former girlfriend, denied money she was promised, told a prison governor.",
+"why": "British Transport Police says one box was found 40 pounds short at Boulogne, so it is not true that nobody noticed until Paris.",
+"src": [
+"https://www.btp.police.uk/police-forces/british-transport-police/areas/campaigns/our-history/crime-history/gold-robbery/"
+]
+},
+{
+"id": "middle-east-1900s",
+"card": 3,
+"field": "top",
+"old": "On 3 March 1938 a well called Dammam No. 7 found oil in commercial quantities, the first in Saudi Arabia. It gave 1,585 barrels that day. Six days later it was giving 3,810 a day.",
+"new": "On 3 March 1938 a well called Dammam No. 7 found oil in commercial quantities, the first in Saudi Arabia. It gave 1,585 barrels on 4 March and 3,810 a day by 22 March.",
+"why": "AramcoWorld gives 1,585 barrels for 4 March 1938 and 3,810 for 22 March, not six days later.",
+"src": [
+"https://archive.aramcoworld.com/issue/198803/well.done.well.seven.htm"
+]
+},
+{
+"id": "middle-east-1900s",
+"card": 3,
+"field": "bottom",
+"old": "It is also known as Prosperity Well. It ran without a break until 1982 and is now a landmark at an Aramco museum.",
+"new": "It is also known as Prosperity Well. It ran almost without a break until 1982 and is now a landmark at an Aramco museum.",
+"why": "AramcoWorld says the well was shut in for a few weeks in 1950 and was otherwise nearly continuous.",
+"src": [
+"https://archive.aramcoworld.com/issue/198803/well.done.well.seven.htm"
+]
+},
+{
+"id": "mathematicians",
+"card": 3,
+"field": "title",
+"old": "At 19, the first advance in 2,000 years",
+"new": "At 18, the first advance in 2,000 years",
+"why": "Gauss was born on 30 April 1777 and found the construction in March 1796, so he was 18. Scientific American also says 18.",
+"src": [
+"https://www.scientificamerican.com/article/why-this-great-mathematician-wanted-a-heptadecagon-on-his-tombstone/",
+"https://mathshistory.st-andrews.ac.uk/Biographies/Gauss/"
+]
+},
+{
+"id": "mathematicians",
+"card": 3,
+"field": "top",
+"old": "At 19, Carl Friedrich Gauss proved that a regular 17-sided shape can be constructed. It was the first progress in constructing regular polygons in more than 2,000 years.",
+"new": "At 18, Carl Friedrich Gauss proved that a regular 17-sided shape can be constructed. It was the first progress in constructing regular polygons in more than 2,000 years.",
+"why": "Gauss was born on 30 April 1777 and found the construction in March 1796, so he was 18. Scientific American also says 18.",
+"src": [
+"https://www.scientificamerican.com/article/why-this-great-mathematician-wanted-a-heptadecagon-on-his-tombstone/",
+"https://mathshistory.st-andrews.ac.uk/Biographies/Gauss/"
+]
+},
+{
+"id": "greek-theatre",
+"card": 6,
+"field": "top",
+"old": "Sophocles entered 30 drama contests in Athens and won 24 of them. He was never placed lower than second.",
+"new": "Sophocles entered 30 drama contests in Athens and won between 20 and 24 of them. He was never placed lower than second.",
+"why": "The number of wins is disputed. King's College London says perhaps as many as 24, EBSCO gives 20 and World History Encyclopedia at least 20.",
+"src": [
+"https://kvl.cch.kcl.ac.uk/THEATRON/biographys/biosophocles.html",
+"https://www.ebsco.com/research-starters/history/sophocles/",
+"https://www.worldhistory.org/sophocles/"
+]
+},
+{
+"id": "sikh-empire",
+"card": 1,
+"field": "top",
+"old": "Smallpox in infancy cost Ranjit Singh the sight of his left eye. He fought his first battle at ten, took Lahore in 1799, and at 21 was crowned there as the first maharaja of the Sikh Empire.",
+"new": "Smallpox in childhood cost Ranjit Singh the sight of his left eye. He fought his first battle at ten, took Lahore in 1799, and at 21 was crowned there as the first maharaja of the Sikh Empire.",
+"why": "The Wallace Collection says he lost the eye to smallpox at the age of five, so not in infancy.",
+"src": [
+"https://www.wallacecollection.org/explore/explore-in-depth/the-sikh-empire/the-lahore-durbar-the-court-of-lahore/maharaja-ranjit-singh-lion-of-the-punjab/"
+]
+},
+{
+"id": "sikh-empire",
+"card": null,
+"field": "quiz",
+"old": [
+"What did smallpox cost Ranjit Singh as an infant?",
+"The sight of his left eye",
+"His hearing",
+"The use of one arm"
+],
+"new": [
+"What did smallpox cost Ranjit Singh as a child?",
+"The sight of his left eye",
+"His hearing",
+"The use of one arm"
+],
+"why": "Matches the change to card 1: the Wallace Collection says he was five, not an infant.",
+"src": [
+"https://www.wallacecollection.org/explore/explore-in-depth/the-sikh-empire/the-lahore-durbar-the-court-of-lahore/maharaja-ranjit-singh-lion-of-the-punjab/"
+]
+},
+{
+"id": "russian-revolution",
+"card": 4,
+"field": "top",
+"old": "In 1920 the Bolsheviks restaged the capture of the Winter Palace as a giant show. The cast of more than 2,500 included 125 ballet dancers and 100 circus performers.",
+"new": "In 1920 the Bolsheviks restaged the capture of the Winter Palace as a giant show. The cast of about 8,000 included 125 ballet dancers and 100 circus performers.",
+"why": "Northwestern's page shows that the figure of about 2,500 covers only one of the stages. The director's own account, at Michigan State University, says 8,000 took part.",
+"src": [
+"https://max.mmlc.northwestern.edu/mdenner/Drama/plays/agit/agit1.html",
+"https://soviethistory.msu.edu/1917/new-letters-and-dates/new-letters-and-dates-texts/taking-of-the-winter-palace-re-enacted/"
+]
+},
+{
+"id": "mao-china",
+"card": 1,
+"field": "top",
+"old": "Between October 1934 and October 1935 about 100,000 Communist troops retreated across China, covering roughly 10,000 km. About 8,000 survived to the end.",
+"new": "Between October 1934 and October 1935 about 100,000 Communist troops retreated across China, covering roughly 10,000 km. Fewer than one in ten survived to the end.",
+"why": "Counts of the survivors differ. History.com says 4,000 finished, not 8,000. Both are under a tenth of about 100,000.",
+"src": [
+"https://www.history.com/this-day-in-history/october-16/the-long-march"
+]
+},
+{
+"id": "leningrad-siege",
+"card": 6,
+"field": "top",
+"old": "At the Piskaryovskoye cemetery about 420,000 civilians and 50,000 soldiers lie in 186 mass graves. Each plot is marked only with a year.",
+"new": "At the Piskaryovskoye cemetery about 420,000 civilians and between 50,000 and 70,000 soldiers lie in 186 mass graves. Each plot is marked only with a year.",
+"why": "The University of Washington's Jackson School, quoting the cemetery, gives 70,000 soldiers, not 50,000.",
+"src": [
+"https://jsis.washington.edu/ellisoncenter/news/pisaryovskoye-memorial-cemetery/"
+]
+},
+{
+"id": "hadrian",
+"card": 1,
+"field": "top",
+"old": "Hadrian, emperor from 117 to 138, was born in Spain. His portraits show him as the first Roman emperor to wear a beard.",
+"new": "Hadrian, emperor from 117 to 138, came from a Roman family settled in Spain. His portraits show him as the first Roman emperor to wear a beard.",
+"why": "English Heritage says he was born in Rome, to a family from Italica in Spain. Other works give Italica as his birthplace, so only the family's home is agreed.",
+"src": [
+"https://www.english-heritage.org.uk/visit/places/hadrians-wall/hadrians-wall-history-and-stories/hadrian/",
+"https://www.worldhistory.org/hadrian/"
+]
+},
+{
+"id": "berlin-1945",
+"card": 4,
+"field": "top",
+"old": "Berlin Zoo had 3,715 animals. A count on 31 May 1945, after the fighting, found that 91 had survived.",
+"new": "Berlin Zoo had thousands of animals before the war. A count on 31 May 1945, after the fighting, found that 91 had survived.",
+"why": "History.com gives 2,000 animals before the losses, and other sources 3,715, so no figure is given. It agrees that 91 survived.",
+"src": [
+"https://www.history.com/articles/berlin-zoos-cold-war"
+]
+},
+{
+"id": "song-dynasty",
+"card": null,
+"field": "intro",
+"old": "A water-driven clock tower, 814 people on one scroll, and a dynasty that ended in the sea.",
+"new": "A water-driven clock tower, hundreds of people on one scroll, and a dynasty that ended in the sea.",
+"why": "agrees with card 2: counts differ",
+"src": [
+"https://www.citynewsservice.cn/shine/a705cdf7-fe46-4c6d-88dd-bb45d4f291b9"
+]
 }
 ]

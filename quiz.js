@@ -140,7 +140,7 @@ window.QUIZ = {
   "sea-kingdoms": ["Where was Constantine Phaulkon, chief minister of Siam, from?", "Greece", "Portugal", "Persia"],
   "buddhism-spread": ["Where does the oldest tree known to have been planted by people grow?", "Sri Lanka", "Nepal", "Japan"],
   "gupta-chola": ["What was a British officer doing when he came upon the Ajanta Caves?", "Hunting tiger", "Building a railway", "Looking for gold"],
-  "sikh-empire": ["What did smallpox cost Ranjit Singh as an infant?", "The sight of his left eye", "His hearing", "The use of one arm"],
+  "sikh-empire": ["What did smallpox cost Ranjit Singh as a child?", "The sight of his left eye", "His hearing", "The use of one arm"],
   "india-partition": ["How long was Radcliffe given to draw the border?", "Five weeks", "Five months", "Five years"],
   "safavids": ["What were the remains of the Shah Tahmasp book exchanged for in 1994?", "A de Kooning painting", "A Persian carpet", "A gold crown"],
   "caliphates": ["Which animal did Harun al-Rashid send to Charlemagne?", "An elephant", "A lion", "A giraffe"],
