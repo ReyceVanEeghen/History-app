@@ -3,7 +3,7 @@ W=open('wide.jpg','rb').read();U="http://localhost:8765/"
 def rt(r):
     u=r.request.url
     r.fulfill(body=W,content_type="image/jpeg",headers={"access-control-allow-origin":"*"}) if "wikimedia" in u else r.continue_() if "localhost" in u else r.abort()
-JS="""async()=>{const bad=[];let n=0;for(const t of TOPICS){location.hash='#t-'+t.id;await new Promise(r=>setTimeout(r,20));const s=document.getElementById('t-'+t.id);if(!s){bad.push(t.id+' missing');continue}
+JS="""async()=>{const bad=[];let n=0;for(const t of TOPICS){location.hash='#t-'+t.id;await new Promise(r=>setTimeout(r,45));const s=document.getElementById('t-'+t.id);if(!s){bad.push(t.id+' missing');continue}
 const bar=s.querySelector('.save').getBoundingClientRect().top;const top=s.getBoundingClientRect().top;
 s.querySelectorAll('.slide').forEach((c,i)=>{const x=c.querySelector('.text')||c.querySelector('.ask-box')||c.querySelector('[class*=ask]');if(!x)return;n++;const r=x.getBoundingClientRect();if(r.top<top+50||r.bottom>bar+8||x.scrollHeight>x.clientHeight+2||x.scrollWidth>x.clientWidth+2)bad.push(t.id+' '+i+' '+Math.round(r.top-top)+' '+Math.round(bar-r.bottom))})}return [n,bad]}"""
 with sync_playwright() as p:
