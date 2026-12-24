@@ -1,4 +1,9 @@
 native
 supabase
-README.md
 tools
+README.md
+.claude
+skills-lock.json
+.gitignore
+DESIGN.md
+PRODUCT.md

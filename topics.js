@@ -23015,7 +23015,7 @@ window.TOPICS = [
     ] },
 
   { id: "waltz-and-march-kings", title: "Composers Who Lived Large", era: "1800s and 1900s", theme: "Heroes",
-    intro: "A joke hidden in a symphony, a composer who loved food too much, and a waltz king with two rivals.",
+    intro: "A joke hidden in a symphony, a composer who loved food too much, and a waltz king who learned in secret.",
     cards: [
       card("Joseph Haydn", "He told his boss off with music",
         "Joseph Haydn's musicians were stuck at a prince's summer palace and missed their wives. In 1772 he wrote a symphony in which the players stop one by one, snuff out their candles and leave.",
@@ -23038,7 +23038,7 @@ window.TOPICS = [
     ] },
 
   { id: "modern-composers", title: "Music That Broke the Rules", era: "1800s and 1900s", theme: "Heroes",
-    intro: "A piece built on taxi horns, a song of the planets, and a tune written to be boring.",
+    intro: "A piece built on taxi horns, a song of the planets, and a tune with no music in it.",
     cards: [
       card("George Gershwin", "He put real taxi horns in the orchestra",
         "George Gershwin went to Paris in the 1920s and came home with French taxi horns in his bag. He used them in An American in Paris.",
@@ -23052,7 +23052,7 @@ window.TOPICS = [
       card("Igor Stravinsky", "His ballet and the police",
         "Igor Stravinsky became famous overnight in 1910 with The Firebird. He later lived in France and then in America.",
         "In Boston in 1944 he played the American anthem with a new, strange chord in it. The police warned him about it."),
-      card("Gustav Holst", "He taught at a girls' school all his life",
+      card("Gustav Holst", "He taught at a girls' school for decades",
         "Gustav Holst wrote The Planets between 1914 and 1917 while he was a music teacher at a girls' school in London.",
         "There is no music for Earth in it, and Pluto had not been found yet. He grew tired of how famous it became, as he thought that it hid his other work."),
       card("Sergei Rachmaninoff", "A doctor talked him out of despair",
@@ -23061,7 +23061,7 @@ window.TOPICS = [
     ] },
 
   { id: "great-adventure-books", title: "The Books Behind the Adventures", era: "Across the ages", theme: "Heroes",
-    intro: "A map drawn on a rainy day, an island hero with a real twin, and a whale nobody bought.",
+    intro: "A map drawn on a rainy day, an island hero many took for real, and a whale nobody bought.",
     cards: [
       card("Treasure Island", "It began with a map on a rainy day",
         "On a wet holiday in Scotland in 1881 Robert Louis Stevenson and his stepson drew a map of a made-up island. The story grew from the map.",
@@ -23130,7 +23130,7 @@ window.TOPICS = [
     ] },
 
   { id: "castles-of-europe", title: "Castles With Something Odd", era: "The Middle Ages", theme: "Strange but true",
-    intro: "A castle inside a cave, one built for no reason, and one brought back from ruin by a village.",
+    intro: "A castle inside a cave, one built for no reason, and one being built today with old tools.",
     cards: [
       card("Predjama Castle", "He was killed on the toilet",
         "This castle in Slovenia is built into the mouth of a cave. The robber knight Erazem hid there in the 1400s and got food in through a secret tunnel.",
@@ -23153,7 +23153,7 @@ window.TOPICS = [
     ] },
 
   { id: "palaces-with-secrets", title: "Palaces and Their Secrets", era: "Across the ages", theme: "Rulers",
-    intro: "A palace shaped by a grudge, a hall of a thousand windows, and a dictator's biggest house.",
+    intro: "A palace shaped by a grudge, a hall of tiny mirrors, and a dictator's biggest house.",
     cards: [
       card("Palace of the Parliament", "The heaviest building in the world",
         "The dictator Nicolae Ceaușescu knocked down a large part of old Bucharest to build this giant palace. It is the heaviest building on Earth.",
@@ -23245,7 +23245,7 @@ window.TOPICS = [
     ] },
 
   { id: "big-animals", title: "The Giants of the Animal World", era: "Across the ages", theme: "Animals",
-    intro: "A king's gift of elephants, a bear that lived in a tower, and a whale with a heart like a small car.",
+    intro: "A moose sent to France, a bear that lived in a tower, and a whale heavier than any dinosaur.",
     cards: [
       card("Blue whale", "We nearly lost the biggest animal ever",
         "No dinosaur that we know of was heavier than a blue whale. It can weigh well over 150 tonnes, and it lives on tiny shrimp-like krill.",
@@ -23291,7 +23291,7 @@ window.TOPICS = [
     ] },
 
   { id: "strange-mammals", title: "Mammals That Break the Rules", era: "Across the ages", theme: "Animals",
-    intro: "An animal that rolls downhill, one that never drinks, and one that takes a week to digest a leaf.",
+    intro: "A rodent that hardly gets cancer, a badger that walks up to lions, and one that takes weeks to digest a meal.",
     cards: [
       card("Sloth", "It risks its life to go to the toilet",
         "A sloth moves so slowly that tiny green plants grow in its fur. It can take weeks to digest a meal.",
@@ -23348,7 +23348,7 @@ window.TOPICS = [
       card("Peregrine falcon", "The fastest animal alive",
         "A peregrine falcon dives on its prey at over 300 kilometres an hour. Kings and nobles hunted with them for centuries.",
         "In the 1950s and 1960s the poison DDT made their eggs so thin that they broke. It was banned, and the birds came back. Many now nest on skyscrapers."),
-      card("Penguin", "Early sailors thought that it was a fish",
+      card("Penguin", "Its name was taken from another bird",
         "The name penguin was first given to another bird, the great auk of the north, which has died out. Sailors in the south saw birds that looked like it and used the same name.",
         "One fossil penguin from New Zealand was as big as a man. They have not been able to fly for about 60 million years."),
       card("Common ostrich", "It does not bury its head in the sand",
@@ -23383,7 +23383,7 @@ window.TOPICS = [
     ] },
 
   { id: "extinct-animals", title: "Animals We Lost for Ever", era: "Across the ages", theme: "Last of their kind",
-    intro: "A bird that drew hunters by the million, a lazy giant, and a cat that never was a tiger.",
+    intro: "A parrot that went back for its dead, a shark as long as a bus, and a cat that never was a tiger.",
     cards: [
       card("Smilodon", "The sabre-tooth was not a tiger",
         "Smilodon had teeth up to 28 centimetres long, but it was not closely related to tigers. It hunted big animals in the Americas until about 10,000 years ago.",
@@ -23394,14 +23394,14 @@ window.TOPICS = [
       card("Elephant bird", "Its eggs were the biggest ever laid",
         "These giant birds from Madagascar could not fly and may have weighed over 700 kilos. They died out about 1,000 years ago.",
         "One egg held as much as 150 hen's eggs. The tale of the roc, the giant bird that carries off elephants, may come from them."),
-      card("Irish elk", "Its antlers were wider than a car is long",
+      card("Irish elk", "Its antlers were over 3.5 metres across",
         "It was not only Irish and it was not an elk. It was a giant deer, and its antlers could be over 3.5 metres across.",
         "People used to think that the antlers grew so heavy that they killed it off. It seems more likely that a change in the climate and hunters did it."),
       card("Megalodon", "A shark as long as a bus",
         "Megalodon was the biggest shark that ever lived. Its teeth were as large as a man's hand, and it ate whales.",
         "People once thought that the teeth were dragons' tongues turned to stone. It died out about 3.6 million years ago, whatever the films say."),
       card("Glyptodon", "An armadillo the size of a car",
-        "Glyptodon was a giant relation of the armadillo that lived in South America. It had a round shell of bone over a thousand pieces thick with armour.",
+        "Glyptodon was a giant relation of the armadillo that lived in South America. It had a round shell made of over a thousand pieces of bone.",
         "It lived at the same time as the first people there. Some may have used the empty shells as a shelter from the rain.")
     ] },
 
@@ -23429,12 +23429,12 @@ window.TOPICS = [
     ] },
 
   { id: "foods-from-america", title: "Foods the World Got From America", era: "The age of exploration", theme: "Everyday life",
-    intro: "A berry that fed an army, a root that can poison you, and a grain once banned by priests.",
+    intro: "A berry that bounces, a root that can poison you, and a grain the Spanish looked down on.",
     cards: [
       card("Maize", "Without a trick it makes you ill",
         "People in Mexico made maize from a wild grass with tiny hard seeds about 9,000 years ago. They cooked it with lime or ash.",
         "The Europeans took the plant but left out the trick. Poor people who ate little else got pellagra, went mad and died. The lime sets free a vitamin."),
-      card("Peanut", "It is not a nut, and it feeds under the ground",
+      card("Peanut", "It is not a nut, and it grows underground",
         "The peanut is a kind of bean from South America. Its flowers bend down and push into the soil, and the nuts grow there.",
         "The scientist George Washington Carver found hundreds of uses for it to help poor black farmers. He did not invent peanut butter, though."),
       card("Cassava", "You can die if you cook it wrong",
@@ -23445,14 +23445,14 @@ window.TOPICS = [
         "An old rhyme from New England says that without pumpkins the first settlers would have been lost. Today people hollow out giant ones and race in them like boats."),
       card("Quinoa", "The holy grain that the Spanish looked down on",
         "The Inca called quinoa the mother of all grains, and it is said that the emperor sowed the first seeds each year with golden tools.",
-        "The Spanish thought of it as food for Indians and pushed people to grow wheat. The United Nations made 2013 the year of quinoa."),
+        "The Spanish looked down on it as native food and pushed people to grow wheat. The United Nations made 2013 the year of quinoa."),
       card("Cranberry", "The berry that bounces",
         "Native Americans ate cranberries, used them on wounds and made dye from them. They grow in bogs, and a good one bounces.",
         "In 1959, two weeks before Thanksgiving, the US government warned that some had a weedkiller on them. The nation panicked, and shops took them away.")
     ] },
 
   { id: "grains-and-staples", title: "The Foods That Fed the World", era: "Across the ages", theme: "Everyday life",
-    intro: "Bread as money, rice in a wall, and a fungus that made whole villages see things.",
+    intro: "Bread as money, a weed that became a crop, and a fungus that made whole villages see things.",
     cards: [
       card("Bread", "People baked it before they farmed",
         "In Jordan scientists found crumbs of flat bread that were about 14,400 years old. That is thousands of years before anyone grew wheat in fields.",
@@ -23475,7 +23475,7 @@ window.TOPICS = [
     ] },
 
   { id: "asian-dishes", title: "Dishes From Asia With a Story", era: "Across the ages", theme: "Everyday life",
-    intro: "Soup with a hidden army, chicken named after a governor, and a noodle that goes back 4,000 years.",
+    intro: "A pickle that went to space, chicken named after a governor, and a noodle that goes back 4,000 years.",
     cards: [
       card("Kung Pao chicken", "It is named after a governor",
         "Ding Baozhen was a governor in China in the 1800s, and his title was Gongbao. He is said to have loved this dish of chicken, chillies and peanuts.",
@@ -23498,7 +23498,7 @@ window.TOPICS = [
     ] },
 
   { id: "european-dishes", title: "Dishes From Europe With a Story", era: "Across the ages", theme: "Everyday life",
-    intro: "A stew for sailors, a pastry like a crescent moon, and a dumpling to trick God.",
+    intro: "A stew carried dried in a bag, a dish named after its pan, and a dumpling to trick God.",
     cards: [
       card("Haggis", "A poet wrote it a love letter",
         "Haggis is made of a sheep's heart, liver and lungs, cooked with oats in its stomach. In 1786 the poet Robert Burns wrote a poem in its honour.",
@@ -23532,7 +23532,7 @@ window.TOPICS = [
       card("Doner kebab", "It took off in Berlin",
         "Meat cooked on a tall turning spit goes back to the 1800s in Turkey. A Turkish worker, Kadir Nurman, is often said to have sold it in bread in Berlin in 1972.",
         "He wanted something that busy people could eat as they walked. Germans now eat about two million a day."),
-      card("Bagel and cream cheese", "Two brothers and a cheese from the wrong town",
+      card("Bagel and cream cheese", "A cheese named after the wrong town",
         "Cream cheese was made in New York from the 1870s. It was called Philadelphia because the food from that city was known to be good.",
         "Jewish New Yorkers put it on bagels in the 1900s, some say as a kosher take on eggs Benedict."),
       card("Burrito", "The little donkey",
@@ -23544,7 +23544,7 @@ window.TOPICS = [
     ] },
 
   { id: "sweet-things", title: "The Sweet Stories of Desserts", era: "Across the ages", theme: "Everyday life",
-    intro: "A cake for a Sunday, a lolly for a dictator, and a trifle that saved a feast.",
+    intro: "A dessert that means pick me up, two nuns who baked to live, and a parade for baklava.",
     cards: [
       card("Tiramisu", "It means pick me up",
         "This Italian dessert of coffee, cheese and biscuits is quite young. It was probably first served in a restaurant in Treviso around 1970.",
@@ -23567,7 +23567,7 @@ window.TOPICS = [
     ] },
 
   { id: "drinks-with-history", title: "Six Drinks and How They Were Born", era: "1800s and 1900s", theme: "Everyday life",
-    intro: "Vodka with a tsar's secret, a green fairy's cousin, and milk that travelled by train.",
+    intro: "Vodka that paid for an empire, whisky shared with angels, and milk mixed with chalk.",
     cards: [
       card("Vodka", "It was a tax that ran an empire",
         "The Russian state earned so much from vodka that in some years it paid for a third of the budget. In 1914 the tsar banned it for the war and lost all of that money.",
@@ -23613,7 +23613,7 @@ window.TOPICS = [
     ] },
 
   { id: "words-from-places", title: "Things Named After Places", era: "Across the ages", theme: "Strange but true",
-    intro: "A town of trousers, a coach from Hungary, and a hot well that gave us a word.",
+    intro: "A town of trousers, a coach from Hungary, and a healing spring that gave us a word.",
     cards: [
       card("Jeans", "They come from Genoa and Nîmes",
         "The word jeans comes from Genoa in Italy, where sailors wore strong cotton trousers. Denim is short for serge de Nîmes, cloth from a town in France.",
@@ -23672,7 +23672,7 @@ window.TOPICS = [
         "Doctors thought that the tropical sun would cook a white man's brain. In Vietnam a green one is still an everyday hat."),
       card("Beret", "Shepherds wore it before soldiers did",
         "The beret comes from the Pyrenees, where shepherds wore flat wool caps. Archaeologists have found that people in the Bronze Age had something like it.",
-        "In World War I British tank crews took it up, as it was easy to wear in a small space and did not show the oil."),
+        "In the 1920s British tank crews took it up, as it was easy to wear in a small space and did not show the oil."),
       card("Court dress", "Lawyers are still in mourning",
         "People say that English lawyers put on black robes when a king or queen died in the 1600s, and never took them off again.",
         "The wigs came in under Charles II, when every gentleman wore one. They are made of horsehair and cost hundreds of pounds."),
@@ -23682,7 +23682,7 @@ window.TOPICS = [
     ] },
 
   { id: "fabrics-and-dyes", title: "The Threads That Bind Us", era: "Across the ages", theme: "Everyday life",
-    intro: "A wool so secret that smugglers died for it, a cloth from the sea, and a net made of glass.",
+    intro: "A wool so secret that smugglers died for it, a tweed with its own law, and a king in pink tights.",
     cards: [
       card("Cotton", "A vegetable lamb, said the travellers",
         "In the Middle Ages Europeans had never seen a cotton plant. A traveller wrote that in India there was a tree with tiny lambs on its branches.",
@@ -23705,7 +23705,7 @@ window.TOPICS = [
     ] },
 
   { id: "asian-cities", title: "Cities of Asia and How They Grew", era: "Across the ages", theme: "Lost places",
-    intro: "A city named after a lion that was not there, a capital with the longest name, and a floating market.",
+    intro: "A city named after a lion that was not there, a capital with the longest name, and seven islands given as a wedding present.",
     cards: [
       card("Singapore", "The lion city that never had lions",
         "A legend says that a prince from Sumatra saw a strange beast here around 1299, took it for a lion and named the place Singapura, lion city. It was more likely a tiger.",
@@ -23728,7 +23728,7 @@ window.TOPICS = [
     ] },
 
   { id: "european-capitals", title: "Capitals of Europe and Their Quirks", era: "Across the ages", theme: "Strange but true",
-    intro: "A capital moved for being in the middle, a city built on bones, and one saved by its beer.",
+    intro: "A capital moved for being in the middle, a city built on bones, and one older than Rome.",
     cards: [
       card("Saint Petersburg", "A city built on a swamp and on bones",
         "In 1703 Peter the Great chose a cold marsh for his new capital. Tens of thousands of serfs and prisoners died building it.",
@@ -23745,13 +23745,13 @@ window.TOPICS = [
       card("Lisbon", "It is older than Rome",
         "Lisbon was a trading post of the Phoenicians, hundreds of years before Rome ruled it. On All Saints' Day in 1755 an earthquake, a giant wave and fires destroyed it.",
         "The city was laid out again in straight streets. Soldiers marched round wooden models of the new houses to see if they would stand a shake."),
-      card("Copenhagen", "The English burned it to get its ships",
+      card("Copenhagen", "The British burned it to get its ships",
         "Copenhagen means merchants' harbour. In 1807 Britain was afraid that Napoleon would get the Danish navy, so it shelled the city for days, though Denmark was not in the war.",
         "About 2,000 people were killed. Then the British sailed away with the whole Danish fleet.")
     ] },
 
   { id: "american-cities", title: "How American Cities Got Their Start", era: "1800s and 1900s", theme: "Strange but true",
-    intro: "A coin toss for a name, a city jacked up from the mud, and a hill that was washed away.",
+    intro: "A coin toss for a name, a city that lifted its streets, and a hill that was washed away.",
     cards: [
       card("Portland, Oregon", "A coin toss gave it its name",
         "Two men owned the land, one from Boston and one from Portland in Maine. In 1845 each wanted to name the new town after his home, so they tossed a coin.",
@@ -23866,7 +23866,7 @@ window.TOPICS = [
     ] },
 
   { id: "scripts-and-languages", title: "Languages With a Strange Story", era: "Across the ages", theme: "Mysteries",
-    intro: "A language with no relatives, one with clicks, and one with only 120 words.",
+    intro: "A language with no relatives, one made up for a film, and one with only 120 words.",
     cards: [
       card("Basque language", "It is related to nothing else",
         "About 750,000 people in the hills between Spain and France speak Basque. It is not related to any other living language.",
@@ -23889,7 +23889,7 @@ window.TOPICS = [
     ] },
 
   { id: "writing-things-down", title: "From Clay to Keyboard", era: "Across the ages", theme: "Inventions",
-    intro: "A goose that gave its feathers, a pen tested at high altitude, and paper from a wasp's nest.",
+    intro: "A goose that gave its feathers, a reed that became paper, and a comma that cost millions.",
     cards: [
       card("Alphabet", "Workers in the desert may have invented it",
         "Around 1800 BC people who worked for the Egyptians, some of them at mines in Sinai, borrowed pictures from hieroglyphs and used them for sounds.",
@@ -23935,7 +23935,7 @@ window.TOPICS = [
     ] },
 
   { id: "weather-watchers", title: "People Who Read the Weather", era: "1800s and 1900s", theme: "Heroes",
-    intro: "A chemist who named the clouds, a brave ship's captain, and a man who fired guns at hail.",
+    intro: "A chemist who named the clouds, an engineer who chased hurricanes, and a butterfly in Brazil.",
     cards: [
       card("Luke Howard (meteorologist)", "He gave the clouds their names",
         "Before 1802 clouds had no proper names. Then Luke Howard, a London chemist who watched the sky for fun, sorted them into cirrus, stratus and cumulus.",
@@ -23958,7 +23958,7 @@ window.TOPICS = [
     ] },
 
   { id: "storms-and-ice", title: "Wild Weather and What It Did", era: "Across the ages", theme: "Disasters",
-    intro: "A storm with a baby's name, a hailstone like a melon, and a wind that bent an army.",
+    intro: "A forecast that went wrong, a storm that helped make a country, and an army on a frozen sea.",
     cards: [
       card("Great Storm of 1987", "The forecaster said not to worry",
         "In October 1987 a weatherman on the BBC said that a woman had rung to say that a hurricane was coming, and told viewers not to worry.",
@@ -23981,7 +23981,7 @@ window.TOPICS = [
     ] },
 
   { id: "floods-and-waves", title: "When the Water Came", era: "Across the ages", theme: "Disasters",
-    intro: "A dam that burst on a rich man's lake, a wave in the English Channel, and a beagle's warning.",
+    intro: "A dam that burst on a rich man's lake, a mountain that fell into a lake, and a girl's warning.",
     cards: [
       card("Johnstown Flood", "A fishing club's dam gave way",
         "On 31 May 1889 an old dam above Johnstown, Pennsylvania, burst after heavy rain. It held a private lake where rich men came to fish.",
@@ -24050,7 +24050,7 @@ window.TOPICS = [
     ] },
 
   { id: "railway-and-tunnel-woes", title: "Buildings That Fell Down", era: "1800s and 1900s", theme: "Gone wrong",
-    intro: "A hotel walkway, a leaning silo, and a tower block that fell because of a cup of tea.",
+    intro: "A hotel walkway, a bridge that fell twice, and a tower block that fell because of a cup of tea.",
     cards: [
       card("Hyatt Regency walkway collapse", "One small change doubled the load",
         "In July 1981 people were at a dance in a hotel in Kansas City when two walkways fell on the crowd. In all 114 people died.",
@@ -24086,7 +24086,7 @@ window.TOPICS = [
         "Fish followed him all the way, and he ate them. Years later he helped with the raft scenes in the film Life of Pi."),
       card("William Bligh", "3,600 miles in an open boat",
         "After the mutiny on the Bounty in 1789, Captain Bligh was put in a small open boat with 18 men and hardly any food. He had no charts.",
-        "He steered them more than 3,600 miles to Timor in 47 days. Only one man was lost, killed by islanders. He later wrote down it all day by day."),
+        "He steered them more than 3,600 miles to Timor in 47 days. Only one man was lost, killed by islanders. He wrote it all down day by day."),
       card("Costa Concordia disaster", "Get back on board",
         "In January 2012 a cruise ship hit rocks off an Italian island as the captain sailed close to salute it. In all 32 people died.",
         "He left before the passengers did. A coastguard shouted at him down the phone to get back on board. The recording made him a joke, and he went to prison."),
@@ -24096,7 +24096,7 @@ window.TOPICS = [
     ] },
 
   { id: "lost-in-the-wild", title: "Alive Against the Odds", era: "1800s and 1900s", theme: "Heroes",
-    intro: "A man who cut off his own arm, a baby who beat the cold, and a girl raised by dogs.",
+    intro: "A man who cut off his own arm, a skier whose heart stopped, and a cook in an air bubble.",
     cards: [
       card("Aron Ralston", "He had five days to think about it",
         "In April 2003 Aron Ralston was climbing alone in a canyon in Utah when a boulder pinned his right arm. No one knew where he was.",
@@ -24180,7 +24180,7 @@ window.TOPICS = [
         "In 1864 Abraham Lincoln wanted Nevada to be a state in time for the election. There was no time for the post, so its whole constitution was sent by telegraph.",
         "It cost over 4,000 dollars. It was the longest telegram that had ever been sent."),
       card("Oklahoma", "It has a panhandle that nobody wanted",
-        "When Texas joined the United States as a slave state, it had to give up a strip of land in the north. For 40 years no state had it, and people called it No Man's Land.",
+        "Texas was a slave state, and in 1850 it had to give up a strip of land in the north. For 40 years no state had it, and people called it No Man's Land.",
         "It went to Oklahoma in the end. The state's name comes from Choctaw words for red people."),
       card("Kentucky", "Its gold is not only horses",
         "Since 1937 much of the gold of the United States has been kept behind a 20-ton door at Fort Knox in Kentucky. No one person knows the whole code to get in.",
@@ -24188,7 +24188,7 @@ window.TOPICS = [
     ] },
 
   { id: "more-states", title: "States With a Strange Past", era: "Modern America", theme: "Strange but true",
-    intro: "A swindle over swamps, a line drawn wrong, and a duke who never came to see his land.",
+    intro: "A swindle over swamps, a line drawn wrong, and a state that was nearly called Franklin.",
     cards: [
       card("Florida", "A land boom that sold the sea",
         "In the 1920s people rushed to buy land in Florida without looking at it. Some of the plots were swamp, and others were under water at high tide.",
@@ -24269,7 +24269,7 @@ window.TOPICS = [
         "The hedge maze at Hampton Court Palace was planted around 1700 for King William III. It is the oldest one in Britain that is still in use.",
         "It covers a third of an acre and takes about 20 minutes. In a funny book from 1889, Three Men in a Boat, a man who says that it is easy gets everyone lost."),
       card("Kew Gardens", "A plant there could be older than your country",
-        "Kew in London has the largest collection of living plants in the world. One potted palm came from South Africa in 1775 and may be the oldest pot plant on Earth.",
+        "Kew in London has the largest collection of living plants in the world. One potted cycad came from South Africa in 1775 and may be the oldest pot plant on Earth.",
         "Its Palm House held rare trees when it opened in 1848. In 1913 women who wanted the vote burned down its tea house."),
       card("Keukenhof", "Seven million bulbs are planted by hand",
         "The name of this Dutch park means kitchen garden. In the 1400s a countess, Jacoba, had herbs and vegetables grown here for her castle.",
@@ -24314,24 +24314,24 @@ window.TOPICS = [
       card("Atacama Desert", "Some places there have hardly ever seen rain",
         "The Atacama in Chile is the driest desert in the world apart from the poles. Some weather stations have never measured any rain.",
         "It is so like Mars that NASA tests its robots there. The dry air has kept 7,000-year-old mummies, older than those of Egypt."),
-      card("Racetrack Playa", "The stones that sail by night",
+      card("Racetrack Playa", "The stones that sail on ice",
         "On a dry lake bed in Death Valley heavy stones leave long tracks behind them, as if they had moved by themselves. For almost 100 years no one knew how.",
         "In 2013 scientists saw it happen. Thin sheets of ice form on cold nights, break up in the sun, and the wind pushes them and the stones along."),
       card("Antelope Canyon", "Beautiful, but it can drown you",
         "Water has cut this narrow canyon in Arizona into smooth red waves of rock. It is on Navajo land, and you must have a Navajo guide.",
         "In August 1997 a storm miles away sent a wall of water through it, and 11 tourists were killed. The sky above them had been clear."),
       card("Salar de Uyuni", "The biggest mirror on Earth",
-        "This salt flat in Bolivia is larger than Jamaica and nearly as flat as a table. When a thin layer of rain covers it, the sky and the ground look the same.",
+        "This salt flat in Bolivia is almost as big as Jamaica and nearly as flat as a table. When a thin layer of rain covers it, the sky and the ground look the same.",
         "Under the salt is a huge store of lithium, the metal used in batteries. Satellites use the flat to check their height.")
     ] },
 
   { id: "wonders-of-nature", title: "Nature Doing Strange Things", era: "Across the ages", theme: "Strange but true",
-    intro: "Lightning that comes back every night, a glowing ball in a church, and a battle in the dark.",
+    intro: "Lightning on 160 nights a year, a glowing ball in a church, and a battle in the dark.",
     cards: [
-      card("Aurora", "A solar storm set the sky on fire",
+      card("Aurora", "A fox that swept snow into the sky",
         "The northern lights are made when tiny bits from the Sun hit the air high up. The Vikings thought that they might be the light from the shields of warrior women.",
         "In Finland the story was of a fox that swept snow into the sky with its tail. The old word for the lights there means fox fires."),
-      card("Catatumbo lightning", "A storm that comes back every night",
+      card("Catatumbo lightning", "A storm that comes back again and again",
         "Where the Catatumbo River runs into Lake Maracaibo in Venezuela there is lightning on up to 160 nights a year, for hours at a time.",
         "Sailors used it as a lighthouse. In 1595 it is said to have shown up the ships of Francis Drake's men, who were trying to take a town by surprise."),
       card("Ball lightning", "A glowing ball in the church",
@@ -24340,7 +24340,7 @@ window.TOPICS = [
       card("Bioluminescence", "The sea that lights up",
         "Tiny creatures in the sea give off a blue glow when something moves the water. Sailors used to tell of ships that seemed to sail through milk or fire.",
         "In World War I a German submarine is said to have been found and sunk because it left a glowing trail. Most animals in the deep sea can make their own light."),
-      card("Rainbow", "Newton gave it seven colours for luck",
+      card("Rainbow", "Newton made it seven, to match music",
         "Isaac Newton first saw five colours in the rainbow. He added orange and indigo to make seven, to match the notes in music.",
         "No two people ever see quite the same rainbow, as it depends on where you stand. From a plane you can sometimes see that it is a full circle."),
       card("Eclipse", "It stopped a battle",
@@ -24349,7 +24349,7 @@ window.TOPICS = [
     ] },
 
   { id: "night-sky-and-time", title: "Keeping Track of the Days", era: "Across the ages", theme: "Inventions",
-    intro: "A month stolen by an emperor, a week that lasted ten days, and a day that is not quite a day.",
+    intro: "A month named after an emperor, a week that lasted five days, and a minute with 61 seconds.",
     cards: [
       card("Leap year", "Women were allowed to propose",
         "A year is about 365 and a quarter days long, so every four years we add a day. Without it, the seasons would slowly drift through the calendar.",
@@ -24365,7 +24365,7 @@ window.TOPICS = [
         "People say that he stole a day from February so that his month would be as long as Julius Caesar's July. That is a myth."),
       card("Midnight sun", "The night when nobody sleeps",
         "North of the Arctic Circle there are days in summer when the sun does not set at all. In Svalbard it stays up for about four months.",
-        "In winter it is the other way round. The town of Rjukan is famous for its mirrors, but in the far north people just hold a party when the sun comes back."),
+        "In winter it is the other way round, and the sun does not rise at all. In the far north people hold a party when it comes back."),
       card("Hourglass", "The sand came late to the sea",
         "The hourglass was not known in ancient times, as far as we can tell. The first sure picture of one is in an Italian painting from 1338.",
         "Ferdinand Magellan took 18 for each ship on his voyage round the world. A boy had to turn them so that the crew knew the time.")
@@ -24400,7 +24400,7 @@ window.TOPICS = [
       card("Trial of Socrates", "He told the judges to give him free dinners",
         "In 399 BC Socrates was tried in Athens for not honouring the gods and for leading the young astray. A jury of about 500 men found him guilty.",
         "Asked what his punishment should be, he said free meals for life at the city hall. They sentenced him to death by an even bigger vote."),
-      card("Peterloo Massacre", "The court case that was never held",
+      card("Peterloo Massacre", "The speakers were jailed, not the soldiers",
         "In August 1819 about 60,000 people met in a field in Manchester to ask for the vote. Soldiers on horses rode into them with swords.",
         "About 18 people died. The government praised the soldiers and put the speakers in prison. The name was a bitter joke on Waterloo."),
       card("Tolpuddle Martyrs", "Sent to Australia for a secret promise",
@@ -24410,7 +24410,7 @@ window.TOPICS = [
         "Nicola Sacco and Bartolomeo Vanzetti were Italian anarchists in America. In 1921 they were found guilty of killing two men in a robbery, by a judge who hated their ideas.",
         "People marched for them from London to Tokyo, but they died in the electric chair in 1927. In 1977 the governor said that the trial had been unfair."),
       card("United States v. The Amistad", "They freed themselves, then won in court",
-        "In 1839 captured Africans took over the Spanish ship Amistad and tried to sail home. The crew tricked them, and they ended up in New York.",
+        "In 1839 captured Africans took over the Spanish ship Amistad and tried to sail home. Two slave owners tricked them, and they ended up in New York.",
         "The old president John Quincy Adams, aged 73, spoke for them in the Supreme Court. In 1841 they won, and 35 of them went home to Africa."),
       card("Dred Scott v. Sandford", "A judgment that led to war",
         "Dred Scott was a slave who had lived with his owner in free states. He went to court and said that this made him free.",
@@ -24464,7 +24464,7 @@ window.TOPICS = [
     ] },
 
   { id: "forgers-and-fakes", title: "The Art of the Fake", era: "1800s and 1900s", theme: "Heists and cons",
-    intro: "A diary by Hitler, a will that left everything to a stranger, and a writer who wrote Shakespeare.",
+    intro: "A diary by Hitler, a hermit's life story that he never told, and a writer who wrote Shakespeare.",
     cards: [
       card("William Henry Ireland", "He wrote a new play by Shakespeare",
         "In the 1790s William Henry Ireland, a teenager, wanted to please his father, who loved Shakespeare. So he forged letters, a poem and even a lock of the poet's hair.",
@@ -24487,7 +24487,7 @@ window.TOPICS = [
     ] },
 
   { id: "spies-who-surprised", title: "Spies You Would Not Suspect", era: "1800s and 1900s", theme: "Spies",
-    intro: "A cook, a magician, a baseball player, and a grandmother with jam.",
+    intro: "A cook, a magician, a baseball player, and a grandmother with her shopping.",
     cards: [
       card("Moe Berg", "The catcher who was sent to shoot a scientist",
         "Moe Berg played baseball for the Boston Red Sox and spoke many languages. In World War II he became a spy.",
@@ -24538,7 +24538,7 @@ window.TOPICS = [
       card("Edward Oxford", "He shot at the queen on her drive",
         "In June 1840 Edward Oxford, 18, fired two pistols at Queen Victoria as she rode in an open carriage. She was expecting her first child.",
         "He was found insane and locked up for 27 years, then sent to Australia. There he became a respected writer on Melbourne. Seven other attacks on her followed."),
-      card("Brighton hotel bombing", "Unlucky for the clock",
+      card("Brighton hotel bombing", "A bomb that waited 24 days",
         "In September 1984 an IRA man, Patrick Magee, checked in to the Grand Hotel in Brighton and hid a bomb behind the bath panel. It had a timer for 24 days.",
         "It went off at 2:54 in the morning on 12 October, when Margaret Thatcher and her ministers were staying. Five people died. She gave her speech the next day, on time."),
       card("Attempted assassination of Pope John Paul II", "The pope went to see the man who shot him",
@@ -24548,7 +24548,7 @@ window.TOPICS = [
         "On 30 August 1918 Vladimir Lenin was walking to his car after a speech at a factory in Moscow when he was shot twice. Fanny Kaplan said that she had done it alone.",
         "She was nearly blind, and some doubt that it was her. She was shot four days later. Lenin's health was never the same."),
       card("Sara Jane Moore", "A man in the crowd knocked her arm",
-        "On 22 September 1975 Sara Jane Moore fired at President Gerald Ford in San Francisco. A former marine, Oliver Sipple, grabbed her arm, and she missed.",
+        "On 22 September 1975 Sara Jane Moore fired at President Gerald Ford in San Francisco. She just missed, and a former marine, Oliver Sipple, grabbed her arm as she aimed again.",
         "It was only 17 days since another woman, a follower of Charles Manson, had pointed a gun at him in California."),
       card("Zog I", "He fired back",
         "King Zog of Albania is said to have lived through more than 50 attempts to kill him. He had blood feuds with hundreds of families.",
@@ -24614,7 +24614,7 @@ window.TOPICS = [
         "The grim prison on Dartmoor in England was put up in 1809 for French prisoners of war. Later there were Americans too, from the War of 1812.",
         "They ran their own market, theatre and even schools inside. In 1932 the prisoners rioted over their porridge, which they said was watered down."),
       card("Changi Prison", "A chapel and a novel came out of it",
-        "In World War II thousands of prisoners of the Japanese were held at Changi in Singapore. They built a small chapel, and a bomber's sick crewman, Stanley Warren, painted it.",
+        "In World War II thousands of prisoners of the Japanese were held at Changi in Singapore. They built a small chapel, and a sick gunner, Stanley Warren, painted its walls.",
         "He was found years later as a teacher in London and came back to mend his work. The writer James Clavell was a prisoner there and wrote King Rat."),
       card("Folsom State Prison", "Johnny Cash made it famous",
         "Folsom in California opened in 1880, and its first cells had no windows. Johnny Cash wrote his song about it after he saw a film, though he had never been in prison there.",
@@ -24708,7 +24708,7 @@ window.TOPICS = [
       card("Blood in the Water match", "A war in the swimming pool",
         "In November 1956 Soviet tanks had just crushed a rising in Hungary. A few weeks later the two countries met at water polo in the Olympics in Melbourne.",
         "They kicked and hit each other all through the match. A Hungarian came out with blood running down his face, and the crowd went wild. Hungary won 4 to 0."),
-      card("1936 Summer Olympics", "The torch run was Goebbels's idea of a show",
+      card("1936 Summer Olympics", "The torch run was made up for Hitler's games",
         "The run with the Olympic flame from Greece was not an ancient custom. It was made up for the Berlin games of 1936, when the Nazis ran Germany.",
         "Signs against Jews were taken down while the visitors were there. It was also the first big sports event to be shown on live television."),
       card("Cathy Freeman", "A whole country held its breath",
@@ -24750,10 +24750,10 @@ window.TOPICS = [
         "In 1841 he was in Kabul when a crowd surrounded his house and killed him. It was the start of the worst defeat of the British Empire in that century."),
       card("Nikolay Przhevalsky", "He gave his name to a wild horse",
         "The Russian officer Nikolay Przhevalsky went into Central Asia four times. He brought back thousands of plants and animals, among them the last kind of truly wild horse.",
-        "He never reached Lhasa. He died of typhus in 1888 by a lake, after he drank from a river. People joke that he looked just like Stalin."),
+        "He never reached Lhasa. He died of typhoid in 1888 by a lake, after he drank from a river. People joke that he looked just like Stalin."),
       card("Aurel Stein", "He walked across a desert with a small dog",
         "Aurel Stein crossed the deserts of Central Asia again and again, each time with a dog called Dash. He had seven of them, one after the other.",
-        "In 1907 he talked a monk into selling him thousands of old scrolls from a sealed cave in China. He lost toes to frostbite. He died in Kabul at 82, still exploring."),
+        "In 1907 he talked a monk into selling him thousands of old scrolls from a sealed cave in China. He lost toes to frostbite. He died in Kabul at 80, still exploring."),
       card("Ekai Kawaguchi", "A Japanese monk in disguise",
         "From 1897 Ekai Kawaguchi walked into Tibet, then closed to outsiders, to find old Buddhist books. He said that he was Chinese and lived in Lhasa as a doctor.",
         "When people began to suspect him he had to flee. The Tibetans who had helped him were cruelly punished."),
@@ -24820,7 +24820,7 @@ window.TOPICS = [
       card("Lady Franklin Bay Expedition", "Six men came home out of 25",
         "In 1881 Adolphus Greely and 24 men went to the far north of Canada to study the weather. Two years running the ships that were to bring food did not get through.",
         "They starved in a hut made from an upturned boat. When help came in June 1884, only seven were alive, and one of them died soon after."),
-      card("Jeannette expedition", "The wreck that crossed the pole",
+      card("Jeannette expedition", "The wreck that crossed the Arctic",
         "In 1879 the USS Jeannette sailed for the North Pole. The ice held her for almost two years and then crushed her, and the men had to walk to Siberia.",
         "Twenty of the 33 died. Bits of the ship were found near Greenland three years later. That showed that the ice moves, and gave Nansen his great idea."),
       card("Vitus Bering", "He gave his name to a sea and died on a beach",
@@ -24839,7 +24839,7 @@ window.TOPICS = [
         "She wore a long flannel skirt. On her climbs she lived mostly on sponge cake and champagne."),
       card("Annie Smith Peck", "She climbed in trousers and shocked America",
         "Annie Smith Peck climbed the Matterhorn in 1895. The papers were less interested in the climb than in the fact that she wore trousers.",
-        "In 1908, aged 58, she climbed a peak of over 6,600 metres in Peru. In 1911 she put a flag saying Votes for Women on another mountain there."),
+        "In 1908, aged 57, she climbed a peak of over 6,600 metres in Peru. In 1911 she put a flag saying Votes for Women on another mountain there."),
       card("Erik Weihenmayer", "He could not see the view",
         "Erik Weihenmayer lost his sight at 14. On 25 May 2001 he became the first blind person to stand on top of Everest.",
         "His friends rang a bell in front of him so that he could follow. He has since climbed the highest mountain on every continent."),
@@ -24978,7 +24978,7 @@ window.TOPICS = [
       card("Kettle", "The electric one had to learn to switch off",
         "The first electric kettles, in the 1890s, took 12 minutes to boil. In 1955 a British firm brought out one that switched itself off with a strip of metal that bent in the steam.",
         "In Britain so many people make tea at the same time in a TV break that power stations have to get ready for it."),
-      card("Coffeemaker", "A man in Naples drank from a pipe",
+      card("Coffeemaker", "Fast coffee, one cup at a time",
         "The first coffee machine to use pressure was shown in Turin in 1884. In 1901 Luigi Bezzera made one for a single cup. People called it espresso, as it was fast.",
         "The Moka pot of 1933, with its eight sides, is now in nine out of ten homes in Italy."),
       card("Food processor", "It came from a restaurant kitchen",
@@ -25021,10 +25021,10 @@ window.TOPICS = [
       card("Go (game)", "There are more games than atoms",
         "Go was first played in China more than 2,500 years ago. There are more ways to play a game than there are atoms in the universe.",
         "In 2016 a computer, AlphaGo, beat Lee Sedol, one of the best players in the world. One of its moves was so odd that people thought it was a mistake."),
-      card("Backgammon", "An old king may have cracked jokes about it",
+      card("Backgammon", "An emperor played it in his carriage",
         "Games like backgammon were played in Persia about 5,000 years ago. The Roman emperor Claudius had a board fitted in his carriage.",
         "In the 1920s someone in New York thought of a cube to double the stakes, and it became a game for gamblers."),
-      card("Mahjong", "A craze in fur coats",
+      card("Mahjong", "A craze in Chinese robes",
         "Mahjong grew up in China in the 1800s. In the 1920s it swept America, and women bought Chinese robes to play it in.",
         "So many sets were sold that there was not enough bone, and Chicago's meat plants sent cow bones to China. Mao's government banned it as a waste of time."),
       card("Poker", "It went up the Mississippi by boat",
@@ -25098,7 +25098,7 @@ window.TOPICS = [
         "In the 1980s doctors found the cause, a faulty protein in the brain. Only a few dozen families in the world have it."),
       card("Kuru (disease)", "It was passed on at funerals",
         "In the 1950s the Fore people of New Guinea were dying of a strange shaking sickness, most of them women and children.",
-        "At funerals they ate parts of their dead out of love, and the women and children ate the brain. When the custom stopped, so did the disease. It won Carleton Gajdusek a Nobel Prize."),
+        "At funerals they ate parts of their dead out of love, and the women and children ate the brain. When the custom stopped, so did the disease. Work on it won Carleton Gajdusek a Nobel Prize."),
       card("Phossy jaw", "Matches that ate the bone",
         "Workers in match factories breathed in white phosphorus. Their teeth fell out, and the bone of the jaw rotted away.",
         "The Salvation Army opened its own factory in 1891 with a safe kind of phosphorus. White phosphorus was banned in matches in most countries by about 1910."),
@@ -25131,7 +25131,7 @@ window.TOPICS = [
     ] },
 
   { id: "body-stories", title: "What People Believed About the Body", era: "Across the ages", theme: "Medicine",
-    intro: "A map of the hand, four juices that made your mood, and a soul that weighed 21 grams.",
+    intro: "A mouse that takes teeth, four juices that made your mood, and a soul that weighed 21 grams.",
     cards: [
       card("Humorism", "Four juices ruled your mood",
         "For 2,000 years doctors thought that the body held four liquids: blood, phlegm, yellow bile and black bile. If they were out of balance, you fell ill.",
@@ -25145,7 +25145,7 @@ window.TOPICS = [
       card("Left-handedness", "The word sinister means left",
         "In many places people thought that the left hand was the hand of the devil. Teachers tied it down or hit it with a ruler to make children write with the right.",
         "About one person in ten is left-handed. That was true even in the Stone Age, as you can see from the hand prints in caves."),
-      card("Freckle", "People rubbed frogs on them",
+      card("Freckle", "People put hare's blood on them",
         "In old Europe people tried to get rid of freckles with lemon juice, the milk of a donkey or even the blood of a hare.",
         "In parts of the world they were thought to be a sign of a witch. Now some people draw them on."),
       card("Yawn", "It is as easy to catch as a cold",
@@ -25395,7 +25395,7 @@ window.TOPICS = [
       card("Encyclopædia Britannica", "It was started by three men in Edinburgh",
         "The first Britannica came out in Scotland in 1768 in weekly parts. Its editor, William Smellie, was only 28, and he said that he made it with paste and scissors.",
         "It said that a woman was the female of man and to see that entry. The last printed set, of 32 books, came out in 2010."),
-      card("Farmers' Almanac", "There is a hole in it for a good reason",
+      card("Old Farmer's Almanac", "There is a hole in it for a good reason",
         "The Old Farmer's Almanac has told Americans about the weather and the tides since 1792. Its way of guessing the weather is kept in a black tin box.",
         "It has a hole in the corner. People used to hang it on a nail in the outside toilet, for reading and for other uses."),
       card("Baedeker", "Hitler's bombers used it",
@@ -25481,10 +25481,10 @@ window.TOPICS = [
       card("Kite", "One helped to build a bridge at Niagara",
         "Kites were flown in China more than 2,000 years ago, some to send messages in war. In 1848 a contest was held to get the first line across the gorge at Niagara Falls.",
         "A boy of 16, Homan Walsh, won it with his kite. The bridge was built from there."),
-      card("Marble (toy)", "Presidents played it",
+      card("Marble (toy)", "Two men played for a girl's hand",
         "Children have played with marbles since ancient times, with nuts, clay and glass. In the town of Tinsley Green in England there has been a championship since 1932.",
         "The story there is that two men played marbles for the hand of a girl in the time of Elizabeth I."),
-      card("Doll", "The oldest had arms that moved",
+      card("Doll", "Greek girls gave theirs to the gods",
         "Dolls have been found in Egyptian tombs from 4,000 years ago. Greek girls gave theirs to the gods before they got married.",
         "In the 1600s French shops sent dolls in the latest clothes to other countries, so that rich ladies could see the fashion. They were let through even in war."),
       card("Toy soldier", "A general who never grew up",
@@ -25775,7 +25775,7 @@ window.TOPICS = [
     ] },
 
   { id: "opera-stories", title: "Operas and Their First Nights", era: "1800s and 1900s", theme: "Heroes",
-    intro: "A flop that killed its composer, a tale from a newspaper, and an elephant that was not needed.",
+    intro: "A flop that killed its composer, a tale from a newspaper, and a cat that walked on to the stage.",
     cards: [
       card("Carmen", "He died thinking that it had failed",
         "In March 1875 people in Paris were shocked by Georges Bizet's opera about a girl in a cigarette factory who smokes, fights and is stabbed on the stage.",
@@ -25798,7 +25798,7 @@ window.TOPICS = [
     ] },
 
   { id: "ballet-stories", title: "The Hard Life of Ballet", era: "1800s and 1900s", theme: "Heroes",
-    intro: "A dancer whose dress caught fire, a shoe that lasts one night, and a swan who saved the show.",
+    intro: "A dancer whose dress caught fire, a shoe that lasts one night, and ghosts who dance men to death.",
     cards: [
       card("Swan Lake", "The first show was a flop",
         "Tchaikovsky's Swan Lake opened in Moscow in 1877 with poor dancing and home-made sets. People said that the music was too noisy to dance to.",
@@ -25808,7 +25808,7 @@ window.TOPICS = [
         "In 1954 George Balanchine put it on in New York at Christmas, and it became a habit. Many American ballet companies now earn almost half of their year's money from it."),
       card("Giselle", "Ghosts of girls who danced to death",
         "In this ballet of 1841 a village girl dies of a broken heart. At night she rises with the ghosts of other brides, who make men dance until they die.",
-        "The idea came from a poem by Heinrich Heine. The first Giselle, Carlotta Grisi, was in love with one man and lived with another, and both of them had worked on the ballet."),
+        "The idea came from a poem by Heinrich Heine. The first Giselle, Carlotta Grisi, lived with one man and was loved by another, and both of them had worked on the ballet."),
       card("Pointe shoe", "A pair may last for one show",
         "To stand on the tips of their toes dancers wear shoes with a hard block made of cloth, paper and glue. A star may wear out more than 100 pairs in a year.",
         "They bang them on the floor, bend them and slam them in doors to make them softer. Big ballet companies spend a fortune on them every year."),
@@ -25844,7 +25844,7 @@ window.TOPICS = [
     ] },
 
   { id: "bands-that-lasted", title: "Bands Everybody Knows", era: "1800s and 1900s", theme: "Heroes",
-    intro: "A band with a tax trick in its clothes, a wall across a stage, and a fish that bit a guitarist.",
+    intro: "A band with a tax trick in its clothes, a giant pig that got away, and a bridge with a beat.",
     cards: [
       card("ABBA", "Their clothes were a tax trick",
         "The Swedish group ABBA won the Eurovision Song Contest in 1974 with Waterloo. They wore wild outfits partly because of a law: clothes were free of tax only if they could not be worn in the street.",
@@ -25855,9 +25855,9 @@ window.TOPICS = [
       card("The Beach Boys", "Only one of them could surf",
         "The Beach Boys sang about sun and waves, but only the drummer, Dennis Wilson, went surfing. His brother Brian, who wrote the songs, was afraid of the water.",
         "Brian had sand put round his piano so that he could feel it with his feet. In 1968 Dennis picked up some hitchhikers who turned out to belong to the killer Charles Manson."),
-      card("Pink Floyd", "They named themselves after a cat",
+      card("Pink Floyd", "They were named after two blues men",
         "People often think that Pink Floyd was one person. The singer Syd Barrett put together the names of two blues men, Pink Anderson and Floyd Council.",
-        "Their record The Dark Side of the Moon came out in 1973 and stayed in the American charts for over 14 years in a row. For a photo in 1976 they flew a huge pig, and it got away."),
+        "Their record The Dark Side of the Moon came out in 1973 and spent over 14 years in all in the American charts. For a photo in 1976 they flew a huge pig, and it got away."),
       card("Led Zeppelin", "The name was a joke about failing",
         "When Jimmy Page was putting a new band together in 1968, the drummer of The Who is said to have joked that it would go down like a lead balloon.",
         "They took it, made the balloon a zeppelin and dropped the letter a so that nobody would say leed. A relative of Count Zeppelin tried to stop them, so for one night they were called The Nobs."),
@@ -25867,7 +25867,7 @@ window.TOPICS = [
     ] },
 
   { id: "pop-icons", title: "The Stars of Pop", era: "1800s and 1900s", theme: "Heroes",
-    intro: "A dance step borrowed from the bus stop, a name that was a sign, and a voice that filled a church.",
+    intro: "A dance step learned from others, a name that was a sign, and a party paid for in a will.",
     cards: [
       card("Michael Jackson", "He did not invent the moonwalk",
         "On 16 May 1983 47 million people saw Michael Jackson glide backwards on American TV. He had learned the step from young dancers. Others had done it on film as far back as 1955.",
@@ -25890,7 +25890,7 @@ window.TOPICS = [
     ] },
 
   { id: "hip-hop-beginnings", title: "How Hip Hop Began", era: "Modern America", theme: "Heroes",
-    intro: "A back-to-school party in the Bronx, a felt-tip mark on a record, and a hit made with borrowed words.",
+    intro: "A back-to-school party in the Bronx, a crayon mark on a record, and a hit made with borrowed words.",
     cards: [
       card("DJ Kool Herc", "A party for his sister's school clothes",
         "On 11 August 1973 Cindy Campbell gave a party in the Bronx to earn money for new school clothes. Her brother, DJ Kool Herc, played the records.",
@@ -25939,7 +25939,7 @@ window.TOPICS = [
     intro: "A pianist with a tiny chair, a cello heard on a hillside, and a violin left in a taxi.",
     cards: [
       card("Glenn Gould", "He took his own chair everywhere",
-        "The Canadian pianist Glenn Gould sat on a folding chair that his father had cut down, so low that his nose nearly touched the keys. He used it until it fell to bits.",
+        "The Canadian pianist Glenn Gould sat on a folding chair that his father had cut down, so low that his nose nearly touched the keys. He used it all his life, even when only a bare frame was left.",
         "He hummed as he played, and you can hear it on his records. He wore gloves and a coat in summer. In 1964, at 31, he gave up concerts for good."),
       card("Pablo Casals", "He found Bach's music in a second-hand shop",
         "When Pablo Casals was 13 he found an old copy of Bach's cello suites in a shop in Barcelona. Hardly anyone played them. He practised them for 12 years before he dared to do it in public.",
@@ -25955,7 +25955,7 @@ window.TOPICS = [
         "After the war he was the first Jewish musician to go back and play with the Berlin orchestra."),
       card("Jascha Heifetz", "I came all the way from Russia for this",
         "When Jascha Heifetz, 16, played in New York for the first time in 1917, another violinist in the hall wiped his face and said that it was hot. Not for pianists, said the man beside him.",
-        "In 1953 a man in Jerusalem hit his right hand with an iron bar because he had played music by a German. He finished the tour.")
+        "In 1953 a man in Jerusalem hit his right hand with an iron bar because he had played music by a German. His last concert had to be called off.")
     ] },
 
   { id: "stars-of-the-screen", title: "Hollywood Stars Off the Set", era: "1800s and 1900s", theme: "Heroes",
@@ -25982,7 +25982,7 @@ window.TOPICS = [
     ] },
 
   { id: "more-screen-legends", title: "More Legends of the Screen", era: "1800s and 1900s", theme: "Heroes",
-    intro: "A cowboy who hated horses, a milkman who became a spy, and a star sent to a home for boys.",
+    intro: "A cowboy named after a dog, a milkman who became a spy, and a star sent to a home for boys.",
     cards: [
       card("John Wayne", "He got his name from a dog",
         "John Wayne was born Marion Morrison. As a boy he was always with his dog, Duke, so the local firemen called him Little Duke. He much preferred it to Marion.",
@@ -26120,7 +26120,7 @@ window.TOPICS = [
     ] },
 
   { id: "dreamers-and-shapes", title: "Painters of Strange Worlds", era: "1800s and 1900s", theme: "Heroes",
-    intro: "A man who heard colours, a green apple in front of a face, and stairs that go up for ever.",
+    intro: "A man who heard colours, a pipe that is not a pipe, and stairs that go up for ever.",
     cards: [
       card("Wassily Kandinsky", "A picture on its side changed art",
         "Wassily Kandinsky was a law teacher in Moscow who gave it up at 30 to paint. One evening he came home and saw a wonderful picture that he did not know.",
@@ -26219,7 +26219,7 @@ window.TOPICS = [
         "There is even a film about it. Some people say that they would like to live a day without it. A designer in New York tried, and could hardly buy food or travel."),
       card("Times New Roman", "It was made for a cross newspaper",
         "In 1929 Stanley Morison told The Times in London that its print was old and hard to read. So the paper asked him to do better. The new type came out in October 1932.",
-        "The Times has not used it for years, but it was on every computer. In 2023 the US State Department dropped it."),
+        "The Times has not used it for years, but it was on every computer. The US State Department dropped it in 2023 and took it back in 2025."),
       card("Comic Sans", "It was made for a cartoon dog",
         "In 1994 Vincent Connare saw a computer program with a dog called Rover who spoke in Times New Roman. A dog should not talk like that, he thought.",
         "So he looked at comics such as Batman and drew something friendly. It was too late for the dog, but it got into Windows. People love to hate it, but many who have dyslexia find it easy to read."),
@@ -26235,7 +26235,7 @@ window.TOPICS = [
     ] },
 
   { id: "masters-of-physics", title: "The People Who Rewrote Physics", era: "1800s and 1900s", theme: "Heroes",
-    intro: "A bongo player who opened safes, a cat in a box, and a bet about a black hole.",
+    intro: "A bongo player who opened safes, a cat in a box, and a party for time travellers.",
     cards: [
       card("Richard Feynman", "He picked the locks on the atom bomb",
         "Richard Feynman worked on the atom bomb in his twenties. To pass the time he learned to open the safes with the secrets in them, and left notes to say that he had been there.",
@@ -26268,7 +26268,7 @@ window.TOPICS = [
         "He helped to plan the bomb and the first computers. He gave huge parties, drove badly, often while he read, and crashed a car about once a year. He said that he liked to work in noise."),
       card("Kurt Gödel", "He proved that some things cannot be proved",
         "In 1931 Kurt Gödel, 25, showed that there will always be true things in maths that no one can prove. When he became an American he told the judge that he had found a gap in the Constitution.",
-        "He was so afraid of being poisoned that he would eat only what his wife had cooked. When she was in hospital in 1978 he starved."),
+        "He was so afraid of being poisoned that he would eat only what his wife had cooked. When she was in hospital in late 1977 he ate almost nothing, and in January he died."),
       card("John Forbes Nash Jr.", "A letter of one line got him in",
         "A professor wrote just one line to get John Nash into Princeton: this man is a genius. His work on games is now used by everyone from biologists to banks.",
         "At 30 he began to hear voices and thought that people in red ties were plotting. He was ill for many years, slowly got better, and won the Nobel Prize in 1994."),
@@ -26353,7 +26353,7 @@ window.TOPICS = [
     intro: "A deaf man and a talking machine, a call to say come here, and brakes made of air.",
     cards: [
       card("Thomas Edison", "He named his children after dots and dashes",
-        "Thomas Edison was thrown off a train as a boy when his chemicals set fire to the luggage van. He was almost deaf, and he learned to read telegraph clicks by touch.",
+        "Thomas Edison was thrown off a train as a boy when his chemicals set fire to the luggage van. He was almost deaf, but he became a very fast telegraph operator.",
         "He called two of his children Dot and Dash. He held 1,093 American patents. He asked his second wife to marry him by tapping in Morse code on her hand."),
       card("Alexander Graham Bell", "He would not have a phone in his study",
         "On 10 March 1876 Alexander Graham Bell said to his helper down a wire: Mr Watson, come here, I want to see you. It was the first phone call.",
@@ -26419,7 +26419,7 @@ window.TOPICS = [
     ] },
 
   { id: "sun-moon-stars", title: "What We Saw in the Sky", era: "Across the ages", theme: "Mysteries",
-    intro: "A star that told Egypt when to plant, a planet with a storm older than America, and a face in the Moon.",
+    intro: "A star that told Egypt when to plant, a planet with a storm wider than the Earth, and mountains on the Moon.",
     cards: [
       card("Moon", "Galileo saw mountains where none should be",
         "People once thought that the Moon was a perfect ball. In 1609 Galileo looked at it through his telescope and drew mountains and valleys.",
@@ -26500,8 +26500,8 @@ window.TOPICS = [
         "On the first day in June 1314 an English knight, Henry de Bohun, saw Robert the Bruce alone on a small horse and charged at him with a lance.",
         "Robert moved aside and split his skull with an axe. He only said that he was sorry to have broken a good axe. The next day the Scots beat an army more than twice as big."),
       card("Battle of Bosworth Field", "A crown in a bush",
-        "In August 1485 Richard III saw Henry Tudor with only a few men and charged at him. Lord Stanley had stood by with his army to see who would win. Now he came in on Henry's side.",
-        "Richard was killed. The legend says that his crown was found in a thorn bush, and Stanley put it on Henry's head. It was the end of the Wars of the Roses, more or less."),
+        "In August 1485 Richard III saw Henry Tudor with only a few men and charged at him. Sir William Stanley had stood by with his men to see who would win. Now he came in on Henry's side.",
+        "Richard was killed. The legend says that his crown was found in a thorn bush, and his brother, Lord Stanley, put it on Henry's head. It was the end of the Wars of the Roses, more or less."),
       card("Battle of Flodden", "A king died for a queen's ring",
         "In 1513 the queen of France sent James IV of Scotland a ring and asked him to take just three steps into England for her sake. He came with a huge army.",
         "He was killed with about 10,000 Scots, among them most of his nobles. Catherine of Aragon sent his bloody coat to Henry VIII. The king's body was later lost."),
@@ -26614,7 +26614,7 @@ window.TOPICS = [
       card("Piggy bank", "It may have nothing to do with pigs",
         "In the Middle Ages people in England kept coins in pots made of a cheap orange clay called pygg. Later a potter made one in the shape of a pig, as a joke. That is one story, anyway.",
         "In Java people made clay ones like wild boars 600 years ago. The word for them, celengan, comes from the word for boar."),
-      card("Lottery", "It paid for walls, a museum and a war",
+      card("Lottery", "It paid for walls and a museum",
         "In the 1400s towns in the Netherlands sold lottery tickets to pay for their walls. In 1753 one paid for the start of the British Museum.",
         "In Paris the thinker Voltaire and a maths friend worked out in 1729 that the prizes were worth more than all the tickets. They bought up nearly all of them, again and again, and got rich."),
       card("Penny (United States coin)", "It costs more to make than it is worth",
@@ -26722,7 +26722,7 @@ window.TOPICS = [
     cards: [
       card("Burning Man", "It began on a beach with 20 people",
         "In June 1986 Larry Harvey and a friend burned a wooden man on a beach in San Francisco. About 20 people came to look.",
-        "When the police stopped it they moved to the empty desert in Nevada. Now about 70,000 people build a city there for a week. You cannot buy anything but ice and coffee."),
+        "When the police stopped it they moved to the empty desert in Nevada. Now about 70,000 people build a city there for a week. You can buy almost nothing there but ice."),
       card("Running of the bulls", "A novel made it famous",
         "In Pamplona in Spain men in white run ahead of six bulls through the narrow streets each morning for a week in July. It began as a way to get the bulls to the ring.",
         "Ernest Hemingway wrote about it in The Sun Also Rises in 1926, and the world came. It lasts about three minutes. At least 15 people have been killed since 1910."),
@@ -26736,7 +26736,7 @@ window.TOPICS = [
         "In mid-April, the hottest time of the year, Thailand has its New Year. Once people poured a little scented water on the hands of the old to show respect.",
         "Now it is the biggest water fight in the world, with water guns, hoses and even elephants that spray the crowd."),
       card("Up Helly Aa", "Vikings burn a ship each winter",
-        "On the last Tuesday of January nearly 1,000 men in the Shetland Islands march with torches behind a Viking ship. Then they set fire to it.",
+        "On the last Tuesday of January nearly 1,000 people in the Shetland Islands march with torches behind a Viking ship. Then they set fire to it.",
         "It looks very old, but it goes back only to the 1870s and 1880s. Before that young men used to drag barrels of burning tar through the streets, and the town had to stop them.")
     ] },
 
@@ -26805,7 +26805,7 @@ window.TOPICS = [
         "John Wallis gave us the sign for infinity, a lazy eight, in 1655. He did not say why he chose it. It may come from an old Roman way to write 1,000.",
         "The mathematician David Hilbert thought of a hotel with endless rooms, all full. When a new guest comes, everyone moves up by one, and there is room again."),
       card("Fibonacci sequence", "It began with rabbits",
-        "Around 1202 Leonardo of Pisa asked: if two rabbits have two more each month, how many are there after a year? The answer is 1, 1, 2, 3, 5, 8 and so on. Each is the sum of the two before.",
+        "Around 1202 Leonardo of Pisa asked: if each pair of rabbits has a new pair monthly from month two, how many are there in a year? The answer is 1, 1, 2, 3, 5, 8 and so on. Each is the sum of the two before.",
         "Indian scholars had found it long before, when they studied the rhythm of poems. You can see it in pine cones and the seeds of a sunflower.")
     ] },
 
@@ -26814,7 +26814,7 @@ window.TOPICS = [
     cards: [
       card("Pink", "It used to be for boys",
         "In 1918 an American paper for shops said that pink was for boys, as it was the stronger colour, and blue, which was more dainty, was for girls.",
-        "It changed only around the 1940s. In 1955 Mamie Eisenhower wore a pink dress with 2,000 glass stones, and her White House bathroom was so pink that people called it the pink palace."),
+        "It changed only around the 1940s. In 1953 Mamie Eisenhower wore a pink dress with 2,000 glass stones, and her White House bathroom was so pink that people called it the pink palace."),
       card("Black", "Widows and rebels wore it",
         "For centuries a good black dye was so dear that only the rich could have it. The dukes of Burgundy and the kings of Spain wore it to show their power.",
         "Queen Victoria wore it for 40 years after Albert died. In 2016 the artist Anish Kapoor bought the right to be the only one to paint with the blackest black."),
@@ -26833,7 +26833,7 @@ window.TOPICS = [
     ] },
 
   { id: "hair-stories", title: "Tales of Hair and Beards", era: "Across the ages", theme: "Everyday life",
-    intro: "A tax on beards, a haircut for warriors, and a contest for the biggest moustache.",
+    intro: "A tax on beards, a haircut for warriors, and a moustache that soldiers had to wear.",
     cards: [
       card("Beard", "You had to carry a token to keep it",
         "In 1698 Peter the Great of Russia made men shave or pay a tax. If you paid, you got a small copper token that said: the beard is a useless burden.",
@@ -26850,13 +26850,13 @@ window.TOPICS = [
       card("Tonsure", "Monks fought over how to cut it",
         "For over 1,000 years monks shaved the top of the head and left a ring of hair, like the crown of thorns. In Ireland they shaved the front from ear to ear.",
         "In 664 kings and bishops met at Whitby in England to argue about that and the date of Easter. Rome won. The pope ended the custom only in 1972."),
-      card("Blond", "Romans bought it and died for it",
+      card("Blond", "Romans dyed for it and bought it",
         "Rich Roman women wanted the fair hair of the northern tribes. They used dyes of ash and goat fat, which made their hair fall out, or wore wigs cut from slaves.",
         "In the 1930s Jean Harlow's hair was bleached every week with ammonia, bleach and soap flakes. In the end it all fell out, and she wore a wig.")
     ] },
 
   { id: "things-we-wear", title: "Small Things We Wear", era: "Across the ages", theme: "Everyday life",
-    intro: "A pilot who needed the time, a pirate with an earring, and nails in the colour of cars.",
+    intro: "Soldiers who needed the time, a pirate with an earring, and nails in the colour of cars.",
     cards: [
       card("Wristwatch", "Real men did not wear one",
         "Around 1900 a watch on the wrist was for ladies. A man carried his in his pocket. One soldier said that he would sooner wear a skirt.",
@@ -26871,7 +26871,7 @@ window.TOPICS = [
         "Until the 1790s women had big pockets tied under their skirts. Then dresses became so thin that there was no room for them, and women had to carry small bags.",
         "Margaret Thatcher's bag was so feared that to handbag someone became a word for telling them off. The queen is said to have used hers to send signals to her staff."),
       card("Tattoo", "Even kings had them",
-        "The word comes from the Polynesian tatau, for the sound of tapping. Captain Cook's sailors brought it home in 1769. The frozen man Ötzi had 61 of them.",
+        "The word comes from the Polynesian tatau, for the sound of tapping. Captain Cook's sailors met it in Tahiti in 1769. The frozen man Ötzi had 61 of them.",
         "King George V had a dragon on his arm from a trip to Japan. When a prince had one in 1862, it became a craze with the rich. In 1891 a man in New York made a machine from Edison's electric pen."),
       card("Nail polish", "It came from car paint",
         "In China 5,000 years ago people coloured their nails with egg white, wax and petals. Under some dynasties an ordinary woman who wore the royal colours could be put to death.",
@@ -26902,7 +26902,7 @@ window.TOPICS = [
     ] },
 
   { id: "all-about-sleep", title: "The Strange World of Sleep", era: "Across the ages", theme: "Everyday life",
-    intro: "A nap with a key in your hand, a killer who was asleep, and a song that meant murder.",
+    intro: "A nap with a key in your hand, a killer who was asleep, and a lullaby about an angry god.",
     cards: [
       card("Dream", "Some great ideas came in the night",
         "The Egyptians wrote down what dreams meant over 3,000 years ago. To see a large cat was a good sign: a big harvest was on the way.",
@@ -26938,7 +26938,7 @@ window.TOPICS = [
         "As a soldier of 18 he was shot in the shoulder at Trenton and nearly died. As a young man he dropped out of college to fight. The capital of Liberia, Monrovia, is named after him."),
       card("Millard Fillmore", "He said no to a degree from Oxford",
         "Millard Fillmore became president in 1850 when Zachary Taylor died. In 1855 Oxford offered him a degree. He said no, as it was in Latin and a man should not accept what he cannot read.",
-        "His first wife, Abigail, had been his teacher. She set up the first library in the White House. In 1853 he sent warships to open up Japan."),
+        "His first wife, Abigail, had been his teacher. She set up the first library in the White House. In 1852 he sent warships to open up Japan."),
       card("Franklin Pierce", "A sad man in the White House",
         "Franklin Pierce was handsome and well liked. Two months before he took office in 1853 he was in a train crash with his wife and their son of 11, who was killed.",
         "His wife thought that God had taken the boy so that he would not be distracted. She stayed upstairs for two years and wrote letters to the dead child. He drank more and more."),
@@ -26948,7 +26948,7 @@ window.TOPICS = [
     ] },
 
   { id: "later-presidents", title: "Presidents of the Last Century", era: "Modern America", theme: "Rulers",
-    intro: "A president with a sheep and a stroke, one who gambled away the china, and one who hated broccoli.",
+    intro: "A president who learned to read late, one who gambled away the china, and one who hated broccoli.",
     cards: [
       card("Woodrow Wilson", "He learned to read late",
         "Woodrow Wilson did not learn his letters until he was about nine and could not read well until 11. Today it might be called dyslexia. He is the only president with a full doctorate.",
@@ -27063,7 +27063,7 @@ window.TOPICS = [
     ] },
 
   { id: "asian-leaders", title: "Leaders of Modern Asia", era: "1800s and 1900s", theme: "Rulers",
-    intro: "A jacket that became a fashion, a widow in yellow, and a small man who changed a billion lives.",
+    intro: "A leader with a rose in his jacket, a widow in yellow, and a small man who changed a billion lives.",
     cards: [
       card("Jawaharlal Nehru", "He taught his daughter by letter from prison",
         "Jawaharlal Nehru spent about nine years in British prisons. He wrote almost 200 letters on the history of the world to his daughter Indira, from memory and a few books.",
@@ -27075,7 +27075,7 @@ window.TOPICS = [
         "Benigno Aquino was shot as he came home to the Philippines to stand against the dictator Marcos in 1983. His widow Corazon said that she was just a housewife, and took his place.",
         "In 1986 millions of people in yellow filled the streets of Manila and stood in front of tanks with flowers. Marcos fled, and she became president."),
       card("Deng Xiaoping", "He was thrown out three times and came back",
-        "Deng Xiaoping was under five feet tall and worked in a car factory in France as a young man. Mao threw him out of power, and his son was crippled when he fell from a window.",
+        "Deng Xiaoping was under five feet tall and worked in a car factory in France as a young man. Mao threw him out of power, and his son was paralysed when he fell from a window.",
         "When Mao was dead he let farmers sell what they grew. He said that it does not matter if a cat is black or white, as long as it catches mice. In 1989 he sent tanks against students."),
       card("Zhou Enlai", "It is too early to say",
         "Zhou Enlai was China's charming face to the world for 26 years. It is said that he was asked about the French Revolution and answered: it is too early to say.",
@@ -27137,7 +27137,7 @@ window.TOPICS = [
       card("Vladimir Lenin", "His Rolls-Royce ran on skis",
         "Vladimir Lenin took his name to hide from the police. The tsar had hanged his older brother for a plot when he was 17.",
         "As leader of Soviet Russia he went about in a Rolls-Royce. One had tracks at the back and skis at the front so that it could drive through snow. It is still in a museum near Moscow."),
-      card("Leon Trotsky", "He went to the cinema in New York",
+      card("Leon Trotsky", "He liked his flat in New York",
         "Leon Trotsky lived in the Bronx for ten weeks in early 1917 and liked it that the flat had a lift and a phone. Then he went home and led the Red Army.",
         "Stalin threw him out. In Mexico he fell in love with the painter Frida Kahlo and kept rabbits. In August 1940 one of Stalin's men killed him with an ice axe."),
       card("Fidel Castro", "He wrote to Roosevelt for ten dollars",
@@ -27163,7 +27163,7 @@ window.TOPICS = [
       card("Jimmy Hoffa", "He went to lunch and never came home",
         "Jimmy Hoffa ran America's biggest union of truck drivers and had friends in the Mafia. On 30 July 1975 he went to meet two of them at a restaurant near Detroit.",
         "He rang his wife to say that they were late. No one ever saw him again. Police have dug up a farm, a swimming pool and a car park. A joke says that he is under a football stadium."),
-      card("Lord Lucan", "The lord who killed the wrong woman",
+      card("Lord Lucan", "The lord who vanished after a killing",
         "On the night of 7 November 1974 the nanny of Lord Lucan's children was beaten to death in the dark in his wife's London house. He is thought to have taken her for his wife.",
         "He drove to a friend, wrote some letters and vanished. His car was found by the sea with blood in it. People have seen him since in Africa, India and Australia."),
       card("Chicago Tylenol murders", "Why your medicine has a seal",
@@ -27316,7 +27316,7 @@ window.TOPICS = [
     ] },
 
   { id: "internet-tales", title: "How the Internet Got This Way", era: "Modern America", theme: "Inventions",
-    intro: "A visit to the zoo, a heart that weighs nothing, and a king with a bad tooth.",
+    intro: "A visit to the zoo, a bell for every sale, and a name that stands for nothing.",
     cards: [
       card("YouTube", "The first video was at the zoo",
         "On 23 April 2005 Jawed Karim put a clip of 19 seconds on a new website. He stands in front of the elephants at San Diego Zoo and says that they have really long trunks.",
@@ -27362,12 +27362,12 @@ window.TOPICS = [
     ] },
 
   { id: "medical-machines", title: "Things That Changed Medicine", era: "1800s and 1900s", theme: "Medicine",
-    intro: "A shock that starts a heart, a pill tested on an island, and a needle from a carriage.",
+    intro: "A shock that starts a heart, a pill tested on an island, and a needle like the sting of a bee.",
     cards: [
       card("Hypodermic needle", "He copied the sting of a bee",
         "In 1853 two doctors, one in Scotland and one in France, made the first syringes with a hollow needle. Alexander Wood of Edinburgh said that he had copied the sting of a bee.",
         "They thought that you could not get hooked on a drug if you did not swallow it. They were wrong. A story that Wood's own wife died of it is not true."),
-      card("Combined oral contraceptive pill", "A heiress paid for it",
+      card("Combined oral contraceptive pill", "An heiress paid for it",
         "Margaret Sanger wanted a pill for women that would work like an aspirin. Katharine McCormick, one of the first women to study science at MIT, paid for almost all of the work.",
         "It was tested on poor women in Puerto Rico from 1956, who were not told how new it was. It was first sold for birth control in America in 1960."),
       card("Defibrillation", "The first person it saved was a boy",
@@ -27385,7 +27385,7 @@ window.TOPICS = [
     ] },
 
   { id: "getting-around", title: "How We Got Around Town", era: "1800s and 1900s", theme: "Inventions",
-    intro: "A cab with a clever meter, a bus with a password, and an ambulance with a horse.",
+    intro: "A cab with a clever meter, a bus started by a great thinker, and an ambulance with a horse.",
     cards: [
       card("Taxi", "It is named after a machine that counts",
         "In 1891 Wilhelm Bruhn of Germany made the taximeter, which works out the fare. In 1897 a car with one began to work in Stuttgart. So we say taxi.",
@@ -27402,7 +27402,7 @@ window.TOPICS = [
       card("Helicopter", "A toy from China flew first",
         "Children in China played with a flying top made of feathers on a stick more than 2,000 years ago. Leonardo da Vinci drew a machine like a screw.",
         "In November 1907 Paul Cornu of France, a bicycle maker, rose about 30 centimetres off the ground for 20 seconds. In 1944 one lifted hurt men out of the jungle of Burma, the first such rescue."),
-      card("Tram", "The horses wore straw hats",
+      card("Tram", "The first electric one gave people shocks",
         "Horse trams ran on rails in New York from 1832. In 1881 the first electric one ran near Berlin. The current was in the rails, and people and horses got shocks.",
         "San Francisco's cable cars began in 1873. Andrew Hallidie had seen five horses fall and die on a steep wet hill. They are pulled by a rope under the street.")
     ] },
@@ -27891,7 +27891,7 @@ window.TOPICS = [
     ] },
 
   { id: "snakes-and-lizards", title: "Reptiles With a Reputation", era: "Across the ages", theme: "Animals",
-    intro: "A lizard-like beast with a third eye, a snake in a queen's story, and a tortoise that was a sailor's dinner.",
+    intro: "A lizard-like beast with a third eye, a snake on a flag, and a tortoise that was a sailor's dinner.",
     cards: [
       card("Leatherback sea turtle", "It weeps for a good reason",
         "The leatherback is the biggest turtle of all. One washed up in Wales in 1988 that weighed over 900 kilos. It has no hard shell, and it can dive deeper than 1,000 metres.",
@@ -28252,7 +28252,7 @@ window.TOPICS = [
         "The city says that it had the first Christmas tree in a square, in 1510. Tallinn says the same."),
       card("Tallinn", "A drug store open since 1422",
         "A pharmacy on the main square of Tallinn has been there since at least 1422. It sold burned hedgehog and powder of snake. One family ran it for ten generations.",
-        "In 1988 a third of Estonia's people came together here to sing songs that were banned. Three years later they were free. Skype was made here too."),
+        "In 1988 up to 300,000 people came together here to sing songs that were banned. Three years later they were free. Skype was made here too."),
       card("Vilnius", "One part of it says that it is a country",
         "On 1 April 1997 the artists of a run-down part of Vilnius declared it a republic. Užupis has a president, a tiny army and a list of rights: a dog has the right to be a dog.",
         "In 1323 a grand duke dreamed of an iron wolf that howled on a hill, and so he built the city there. In 1995 it put up a statue of the rock star Frank Zappa.")
@@ -28412,7 +28412,7 @@ window.TOPICS = [
         "Shah Abbas made Isfahan the capital of Persia in 1598. People said: Isfahan is half the world. Its huge square was used for polo, and the stone goal posts are still there.",
         "In one of its palaces the shah wrote the names of lovers on the walls. Its shaking towers move together: when you shake one, the other moves too."),
       card("Shiraz", "A city of poets and no wine",
-        "Shiraz is in Iran, where no one may drink wine now. But the oldest wine jars in the world, about 7,000 years old, were found in the north-west of the land. The grape of the same name comes from France.",
+        "Shiraz is in Iran, where no one may drink wine now. But some of the oldest wine jars known, about 7,000 years old, were found in the north-west of the land. The grape of the same name comes from France.",
         "People come at night to the tomb of the poet Hafez. They open his book with a finger to see what the future holds."),
       card("Muscat", "The empire with two capitals",
         "Muscat in Oman was the port of a sea empire that reached to East Africa. In 1840 the sultan moved his capital from here to Zanzibar, 4,000 kilometres away, for its cloves.",
@@ -28469,7 +28469,7 @@ window.TOPICS = [
     intro: "A city where you go to work by cable car, one at the end of the world, and one in both halves of the world.",
     cards: [
       card("Rio de Janeiro", "It was once the capital of Portugal",
-        "In 1808 the king of Portugal ran away from Napoleon to Rio with 10,000 people. For 13 years this city in America ruled a country in Europe.",
+        "In 1808 the royal court of Portugal fled from Napoleon to Rio with 10,000 people. For 13 years this city in America ruled a country in Europe.",
         "The name means river of January, but there is no river. The Portuguese came into the bay on 1 January 1502. The forest above it was planted by hand after coffee farms had killed the old one."),
       card("Quito", "You can stand in two halves of the world",
         "Quito in Ecuador lies almost on the equator, and there is a big monument with a yellow line on the ground. It is in the wrong place. The real line is about 240 metres away.",
@@ -28481,7 +28481,7 @@ window.TOPICS = [
         "The port of Valparaíso in Chile climbs up more than 40 hills, and old lifts from the 1880s pull people up the steepest. Before the Panama Canal it was the great stop for ships that came round Cape Horn.",
         "The port workers painted their tin houses with what was left of the ships' paint. South America's first stock exchange was here."),
       card("Ushuaia", "The end of the world was a prison",
-        "Ushuaia in Argentina is called the southernmost city in the world. From 1902 its first people were prisoners. They had to build their own jail, and a railway to fetch wood for it.",
+        "Ushuaia in Argentina is called the southernmost city in the world. The Yaghan people lived here first. From 1902 prisoners had to build their own jail, and a railway to fetch wood for it.",
         "You can still ride the train of the end of the world. The first Europeans who lived there were missionaries. Ships to the Antarctic leave from its port."),
       card("Bogotá", "On Sundays the streets belong to bikes",
         "Each Sunday since the 1970s more than 100 kilometres of Bogotá's streets are shut to cars. Up to two million people walk, cycle and dance.",
@@ -28617,7 +28617,7 @@ window.TOPICS = [
         "Today it is not a hammer but a ball on a wire. Men from Ireland who worked for the New York police won nearly every Olympic gold from 1900 to 1924."),
       card("Race walking", "The judges watch your feet",
         "In race walking one foot must be on the ground at all times, and the front knee must be straight. If three judges show you a red card, you must stop and wait or leave.",
-        "In 1908 an Olympic judge had to stop so many that a race was called off a few years later. The sport dropped its 50 kilometre race after 2021."),
+        "There was so much trouble in 1924 that walking was left out of the Olympic Games of 1928. The sport dropped its 50 kilometre race after 2021."),
       card("Triathlon", "It began as an argument over who was fittest",
         "In 1978 people on Hawaii argued about who was fitter: swimmers, runners or cyclists. John Collins, a navy officer, said that they should do all three races in a row.",
         "Fifteen men started, and 12 got to the end. The man who came second had run out of water, so his crew had given him beer."),
@@ -28656,7 +28656,7 @@ window.TOPICS = [
         "The first World Cup, made of gold, was hidden from the Nazis in a shoe box under a bed in Rome. In 1983 thieves in Rio stole it for good.",
         "The new one has two people who hold up the Earth. Only winners and heads of state may touch it with bare hands. The world champions get a copy, and it goes back to Switzerland."),
       card("Paralympic Games", "They began in a hospital garden",
-        "Doctor Ludwig Guttmann had fled from the Nazis to Britain. He looked after soldiers with broken backs, whom others had given up.",
+        "Doctor Ludwig Guttmann had fled from the Nazis to Britain. He looked after soldiers with broken backs. In 1948 he held an archery contest for 16 patients at his hospital.",
         "In 1960 400 people from 23 countries met in Rome. He is called the father of the Games."),
       card("World Series", "It was once called off out of spite",
         "In 1904 there was no World Series, as the New York Giants said that the other league was not good enough to play. In 1994 there was none because of a strike.",
@@ -28692,7 +28692,7 @@ window.TOPICS = [
         "A dog called Mick the Miller won 19 races in a row and was in a film. When he died he was stuffed, and he is in a museum. In America there are hardly any tracks left."),
       card("Horse racing", "Children race across the plain",
         "In Mongolia children of 7 to 12 race their horses for 20 kilometres and more across the open plain at the July feast. The dust of the winner is said to bring luck.",
-        "All race horses today go back in the male line to just three stallions, brought to England around 1700. The oldest race still run, the St Leger, dates from 1776.")
+        "All race horses today go back in the male line to just three stallions, brought to England around 1700. The oldest of England's five classic races, the St Leger, dates from 1776.")
     ] },
 
   { id: "in-the-air-and-water", title: "Dare to Jump", era: "1800s and 1900s", theme: "Everyday life",
@@ -28759,7 +28759,7 @@ window.TOPICS = [
       card("Miniature golf", "The craze of a hard year",
         "In 1927 Garnet Carter built a small golf course with elves for a hotel on Lookout Mountain in Tennessee. In 1930 there were perhaps 25,000 of them in America, some on the roofs of skyscrapers.",
         "People had no work and little money, and it was cheap. Then it was over almost as fast."),
-      card("Conkers", "Chestnuts at dawn in an English village",
+      card("Conkers", "A steel chestnut in the winner's pocket",
         "British children thread a horse chestnut on a string and hit one with another until one breaks.",
         "In 2024 the winner, a man of 82, was found to have a chestnut of steel in his pocket. He said that it was only for luck, and he was cleared.")
     ] },
@@ -28783,7 +28783,7 @@ window.TOPICS = [
         "Poseidon ruled the sea, but the Greeks also said that he caused earthquakes by hitting the ground with his fork of three points. He was the god of horses too.",
         "He was cross with Odysseus, who had blinded his son, and kept him from home for ten years. When Athens chose Athena and not him, he sent a flood. Sailors drowned horses for him."),
       card("Hephaestus", "His mother threw him off the mountain",
-        "Hera did not like the look of her baby and threw him from Olympus. He fell for a whole day, and some say that this made him lame. He became the smith of the gods and made robots of gold to help him.",
+        "Hera did not like her lame baby and threw him from Olympus. Some say that it was Zeus who threw him, and that he fell for a whole day. He became the smith of the gods and made robots of gold to help him.",
         "He sent his mother a gold chair that would not let her go. His wife Aphrodite loved Ares, so he caught the two in bed in a net and called the other gods to laugh.")
     ] },
 
@@ -28827,7 +28827,7 @@ window.TOPICS = [
         "She told the people of Troy not to let in the wooden horse. They laughed. We still call someone a Cassandra who warns of bad things and is not heard."),
       card("Prometheus", "He stole fire for us",
         "Prometheus made people out of clay and stole fire from the gods for them. Zeus had him chained to a rock, and each day an eagle came to eat his liver. It grew back in the night.",
-        "The Greeks seem to have known that the liver can grow again. Heracles shot the eagle and set him free. Mary Shelley called her book Frankenstein, or The Modern Prometheus."),
+        "The liver really can grow again, but no one is sure that the Greeks knew it. Heracles shot the eagle and set him free. Mary Shelley called her book Frankenstein, or The Modern Prometheus."),
       card("Narcissus (mythology)", "He fell in love with himself",
         "A young man named Narcissus was so handsome that all loved him, but he loved no one. He saw his own face in a pool, could not leave it and died there. A flower grew on the spot.",
         "The nymph Echo loved him. She could only say again what others had just said, and she faded away until only her voice was left. We say narcissist for people who love only themselves.")
@@ -29011,7 +29011,7 @@ window.TOPICS = [
         "In October 1983 American troops landed after the prime minister had been shot. They had to use tourist maps. Off the coast you can dive to a ring of stone children who hold hands under the sea."),
       card("The Bahamas", "Columbus landed here, and pigs swim",
         "Columbus is thought to have first landed on an island in the Bahamas in October 1492. He took some people away, and within 30 years there was no one left of those who had lived there.",
-        "On one island with no people wild pigs swim out to boats for food. No one knows how they got there. In 1718 the king sent a former pirate to rid Nassau of pirates."),
+        "On one island with no people wild pigs swim out to boats for food. No one knows how they got there. In 1718 the king sent a former privateer to rid Nassau of pirates."),
       card("Cuba", "It taught a whole land to read in a year",
         "In 1961 Cuba sent 100,000 teenagers into the hills with lamps to teach people to read. By the end of the year nearly all could.",
         "Christopher Columbus said that it was the loveliest land that he had ever seen. Old American cars from the 1950s still drive there, as no new ones could come in.")
@@ -29025,7 +29025,7 @@ window.TOPICS = [
         "Since 1948 it has had no army, and the money goes to schools. It makes nearly all its power from rivers, wind and volcanoes. About a quarter of the land is park."),
       card("Guatemala", "Its money is named after a bird",
         "The quetzal is a bird with a tail a metre long. The Maya used its feathers in place of money, and killing one could cost you your life. Today the money of Guatemala has its name.",
-        "In 1954 the CIA threw out its president after he had taken land from a banana firm. In 1976 an earthquake killed 23,000 people. The first chocolate bars for sale may have been made here."),
+        "In 1954 the CIA threw out its president after he had taken land from a banana firm. In 1976 an earthquake killed 23,000 people. The Maya here drank cacao long before Europe knew of it."),
       card("Honduras", "One war and one storm of fish",
         "In the town of Yoro people say that it rains fish each year around May or June. After a storm small silver fish lie in the streets. They may come up from rivers under the ground.",
         "In 1969 Honduras and El Salvador fought for four days after three football matches between them. The writer O. Henry hid here from the police and made up the words banana republic."),
@@ -29035,9 +29035,9 @@ window.TOPICS = [
       card("El Salvador", "It was the first to use bitcoin as money",
         "In September 2021 El Salvador became the first country to make bitcoin its money. Most people did not use it, and the rule was changed in 2025.",
         "A volcano here, Izalco, threw out fire for almost 200 years, and sailors called it the lighthouse of the Pacific. A hotel was built to watch it, and then it stopped."),
-      card("Belize", "It began with shipwrecked sailors",
+      card("Belize", "It began with pirates and wood cutters",
         "British sailors and pirates settled here in the 1600s to cut wood for dye. It was called British Honduras until 1973. It is the only land in Central America where English is the official language.",
-        "Off the coast is the Great Blue Hole, 124 metres deep. Jacques Cousteau made it famous in 1971. Snake meat and a stew of a big rodent have been served to visiting queens.")
+        "Off the coast is the Great Blue Hole, 124 metres deep. Jacques Cousteau made it famous in 1971. A big rodent, the gibnut, was served to the British queen in 1985.")
     ] },
 
   { id: "southern-american-nations", title: "Nations of South America", era: "Across the ages", theme: "Strange but true",
@@ -29064,9 +29064,9 @@ window.TOPICS = [
     ] },
 
   { id: "baltic-and-balkan-nations", title: "Small Nations of Europe", era: "Across the ages", theme: "Strange but true",
-    intro: "A land that can vote by phone, one where lazy people win a prize, and one that no one says exists.",
+    intro: "A land that can vote online, one where lazy people win a prize, and one that no other state accepts.",
     cards: [
-      card("Estonia", "You can be a citizen of it online",
+      card("Estonia", "You can be an e-resident of it",
         "Estonia was the first country to let people vote for parliament over the internet, in 2007. Anyone in the world can become an e-resident and start a firm there.",
         "Half the country is forest. In 1989 two million people held hands in a chain from there to Lithuania to ask for freedom from the Soviet Union. It was over 600 kilometres long."),
       card("Albania", "A guest is worth more than your life",
@@ -29100,10 +29100,10 @@ window.TOPICS = [
         "There is a town built on stilts in the sea for the oil workers, with its own bakery and park, called Oil Rocks. It was begun in 1949 on sunken ships."),
       card("Kazakhstan", "Apples come from here",
         "All the apples we eat go back to wild ones in the hills of Kazakhstan. The old capital was called Father of Apples. Horses may have been ridden first on its plains.",
-        "Every flight of Russian spacemen begins there, at Baikonur. The capital has changed its name five times in 60 years. A film made fun of the country in 2006, and visitors came to see it."),
+        "Yuri Gagarin flew into space from there, from Baikonur. The capital has changed its name five times in 60 years. A film made fun of the country in 2006, and visitors came to see it."),
       card("Tajikistan", "Nine tenths of it is mountain",
         "Tajikistan is nearly all mountain, and half of it lies above 3,000 metres. One lake there was made in 1911, when an earthquake threw half a mountain across a valley. The dam is the tallest on Earth.",
-        "In 1920s maps its highest peak was named after Stalin, then after Communism, and now after an old king of Persia. One road over the roof of the world is among the highest there is."),
+        "In 1933 its highest peak was named after Stalin, in 1962 after Communism, and now after an old emir. One road over the roof of the world is among the highest there is."),
       card("Mongolia", "There are more horses than people",
         "Mongolia has about three and a half million people and more horses than that. It is the most thinly settled country in the world. A third of them still move with their herds.",
         "In 1921 it became the second communist land. In 1990 it gave that up with no shot fired. The first nest of dinosaur eggs was found in its Gobi desert in 1923.")
@@ -29252,7 +29252,7 @@ window.TOPICS = [
     cards: [
       card("Haudenosaunee", "They buried their weapons under a tree",
         "Long ago five nations at war made peace and buried their weapons under a white pine. They made a union with a council in which the women chose the chiefs and could throw them out.",
-        "Benjamin Franklin wrote that if they could do it, so could the colonies. In 1923 one of their chiefs went to the League of Nations on a passport of their own. They still play lacrosse under it."),
+        "Benjamin Franklin wrote that if they could do it, so could the colonies. In 1923 one of their chiefs went to the League of Nations on a passport of their own. In lacrosse they play as a nation."),
       card("Choctaw", "They sent money to hungry Ireland",
         "In 1847 the Choctaw heard that people in Ireland were starving. They gave 170 dollars, though they had lost thousands on their own forced march only 16 years before.",
         "There is a monument in Ireland with nine steel feathers. In 2020 Irish people gave millions to Native Americans who were ill with Covid."),
@@ -29322,7 +29322,7 @@ window.TOPICS = [
       card("Tuareg people", "The men wear the veil",
         "Among the Tuareg of the Sahara the men cover their faces, not the women. The blue dye of the cloth comes off on the skin, so people called them the blue men of the desert.",
         "The tent belongs to the wife. If she sends him away, she keeps it, and he goes home to his mother. For over 1,000 years they led camels with salt and gold across the sand."),
-      card("Berbers", "One of them ruled Rome",
+      card("Berbers", "They call themselves the free people",
         "The Berbers lived in North Africa long before the Arabs came. They call themselves Amazigh, free people. Saint Augustine came from there, and a queen, Kahina, fought the Arabs in the 690s.",
         "Their alphabet is over 2,000 years old and is now on road signs in Morocco. In 2011 their language became official there."),
       card("Fula people", "A beauty contest for men",
@@ -29397,7 +29397,7 @@ window.TOPICS = [
       card("Cathars", "A pope sent an army against them",
         "In the south of France in the 1100s the Cathars believed that the world had been made by the devil. They ate no meat and let women be priests. The pope sent an army.",
         "In 1209 the town of Béziers fell. It is said that a monk was asked how to tell who was a Cathar and said: kill them all, God will know his own. In 1244 over 200 walked into the fire."),
-      card("Sorbs", "They paint eggs with a feather",
+      card("Sorbs", "They ride and sing in top hats at Easter",
         "The Sorbs are a small Slavic people in the east of Germany, south of Berlin. They have kept their own language there for more than 1,000 years. The road signs are in both.",
         "At Easter hundreds of men in top hats ride from church to church and sing. In one part you can only get to some houses by boat, and the post comes that way."),
       card("Irish Travellers", "They have a secret language",
@@ -29481,7 +29481,7 @@ window.TOPICS = [
     intro: "Glass from a volcano, a gem made by trees, and a blue worth more than gold.",
     cards: [
       card("Amber", "It has a dinosaur's tail in it",
-        "Amber is the sap of old trees turned to stone. In 2016 scientists showed a piece from Burma with the tail of a small dinosaur in it, with feathers. It had been on sale at a market.",
+        "Amber is the resin of old trees turned to stone. In 2016 scientists showed a piece from Burma with the tail of a small dinosaur in it, with feathers. It had been on sale at a market.",
         "The Greeks rubbed it with fur and saw that it pulled at bits of straw. They called it elektron, and so we say electric. The Romans sent a man to the Baltic for it in the time of Nero."),
       card("Lapis lazuli", "One valley gave the whole world its blue",
         "For over 6,000 years nearly all this blue stone has come from one valley in Afghanistan. It is on the mask of Tutankhamun and in the graves of Ur.",
@@ -29524,11 +29524,11 @@ window.TOPICS = [
     ] },
 
   { id: "things-worth-a-fortune", title: "Scents and Riches", era: "Across the ages", theme: "Everyday life",
-    intro: "A smell from a deer, a tooth that built pianos, and a metal that killed an emperor.",
+    intro: "A smell from a deer, a tooth that built pianos, and a sick tree that smells of heaven.",
     cards: [
       card("Frankincense", "It is worth a camel's journey",
-        "The drops of sap from a small tree in Arabia were burned in every temple from Egypt to Rome. Caravans of up to 2,500 camels took them north. It was one of the gifts to the baby Jesus.",
-        "It is said that Nero burned a year's worth at one funeral. Pliny wrote that winged snakes guarded the trees. In 2008 scientists found that the smoke can calm the mind of mice."),
+        "The drops of resin from a small tree in Arabia were burned in every temple from Egypt to Rome. Caravans of up to 2,500 camels took them north. It was one of the gifts to the baby Jesus.",
+        "It is said that Nero burned a year's worth at one funeral. Herodotus wrote that winged snakes guarded the trees. In 2008 scientists found that the smoke can calm the mind of mice."),
       card("Myrrh", "It was for kings and for the dead",
         "Myrrh is a bitter gum from a thorny tree. The Egyptians rubbed it in the bodies of their dead, and soldiers of Greece took it along for their wounds.",
         "Queen Hatshepsut sent ships to the land of Punt for whole trees of it 3,500 years ago. You can still see their roots in front of her temple."),
@@ -29570,7 +29570,7 @@ window.TOPICS = [
     ] },
 
   { id: "epics-of-the-east", title: "Great Tales of the East", era: "Across the ages", theme: "Everyday life",
-    intro: "A poet with a bitter reward, a lady who wrote the first novel, and a war over a game of dice.",
+    intro: "A poet with a bitter reward, a bridge built by monkeys, and a war over a game of dice.",
     cards: [
       card("Mahabharata", "A war that began with a game of dice",
         "The longest poem in the world has about 100,000 verses, ten times as long as the Iliad and Odyssey put together. It tells how a prince lost his kingdom, his brothers and his wife in a game of dice.",
@@ -29580,7 +29580,7 @@ window.TOPICS = [
         "A chain of sand banks between India and Sri Lanka is still called Rama's Bridge. In Indonesia, a Muslim land, people dance the tale each week. The feast of lights, Diwali, is for his way home."),
       card("Shahnameh", "He was paid too late",
         "The poet Ferdowsi worked for more than 30 years on the story of Persia's kings, twice as long as the works of Homer. The sultan had promised him gold and sent silver.",
-        "The gold came on camels at last, as his coffin was being carried out of the gate. Thanks to him Persians can read words from 1,000 years ago."),
+        "A legend says that the gold came on camels at last, as his coffin was carried out of the gate. Thanks to him Persians can read words from 1,000 years ago."),
       card("Panchatantra", "Animal tales to make fools wise",
         "An old Indian king had three dull sons. A wise man said that he could make them clever in six months with tales about animals: a lion, a jackal, a crow, a crab.",
         "A Persian doctor is said to have been sent to India in the 500s for a herb of life and to have come home with this book. It went through more than 50 languages."),
@@ -29666,7 +29666,7 @@ window.TOPICS = [
     cards: [
       card("Tarot", "It was just a card game",
         "Tarot cards were made in Italy around 1440 for a game with trumps, like bridge. Dukes had them painted with gold. In France and Austria people still play it.",
-        "In 1781 a French priest saw them and said that they were a secret book from old Egypt. No one could read its signs yet, so no one could say that he was wrong."),
+        "In 1781 a French pastor saw them and said that they were a secret book from old Egypt. No one could read its signs yet, so no one could say that he was wrong."),
       card("Astrology", "A president's wife had one on the phone",
         "People in Babylon looked for signs from the stars over 3,000 years ago. For centuries a doctor had to know them to heal you. Galileo and Kepler wrote horoscopes for money.",
         "After her husband was shot in 1981, Nancy Reagan had a woman in San Francisco tell her which days were safe for his trips."),
@@ -29710,7 +29710,7 @@ window.TOPICS = [
   { id: "drugs-that-changed-us", title: "Pills and Powders", era: "1800s and 1900s", theme: "Medicine",
     intro: "A pill for the heart that did something else, a bark from Peru, and a drug that began with a dead cow.",
     cards: [
-      card("Quinine", "It let Europeans into Africa",
+      card("Quinine", "Some called it the pope's powder",
         "The bark of a tree in Peru stops the fever of malaria. Jesuits took it to Europe in the 1600s, and some Protestants would rather die than take the pope's powder. Oliver Cromwell may have been one of them.",
         "The British in India drank it in water with sugar and gin. That was the start of gin and tonic. In 1856 a boy of 18 tried to make it in the lab and got a purple dye in its place."),
       card("Morphine", "He tried it on his friends",
@@ -29724,7 +29724,7 @@ window.TOPICS = [
         "The scientist Karl Link found what it was and made a rat poison of it. In small amounts it stops blood clots. President Eisenhower took it after his heart attack in 1955."),
       card("Insulin", "It was sold for one dollar",
         "In January 1922 a boy of 14, Leonard Thompson, was dying in Toronto. He got the first shot of insulin and lived for another 13 years. It had been tried out on dogs in a hot attic lab.",
-        "The men who had found it sold the patent for one dollar each, as they felt that it belonged to the world. The first to win the Nobel Prize for it shared the money with his young helper."),
+        "The men who had found it sold the patent for one dollar each, as they felt that it belonged to the world. Frederick Banting won the Nobel Prize for it and shared the money with his young helper."),
       card("Chloroform", "They fell under the table",
         "In November 1847 the Scottish doctor James Simpson tried out chloroform with two friends after dinner. They laughed, talked and then woke up on the floor.",
         "He gave it to women in labour. Some priests said that God wanted birth to hurt. Then Queen Victoria took it for her eighth child in 1853 and called it soothing.")
@@ -29744,7 +29744,7 @@ window.TOPICS = [
         "The pipe was 47 centimetres long, but there was not enough light. In 2001 an Israeli firm made a camera in a pill that you swallow. It takes thousands of photos on its way."),
       card("Syringe", "A quill, a bladder and a dog",
         "In 1656 Christopher Wren, who later built St Paul's Cathedral, put wine and opium in a dog's blood with a goose quill and a bladder.",
-        "The real needle came in the 1840s and 50s. In 1949 Arthur Smith made one out of glass that was used once. In rich lands 16 billion or more are now used each year in all the world."),
+        "The real needle came in the 1840s and 50s. In 1949 Arthur Smith made one out of glass that was used once. Now 16 billion or more are used each year in all the world."),
       card("Heart transplantation", "He lived for 18 days",
         "On 3 December 1967 Christiaan Barnard in Cape Town put the heart of a young woman who had been hit by a car into the grocer Louis Washkansky. It began to beat. He lived for 18 days.",
         "Barnard became as famous as a film star. A black man, Hamilton Naki, taught many of the doctors there to do it on animals, though he was a gardener on paper."),
@@ -29836,7 +29836,7 @@ window.TOPICS = [
         "There are no muscles in your fingers. They are in the arm and pull on strings. A quarter of all your bones are in your hands."),
       card("Foot", "A king's foot or 16 men in a row",
         "In the 1500s a German wrote how to find the length of a foot: stop 16 men as they come out of church, tall and short, and let them put their left feet one behind the other. Then share it by 16.",
-        "Each foot has 26 bones and more sweat glands than most of the body. Leonardo da Vinci is said to have called it a masterpiece. In 1974 Lucy's kind left footprints in ash."),
+        "Each foot has 26 bones and more sweat glands than most of the body. Leonardo da Vinci is said to have called it a masterpiece. Lucy's kind left footprints in ash over 3.6 million years ago."),
       card("Eye", "You have a blind spot, and you never see it",
         "Where the nerve leaves the eye there is a hole in what you see. The brain fills it in. King Charles II is said to have shut one eye and made people's heads vanish for fun.",
         "All people with blue eyes may come from one person who lived about 6,000 to 10,000 years ago. You see things upside down, and the brain turns them round."),
@@ -29849,7 +29849,7 @@ window.TOPICS = [
     intro: "A slave who knew a cure, a kidney made of sausage skin, and a woman who said no.",
     cards: [
       card("Onesimus (Bostonian)", "A slave told Boston how to stop smallpox",
-        "Around 1716 an African slave called Onesimus told his master, a Boston priest, how people at home were given a little pus from a sick person and then were safe.",
+        "Around 1716 an African slave called Onesimus told his master, a Boston minister, how people at home were given a little pus from a sick person and then were safe.",
         "When smallpox came in 1721 one doctor, Zabdiel Boylston, tried it on 280 people. Only six of them died, about one in 40. Of the others who got ill it was one in seven."),
       card("Wu Lien-teh", "A mask of cotton stopped a plague",
         "In 1910 a plague killed 60,000 people in the north of China. The doctor Wu Lien-teh said that it was in the air and made a mask of cotton.",
@@ -29885,7 +29885,7 @@ window.TOPICS = [
         "In January 1945 Grand Rapids in Michigan was the first city to put a little of it in the water. In 11 years children there had 60 percent fewer holes."),
       card("Blood bank", "They took blood to the front in ice boxes",
         "In 1936 in the Spanish Civil War the doctor Frederic Duran-Jordà in Barcelona was one of the first to store blood and send it to the front in cars with ice boxes.",
-        "You gave some and could take some out. Until 1950 the US army kept the blood of black and white people apart, for no good reason."),
+        "It is called a bank, as you put some in and can take some out. Until 1950 the US army kept the blood of black and white people apart, for no good reason."),
       card("First aid", "It began with drowning men",
         "In 1767 some people in Amsterdam set up a society to save the drowned, as so many fell in the canals.",
         "The words first aid are from 1878, when a course was given to miners and railway men in England. In 1960 doctors in Baltimore showed that pressing on the chest can keep someone alive.")
@@ -30099,7 +30099,7 @@ window.TOPICS = [
     ] },
 
   { id: "cheeses-of-the-world", title: "The Stories of Cheese", era: "Across the ages", theme: "Everyday life",
-    intro: "A bank full of cheese, a war over holes, and a cheese shot from a cannon.",
+    intro: "A bank full of cheese, a war over a smell, and a cheese shot from a cannon.",
     cards: [
       card("Parmesan", "A bank takes it as money",
         "A bank in the north of Italy lends money to cheese makers and takes wheels of Parmesan in return. It has kept over 300,000 of them in a store. One wheel weighs about 40 kilos.",
@@ -30200,7 +30200,7 @@ window.TOPICS = [
         "In 1815 Johann Maelzel took the idea of a Dutchman and sold a box that ticks. Many are so fast that people think that his box was broken, or that he read it wrong.",
         "In 1962 György Ligeti wrote a piece for 100 of them. They are wound up and let go, and it ends when the last one stops. Dutch television would not show it."),
       card("Triangle", "One note can ruin it all",
-        "It looks like the easiest thing in an orchestra, but a wrong stroke is heard by all. In 1853 a critic in Vienna made fun of Liszt's piano concerto because of it and called it the triangle concerto.",
+        "It looks like the easiest thing in an orchestra, but a wrong stroke is heard by all. In the 1850s a critic in Vienna made fun of Liszt's piano concerto because of it and called it the triangle concerto.",
         "It is left open at one corner so that it has no fixed note. Cooks on ranches in Texas used one to call the men to dinner."),
       card("Castanets", "They are named after chestnuts",
         "The word comes from the Spanish for chestnut. The Phoenicians had clappers of wood and bone about 3,000 years ago and may have taken them to Spain.",
@@ -30447,13 +30447,13 @@ window.TOPICS = [
     intro: "A state flatter than a pancake, a wrong law on pi, and one that is late on paper.",
     cards: [
       card("Kansas", "It really is flatter than a pancake",
-        "In 2003 three scientists measured a pancake with a laser and set it beside Kansas. The state is flatter. In 1859 its people fought so hard over slavery that it was called Bleeding Kansas.",
+        "In 2003 three scientists measured a pancake with a laser and set it beside Kansas. The state is flatter. In the 1850s its people fought so hard over slavery that it was called Bleeding Kansas.",
         "A big ball of string in the town of Cawker City has been growing since 1953, and visitors can add to it."),
       card("Indiana", "It nearly passed a law on pi",
         "In 1897 a doctor told Indiana that he had squared the circle, and the house voted 67 to 0 for his law. It would have made pi 3.2. A professor who happened to be there stopped it.",
         "A town called Santa Claus gets thousands of letters each December, and helpers answer them. Its car race of 500 miles is the oldest in America."),
-      card("Illinois", "Popeye and two capitals",
-        "The capital was moved to Springfield in 1839 with the help of a tall young lawyer, Abraham Lincoln. One vote was so close that he jumped out of a window so that they could not count him.",
+      card("Illinois", "Popeye and a jump from a window",
+        "The capital was moved to Springfield in 1839 with the help of a tall young lawyer, Abraham Lincoln. In 1840, in a fight over a bank, he jumped out of a window so that they could not count him.",
         "The town of Chester has statues of Popeye and his friends, as the man who drew him was born there. A town called Metropolis has a Superman of over four metres."),
       card("Missouri", "You have to show me",
         "In 1899 a man from Missouri said that he was from the show me state: fine words did not convince him. The outlaw Jesse James was shot here in 1882 when he was dusting a picture.",
@@ -30500,7 +30500,7 @@ window.TOPICS = [
         "It is the only state that grows much coffee. Aloha means hello, goodbye and love. It gets a little bigger with each stream of lava."),
       card("Louisiana", "It has parishes and no counties",
         "France sold a huge piece of America in 1803, and one part of it is still called Louisiana after King Louis XIV. Its law comes from Rome and France, not from England. It has parishes in place of counties.",
-        "In 1894 a boat brought a rat from South America, the nutria, for its fur. It got loose and eats the swamps. A big prison there holds a rodeo each year."),
+        "In the 1930s a rat from South America, the nutria, was brought in for its fur. It got loose and eats the swamps. A big prison there holds a rodeo each year."),
       card("Oregon", "They blew up a whale",
         "In November 1970 a dead whale lay on a beach in Oregon. The road department put half a ton of dynamite under it. Bits as big as a table fell on the people who had come to look, and one crushed a car.",
         "A Japanese balloon with a bomb killed six people here in 1945. The largest living thing on Earth, a fungus of almost ten square kilometres, lies under a wood."),
@@ -30527,7 +30527,7 @@ window.TOPICS = [
       card("Seine", "Napoleon wanted to lie beside it",
         "Napoleon asked to be buried on the banks of the Seine. Joan of Arc's ashes were thrown in it in 1431, so that no one could keep any of her.",
         "In the 1880s a girl was pulled out of it dead, with a smile on her face. A copy of it hung in many homes, and it became the face of the doll on which people learn first aid."),
-      card("Volga", "Stalin joined it to five seas",
+      card("Volga", "Men once pulled boats up it with ropes",
         "The Volga is Europe's longest river. People once pulled the boats up it with ropes. A painting of 1873 shows such men, and so does a famous song.",
         "In 1942 it was behind Stalingrad: there was no land for us beyond the Volga, said the sniper Vasily Zaytsev. Dams have made it into a chain of lakes."),
       card("Tiber", "Rome was founded by its banks",
@@ -30563,7 +30563,7 @@ window.TOPICS = [
     cards: [
       card("Bermuda Triangle", "It is no worse than other seas",
         "In December 1945 five American bombers went missing off Florida, and so did the plane that went to look for them. In 1964 a magazine gave the area its name, and a book of 1974 sold millions.",
-        "Lloyd's of London and the coast guard say that no more ships are lost there than elsewhere. Some of the wrecks in the books sank in other seas, or in fine weather in truth were in a storm."),
+        "Lloyd's of London and the coast guard say that no more ships are lost there than elsewhere. Some of the wrecks in the books sank in other seas, or in a storm and not in fine weather."),
       card("Black Sea", "It keeps old ships as if they were new",
         "Below about 150 metres there is no air in the water of the Black Sea, so nothing eats the wood. In 2018 a Greek ship was found standing upright on the bottom, 2,400 years old, with its mast and benches.",
         "Some think that the sea broke in here about 7,500 years ago and gave us the tale of Noah's flood. The Greeks first called it unkind, then kind, so as not to make it cross."),
@@ -30584,7 +30584,7 @@ window.TOPICS = [
   { id: "islands-with-tales", title: "Islands With a Tale", era: "Across the ages", theme: "Lost places",
     intro: "Monks on a stormy rock, a prison for an emperor, and an island with its own lord.",
     cards: [
-      card("Crete", "A woman of 80 fought off paratroopers",
+      card("Crete", "They met paratroopers with kitchen knives",
         "When German soldiers came down on Crete by parachute in May 1941, the people met them with kitchen knives, axes and old guns. So many Germans died that Hitler never used them that way again.",
         "Zeus was said to have been born in a cave there. The Minoans had running water and toilets 3,700 years ago. In 1944 the British stole a German general and drove him out through 22 check points."),
       card("Skellig Michael", "Monks lived on a rock in the storm",
@@ -30665,7 +30665,7 @@ window.TOPICS = [
       card("Maine Coon", "It was not made with a raccoon",
         "People in Maine said that this big cat with a bushy tail was part raccoon. That cannot be. Another tale says that Marie Antoinette sent hers there when she hoped to flee.",
         "It may come from long-haired cats that sailors or Vikings brought. One in Italy, Barivel, is 1.2 metres long. In 1895 one won the first big cat show in New York."),
-      card("Persian cat", "It was a gift to a king of France",
+      card("Persian cat", "It came to the court of France",
         "In 1620 an Italian traveller, Pietro della Valle, wrote of lovely grey cats with long silky hair in Persia and took some home. Soon they were at the court in France.",
         "Florence Nightingale had over 60 cats and named one Mr Bismarck. The flat face of today came up in the 1950s. It makes it hard for them to breathe."),
       card("Turkish Van", "The cat that likes to swim",
@@ -30858,7 +30858,7 @@ window.TOPICS = [
     ] },
 
   { id: "elements-with-a-dark-side", title: "Elements With a Dark Side", era: "1800s and 1900s", theme: "Inventions",
-    intro: "A goblin in the mine, a poison in a detective story, and a metal for a teapot that kills.",
+    intro: "A goblin in the mine, a poison in a detective story, and a metal in a cup of tea that kills.",
     cards: [
       card("Cobalt", "It is named after a goblin",
         "German miners found a rock that looked like silver but gave off poison smoke when they melted it. They blamed a goblin, the kobold. In 1735 a Swede showed that there was a new metal in it.",
@@ -30872,7 +30872,7 @@ window.TOPICS = [
       card("Polonium", "It was named to make a point",
         "In 1898 Marie Curie named the first element that she had found after Poland, a country that was not on the map then. A tiny amount of it can kill.",
         "In November 2006 the former Russian spy Alexander Litvinenko drank tea in a London hotel. Someone had put polonium in it. He died three weeks later."),
-      card("Plutonium", "It was hidden in jars and cars",
+      card("Plutonium", "Its two letters began as a joke",
         "The first plutonium that could be seen, in 1942, was as light as a grain of salt. It was named after the planet Pluto. Glenn Seaborg chose the letters Pu as a joke, and no one stopped him.",
         "The bomb on Nagasaki had about six kilos of it. In the 1940s doctors in America gave shots of it to 18 ill people who were not told. It runs the Voyager space ships."),
       card("Chlorine", "It turned from a weapon to clean water",
@@ -31005,7 +31005,7 @@ window.TOPICS = [
         "In this French slang you turn the parts of a word round: femme, woman, becomes meuf. The name is one itself, from l'envers, the other way round. Prisoners and thieves used such tricks long ago.",
         "In the 1970s and 80s it spread from the poor suburbs of Paris by way of films and rap. When all knew beur, from arabe, it was turned round again: rebeu. The singer Stromae is a maestro."),
       card("Sanskrit", "One man wrote down all its rules",
-        "About 2,400 years ago Pāṇini wrote 3,959 short rules that make every right sentence in Sanskrit. In 2022 a student in Cambridge solved a riddle in it that was 2,500 years old.",
+        "About 2,500 years ago Pāṇini wrote 3,959 short rules that make every right sentence in Sanskrit. In 2022 a student in Cambridge solved a riddle in it that was 2,500 years old.",
         "In 1786 a British judge in Calcutta said that it, Greek and Latin must have come from the same source. It turned out that most of Europe's languages do."),
       card("Nahuatl", "You speak a bit of Aztec",
         "Chocolate, tomato, avocado, chilli and coyote are all words from the language of the Aztecs. More than one and a half million people in Mexico still speak it.",
@@ -31088,7 +31088,7 @@ window.TOPICS = [
     ] },
 
   { id: "battles-of-late-rome", title: "Battles That Changed the Map", era: "Across the ages", theme: "Great wars",
-    intro: "An emperor used as a footstool, a river that carried a holy cross, and a paper secret.",
+    intro: "An emperor used as a footstool, men who stood like a wall of ice, and a paper secret.",
     cards: [
       card("Battle of Adrianople", "An emperor's body was never found",
         "In 378 the emperor Valens did not want to share the glory, so he did not wait for help. On a hot August day the Goths, whom Rome had let in and then starved, killed two thirds of his army.",
@@ -31134,7 +31134,7 @@ window.TOPICS = [
     ] },
 
   { id: "turks-and-hungary", title: "Battles on the Edge of Two Worlds", era: "Across the ages", theme: "Great wars",
-    intro: "A field of black birds, a king who fell in a ditch, and a boy king lost in the desert.",
+    intro: "A field of black birds, a king who fell in a ditch, and a young king lost in Morocco.",
     cards: [
       card("Battle of Kosovo", "Both leaders died on the same day",
         "On 28 June 1389 Prince Lazar of Serbia met the Turks on the field of black birds. A Serb is said to have got into the sultan's tent as if to give up, and killed him. Lazar was caught and beheaded.",
@@ -31180,7 +31180,7 @@ window.TOPICS = [
     ] },
 
   { id: "young-america-fights", title: "Battles of Young America", era: "1800s and 1900s", theme: "Great wars",
-    intro: "The whites of their eyes, a trick with cows, and a hole that swallowed its own side.",
+    intro: "The whites of their eyes, a trick at a place called Cowpens, and a hole that swallowed its own side.",
     cards: [
       card("Battle of Bunker Hill", "It was fought on another hill",
         "On 17 June 1775 the Americans were told not to fire until they saw the whites of the enemy's eyes. The British lost over 1,000 men to take the hill. Most of the fight was on Breed's Hill next to it.",
@@ -31456,7 +31456,7 @@ window.TOPICS = [
     ] },
 
   { id: "men-of-mystery", title: "People Who Made a Myth of Themselves", era: "Across the ages", theme: "Strange but true",
-    intro: "A man who said that he was centuries old, a prisoner with no face, and a beast on a mountain.",
+    intro: "A man who said that he was centuries old, a prisoner with no face, and a man who sold sparrows as canaries.",
     cards: [
       card("Count of St. Germain", "He said that he never died",
         "In the 1740s a man turned up in London and Paris who played the violin, spoke many languages and seemed to have no past. He never ate in company and spoke of old kings as if he had met them.",
@@ -31531,7 +31531,7 @@ window.TOPICS = [
         "Henry Cavendish was one of the richest men in England and so shy that he ordered dinner by notes. He built extra stairs so as not to meet his maids.",
         "In 1798 he worked out how heavy the Earth is with lead balls on a wire in a shed, and was only one percent off. He had known many laws before others did and had told no one."),
       card("Lord Kelvin", "He sent words under the ocean",
-        "William Thomson was a professor at 22. In 1866 he helped to lay the cable that joined Europe and America, and was made a lord for it. The cold scale that begins at the lowest point there is has his name.",
+        "William Thomson was a professor at 22. In 1866 he helped to lay the cable that joined Europe and America, and was knighted for it. The cold scale that begins at the lowest point there is has his name.",
         "He could be wrong too. He said that the Earth was only 20 to 40 million years old. It is about 4.5 billion."),
       card("John Dalton", "He sent his eyes to be looked at",
         "John Dalton, who said that all things are made of atoms, saw red as a dark shade. He thought that the water in his eyes was blue and asked a friend to cut one open after his death.",
@@ -31644,13 +31644,13 @@ window.TOPICS = [
     cards: [
       card("Chrysler Building", "They hid the top inside",
         "In 1929 two towers in New York raced to be the tallest in the world. When the other was done, a steel spire of 56 metres came out of the roof of the Chrysler Building in 90 minutes.",
-        "It was the tallest for 11 months, until the Empire State Building. Its eagles are like the ornaments on a car of 1929. The builder was never fully paid."),
+        "It was the tallest for 11 months, until the Empire State Building. Its eagles are like the ornaments on a car of 1929. The architect was never fully paid."),
       card("Centre Pompidou", "They put the pipes on the outside",
         "In 1977 a museum in Paris opened with all its pipes on the outside: blue for air, green for water, yellow for power and red for lifts. A paper wrote that Paris now had its own monster, like Loch Ness.",
         "Two young unknown men had won the contest out of 681 plans. One of them, Renzo Piano, had not even known if he wanted to take part. In 2025 it shut for years to be repaired."),
       card("Fernsehturm Berlin", "The Pope's revenge",
         "In 1969 communist East Berlin put up a television tower 365 metres high. When the sun shines on its steel ball, you see a bright cross. Try as they might, they could not get rid of it.",
-        "People called it the Pope's revenge, as the state was against the church. The ball turns once every half hour or so, and you can eat there. It is still the tallest building in Germany."),
+        "People called it the Pope's revenge, as the state was against the church. A restaurant in the ball turns once every half hour or so. It is still the tallest building in Germany."),
       card("Temple of Heaven", "The emperor asked for a good harvest",
         "In Beijing the emperor came here twice a year after three days with no meat, to pray for good crops. No one was allowed to watch or make a sound. The great round hall was built with no nails.",
         "In 1889 lightning burned it down. Thirty-two court men are said to have been put to death for it. A whisper at one end of a round wall can be heard at the other."),
@@ -31667,9 +31667,9 @@ window.TOPICS = [
     cards: [
       card("Pocket", "Women had to fight for them",
         "In the 1600s men got pockets sewn in their clothes. Women had a bag tied round the waist under the skirt. When dresses got thin around 1800 it no longer fitted, and they had to carry a tiny purse.",
-        "Women who wanted the vote wore suits with six or eight pockets, and the papers wrote about it. Studies today show that the front pockets of women's jeans are about half as deep."),
+        "Women who wanted the vote wore suits with six or eight pockets, and the papers wrote about it. Studies today show that the front pockets of women's jeans are about half as deep as men's."),
       card("Suitcase", "The Moon came before the wheels",
-        "Men had walked on the Moon before anyone put wheels on a suitcase. Bernard Sadow did it in 1970 when he saw a worker roll a machine. Shops told him that no man would be seen with one.",
+        "Men had walked on the Moon before suitcases with wheels caught on. Bernard Sadow made one in 1970 when he saw a worker roll a machine. Shops told him that no man would be seen with one.",
         "In 1987 a pilot, Robert Plath, put two wheels and a long handle on his. The crew wanted them, and then everyone did. A hundred years ago the rich had trunks that porters carried."),
       card("Backpack", "It got big with a hiker in Alaska",
         "In 1920 Lloyd Nelson borrowed a sealskin pack from native people in Alaska and it hurt his back. So he made one with a wooden frame. It was the first pack that was sold in great numbers.",
@@ -31740,8 +31740,8 @@ window.TOPICS = [
       card("Hammock", "Columbus saw people sleep in nets",
         "In 1492 Columbus wrote that people in the Bahamas slept in nets of cotton. Sailors took them up, as they swing with the ship and no one falls out. The British navy had them until after World War II.",
         "The word comes from the Taíno. Some of the Apollo men slept in one on the Moon. In 2010 a study found that you fall asleep faster if your bed swings."),
-      card("Swimming pool", "The oldest one is 5,000 years old",
-        "In Mohenjo-daro in Pakistan there is a great bath of brick, made tight with tar, that is almost 5,000 years old. A Roman friend of the emperor had the first one with warm water.",
+      card("Swimming pool", "The oldest one is some 4,500 years old",
+        "In Mohenjo-daro in Pakistan there is a great bath of brick, made tight with tar, that is about 4,500 years old. A Roman friend of the emperor had the first one with warm water.",
         "In 1949 a white mob in St. Louis attacked black children on the first day that they were let in. Many towns filled their pools with cement so as not to share them."),
       card("Barbecue", "It began as a rack of sticks",
         "The Taíno of the Caribbean put meat on a rack of green sticks over a fire and called it barbacoa. George Washington wrote in his diary of parties with it that lasted for three days.",
@@ -31778,7 +31778,7 @@ window.TOPICS = [
     ] },
 
   { id: "tables-of-the-middle-sea", title: "Plates From the Middle East and Greece", era: "Across the ages", theme: "Everyday life",
-    intro: "A war over chickpeas, a pancake for the poor, and a chef who changed a nation's dish.",
+    intro: "A war over chickpeas, a pot that is its own oven, and a chef who changed a nation's dish.",
     cards: [
       card("Hummus", "Two countries fought over it",
         "In 2008 Lebanon said that Israel had stolen its hummus and wanted the name for itself. Then the two tried to outdo each other. In 2010 Lebanon made a plate of over ten tons.",
@@ -31962,7 +31962,7 @@ window.TOPICS = [
     ] },
 
   { id: "sweet-shop", title: "Things From the Sweet Shop", era: "Across the ages", theme: "Everyday life",
-    intro: "A sweet from a sultan's harem, a black root for soldiers, and pigs of almonds.",
+    intro: "A sweet that rests the throat, a black root for Napoleon, and pigs of almonds.",
     cards: [
       card("Turkish delight", "It means rest for the throat",
         "Its Turkish name comes from the Arabic for rest for the throat. In 1777 Hacı Bekir opened a shop in Istanbul, and his family still runs it. An Englishman took some home and gave it our name.",
@@ -31988,7 +31988,7 @@ window.TOPICS = [
     intro: "A parade that began in America, a night for witches, and an Inca feast that came back.",
     cards: [
       card("Saint Patrick's Day", "The first parades were not in Ireland",
-        "Saint Patrick was not Irish but came from Britain and was taken to Ireland as a slave at 16. The first parades for him were held in America, by Irish soldiers in New York in 1762.",
+        "Saint Patrick was not Irish but came from Britain and was taken to Ireland as a slave at 16. The first known parade for him was in Spanish Florida around 1600. Irish soldiers marched in New York in 1762.",
         "In Ireland the pubs had to be shut on that day until the 1970s. His colour was once blue. Chicago dyes its river green for it with a powder that is orange at first."),
       card("Walpurgis Night", "Witches meet on a mountain",
         "On the last night of April German tales say that witches fly on brooms to the top of the Brocken, the highest hill of the north. People lit fires and made noise to keep them off.",
@@ -32018,7 +32018,7 @@ window.TOPICS = [
         "The church had banned Christmas there for almost 400 years, so the new year was the great feast. Christmas Day was only made a day off in 1958."),
       card("Saint Lucy's Day", "A girl wears candles in her hair",
         "On 13 December in Sweden a girl in white walks through the dark house with a crown of candles and brings coffee and buns. Saint Lucy came from Sicily.",
-        "People thought that evil spirits were out in it and that animals could speak. In 1927 a newspaper in Stockholm picked the first Lucia of the city."),
+        "People thought that evil spirits were out that night and that animals could speak. In 1927 a newspaper in Stockholm picked the first Lucia of the city."),
       card("Kwanzaa", "A professor made it up in 1966",
         "In 1966, a year after riots in Los Angeles, Maulana Karenga made up a feast for black Americans, from 26 December to 1 January. Its name comes from the Swahili for first fruits.",
         "There are seven days, seven candles and seven ideas, such as unity. He put an extra a on the word as there were seven children at the first one who each wanted to hold a letter."),
@@ -32031,10 +32031,10 @@ window.TOPICS = [
     ] },
 
   { id: "days-in-america", title: "Special Days in America", era: "1800s and 1900s", theme: "Everyday life",
-    intro: "A holiday after a strike, a day for a number, and one for talking like a pirate.",
+    intro: "A holiday made during a strike, a day for a number, and one for talking like a pirate.",
     cards: [
-      card("Labor Day (United States)", "It came out of a deadly strike",
-        "In 1882 some 10,000 workers in New York took a day off with no pay to march for shorter hours. In 1894 soldiers shot at strikers on the railways, and Congress quickly made the day a holiday.",
+      card("Labor Day (United States)", "It became law during a great strike",
+        "In 1882 some 10,000 workers in New York took a day off with no pay to march for shorter hours. In June 1894, as a great railway strike spread, Congress quickly made the day a holiday.",
         "Most other lands keep 1 May because of a fight in Chicago in 1886, but America did not want to think of that. It was once a rule not to wear white after it. Now it means the end of summer."),
       card("Father's Day", "Men laughed at it for 62 years",
         "In 1910 Sonora Dodd of Spokane wanted to honour her father. He had fought in the Civil War and brought up six children alone after his wife died. She had heard a sermon on Mother's Day.",
@@ -32070,7 +32070,7 @@ window.TOPICS = [
         "In 1915 the Hall brothers in Kansas City lost their cards in a fire and began to print their own: Hallmark. One card firm once made one for people in jail and for those who have lost a pet."),
       card("Engagement ring", "A slogan made it a diamond",
         "A pope said in 1215 that there must be a time between the promise and the wedding, and so people wore a ring. In 1477 a duke gave one with diamonds. Hardly anyone else did.",
-        "In 1938 the diamond firm De Beers wanted to sell more and paid film stars to wear them. Then it told men how much to spend. The Romans had given their wives a ring of iron."),
+        "In 1938 the diamond firm De Beers wanted to sell more and paid film stars to wear them. In 1947 came the line: a diamond is forever. The Romans had given their wives a ring of iron."),
       card("Gift wrapping", "They ran out of tissue paper",
         "In December 1917 the Hall brothers' shop in Kansas City ran out of plain tissue. They sold the fancy French paper that was meant to line envelopes for ten cents a sheet.",
         "In Japan people wrap gifts in cloth that is used again and again. It is rude there to tear the paper. Sticky tape was only made in 1930. Before that you used string and wax.")
@@ -32119,11 +32119,11 @@ window.TOPICS = [
         "Women wore the newest French clothes, and so it was called the Paris of the north. In 1944 the giant ship Tirpitz was sunk near by. The world's most northern university is here."),
       card("Reykjavík", "A comedian became mayor",
         "In 1986 Reagan and Gorbachev met in a white house by the sea here that is said to be haunted, and nearly agreed to give up all atomic weapons.",
-        "In 2010 a comedian, Jón Gnarr, ran for mayor for a joke with a party called the Best Party. He promised free towels and a polar bear for the zoo, and won. It smells of eggs.")
+        "In 2010 a comedian, Jón Gnarr, ran for mayor for a joke with a party called the Best Party. He promised free towels and a polar bear for the zoo, and won. The hot tap water smells of eggs.")
     ] },
 
   { id: "cities-of-the-east", title: "Cities of Eastern Europe", era: "Across the ages", theme: "Lost places",
-    intro: "Steps from a film, a goose as a prize, and queens who were crowned in exile.",
+    intro: "Steps from a film, a goose as a prize, and kings who were crowned in exile.",
     cards: [
       card("Moscow", "They burned it to get rid of Napoleon",
         "When Napoleon came to Moscow in September 1812 it was nearly empty. That night fires broke out all over. The Russian governor had sent the fire engines away.",
@@ -32133,12 +32133,12 @@ window.TOPICS = [
         "In 1240 the Mongols left only about 200 houses standing. In September 1941 the Germans shot 33,771 Jews at Babi Yar in two days. In 2022 Russia sent an army to take it in three days and failed."),
       card("Odesa", "A film made its steps famous",
         "A film of 1925 shows soldiers who shoot at people on the great steps of Odesa while a pram rolls down. It never happened there like that, but everyone believes it.",
-        "The steps look the same height all the way when you stand at the top. The city was founded in 1794 on the wish of Catherine the Great. Its first of April is a holiday."),
-      card("Lviv", "It was in five states in 50 years",
+        "The steps look the same width all the way when you stand at the top. The city was founded in 1794 on the wish of Catherine the Great. Its first of April is a holiday."),
+      card("Lviv", "It was in five states in one lifetime",
         "Someone who was born in Lviv in 1910 and never moved could have lived in Austria, Poland, the Soviet Union, under the Germans, and in Ukraine. Its name changed each time.",
-        "Mathematicians met in a café there and wrote problems in a book. The prize for one was a live goose. The first oil lamp was made here in 1853."),
-      card("Bratislava", "Eleven queens were crowned here",
-        "For almost 300 years the kings and queens of Hungary were crowned in Bratislava, as the Turks held Budapest. It was then called Pressburg. The crown on the church weighs 150 kilos.",
+        "Mathematicians met in a café there and wrote problems in a book. The prize for one was a live goose. The paraffin lamp was made here in 1853."),
+      card("Bratislava", "Eleven rulers were crowned here",
+        "For almost 300 years the kings and queens of Hungary were crowned in Bratislava, as the Turks held Buda. It was then called Pressburg. The crown on the church weighs 150 kilos.",
         "It is the only capital that lies on the border of two other countries. A man of bronze looks out of a drain in the street, and trucks have hit him more than once."),
       card("Bucharest", "One man tore down the old city",
         "In the 1980s Nicolae Ceaușescu had a fifth of the old town torn down for a palace that is one of the heaviest buildings on Earth. Whole churches were rolled away on rails to save them.",
@@ -32211,7 +32211,7 @@ window.TOPICS = [
         "In the 100s BC it was the greatest slave market in the world: 10,000 could be sold in a day, a writer said. In 88 BC a king had 20,000 people killed there. Now no one lives on it but the guards."),
       card("Channel Islands", "The only bit of Britain that Hitler took",
         "German soldiers landed on Jersey and Guernsey in June 1940 and stayed until the day after the war ended. They built more concrete there than was needed, as Hitler was so proud of it.",
-        "In 1945 people were so hungry that a Red Cross ship saved them. If someone does you wrong, you can still kneel and call in French for the help of your prince.")
+        "In the last winter people were starving, until a Red Cross ship came. If someone does you wrong, you can still kneel and call in French for the help of your prince.")
     ] },
 
   { id: "round-the-house", title: "Things Round the House", era: "1800s and 1900s", theme: "Inventions",
@@ -32223,7 +32223,7 @@ window.TOPICS = [
       card("Rocking chair", "The president's back liked it",
         "No one knows who first put curved bits of wood under a chair. In America it was used in the 1700s. Abraham Lincoln was sitting in one when he was shot in 1865.",
         "John F. Kennedy had a bad back, and his doctor told him to use one. He even had one on his plane. In 2011 a study found that it does help some people with pain."),
-      card("Doorbell", "A shock for the visitor",
+      card("Doorbell", "A bell at the end of a mile of wire",
         "In the 1830s Joseph Henry, an American scientist, made a bell ring at the end of a mile of wire. It was one of the first electric bells. Before that you pulled a cord.",
         "In a Scottish house of 1817 William Murdoch had one that worked with air. In 2013 Jamie Siminoff showed a bell with a camera on a TV show, and nobody wanted it."),
       card("Ironing", "The Vikings did it with glass",
@@ -32238,7 +32238,7 @@ window.TOPICS = [
     ] },
 
   { id: "kitchen-tools", title: "Tools From the Kitchen", era: "1800s and 1900s", theme: "Inventions",
-    intro: "A pan that was a soldier's hat, a fork that is a spoon, and a box with a hero on it.",
+    intro: "A pan that saves fuel, a fork that is a spoon, and a box with a hero on it.",
     cards: [
       card("Wok", "It saves fuel",
         "In China wood was scarce, so people cut food small and cooked it fast in a thin round pan over a fierce fire. The shape sends the heat to the bottom.",
@@ -32344,7 +32344,7 @@ window.TOPICS = [
       card("Airline meal", "You cannot taste salt up there",
         "The first meals on a plane were cold boxes for three shillings on the flight from London to Paris in 1919. In the 1950s there was carving at the seat, with real knives.",
         "High up in the dry air we taste salt and sugar about a third less, so they put in more. Tomato juice tastes better there than on the ground. Two pilots should not eat the same dish."),
-      card("Hitchhiking", "A poet walked and rode with strangers",
+      card("Hitchhiking", "They crossed America with strangers",
         "In 1916 four young men got from New York to Los Angeles with rides from strangers and wrote about it. In the hard 1930s hundreds of thousands stood by the road.",
         "The FBI chief wrote in the 1950s that every hitchhiker could be a killer. In 1998 a comedian went round Ireland with a small fridge for a bet."),
       card("Hostel", "A storm gave him the idea",
@@ -32372,7 +32372,7 @@ window.TOPICS = [
         "She has been on TV longer than anyone else in the world. The X on the board marks the middle of the screen. She got about 100 pounds. She later made costumes for the theatre."),
       card("Infomercial", "But wait, there's more",
         "In 1984 America dropped its limit on adverts on television, and so films of half an hour that sold knives came up at night. The words but wait, there's more were made famous by Ron Popeil and others.",
-        "He sold a spray that covers a bald spot and an oven for a chicken: set it and forget it. The Snuggie, a blanket with sleeves, sold over 30 million. He had begun on a market stall in Chicago.")
+        "He sold a spray that covers a bald spot and an oven for a chicken: set it and forget it. The Snuggie, a blanket with sleeves, sold over 30 million. Popeil had begun on a market stall in Chicago.")
     ] },
 
   { id: "fans-and-fun", title: "A Night Out", era: "1800s and 1900s", theme: "Everyday life",
@@ -32380,7 +32380,7 @@ window.TOPICS = [
     cards: [
       card("Wax museum", "She made masks of the dead",
         "Marie Tussaud learned to work in wax from a doctor in Paris. In the Revolution she had to make masks from the heads of people who had been killed, some of whom she had known.",
-        "She took her figures round Britain for over 30 years and settled in London in 1835. In 1925 a fire melted most of them. In 2008 a man ran in and tore the head off Hitler."),
+        "She took her figures round Britain for over 30 years and settled in London in 1835. In 1925 a fire melted most of them. In 2008 a man in the Berlin branch tore the head off Hitler."),
       card("Encore", "It was once against the law",
         "Encore is French for again, but the French shout bis. In the 1700s crowds in London made singers do a song three times. Emperor Joseph II forbade it in Vienna in 1786, as Mozart's Figaro got so long.",
         "The conductor Toscanini hated it and once broke off a show and went home. Elvis never gave one, and so a man would say: Elvis has left the building. Now it is mostly planned."),
@@ -32418,7 +32418,7 @@ window.TOPICS = [
         "Sailors fired guns at them or made the sign of the cross with a black knife. In 1555 or 1556 one is said to have sunk ships in Malta's harbour. A few come with lightning."),
       card("Dust devil", "They clean the robots on Mars",
         "A dust devil is a small whirl of hot air and sand on a sunny day. The Navajo say that they are the spirits of the dead. In Arabia they were thought to be jinns.",
-        "On Mars they can be 20 kilometres high. In 2005 one blew the dust off the panels of the rover Spirit, and it had much more power the next day. In 2021 one was recorded there for the first time.")
+        "On Mars they can be 20 kilometres high. In 2005 one blew the dust off the panels of the rover Spirit, and it had much more power the next day. In 2021 a rover first recorded the sound of one.")
     ] },
 
   { id: "sky-and-time-more", title: "Skies and Clocks", era: "Across the ages", theme: "Inventions",
@@ -32455,7 +32455,7 @@ window.TOPICS = [
         "Around 1580 its king Idris Alooma bought guns from the Turks and had men taught to use them. He rode with riders in chain mail and put his judges under Islamic law."),
       card("Oyo Empire", "The council could send the king a sad gift",
         "The horsemen of Oyo ruled much of what is now south-west Nigeria in the 1600s and 1700s. But the king could not do as he liked. A council of seven could reject him.",
-        "If they sent him an empty bowl or parrot's eggs, he had to take his own life. In the 1790s one of them refused, and the empire fell apart in civil war. Many of its people were sold as slaves."),
+        "If they sent him an empty bowl or parrot's eggs, he had to take his own life. In the 1790s another king had to die, and the empire fell apart in civil war. Many of its people were sold as slaves."),
       card("Hausa Kingdoms", "Seven cities from one hero",
         "A legend says that a prince from Baghdad killed a snake that kept people from a well at Daura. The queen married him, and their children founded the seven Hausa cities. The well is still shown.",
         "Kano was the place for blue cloth, and Zazzau for slaves. Each city had a wall. Kano's was over 20 kilometres round. They fought each other and never made one state."),
@@ -32510,7 +32510,7 @@ window.TOPICS = [
         "It took years to learn. From the 1500s on the state was run by a holy king with a council. Its way of ruling was copied for hundreds of kilometres round. Slave raiders broke it in the 1880s."),
       card("Lunda Empire", "The new chief became the old one",
         "In the Lunda empire a chief took on the name, the wives and even the family of the man before him. So two lands whose first chiefs had been brothers stayed brothers for ever.",
-        "It let them join new peoples without war. By the 1700s they ruled a land as big as Germany and France together, with trade to both oceans. Fields of cassava from America fed them.")
+        "It let them join new peoples without war. At their height they ruled a land about as big as Italy, with trade to both oceans. Fields of cassava from America fed them.")
     ] },
 
   { id: "riders-of-the-steppe", title: "States of the Steppe", era: "The Middle Ages", theme: "Conquerors",
@@ -32583,7 +32583,7 @@ window.TOPICS = [
     ] },
 
   { id: "kingdoms-of-india", title: "Kingdoms of India", era: "Across the ages", theme: "Rulers",
-    intro: "A sultan with leather money, a city richer than Rome, and a hill king with tiger claws.",
+    intro: "A sultan with brass money, a city richer than Rome, and a hill king with tiger claws.",
     cards: [
       card("Satavahana dynasty", "Their kings had their mothers' names",
         "From about the first century BC the Satavahanas ruled the middle of India for some 300 years and traded with Rome. Kings were called by their mother's name, such as Gautamiputra, son of Gautami.",
@@ -32606,7 +32606,7 @@ window.TOPICS = [
     ] },
 
   { id: "korea-through-time", title: "Korea's Kingdoms", era: "Across the ages", theme: "Rulers",
-    intro: "A general with a flood, a paper that lasts 1,000 years, and a king who gave his people letters.",
+    intro: "A general at a river, books printed with metal letters, and a king whose every fall was written down.",
     cards: [
       card("Goguryeo", "China sent a million men and lost",
         "In 612 the Sui emperor of China marched on Goguryeo with over a million men, as a history says. General Eulji let one part come close, wore it out and struck as it crossed a river.",
@@ -32629,7 +32629,7 @@ window.TOPICS = [
     ] },
 
   { id: "peoples-on-the-move", title: "Peoples Who Changed the Map of Europe", era: "The Middle Ages", theme: "Conquerors",
-    intro: "A king who kept Rome alive, riders who ended up in Africa, and a tsar who drank from a skull.",
+    intro: "A king who kept Rome alive, riders who ended up in Africa, and a khan who drank from a skull.",
     cards: [
       card("Ostrogoths", "A Goth kept Rome going",
         "Theodoric grew up as a hostage in Constantinople. In 493 he asked his rival Odoacer to a feast of peace in Ravenna and cut him in two with a sword. He said that the man had no bones.",
@@ -32733,7 +32733,7 @@ window.TOPICS = [
         "Mariana Grajales, a free black woman in Cuba, had 13 children. When the war against Spain began in 1868 she made them swear on their knees to free the land or die for it. She ran hospitals in the hills.",
         "When one son was carried in badly hurt, she told the youngest to stand up straight: it was time for him to go. Antonio Maceo, the greatest of them, had 26 wounds by the time he fell in 1896."),
       card("Rigoberta Menchú", "She told the world what was done to her people",
-        "Rigoberta Menchú, a Maya from Guatemala, lost her father, mother and brother in the civil war. In 1983 she told her story to a writer in Paris in a week.",
+        "Rigoberta Menchú, a Maya from Guatemala, lost her father, mother and brother in the civil war. In 1982 she told her story to a writer in Paris in a week.",
         "A scholar later found that parts had not happened to her as told. She said that it was the story of all her people. Some 200,000 had died or vanished in that war."),
       card("Micaela Bastidas", "She ran a rebellion",
         "While Túpac Amaru II led his men in Peru in 1780, his wife Micaela Bastidas ran the camp, found food and guns and had spies on the roads. She wrote to him to march on Cusco at once.",
@@ -32762,7 +32762,7 @@ window.TOPICS = [
         "Muhammad Ali Jinnah was a cool lawyer in fine suits who spoke better English than Urdu. He first worked for Hindus and Muslims side by side. Later he said that they were two nations.",
         "Pakistan was made in August 1947, and up to a million people died as the land was split. He had bad lungs, and only his doctor and sister knew. He died 13 months later."),
       card("Yu Gwan-sun", "A school girl shouted for freedom",
-        "In March 1919 millions of Koreans shouted long live Korea in the streets against Japan's rule. Yu Gwan-sun, 16, took the paper home to her village and handed out flags on market day.",
+        "In March 1919 millions of Koreans shouted long live Korea in the streets against Japan's rule. Yu Gwan-sun, 16, took the declaration of freedom home to her village and handed out flags on market day.",
         "In prison she shouted it again on the first of March the next year, and others joined in. She died in her cell in September 1920, at 17. Korea calls her its big sister.")
     ] },
 
@@ -32780,7 +32780,7 @@ window.TOPICS = [
         "The army blamed him for a murder. In November 1995 he and eight others were hanged, though the whole world had asked for mercy. In 2009 the Shell firm paid the families 15.5 million dollars."),
       card("Dedan Kimathi", "He led the forest fighters of Kenya",
         "In the 1950s fighters called the Mau Mau rose against the British, who had given the best land of Kenya to white settlers. Dedan Kimathi led them from the cold forests of the Aberdare hills.",
-        "He was shot in the leg and caught in October 1956 and hanged. The British had put over 100,000 people or more in camps, and hid the papers for 50 years."),
+        "He was shot in the leg and caught in October 1956 and hanged. The British had put 100,000 people or more in camps, and hid the papers for 50 years."),
       card("Omar al-Mukhtar", "A teacher of 70 fought Italy in the desert",
         "Omar al-Mukhtar taught the Koran in Libya. For 20 years, until he was over 70, he led riders against the Italians, who had guns, gas and planes. They put 100,000 people from the east in camps.",
         "In September 1931 his horse was shot and fell on him. He was hanged in front of 20,000 people. Anthony Quinn played him in a film that Italy did not allow on its screens for almost 30 years."),
@@ -32813,7 +32813,7 @@ window.TOPICS = [
     ] },
 
   { id: "islands-and-coasts-of-the-old-pacific", title: "Old States Between Two Oceans", era: "Across the ages", theme: "Rulers",
-    intro: "A kingdom with no weapons, a city on a reef, and pots that show a journey.",
+    intro: "A kingdom with no weapons, a mouse deer that kicked a dog, and pots that show a journey.",
     cards: [
       card("Ryukyu Kingdom", "A state that lived from good manners",
         "For 450 years the kings of Okinawa got rich on trade between China, Japan and Southeast Asia. A bell of 1458 says that their ships were a bridge between nations.",
@@ -32829,7 +32829,7 @@ window.TOPICS = [
         "In a hundred years 84 languages were spoken in its streets. In 1511 Portugal took it with 18 ships. A traveller wrote then that whoever is lord of it has his hand on the throat of Venice."),
       card("Kingdom of Kandy", "It kept Europe out for 300 years",
         "High in the hills of Sri Lanka the kings of Kandy held off the Portuguese, the Dutch and then the British. There were no good roads, and it was forbidden to build any. Leeches and fever did the rest.",
-        "In 1815 its own lords turned on a cruel king and signed the land over to Britain. Every summer a tooth of the Buddha is still carried round the town on an elephant."),
+        "In 1815 its own lords turned on a cruel king and signed the land over to Britain. Every summer an elephant carries a casket with a copy of a tooth of the Buddha round the town."),
       card("Aceh Sultanate", "Four queens ruled it one after the other",
         "Aceh at the tip of Sumatra grew rich on pepper and was a great place for learning Islam. From 1641 four queens ruled in a row for almost 60 years, until a letter from Mecca said that women may not.",
         "The Dutch began a war there in 1873 that went on for over 30 years. In December 2004 the great wave killed some 170,000 people there and left a ship in the middle of the town.")
@@ -32852,7 +32852,7 @@ window.TOPICS = [
         "Each member had one vote, women too, and got back a share of what was earned. Today over a billion people belong to some sort of cooperative that works by those rules."),
       card("Swing Riots", "A captain who never lived",
         "In 1830 farm workers in the south of England were starving. New machines took the threshing work that had fed them in the winter. They broke the machines by night.",
-        "There was no such man. Nineteen were hanged and over 500 sent to Australia. But fear of more led to the reform of parliament in 1832. Farmers did not use so many machines for years after that."),
+        "They signed as Captain Swing, who never lived. Nineteen were hanged and about 500 sent to Australia. Fear of more helped to bring the reform of 1832."),
       card("Highland Clearances", "People had to go for sheep",
         "From about 1750 landlords in the Scottish Highlands found that sheep paid better than people. Tens of thousands had to leave, and some saw their roofs burned over their heads.",
         "Many sailed to Canada, Australia and America. Whole valleys are still empty. In 1886 those who were left at last won the right to stay on their land.")
@@ -32876,13 +32876,13 @@ window.TOPICS = [
       card("Atomism", "All things are bits in empty space",
         "Democritus and later Epicurus said that there is nothing but tiny bits and empty space. The soul is made of them too and falls apart when we die. So there is nothing to fear.",
         "The Roman Lucretius put it in a long poem. It was lost for 1,000 years until a book hunter, Poggio, found a copy in a German monastery in 1417. Newton and Jefferson read it."),
-      card("Eleatics", "They proved that nothing moves",
+      card("Eleatics", "They argued that nothing moves",
         "Parmenides from Elea in the south of Italy wrote a poem in which a goddess tells him that change cannot be real. What is, is. What is not cannot even be thought.",
         "It sounds mad, but to answer him the others had to work out what is, what seems and how to argue. So he pushed Plato and the atomists to their ideas.")
     ] },
 
   { id: "schools-of-asian-thought", title: "How Asia Thought About Life", era: "Across the ages", theme: "Everyday life",
-    intro: "Builders who hated war, a law with no mercy, and a slap that wakes you up.",
+    intro: "Builders who hated war, a law with no mercy, and a monk with no eyelids.",
     cards: [
       card("Mohism", "Engineers who stopped wars",
         "Around 400 BC Mozi in China said that we should love all people the same, not our own family first. His followers were builders who hurried to small states to help them hold their walls.",
@@ -32912,7 +32912,7 @@ window.TOPICS = [
         "He said that history is a fight between classes, and that the workers would win. He said once that he himself was not a Marxist. By 1980 a third of all people lived in states that used his name."),
       card("Anarchism", "A state should not be needed",
         "The French printer Pierre-Joseph Proudhon was the first to call himself an anarchist, in 1840. The word is Greek for with no ruler. He thought that free people could run things by agreement.",
-        "Some threw bombs: a tsar, a French president and an American one died between 1881 and 1901. Most did not. In Spain in 1936 they ran farms, trams and cafés for a time."),
+        "Some killed: a French president died in 1894 and an American one in 1901. Most did not. In Spain in 1936 they ran farms, trams and cafés for a time."),
       card("Romanticism", "They were tired of reason",
         "Around 1800 people in Europe had seen a revolution in the name of reason end in blood, and factories cover the fields. Poets and painters turned to storms, ruins, the night and what the heart says.",
         "Before that a mountain was an ugly thing in the way. Now people climbed it for the view. The movement woke up old folk tales and songs, and with them the wish of peoples for a state of their own."),
@@ -32959,7 +32959,7 @@ window.TOPICS = [
       card("Double-entry bookkeeping", "A friar told the world a trader's secret",
         "In 1494 Luca Pacioli, a friar who taught Leonardo da Vinci maths, printed how the traders of Venice kept their books: each sum is written twice, as what goes in must come out.",
         "Do not go to sleep, he said, until both sides are the same. Now people could see if a business gained or lost, and so big firms with many owners could grow."),
-      card("Gold standard", "A queen asked where all the gold was",
+      card("Gold standard", "A pound was worth a fixed bit of gold",
         "For most of the 1800s and up to 1914 a pound or a dollar could be changed for a fixed bit of gold. It made world trade safe and easy, but a land that ran short of gold had to cut wages.",
         "Countries that gave it up early got out of the great slump of the 1930s faster. In August 1971 President Nixon ended the last link in a speech on a Sunday night."),
       card("Marshall Plan", "Help for an enemy too",
@@ -33006,7 +33006,7 @@ window.TOPICS = [
         "After the camps of World War II people from many lands and faiths, led by Eleanor Roosevelt, wrote down what every person has a right to. Hansa Mehta of India had all men changed to all human beings.",
         "It was passed in Paris on 10 December 1948 with no vote against and eight that did not vote. It is not a law, but many laws come from it. It is in over 500 languages."),
       card("Treaty of Tlatelolco", "A continent with no atom bomb",
-        "In 1962 atomic missiles in Cuba nearly led to a war. The Mexican Alfonso García Robles got them to promise in 1967 that none of them would ever make or keep such a weapon.",
+        "In 1962 atomic missiles in Cuba nearly led to a war. The Mexican Alfonso García Robles got the states of Latin America to promise in 1967 never to make or keep such a weapon.",
         "It was the first time for any part of the world where people live. He won the Nobel Peace Prize in 1982. Africa, the South Pacific and Southeast Asia have done the same since."),
       card("Peace of Augsburg", "Whose land, his faith",
         "After 30 years of quarrel between Catholics and Lutherans the German princes agreed in 1555: each ruler picks the faith of his land, and those who do not like it may sell up and move.",
@@ -33099,7 +33099,7 @@ window.TOPICS = [
         "It ran day and night in shifts by the bell. Many of his workers were children. A court took his patent away, as the idea was not all his. He still died one of the richest men in England."),
       card("Power loom", "A clergyman who had never seen a weaver",
         "In 1784 the clergyman Edmund Cartwright was told over dinner that a machine could never weave. He had never seen anyone weave and built one that needed two strong men to run it. He went on until it worked.",
-        "In 1791 his mill in Manchester was burned down. By 1850 there were 250,000 such looms in Britain, and the hand weavers, once proud and well paid, starved. Parliament gave him 10,000 pounds."),
+        "In 1791 a mill with his looms was burned down. By 1850 there were 250,000 such looms in Britain, and the hand weavers, once proud and well paid, starved. Parliament gave him 10,000 pounds."),
       card("Puddling (metallurgy)", "Iron stirred like soup",
         "Iron from the oven broke easily. In 1784 Henry Cort let flames blow over it while a man stirred the melt with a long bar until it was tough. A ball of 40 kilos was then pulled out by hand.",
         "It was one of the hardest jobs there has been, and many men died young. But Britain now had cheap iron for rails, bridges and ships. Cort himself lost his patents and died poor."),
@@ -33135,11 +33135,11 @@ window.TOPICS = [
     ] },
 
   { id: "women-who-changed-science", title: "Women Who Changed Science", era: "1800s and 1900s", theme: "Inventions",
-    intro: "A child who studied on wallpaper, a clerk who beat leukaemia, and a woman for whom a word was made.",
+    intro: "A child who studied on wallpaper, a pickle tester who fought leukaemia, and a review with a new word.",
     cards: [
-      card("Mary Somerville", "A word was made up because of her",
+      card("Mary Somerville", "A review of her book had a new word",
         "As a girl in Scotland Mary Somerville read Euclid in bed until her parents took away her candles. She was over 50 when her book on the stars was used at Cambridge, where no woman could study.",
-        "In 1834 a review of her work needed a new word, as she was no man of science. It said: scientist. One of Oxford's first colleges for women has her name."),
+        "In 1834 a review of her book was the first to print a new word for people who study nature: scientist. One of Oxford's first colleges for women has her name."),
       card("Sofia Kovalevskaya", "Her nursery had maths on the walls",
         "There was not enough wallpaper for her nursery in Russia, so the walls were covered with old maths lectures. Women could not study there, so she married a man on paper to get abroad.",
         "In 1884 she became a professor in Stockholm, one of the first women in the world to do so. Her work on spinning tops won a great prize in Paris. She died at 41."),
@@ -33220,7 +33220,7 @@ window.TOPICS = [
         "7,000 people stood up and clapped for two minutes. He told the West about yoga and told India to help its poor. He said that he would not live to be 40, and died at 39."),
       card("Satyendra Nath Bose", "He wrote to Einstein and got an answer",
         "In 1924 a journal turned down a short paper by Satyendra Nath Bose of Dhaka. So he sent it to Albert Einstein. Einstein put it into German himself and had it printed.",
-        "It showed how light can be counted if you cannot tell one bit from another. Half of all the smallest things in the universe are now called bosons."),
+        "It showed how light can be counted if you cannot tell one bit from another. The smallest things come in two kinds, and one kind is now called bosons."),
       card("Homi J. Bhabha", "He built India's atomic science from nothing",
         "Homi Bhabha was on holiday from Cambridge in 1939 when the war began, and he had to stay in India. He got the Tata family to pay for an institute, and later the state to pay for reactors.",
         "He painted, loved Mozart and planted trees. In 1965 he said on the radio that India could build a bomb in 18 months. In January 1966 his plane flew into Mont Blanc.")
@@ -33234,10 +33234,10 @@ window.TOPICS = [
         "He said that people are good by nature: anyone who sees a child about to fall in a well will run to it. And if a king is cruel, the people may throw him out. Later emperors had that part cut."),
       card("Xunzi (philosopher)", "People are born bad, he said",
         "Others said that people are good by nature. In the 200s BC Xunzi said no: we are born greedy, and only study and good manners make us better, as a bent bit of wood must be steamed straight.",
-        "He thought that a strange star or an odd treeis nothing to fear. Two of his students helped the first emperor to power, with laws far harsher than he had wanted."),
+        "He thought that a strange star or an odd tree is nothing to fear. Two of his students helped the first emperor to power, with laws far harsher than he had wanted."),
       card("Su Shi", "He was sent away for his jokes and made a dish",
         "Su Shi wrote poems, painted, built a dam and spoke his mind. In 1079 he was nearly put to death for lines that made fun of new laws.",
-        "There he cooked cheap pork very slowly, and the dish still has his name, Dongpo. Many Chinese would choose him as the one they would like to meet."),
+        "He was sent to a poor town. There he cooked cheap pork very slowly, and the dish still has his name, Dongpo. Many Chinese would choose him as the one they would like to meet."),
       card("Wang Yangming", "He stared at bamboo for seven days",
         "As a young man Wang Yangming wanted to find the truth in things, as his books told him to. So he sat and looked at bamboo for seven days and nights until he fell ill. He learned nothing.",
         "Later he was beaten at court and sent to a wild place. One night he jumped up: the truth is in our own mind. To know and not to act is not to know, he said. He was also a general who won wars."),
@@ -33349,7 +33349,7 @@ window.TOPICS = [
         "The people there loved Euripides so much that those who could sing his songs by heart got food, and some were let go. More of his plays are left than of the other two great ones together."),
       card("Lucian", "He wrote the first trip to the Moon",
         "In the 100s Lucian, from a town on the Euphrates, wrote a tale called True Story. A storm blows a ship to the Moon, where there is a war with the king of the Sun.",
-        "The people there have eyes that they can take out and lend to others. They later live inside a whale. He made fun of writers who told lies about their travels."),
+        "The people there have eyes that they can take out and lend to others. The travellers later live inside a whale. He made fun of writers who told lies about their travels."),
       card("Juvenal", "Bread and circuses",
         "Around the year 100 the angry Roman poet Juvenal wrote that people who had once ruled the world now only wanted two things: bread and circuses. He was also the first to ask: who will guard the guards?",
         "A healthy mind in a healthy body is his too. He said that he could not stop himself: it is hard not to write satire. He moaned about noise at night, falling tiles and foreigners."),
@@ -33381,7 +33381,7 @@ window.TOPICS = [
         "Persian kings came here in summer, as it lies high and cool. Alexander's best friend died here in 324 BC, and he is said to have torn the roofs off in grief."),
       card("Sardis", "The first real coins came from here",
         "The river at Sardis in the west of Turkey washed gold down from the hills. Around 630 BC the kings of Lydia made the first coins, lumps with a lion on them.",
-        "He asked an oracle if he should fight Persia. It said that a great empire would fall. It was his own. In 1962 a huge synagogue from Roman times was found there, inside the public baths."),
+        "King Croesus asked an oracle if he should fight Persia. It said that a great empire would fall. It was his own. In 1962 a huge synagogue from Roman times was found there, inside the public baths."),
       card("Bosra", "A theatre inside a fort",
         "The Romans built a town of black stone in the south of Syria, with a theatre for 15,000. In the Middle Ages the Muslims put a castle round it against the crusaders, and so it was kept whole under the sand.",
         "A story says that a monk here, Bahira, met the boy Muhammad with a caravan and saw that he would be a prophet. The town has one of the oldest mosques. The war after 2011 damaged it.")
@@ -33463,7 +33463,7 @@ window.TOPICS = [
         "In the 1970s Rod and Susan McIntosh dug into a hill in Mali and found a town that had begun around 250 BC. Books had said that only the Arabs brought cities to this part of Africa, 1,000 years later.",
         "Around the year 800 some 10,000 people or more lived there, in groups of smiths, fishers and farmers on hills of their own. No palace has been found. They seem to have run it together."),
       card("Sijilmasa", "The last stop before the desert",
-        "Sijilmasa in Morocco lay at the edge of the Sahara. From here camels went south for two months with salt and copper and came back with gold. A traveller around 950 saw a cheque there for 42,000 gold coins.",
+        "Sijilmasa in Morocco lay at the edge of the Sahara. From here camels went south for two months with salt and copper and came back with gold. Around 950 a man from here was owed 42,000 gold coins by cheque.",
         "It was founded in 757. The mint gave coins to half the Muslim world. It was pulled down in 1818, and only a gate and mud walls are left."),
       card("Timgad", "A Roman town drawn with a ruler",
         "In the year 100 the emperor Trajan had a town built in Algeria for old soldiers, a perfect square with streets like a chess board. It had a library, a theatre and 14 baths. The sand kept it whole.",
@@ -33503,7 +33503,7 @@ window.TOPICS = [
     ] },
 
   { id: "science-that-changed-everything", title: "Science That Changed Everything", era: "1800s and 1900s", theme: "Inventions",
-    intro: "A book given to a dying man, clocks that do not agree, and gold foil that hit back.",
+    intro: "A book given to a dying man, clocks that do not agree, and a universe that grows.",
     cards: [
       card("Heliocentrism", "He saw the book on the day he died",
         "In 1543 Nicolaus Copernicus wrote that the Earth goes round the Sun. He had waited for 30 years. It is said that the first printed copy was put in his hands on the day of his death.",
@@ -33581,14 +33581,14 @@ window.TOPICS = [
         "In 1336 Gajah Mada became chief minister of Majapahit on Java. At the feast he swore not to taste palapa, perhaps a spice, until he had brought all the islands under one rule. The others laughed.",
         "In 20 years he had done much of it, from Sumatra to Bali. Indonesia sees him as the first to think of it as one land. Its first satellite was called Palapa."),
       card("Wang Anshi", "He lent grain to poor farmers",
-        "In 1069 Wang Anshi became China's chief minister. He cared so little for clothes that he forgot to wash. The state now lent grain to poor farmers in spring for less than the money lenders took.",
+        "In 1069 Wang Anshi became China's chief minister. He cared so little for his looks that he forgot to wash. The state now lent grain to poor farmers in spring for less than the money lenders took.",
         "The rich and most scholars were against him, his old friends among them. Officials forced loans on people to meet their numbers. In 1085 it was all undone."),
       card("Zhu Xi", "He sent the young back to four books",
         "In the 1100s Zhu Xi was not liked at court. He lived simply and taught that there is an order in all things, which you find by study and by watching yourself.",
         "He picked four short old books as the heart of learning. After his death every student in China had to know them, and what he wrote about them, by heart for the state exam, from 1313 until 1905."),
       card("Jianzhen", "He tried six times to get to Japan",
         "In 742 two Japanese monks asked the famous teacher Jianzhen to come and teach them. No pupil dared to go. Storms, officials and pirates stopped him five times, and he lost his sight.",
-        "In 753 he got there at last. He built a temple in Nara and is said to have taught Japan about medicine, bean curd and sugar. In 1980 it went home on a visit."),
+        "In 753 he got there at last. He built a temple in Nara and is said to have taught Japan about medicine, bean curd and sugar. In 1980 his statue went to China on a visit."),
       card("Tunku Abdul Rahman", "He shouted freedom seven times",
         "Tunku Abdul Rahman was a prince who loved fast cars and football and took 25 years to pass his law exams. He got Malays, Chinese and Indians in Malaya to work side by side in one party group.",
         "On 31 August 1957 he stood in a new stadium in Kuala Lumpur and shouted merdeka, freedom, seven times. The crowd shouted it back. Britain had let the country go with no war against it.")
@@ -33653,7 +33653,7 @@ window.TOPICS = [
         "In 1919 enemies had taken Istanbul. The writer Halide Edib spoke to a crowd of perhaps 200,000 in a black veil: peoples are our friends, governments our enemies. Britain had her sentenced to death.",
         "She fled over the hills to Atatürk and became a corporal and then a sergeant in his army. Later she fell out with him, as he let no one else have a say, and lived abroad for 14 years."),
       card("Forugh Farrokhzad", "She wrote what a woman was not to say",
-        "In Tehran in 1954 Forugh Farrokhzad, 19, printed a poem that began: I have sinned a sin full of pleasure. It was a scandal. Her husband kept their son, and she was hardly let see him.",
+        "In Tehran in 1954 Forugh Farrokhzad, 19, printed a poem that began: I have sinned a sin full of pleasure. It was a scandal. Her husband kept their son, and she was hardly allowed to see him.",
         "In 1962 she made a film of 22 minutes about people with leprosy, The House Is Black, and took a boy from there home as her son. She died in a car crash at 32. Her books were banned after 1979."),
       card("Táhirih", "You can kill me, but not the freedom of women",
         "Táhirih was a scholar and poet in Persia. She followed a new faith, that of the Báb. In 1848 she came to a meeting of men without her veil. Some were so shocked that they left the faith.",
@@ -33681,7 +33681,7 @@ window.TOPICS = [
       card("Rock-cut architecture", "Whole towns were cut into the stone",
         "In Cappadocia in Turkey the rock is so soft that you can cut it with a knife. People made houses, churches and whole towns under the ground, with stables and wine cellars.",
         "In 1963 a man knocked down a wall in his cellar and found one 85 metres deep. In China millions of people still live in cave homes in the hills of yellow earth."),
-      card("Stilt house", "They stood by the lake 6,000 years ago",
+      card("Stilt house", "They stood by the lake 7,000 years ago",
         "In the dry winter of 1854 the lake of Zürich sank and showed thousands of old posts. People had lived on stilts by the lakes of the Alps from about 5000 BC.",
         "When Spanish sailors saw a village on stilts in South America in 1499, they thought of Venice and called the land little Venice: Venezuela.")
     ] },
@@ -33719,7 +33719,7 @@ window.TOPICS = [
         "The sagas tell of men who howled, bit the edge of their shields and fought in a rage with no armour. Fire and iron could not hurt them, it was said. Afterwards they were as weak as children.",
         "The word may mean bear shirt. They may have worked themselves up, been drunk or taken a plant. On a chess piece from about 1150, found in Scotland, one is still biting his shield."),
       card("Condottieri", "They made war so that no one got hurt",
-        "In the 1300s and 1400s Italy's rich cities did not fight themselves. These men did not want to lose their costly soldiers, so they marched about a lot and took prisoners for money.",
+        "In the 1300s and 1400s Italy's rich cities did not fight themselves but hired captains with men. These did not want to lose their costly soldiers, so they marched about a lot and took prisoners for money.",
         "The English knight John Hawkwood was the best known. Two monks wished him peace, and he said: may God take away your alms, I live from war. Florence gave him a painted tomb in its cathedral."),
       card("Minutemen", "They had to be ready in a minute",
         "In Massachusetts in 1774 a quarter of the farmers in the militia had to be ready to march at a minute's notice. When riders brought the news on 19 April 1775, thousands came running with their guns.",
@@ -33802,7 +33802,7 @@ window.TOPICS = [
     ] },
 
   { id: "inventions-in-your-hand", title: "Inventions in Your Hand", era: "Modern America", theme: "Inventions",
-    intro: "A blue light nobody could make, a square from a car factory, and a battery that burned.",
+    intro: "A blue light nobody could make, a square from a car factory, and a battery that won a prize for a man of 97.",
     cards: [
       card("Lithium-ion battery", "An oil firm began it, and he finished it at 57",
         "In the oil crisis of the 1970s Stanley Whittingham at Exxon built a battery with lithium. In 1980 John Goodenough, 57, found a far better metal for it in Oxford.",
@@ -33917,7 +33917,7 @@ window.TOPICS = [
     ] },
 
   { id: "thinkers-of-the-enlightenment", title: "Thinkers of the Enlightenment", era: "Across the ages", theme: "Strange but true",
-    intro: "A hunchback who won a prize over Kant, a clock carved from wood, and a play about three rings.",
+    intro: "A silk clerk who won a prize over Kant, a clock carved from wood, and a play about three rings.",
     cards: [
       card("Moses Mendelssohn", "He beat Kant for a prize",
         "In 1743 the boy Moses, 14 and with a bent back, walked to Berlin. Jews had to use the gate for cattle. He learned German, Latin and maths by himself and worked for a silk maker.",
@@ -33951,7 +33951,7 @@ window.TOPICS = [
       card("Joseph Schumpeter", "New things must break the old",
         "Schumpeter liked to say that he had wanted to be the best economist, horseman and lover in the world, and that one of the three had not worked out. A bank that he led had failed.",
         "His best thought: capitalism lives by breaking things. The car kills the coach. He called it creative destruction. He thought that its own success would kill it in the end."),
-      card("Muhammad Yunus", "He lent 27 dollars to 42 women",
+      card("Muhammad Yunus", "He lent 27 dollars to 42 people",
         "In 1976 the professor Muhammad Yunus met women in a village in Bangladesh who made stools of bamboo and had to borrow at terrible rates. He lent 42 people 27 dollars in all, and got it back.",
         "His Grameen Bank lent small sums to millions, nearly all women. In 2006 he and the bank won the Nobel Peace Prize. Some doubt how much it helps. In 2024, after a revolt, he led his country at 84."),
       card("Amartya Sen", "No famine where there is a free press",
@@ -34035,7 +34035,7 @@ window.TOPICS = [
     intro: "A physicist who could not sleep, a film maker with no money, and a singer whom no one saw.",
     cards: [
       card("Hideki Yukawa", "His idea came in a sleepless night",
-        "In October 1934 a typhoon hit Osaka, and the shy teacher Hideki Yukawa lay awake. What holds the core of an atom together? He thought of a new kind of particle, about 200 times as heavy as an electron.",
+        "In October 1934, after a typhoon in Osaka, the shy teacher Hideki Yukawa lay awake. What holds the core of an atom together? He thought of a new kind of particle, about 200 times as heavy as an electron.",
         "His was a paper from a land that few looked at. In 1947 the particle was found in rays from space. In 1949 he was the first Japanese person to win a Nobel Prize."),
       card("Satyajit Ray", "His wife gave her jewels for a film",
         "In 1952 the Calcutta book artist Satyajit Ray began his first film with people who had never made one. He sold his books, and his wife gave her jewels. The state paid the rest.",
@@ -34058,7 +34058,7 @@ window.TOPICS = [
     intro: "A rocket man swapped for airmen, a star sum done on a ship, and maths hung up in temples.",
     cards: [
       card("Seki Takakazu", "He found what Europe found, alone",
-        "Japan was shut to the world in the 1600s. Seki Takakazu, adopted by a samurai family, kept the accounts of a lord and did maths for joy.",
+        "Japan was shut to the world in the 1600s. Seki Takakazu, adopted by a samurai family, kept the accounts of a lord. In 1683 he used a tool for equations that Europe found later.",
         "In Japan people painted hard problems on wood and hung them in temples as thanks or as a dare. Some 900 of them are left. Farmers and women made some of them too."),
       card("Umetaro Suzuki", "He found a vitamin, and no one noticed",
         "Sailors and city people in Japan fell ill with beriberi: weak legs, then a weak heart. They ate white rice. In 1910 Umetaro Suzuki found in rice bran, which was thrown away, a stuff that healed pigeons.",
@@ -34393,7 +34393,7 @@ window.TOPICS = [
         "He said that he came from both the Persians and Alexander and mixed their gods. His grave has never been found, though people have dug with powder."),
       card("Mỹ Sơn", "Holy towers that were bombed",
         "The Cham ruled the coast of Vietnam for over 1,000 years, traded and prayed to Shiva. In a green valley they built more than 70 temples of brick from the 300s on.",
-        "In August 1969 American planes bombed it for a week as fighters hid there. A French expert wrote to President Nixon, who then told them to spare it. In 1997 a Pole who had mended them died there."),
+        "In August 1969 American planes bombed it for a week as fighters hid there. A French expert wrote to President Nixon, who then told them to spare it. A Pole, Kazik, worked for years to mend them."),
       card("Wat Arun", "A temple covered in broken plates",
         "The temple of dawn in Bangkok is some 70 metres or more high and shines with flowers of broken Chinese plates and shells. The plates had come as weight in empty ships from China and were of no more use.",
         "King Taksin got there at sunrise in 1767, after the old capital had burned, and so gave it its name.")
@@ -34616,6 +34616,7 @@ const PHOTOS = {
   "Battle of Kursk": "Operation Citadel",
   "Czechoslovak Legion": "Revolt of the Czechoslovak Legion",
   "Potemkin village": "Grigory Potemkin",
+  "Old Farmer's Almanac": "Farmers' Almanac",
   "Haemophilia in European royalty": "Prince Leopold, Duke of Albany"
 };
 window.TOPICS.forEach((t) => t.cards.forEach((c) => { if (PHOTOS[c.wiki]) c.photo = PHOTOS[c.wiki]; }));

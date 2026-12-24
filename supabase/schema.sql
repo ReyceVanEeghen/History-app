@@ -18,7 +18,8 @@ grant select, insert, update, delete on public.progress to authenticated;
 -- A row can only grow so far, so nobody can use it as free storage.
 alter table public.progress drop constraint if exists progress_size;
 alter table public.progress add constraint progress_size
-  check (cardinality(saved) <= 5000 and cardinality(done) <= 5000 and pg_column_size(seen) <= 400000);
+  check (cardinality(saved) <= 5000 and cardinality(done) <= 5000 and pg_column_size(seen) <= 400000
+         and pg_column_size(saved) <= 400000 and pg_column_size(done) <= 400000);
 
 -- Each person can read and write their own row, and nobody else's.
 drop policy if exists "read own progress" on public.progress;

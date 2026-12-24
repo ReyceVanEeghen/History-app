@@ -3,6 +3,7 @@
 (() => {
   const TOPICS = window.TOPICS || [];
   const QUIZ = window.QUIZ || {};
+  const BY_ID = new Map(TOPICS.map((t) => [t.id, t]));
   const $ = (id) => document.getElementById(id);
   const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
 
@@ -11,13 +12,17 @@
     get(key, fallback) { try { const v = JSON.parse(localStorage.getItem("bs-" + key)); return v == null ? fallback : v; } catch (e) { return fallback; } },
     set(key, value) { try { localStorage.setItem("bs-" + key, JSON.stringify(value)); } catch (e) {} }
   };
+  // What is kept can be old, cut short or changed by hand, so each piece is checked before it is trusted.
+  const ids = (key) => { const v = store.get(key, []); return Array.isArray(v) ? v.filter((x) => typeof x === "string") : []; };
+  const log = (key) => { const v = store.get(key, {}), out = {}; if (v && typeof v === "object" && !Array.isArray(v)) Object.entries(v).forEach(([id, e]) => { if (e && Number.isFinite(e.n)) out[id] = { n: e.n, at: Number(e.at) || 0 }; }); return out; };
   // Topics that have been given a new name: what was saved or read under the old one carries over.
   const RENAMED = { "jack-the-ripper": "whitechapel-1888" };
   ["saved", "done", "known"].forEach((k) => { const v = store.get(k, null); if (Array.isArray(v) && v.some((id) => RENAMED[id])) store.set(k, [...new Set(v.map((id) => RENAMED[id] || id))]); });
   { const v = store.get("seen", null); if (v && typeof v === "object" && Object.keys(RENAMED).some((id) => v[id])) { Object.entries(RENAMED).forEach(([a, b]) => { if (v[a]) { v[b] = v[b] || v[a]; delete v[a]; } }); store.set("seen", v); } }
-  let prefs = store.get("prefs", null);            // { eras: [], themes: [] } or null before onboarding
-  let saved = new Set(store.get("saved", []));
-  const seen = store.get("seen", {});               // the reading log: topic id -> { n: cards read, at: when }
+  let prefs = store.get("prefs", null);
+  if (prefs && !(Array.isArray(prefs.eras) && Array.isArray(prefs.themes))) prefs = null; // { eras: [], themes: [] } or null before onboarding
+  let saved = new Set(ids("saved"));
+  const seen = log("seen");               // the reading log: topic id -> { n: cards read, at: when }
 
   const APP = window.APP_NAME || "History Lane";
   document.title = APP;
@@ -54,13 +59,13 @@
 
   // The days the app was opened, newest last, for the week row on the You page.
   const dayKey = (d) => d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
-  const days = new Set(store.get("days", []));
+  const days = new Set(ids("days").filter((d) => /^\d{4}-\d\d-\d\d$/.test(d)));
   days.add(dayKey(new Date()));
   store.set("days", [...days].sort().slice(-60));
   const streak = () => { let run = 0; const back = new Date(); while (days.has(dayKey(back))) { run++; back.setDate(back.getDate() - 1); } return run; };
 
   // Topics added since this browser last opened the app. They go to the front of the feed and the greeting mentions them.
-  const known = store.get("known", null);
+  const known = store.get("known", null) ? ids("known") : null;
   const fresh = known ? TOPICS.filter((t) => !known.includes(t.id)) : [];
   const isFresh = new Set(fresh.map((t) => t.id));
   store.set("known", TOPICS.map((t) => t.id));
@@ -168,6 +173,7 @@
     node.querySelectorAll("[hidden]").forEach((n) => (n.hidden = false));
     $("greet-note").hidden = !note;
     node.removeAttribute("aria-hidden");
+    node.setAttribute("role", "dialog"); node.setAttribute("aria-modal", "true"); node.setAttribute("aria-labelledby", "greet-title");
     const under = [$("feed"), $("tabs")]; under.forEach((n) => (n.inert = true));
     themeColor("#5A1414");
     let startY = null, dy = 0, gone = false;
@@ -315,7 +321,7 @@
   let maker = null, onStage = null;
   function raise(place) {
     if (!place || !place.classList.contains("waiting")) return place;
-    const t = TOPICS.find((x) => x.id === place.dataset.id), s = topicSection(t);
+    const t = BY_ID.get(place.dataset.id), s = topicSection(t);
     if (maker) maker.unobserve(place);
     place.replaceWith(s); watcher.observe(s); arrival.observe(s); onStage.observe(s);
     return s;
@@ -540,7 +546,7 @@
   // ---------- badges ----------
   // A badge is earned by finishing every topic in an era, or every topic of one kind of story. Reading one topic
   // to its last card counts towards its badges; it does not earn one by itself. Kept in this browser, like saved topics.
-  const done = new Set(store.get("done", []));
+  const done = new Set(ids("done"));
   const COLLECTIONS = [...uniq("era").map((name) => ({ key: "era", name })), ...uniq("theme").map((name) => ({ key: "theme", name }))]
     .map((c) => ({ key: c.key, name: c.name, topics: TOPICS.filter((t) => t[c.key] === c.name) })).filter((c) => c.topics.length > 1);
   const have = (c) => c.topics.filter((t) => done.has(t.id)).length;
@@ -674,6 +680,12 @@
     readerGo({ title, url, label });
   }
   function closeReader() { if (reader.close) reader.close(); else reader.removeAttribute("open"); frame.removeAttribute("srcdoc"); frame.removeAttribute("src"); trail = []; }
+  // Wikipedia is trusted, but the page is still somebody else's: anything that could run, send or load a page is taken out.
+  function clean(doc) {
+    doc.querySelectorAll("script, base, iframe, frame, object, embed, form, input, button, meta[http-equiv]").forEach((n) => n.remove());
+    doc.querySelectorAll("*").forEach((n) => [...n.attributes].forEach((a) => { if (/^on/i.test(a.name) || (/^(href|src|xlink:href|action|formaction)$/i.test(a.name) && /^\s*(javascript|vbscript|data:text)/i.test(a.value))) n.removeAttribute(a.name); }));
+  }
+  const decoded = (x) => { try { return decodeURIComponent(x); } catch (e) { return x; } };
   async function readerGo(item, back) {
     if (!back) trail.push(item);
     $("reader-back").hidden = trail.length < 2;
@@ -688,7 +700,7 @@
       if (!res.ok) throw new Error("HTTP " + res.status);
       const doc = new DOMParser().parseFromString(await res.text(), "text/html");
       if (trail[trail.length - 1] !== item) return; // moved on while it was loading
-      doc.querySelectorAll("script, base").forEach((n) => n.remove());
+      clean(doc);
       doc.querySelectorAll("img").forEach((n) => n.setAttribute("loading", "lazy"));
       const base = doc.createElement("base"); base.setAttribute("href", "https://en.wikipedia.org/wiki/"); doc.head.prepend(base);
       const style = doc.createElement("style"); style.textContent = READER_CSS; doc.head.append(style);
@@ -700,13 +712,13 @@
         inside.addEventListener("click", (e) => {
           const a = e.target.closest ? e.target.closest("a[href]") : null; if (!a) return;
           e.preventDefault();
-          const jump = (id) => { const n = id && inside.getElementById(decodeURIComponent(id)); if (n) n.scrollIntoView(); };
+          const jump = (id) => { const n = id && inside.getElementById(decoded(id)); if (n) n.scrollIntoView(); };
           const raw = a.getAttribute("href") || "";
           if (raw.startsWith("#")) return jump(raw.slice(1));
           let u; try { u = new URL(a.href); } catch (err) { return; }
           if (u.hostname === "en.wikipedia.org") {
             const m = u.pathname.match(/^\/wiki\/([^:]+)$/); if (!m) return; // pictures and help pages stay shut
-            const next = decodeURIComponent(m[1]).replace(/_/g, " ");
+            const next = decoded(m[1]).replace(/_/g, " ");
             if (next === item.title.replace(/_/g, " ") && u.hash) return jump(u.hash.slice(1));
             readerGo({ title: next });
           } else if (/^https?:$/.test(u.protocol)) window.open(u.href, "_blank", "noopener");
@@ -728,7 +740,7 @@
   // Inside the phone app this is a real notification, repeated every day at the chosen time. A web page cannot
   // schedule one without a server, so in a browser the reminder is a repeating event with an alert in the phone's own calendar.
   const notifier = () => window.Capacitor && window.Capacitor.Plugins && window.Capacitor.Plugins.LocalNotifications;
-  let reminder = store.get("reminder", null); // { time: "09:00", how: "app" or "calendar" }
+  let reminder = store.get("reminder", null); if (reminder && !/^\d\d:\d\d$/.test(reminder.time)) reminder = null; // { time: "09:00", how: "app" or "calendar" }
   function paintReminder() {
     const app = !!notifier();
     $("reminder-time").value = (reminder && reminder.time) || "09:00";
@@ -819,6 +831,17 @@
     });
     return found.sort((x, y) => y[0] - x[0] || x[1] - y[1]).map((x) => x[2]);
   }
+  // A long list is laid out a page at a time as you scroll, so typing stays quick with the whole library in it.
+  const PAGE = 40;
+  let rest = [], nearEnd = null;
+  function listMore(hits) {
+    const list = $("explore-list");
+    if (hits) { rest = hits; list.replaceChildren(); }
+    const page = rest.slice(0, PAGE); rest = rest.slice(PAGE);
+    list.append(...page.map((t) => row(t)));
+    if (!nearEnd) nearEnd = new IntersectionObserver((entries) => { if (entries.some((e) => e.isIntersecting) && rest.length) listMore(); }, { root: $("explore"), rootMargin: "1200px 0px" });
+    nearEnd.disconnect(); if (rest.length) nearEnd.observe(list.lastElementChild);
+  }
   function renderExplore() {
     const chips = $("era-chips");
     const inOrder = (window.ERA_GROUPS || []).flatMap((g) => g.eras).filter((e) => TOPICS.some((t) => t.era === e));
@@ -830,7 +853,7 @@
     [...chips.children].forEach((c) => c.setAttribute("aria-pressed", String(c.dataset.era === eraFilter)));
     const chosen = [...chips.children].find((c) => c.dataset.era === eraFilter); if (chosen) chips.scrollLeft = Math.max(0, chosen.offsetLeft - 20);
     const q = $("search").value, every = search(q), hits = every.filter((t) => !eraFilter || t.era === eraFilter);
-    $("explore-list").replaceChildren(...hits.map((t) => row(t)));
+    listMore(hits);
     $("explore-count").textContent = hits.length ? hits.length + (hits.length === 1 ? " topic" : " topics") : "";
     $("explore-empty").hidden = hits.length > 0;
     const elsewhere = !hits.length && eraFilter ? every.length : 0; // the words match, but not in the era that is chosen
