@@ -7,6 +7,7 @@ They drive a real Chrome against the files in this repo. Photographs are stand-i
     npm i axe-core                  # only for accessibility.py
     python3 serve.py &              # the app on port 8765 with the live site's security headers
     python3 screens.py              # every screen, saving, sharing, offline, dead links (about 5 minutes)
+    python3 flow.py                 # first open to finished profile, at three sizes, and the reminder step in the phone app
     python3 search_related.py       # search with misspellings, other names and dates; the next-topic link
     python3 security.py             # damaged saved data, a hostile article in the reader, speed
     python3 accessibility.py        # axe on every screen, sideways scrolling at nine widths

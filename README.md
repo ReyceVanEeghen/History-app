@@ -13,7 +13,7 @@ The name lives in `topics.js` (`APP_NAME`), the `<title>` of `index.html` and `m
 - `tools/check.mjs`: run `node tools/check.mjs` after any change to the content. It fails on duplicates, missing quiz questions, missing or unlicensed photographs and text that is too long.
 - `app.js`: the app logic.
 - `config.js`: account keys, the links used when sharing, and the contact address for the legal pages.
-- `privacy.html`, `terms.html`: the privacy policy and terms, linked from the You page.
+- `privacy.html`, `terms.html`: the privacy policy and terms, linked from the profile page.
 - `sw.js`: the offline copy. Keeps the app, and the cards and photographs already seen, so it opens without a connection.
 
 ## Where the photos and text come from
@@ -48,10 +48,11 @@ To turn them on:
 2. In the SQL editor, run `supabase/schema.sql`. It creates one table, `progress`, where each person can only read and write their own row.
 3. In Authentication > Sign In / Providers > Email, turn off "Confirm email". People then sign up and sign in with an email and password and no email is sent.
 4. In Project Settings > API, copy the project URL and the `anon` (publishable) key into `config.js`. Never use the `service_role` key.
+5. In `vercel.json`, add the project URL to `connect-src` in the Content-Security-Policy line. Until it is there the browser blocks every sign-in on the live site.
 
-With accounts on, tapping Save while signed out opens the account sheet (create an account, or sign in). After signing in, saved topics, badges and the reading log are combined with the account's copy and kept in step from then on.
+With accounts on, tapping Save while signed out opens the account sheet (create an account, or sign in). After signing in, the profile, interests, saved topics, badges and reading log are combined with the account's copy and kept in step from then on.
 
-People can delete their account from the You page; that calls the `delete_my_account` function in `supabase/schema.sql`.
+People can delete their account from their profile; that calls the `delete_my_account` function in `supabase/schema.sql`.
 
 "Forgot your password?" is built but hidden, because it has to send an email. To show it:
 
@@ -80,7 +81,7 @@ Run `npm run sync` in `native/` after any change to the app's files. The bundle 
 
 ## Subscription
 
-Off until `revenueCatKey` is set in `config.js`, and it only ever runs inside the phone app. With it on, today's topic is whole for everyone; every other topic shows its first card and then a card offering the subscription. The sheet takes its price, period and any free trial from the store, never from this code. Restore purchases is on the sheet and on the You page.
+Off until `revenueCatKey` is set in `config.js`, and it only ever runs inside the phone app. With it on, today's topic is whole for everyone; every other topic shows its first card and then a card offering the subscription. The sheet takes its price, period and any free trial from the store, never from this code. Restore purchases is on the sheet and on your profile.
 
 To switch it on:
 

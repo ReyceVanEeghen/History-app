@@ -14,7 +14,8 @@ with sync_playwright() as p:
         def run(n):
             pg.wait_for_timeout(900);pg.evaluate(A);r=pg.evaluate("axe.run(document,{runOnly:['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa','best-practice']})")
             print(w,n,"passes",len(r["passes"]),"violations",[(v["id"],v["impact"],len(v["nodes"]),v["nodes"][0]["html"][:130],(v["nodes"][0].get("failureSummary")or"")[-160:]) for v in r["violations"]])
-        pg.goto(U);pg.wait_for_timeout(2500);run("welcome");pg.click("#welcome-go");run("pick")
+        pg.goto(U);pg.wait_for_timeout(2500);run("welcome");pg.click("#welcome-go");run("pick");pg.click("#onboard-next");run("kinds");pg.click("#onboard-next");run("ready");pg.click("#onboard-next")
+        pg.evaluate("location.hash='#you'");run("no profile");pg.click("#me-edit");run("make profile");pg.fill("#profile-name","Reyce");pg.locator(".face-pick").nth(3).click();pg.click("#profile-go");pg.wait_for_timeout(1500);run("welcome moment");pg.click("#award-see");run("profile");pg.click("#erase");run("erase");pg.click("#erase-cancel")
         pg.evaluate("localStorage.setItem('bs-prefs','{\"eras\":[],\"themes\":[]}')");pg.goto(U);pg.wait_for_timeout(3500);run("cover")
         pg.keyboard.press("ArrowRight");run("card")
         for i in range(6):pg.keyboard.press("ArrowRight");pg.wait_for_timeout(500)

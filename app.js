@@ -25,6 +25,11 @@
   let saved = new Set(ids("saved"));
   const seen = log("seen");               // the reading log: topic id -> { n: cards read, at: when }
 
+  // The person's own profile: a name, and one of the pictures in FACES. Null until they make one.
+  const cleanName = (x) => String(x || "").replace(/[\u0000-\u001f\u007f\u200b-\u200f\u2028-\u202e]/g, "").replace(/\s+/g, " ").trim().slice(0, 24).trim();
+  const cleanProfile = (v) => { const name = v && typeof v === "object" ? cleanName(typeof v.name === "string" ? v.name : "") : ""; return name ? { name, pic: typeof v.pic === "string" ? v.pic : "" } : null; };
+  let profile = cleanProfile(store.get("profile", null));
+
   const APP = window.APP_NAME || "History Lane";
   document.title = APP;
   // A link from one of our emails carries a short-lived key after the #. Take it out of the address before anything else looks.
@@ -59,10 +64,12 @@
     return out;
   }
 
-  // The days the app was opened, newest last, for the week row on the You page.
+  // The days the app was opened, newest last, for the week row on the profile page.
   const dayKey = (d) => d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
   const days = new Set(ids("days").filter((d) => /^\d{4}-\d\d-\d\d$/.test(d)));
   days.add(dayKey(new Date()));
+  // the first day of all is kept apart, because only the last 60 days are
+  if (!/^\d{4}-\d\d-\d\d$/.test(store.get("first", ""))) store.set("first", [...days].sort()[0]);
   store.set("days", [...days].sort().slice(-60));
   const streak = () => { let run = 0; const back = new Date(); while (days.has(dayKey(back))) { run++; back.setDate(back.getDate() - 1); } return run; };
 
@@ -164,7 +171,7 @@
   // The greeting: says hello, says what is new, and waits for a swipe up (or a tap, a scroll or a key).
   function greeting(node, skipIntro) {
     const hour = new Date().getHours(), run = streak();
-    $("greet-title").textContent = hour < 5 ? "Welcome back." : hour < 12 ? "Good morning." : hour < 18 ? "Good afternoon." : "Good evening.";
+    $("greet-title").textContent = (hour < 5 ? "Welcome back" : hour < 12 ? "Good morning" : hour < 18 ? "Good afternoon" : "Good evening") + (profile ? ", " + profile.name : "") + ".";
     $("greet-line").textContent = !daily ? "History is waiting. Swipe to start learning."
       : readToday() ? "You have read today's topic. A new one arrives tomorrow."
       : "Today: " + daily.title + ".";
@@ -232,17 +239,56 @@
   const wikiOf = (card) => (typeof card === "string" ? card : card.wiki);
   const picOf = (card) => (typeof card === "object" && card.photo) || wikiOf(card); // the article the picture comes from
   const uniq = (key) => [...new Set(TOPICS.map((t) => t[key]))];
-  let step = 0, picks = { eras: new Set(), themes: new Set() };
+  // The photograph on each choice: [the article it comes from, and which part of it to show, in percent].
+  const LOOKS = {
+    "The first civilisations": ["Lamassu", 50, 40], "Ancient Egypt": ["Great Sphinx of Giza", 50, 40], "Ancient Greece": ["Alexander the Great", 50, 18],
+    "Ancient Rome": ["Colosseum", 50, 45], "Imperial China": ["Terracotta Army", 50, 40], "The ancient Americas": ["Machu Picchu", 50, 40],
+    "The Vikings": ["Oseberg Ship", 50, 40], "The Crusades": ["Krak des Chevaliers", 50, 40], "The Middle Ages": ["Bayeux Tapestry", 50, 40],
+    "The Mongol Empire": ["Genghis Khan", 50, 42], "Samurai Japan": ["Himeji Castle", 50, 40], "Empires of the East": ["Angkor Wat", 50, 45],
+    "African kingdoms": ["Mansa Musa", 50, 10], "The Renaissance": ["Mona Lisa", 50, 20], "The age of exploration": ["Fram (ship)", 50, 50],
+    "The age of pirates": ["Blackbeard", 50, 3], "Revolutionary America": ["Boston Tea Party", 50, 50], "The age of Napoleon": ["Napoleon", 50, 14],
+    "The Victorian age": ["Queen Victoria", 50, 15], "The American Civil War": ["Abraham Lincoln", 50, 20], "The Wild West": ["Sitting Bull", 50, 28],
+    "1800s and 1900s": ["Eiffel Tower", 50, 60], "World War I": ["Mark I tank", 50, 50], "Modern America": ["Empire State Building", 50, 30],
+    "World War II": ["Japanese battleship Yamato", 50, 50], "The Cold War": ["Berlin Wall", 50, 50], "The Space Race": ["Buzz Aldrin", 50, 25],
+    "Across the ages": ["Stonehenge", 50, 60],
+    "Strange but true": ["Mechanical Turk", 50, 30], "Lost places": ["Pompeii", 50, 45], "Heists and cons": ["Victor Lustig", 30, 30],
+    "Last of their kind": ["Great auk", 50, 20], "Inventions": ["Wright Flyer", 50, 50], "Conquerors": ["Suleiman the Magnificent", 50, 25],
+    "Great wars": ["Christmas truce", 50, 40], "Animals": ["Wojtek (bear)", 50, 25], "Gone wrong": ["Hindenburg disaster", 50, 35],
+    "Lost relics": ["Mask of Tutankhamun", 50, 30], "Medicine": ["Plague doctor", 50, 3], "Mysteries": ["Voynich manuscript", 50, 40],
+    "Horrors": ["Malleus Maleficarum", 50, 30], "Disasters": ["1883 eruption of Krakatoa", 50, 40], "Shipwrecks": ["Vasa (ship)", 50, 45],
+    "Rulers": ["Elizabeth I", 50, 8], "Everyday life": ["Turnspit dog", 50, 50], "Explorers": ["Roald Amundsen", 50, 20],
+    "Spies": ["Mata Hari", 50, 20], "Heroes": ["Harriet Tubman", 50, 20]
+  };
+  let step = 0, editing = false, picks = { eras: new Set(), themes: new Set() };
+  // First time: eras, kinds of story, then a look at the feed that makes. Later, from the profile: the two questions only.
   function showOnboard() {
-    step = 0; picks = { eras: new Set(prefs ? prefs.eras : []), themes: new Set(prefs ? prefs.themes : []) };
+    editing = !!prefs; step = 0; picks = { eras: new Set(prefs ? prefs.eras : []), themes: new Set(prefs ? prefs.themes : []) };
     renderStep(); show("onboard");
   }
+  function choice(name, set) {
+    const b = el("button", "choice"), look = LOOKS[name], row = look && photoRow(look[0]); b.type = "button";
+    if (row) { const img = el("img"); img.alt = ""; img.loading = "lazy"; img.style.objectPosition = look[1] + "% " + look[2] + "%"; img.onerror = () => img.remove(); img.src = row.sm; b.append(img); }
+    const tick = document.createElementNS(NS, "svg"), p = document.createElementNS(NS, "path"); tick.setAttribute("viewBox", "0 0 16 16"); tick.setAttribute("aria-hidden", "true"); p.setAttribute("d", "M3 8.5l3.2 3.2L13 4.8"); tick.append(p);
+    b.append(el("span", "", name), tick);
+    b.setAttribute("aria-pressed", String(set.has(name)));
+    b.onclick = () => {
+      set.has(name) ? set.delete(name) : set.add(name); b.setAttribute("aria-pressed", String(set.has(name))); paintNext(); buzz();
+      if (moves()) gsap.fromTo(b, { scale: 0.96 }, { scale: 1, duration: 0.3, ease: "expo.out", clearProps: "transform" });
+    };
+    return b;
+  }
+  function paintNext() {
+    const n = (step === 0 ? picks.eras : picks.themes).size;
+    $("onboard-next").textContent = step === 2 ? "Start reading" : (step === 1 && editing ? "Save" : "Next") + (n ? " (" + n + " chosen)" : "");
+  }
   function renderStep() {
+    if (step === 2) return renderReady();
     const eras = step === 0, set = eras ? picks.eras : picks.themes;
-    $("onboard-count").textContent = "Step " + (step + 1) + " of 2";
+    $("onboard-count").textContent = "Step " + (step + 1) + " of " + (editing ? 2 : 3);
     $("onboard-title").textContent = eras ? "Which eras pull you in?" : "And what kind of story?";
-    $("onboard-lede").textContent = eras ? "Pick any that interest you. Your feed starts with these." : "Pick any. You can change these later from the You tab.";
-    $("onboard-next").textContent = eras ? "Next" : "Start scrolling";
+    $("onboard-lede").textContent = eras ? "Pick any that interest you. Your feed starts with these." : editing ? "Pick any that interest you." : "Pick any. You can change these later from your profile.";
+    $("onboard-skip").hidden = false; $("onboard-skip").textContent = editing ? "Show me everything" : "Skip, show me everything";
+    paintNext();
     const box = $("choices"); box.replaceChildren();
     box.className = eras ? "groups" : "choices";
     // eras are shown in a few named groups so a long list is easy to scan; themes are one short list
@@ -252,32 +298,44 @@
       (window.ERA_GROUPS || []).forEach((g) => { const names = g.eras.filter((e) => left.delete(e)); if (names.length) groups.push({ name: g.name, names }); });
       if (left.size) groups.push({ name: "More", names: [...left] });
     } else groups.push({ name: "", names: all });
-    groups.forEach((g) => { const into = eras ? el("div", "choices") : box;
-    if (eras) { const wrap = el("section", "group"); wrap.append(el("h2", "group-name", g.name), into); box.append(wrap); }
-    g.names.forEach((name) => {
-      const b = el("button", "choice", name); b.type = "button";
-      b.setAttribute("aria-pressed", String(set.has(name)));
-      b.onclick = () => {
-        set.has(name) ? set.delete(name) : set.add(name); b.setAttribute("aria-pressed", String(set.has(name)));
-        if (moves()) gsap.fromTo(b, { scale: 0.95 }, { scale: 1, duration: 0.3, ease: "expo.out", clearProps: "transform" });
-      };
-      into.append(b);
-    }); });
+    groups.forEach((g) => {
+      const into = eras ? el("div", "choices") : box;
+      if (eras) { const wrap = el("section", "group"); wrap.append(el("h2", "group-name", g.name), into); box.append(wrap); }
+      g.names.forEach((name) => into.append(choice(name, set)));
+    });
     if (moves()) gsap.fromTo(box.children, { autoAlpha: 0, y: 8 }, { autoAlpha: 1, y: 0, duration: 0.4, ease: "expo.out", stagger: 0.02, clearProps: "all" });
   }
-  function finishOnboard(skip) {
+  // The last step of the first run: what those answers opened up, with the first three topics to tap straight into.
+  function renderReady() {
+    const mine = [...picks.eras, ...picks.themes], n = TOPICS.filter((t) => picks.eras.has(t.era) || picks.themes.has(t.theme)).length;
+    $("onboard-count").textContent = "Step 3 of 3";
+    $("onboard-title").textContent = "Your feed is ready.";
+    $("onboard-lede").textContent = mine.length ? n.toLocaleString("en") + (n === 1 ? " topic matches" : " topics match") + " what you picked, and they come first. It opens with these." : "You left everything open, so all " + TOPICS.length.toLocaleString("en") + " topics are in it. It opens with these.";
+    $("onboard-skip").hidden = true; paintNext();
+    const box = $("choices"), list = el("ul", "rows"); box.className = "ready"; box.replaceChildren(list);
+    list.append(...ordered().slice(0, 3).map((t) => row(t, t === daily ? "Today\u2019s topic, the same for everyone." : "")));
+    if (moves()) gsap.fromTo(list.children, { autoAlpha: 0, y: 14 }, { autoAlpha: 1, y: 0, duration: 0.6, ease: "expo.out", stagger: 0.08, clearProps: "all" });
+  }
+  function keepPrefs(skip) {
     prefs = skip ? { eras: [], themes: [] } : { eras: [...picks.eras], themes: [...picks.themes] };
-    store.set("prefs", prefs); built = false;
+    store.set("prefs", prefs); built = false; changed();
+  }
+  function finishOnboard() {
     // a shared link to one topic still opens that topic after the first-run questions
+    if (editing) { route(); return toast(prefs.eras.length + prefs.themes.length ? "Saved. Your feed starts with these now." : "Saved. Your feed shows everything."); }
     location.hash = "#feed"; route();
   }
-  const toStep = (n) => { step = n; renderStep(); $("onboard").scrollTop = 0; $("onboard-title").focus(); };
-  $("onboard-next").onclick = () => (step === 0 ? toStep(1) : finishOnboard(false));
-  $("onboard-back").onclick = () => { if (step === 1) toStep(0); else if (prefs) route(); else show("welcome"); };
-  $("onboard-skip").onclick = () => finishOnboard(true);
+  const toStep = (n) => { step = n; renderStep(); $("onboard").scrollTop = 0; $("onboard-title").focus({ preventScroll: true }); };
+  $("onboard-next").onclick = () => {
+    if (step === 0) return toStep(1);
+    if (step === 1) { keepPrefs(false); if (!editing) return toStep(2); }
+    finishOnboard();
+  };
+  $("onboard-back").onclick = () => { if (step) toStep(step - 1); else if (editing) route(); else show("welcome"); };
+  $("onboard-skip").onclick = () => { keepPrefs(true); finishOnboard(); };
   $("welcome-go").onclick = () => { showOnboard(); $("onboard-title").focus(); };
-  $("welcome-skip").onclick = () => finishOnboard(true);
-  $("reset").onclick = () => { showOnboard(); $("onboard-title").focus(); };
+  $("welcome-skip").onclick = () => { keepPrefs(true); editing = false; finishOnboard(); };
+  $("reset").onclick = () => { showOnboard(); $("onboard").scrollTop = 0; $("onboard-title").focus(); };
 
   // ---------- feed ----------
   // Topics matching the chosen eras and themes come first; everything else follows.
@@ -445,7 +503,7 @@
     const toggleSave = () => {
       saved.has(t.id) ? saved.delete(t.id) : saved.add(t.id); store.set("saved", [...saved]); changed();
       const on = saved.has(t.id);
-      if (on) buzz();
+      if (on) { buzz(); setTimeout(offerProfile, 900); }
       if (!moves()) return paintSave();
       // the old label blurs out, the new one blurs in, and the button pulses once to confirm
       gsap.timeline()
@@ -472,6 +530,7 @@
       ready(i);
       const read = Math.min(i, shown);
       if (read > 0 && !(seen[t.id] && seen[t.id].n >= read)) { seen[t.id] = { n: read, at: Date.now() }; store.set("seen", seen); changed(); }
+      if (i === 3 && !saved.size && !store.get("tip-save", false)) { store.set("tip-save", true); toast("Worth keeping? Tap Save and this topic goes on your profile."); }
       if (t === daily && i === t.cards.length) markRead();
       if (!locked && !ask && i === t.cards.length) complete(t);
       else if (pendingAward && pendingAward.t === t) celebrate();
@@ -604,26 +663,37 @@
   }
   function celebrate() {
     clearTimeout(awardTimer);
-    const a = pendingAward, node = $("award"); if (!a) return; pendingAward = null;
-    const art = $("award-art"); art.replaceChildren();
-    const first = a.won[0], rest = a.won.slice(1), parts = badgeArt(art, first, true), earned = COLLECTIONS.filter(whole).length;
-    $("award-line").textContent = "You finished all " + first.topics.length + " topics in " + first.name + " and earned its badge.";
-    $("award-extra").textContent = rest.length ? "That also earns the " + listOf(rest.map((c) => c.name)) + (rest.length > 1 ? " badges." : " badge.")
-      : earned + " of " + COLLECTIONS.length + " badges earned.";
-    const under = ["feed", "explore", "you", "tabs"].map($); under.forEach((n) => (n.inert = true));
-    node.hidden = false; themeColor("#5A1414");
+    const a = pendingAward; if (!a) return;
+    if (!$("award").hidden || document.querySelector("dialog[open]")) { awardTimer = setTimeout(celebrate, 1500); return; } // one thing at a time
+    pendingAward = null;
+    const first = a.won[0], rest = a.won.slice(1), earned = COLLECTIONS.filter(whole).length;
     buzz(true);
-    const close = (toBadges) => {
+    crestMoment({
+      draw: (art) => badgeArt(art, first, true), title: "Congratulations.",
+      line: "You finished all " + first.topics.length + " topics in " + first.name + " and earned its badge.",
+      extra: rest.length ? "That also earns the " + listOf(rest.map((c) => c.name)) + (rest.length > 1 ? " badges." : " badge.") : earned + " of " + COLLECTIONS.length + " badges earned.",
+      yes: "See all your badges", onYes: () => { location.hash = "#you"; show("you"); renderYou(); $("badges-block").scrollIntoView(); }
+    });
+  }
+  // A full screen in the crest's colours for something worth stopping at: a badge earned, or a profile made.
+  function crestMoment(m) {
+    const node = $("award"), art = $("award-art"); art.replaceChildren();
+    const parts = m.draw(art);
+    $("award-title").textContent = m.title; $("award-line").textContent = m.line; $("award-extra").textContent = m.extra || ""; $("award-extra").hidden = !m.extra;
+    $("award-see").textContent = m.yes;
+    const under = ["feed", "explore", "you", "tabs"].map($); under.forEach((n) => (n.inert = true));
+    node.hidden = false; node.scrollTop = 0; themeColor("#5A1414");
+    const close = (yes) => {
       node.hidden = true; under.forEach((n) => (n.inert = false)); removeEventListener("keydown", onKey);
       themeColor(current === "feed" ? "#1B1814" : "#F3EEE6");
-      if (toBadges) { location.hash = "#you"; show("you"); renderYou(); $("badges-block").scrollIntoView(); }
+      if (yes) m.onYes();
     };
     const onKey = (e) => { if (e.key === "Escape") close(false); };
     addEventListener("keydown", onKey);
     $("award-see").onclick = () => close(true); $("award-close").onclick = () => close(false);
     $("award-see").focus({ preventScroll: true });
     if (!moves()) return;
-    const lines = node.querySelectorAll(".greet > *, .onboard-actions > *");
+    const lines = [...node.querySelectorAll(".greet > *, .onboard-actions > *")].filter((n) => !n.hidden);
     gsap.set(parts.stems, { strokeDasharray: 1, strokeDashoffset: 1 });
     gsap.timeline({ defaults: { ease: "expo.out" } })
       .fromTo(node, { autoAlpha: 0 }, { autoAlpha: 1, duration: 0.25, ease: "power1.out", clearProps: "opacity,visibility" }, 0)
@@ -753,6 +823,107 @@
   $("reader-back").onclick = () => { if (trail.length > 1) { trail.pop(); readerGo(trail[trail.length - 1], true); } };
   reader.addEventListener("click", (e) => { if (e.target === reader) closeReader(); });
   reader.addEventListener("close", () => { frame.removeAttribute("srcdoc"); frame.removeAttribute("src"); trail = []; });
+
+  // ---------- profile ----------
+  // A name and a picture, kept on this phone (and with the account, once accounts are on). The pictures are portraits
+  // that already appear in the library, all in the public domain: [article, which part to show in percent, zoom, name].
+  const FACES = [
+    ["Mask of Tutankhamun", 50, 28, 1.5, "Tutankhamun"], ["Cleopatra", 50, 35, 1.2, "Cleopatra"], ["Joan of Arc", 55, 0, 1.9, "Joan of Arc"], ["Mansa Musa", 45, 12, 1.7, "Mansa Musa"], ["Genghis Khan", 50, 45, 1.4, "Genghis Khan"],
+    ["Leonardo da Vinci", 50, 0, 1, "Leonardo da Vinci"], ["Girl with a Pearl Earring", 50, 35, 1.3, "Girl with a Pearl Earring"], ["Elizabeth I", 50, 8, 2.2, "Elizabeth I"], ["Oda Nobunaga", 50, 10, 2.1, "Oda Nobunaga"], ["Napoleon", 50, 12, 3, "Napoleon"],
+    ["Harriet Tubman", 55, 8, 2, "Harriet Tubman"], ["Sitting Bull", 50, 32, 1.9, "Sitting Bull"], ["Marie Curie", 50, 20, 1.6, "Marie Curie"], ["Wojtek (bear)", 100, 45, 1.8, "Wojtek the bear"]
+  ];
+  const initials = (name) => { const w = cleanName(name).split(" ").filter(Boolean).map((x) => [...x][0]); return (w.length > 1 ? w[0] + w[w.length - 1] : w[0] || "").toUpperCase(); };
+  // The round picture. The initials sit underneath, so a photograph that cannot load never leaves a hole.
+  function face(who) {
+    const box = el("span", "face"), f = FACES.find((x) => x[0] === who.pic), src = f && photoRow(f[0]);
+    box.append(el("b", "", initials(who.name)));
+    if (src) {
+      const img = el("img"), at = f[1] + "% " + f[2] + "%"; img.alt = ""; img.style.objectPosition = img.style.transformOrigin = at; img.style.transform = "scale(" + f[3] + ")";
+      img.onerror = () => img.remove(); img.src = f[3] > 1.5 ? src.src : src.sm; box.append(img);
+    }
+    return box;
+  }
+  // The picture inside the wreath
+  function crestFace(box, who) {
+    const svg = document.createElementNS(NS, "svg"); svg.setAttribute("aria-hidden", "true"); box.replaceChildren(svg);
+    const parts = buildEmblem(svg, ""), photo = el("span", "badge-photo"); photo.append(face(who)); box.append(photo); parts.photo = photo; return parts;
+  }
+  const mySheet = $("profile"), makeForm = $("profile-form"), remindForm = $("remind-form"), eraseForm = $("erase-form");
+  let draftPic = "", firstTime = false;
+  const openMine = (which) => {
+    [makeForm, remindForm, eraseForm].forEach((f) => (f.hidden = f !== which)); mySheet.setAttribute("aria-labelledby", which.querySelector("h2").id);
+    $("toast").hidden = true;
+    if (!mySheet.open) { if (mySheet.showModal) mySheet.showModal(); else mySheet.setAttribute("open", ""); }
+    mySheet.scrollTop = 0; which.querySelector("h2").focus({ preventScroll: true });
+  };
+  const closeMine = () => { if (mySheet.close) mySheet.close(); else mySheet.removeAttribute("open"); };
+  const paintDraft = () => crestFace($("profile-art"), { name: $("profile-name").value, pic: draftPic });
+  function editProfile() {
+    firstTime = !profile; draftPic = profile ? profile.pic : ""; $("profile-name").value = profile ? profile.name : ""; $("profile-error").hidden = true;
+    const kept = saved.size === 1 ? TOPICS.find((t) => saved.has(t.id)) : null;
+    $("profile-title").textContent = firstTime ? "Create your profile" : "Edit your profile";
+    $("profile-lede").textContent = !firstTime ? "Your name and picture, as they show in the app."
+      : (kept ? "\u201C" + kept.title + "\u201D is saved. " : saved.size ? saved.size.toLocaleString("en") + " topics are saved. " : "") + "Add a name and a picture, and what you save, read and earn is kept together there.";
+    $("profile-where").textContent = session ? "Kept with your account." : "This stays on your phone. No email needed.";
+    $("profile-go").textContent = firstTime ? "Create my profile" : "Save";
+    const pick = (pic, words, art) => {
+      const li = el("li"), b = el("button", "face-pick"); b.type = "button"; b.setAttribute("aria-label", words); b.setAttribute("aria-pressed", String(draftPic === pic)); b.append(art);
+      b.onclick = () => { draftPic = pic; $("profile-faces").querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", String(x === b))); paintDraft(); buzz(); };
+      li.append(b); return li;
+    };
+    $("profile-faces").replaceChildren(pick("", "Your initials", face({ name: $("profile-name").value || "", pic: "" })), ...FACES.map((f) => pick(f[0], f[4], face({ name: "", pic: f[0] }))));
+    paintDraft(); openMine(makeForm);
+  }
+  $("profile-name").oninput = () => { paintDraft(); $("profile-faces").querySelector("b").textContent = initials($("profile-name").value); $("profile-error").hidden = true; };
+  // After the first save, once: everything is already kept, this only gives it a home. Turning it down is remembered.
+  function offerProfile() {
+    if (profile || store.get("asked-profile", false) || !saved.size) return;
+    if (document.querySelector("dialog[open]") || !$("award").hidden || leaveGreeting) return;
+    store.set("asked-profile", true); editProfile();
+  }
+  makeForm.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const name = cleanName($("profile-name").value), was = firstTime;
+    if (!name) { $("profile-error").textContent = "Type a name first. Anything you like."; $("profile-error").hidden = false; return $("profile-name").focus(); }
+    profile = { name, pic: draftPic }; store.set("profile", profile); store.set("asked-profile", true); changed();
+    if (current === "you") renderYou();
+    if (was && notifier() && !reminder) return openMine(remindForm); // only inside the phone app, where it is one tap
+    closeMine();
+    if (was) welcomeMember(); else toast("Profile saved.");
+  });
+  $("remind-form").addEventListener("submit", async (e) => { e.preventDefault(); $("reminder-time").value = $("remind-time").value; await setReminder(); closeMine(); welcomeMember(); });
+  $("remind-no").onclick = () => { closeMine(); welcomeMember(); };
+  $("profile-close").onclick = () => { const later = firstTime; closeMine(); if (later) toast("You can do this any time, on the Profile tab."); };
+  function welcomeMember() {
+    const n = saved.size, mine = prefs ? [...prefs.eras, ...prefs.themes] : [];
+    buzz(true);
+    crestMoment({
+      draw: (art) => crestFace(art, profile), title: "Welcome, " + profile.name + ".",
+      line: n ? (n === 1 ? "Your first saved topic is" : "Your " + n.toLocaleString("en") + " saved topics are") + " on your profile, with your badges and reading days." : "Your saved topics, badges and reading days are all on your profile.",
+      extra: mine.length ? "Your feed starts with " + (mine.length > 3 ? mine.slice(0, 3).join(", ") + " and " + (mine.length - 3) + " more" : listOf(mine)) + "." : "",
+      yes: "See my profile", onYes: () => { location.hash = "#you"; route(); $("you").scrollTop = 0; }
+    });
+  }
+  function paintMe() {
+    $("me-art").hidden = !profile; if (profile) crestFace($("me-art"), profile);
+    $("me-name").textContent = profile ? profile.name : "Your profile";
+    const [y, m] = String(store.get("first", todayKey)).split("-").map(Number);
+    $("me-since").textContent = profile ? "Reading since " + new Date(y, m - 1, 1).toLocaleDateString("en", { month: "long", year: "numeric" }) : "Add a name and a picture to make it yours.";
+    $("me-edit").textContent = profile ? "Edit profile" : "Create your profile"; $("me-edit").classList.toggle("primary", !profile);
+    $("me").classList.toggle("new", !profile);
+    $("data-block").hidden = !!session;
+  }
+  $("me-edit").onclick = editProfile;
+  // Erasing: asks first, then clears everything this app has kept here and starts from the beginning.
+  $("erase").onclick = () => openMine(eraseForm);
+  $("erase-cancel").onclick = closeMine;
+  eraseForm.addEventListener("submit", async (e) => {
+    e.preventDefault(); $("erase-go").disabled = true;
+    const plugin = notifier(); if (plugin) await plugin.cancel({ notifications: [{ id: 1 }] }).catch(() => {});
+    try { Object.keys(localStorage).filter((k) => k.startsWith("bs-")).forEach((k) => localStorage.removeItem(k)); } catch (err) {}
+    try { if (window.caches) await Promise.all((await caches.keys()).filter((k) => !k.startsWith("hl-shell")).map((k) => caches.delete(k))); } catch (err) {}
+    history.replaceState(null, "", location.pathname); location.reload();
+  });
 
   // ---------- daily reminder ----------
   // Inside the phone app this is a real notification, repeated every day at the chosen time. A web page cannot
@@ -948,7 +1119,10 @@
     p.setAttribute("d", "M8 25C2.2 18.5 2.2 7.5 8 1C13.8 7.5 13.8 18.5 8 25z"); svg.append(p); return svg;
   }
   const listOf = (a) => (a.length < 2 ? a.join("") : a.slice(0, -1).join(", ") + " and " + a[a.length - 1]);
+  let allSaved = false;
+  $("saved-more").onclick = () => { allSaved = true; renderYou(); const next = $("saved-list").querySelectorAll("a")[6]; if (next) next.focus({ preventScroll: true }); };
   function renderYou() {
+    paintMe();
     // the week, Monday to Sunday: a filled leaf for each day the app was opened
     const now = new Date(), today = dayKey(now), monday = new Date(now); monday.setDate(now.getDate() - ((now.getDay() + 6) % 7));
     $("week").replaceChildren(...["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"].map((name, i) => {
@@ -985,8 +1159,10 @@
     $("stats").replaceChildren(...[[run, run === 1 ? "day" : "days in a row"], [facts, facts === 1 ? "fact read" : "facts read"], [TOPICS.filter((t) => done.has(t.id)).length, TOPICS.filter((t) => done.has(t.id)).length === 1 ? "topic finished" : "topics finished"], [earned, earned === 1 ? "badge" : "badges"]].map(([v, words]) => { const li = el("li"); li.append(el("b", "", String(v)), el("span", "", words)); return li; }));
     paintReminder();
     $("account-delete").hidden = !session;
-    const list = TOPICS.filter((t) => saved.has(t.id));
-    $("saved-list").replaceChildren(...list.map(tile));
+    // newest first, a few rows at a time
+    const list = [...saved].reverse().map((id) => BY_ID.get(id)).filter(Boolean), some = allSaved ? list : list.slice(0, 6);
+    $("saved-list").replaceChildren(...some.map(tile));
+    $("saved-more").hidden = some.length === list.length; $("saved-more").textContent = "Show all " + list.length.toLocaleString("en") + " saved topics";
     $("saved-list").hidden = !list.length; $("saved-empty").hidden = list.length > 0;
     const mine = prefs ? [...prefs.eras, ...prefs.themes] : [];
     $("interests").textContent = mine.length ? "Your feed starts with " + listOf(mine) + "." : "You are seeing every era and every kind of story.";
@@ -1029,18 +1205,18 @@
     const t = await token(); if (!t) return false;
     const n = edits;
     await call("/rest/v1/progress?on_conflict=user_id", { method: "POST", headers: { Prefer: "resolution=merge-duplicates,return=minimal" },
-      body: { user_id: session.id, saved: [...saved], done: [...done], seen, updated_at: new Date().toISOString() } }, t);
+      body: { user_id: session.id, saved: [...saved], done: [...done], seen, profile: Object.assign({}, profile, prefs), updated_at: new Date().toISOString() } }, t);
     if (n === edits) store.set("dirty", false); // something changed while this was on its way: it still needs sending
     return true;
   }
-  function empty() { saved.clear(); done.clear(); Object.keys(seen).forEach((k) => delete seen[k]); }
-  function keepLocal() { store.set("saved", [...saved]); store.set("done", [...done]); store.set("seen", seen); }
+  function empty() { profile = null; saved.clear(); done.clear(); Object.keys(seen).forEach((k) => delete seen[k]); }
+  function keepLocal() { store.set("profile", profile); store.set("saved", [...saved]); store.set("done", [...done]); store.set("seen", seen); }
   // Fetch the account's copy. On sign-in the two are combined, so nothing saved before signing in is lost;
   // after that the account's copy replaces this device's, unless something here has not been sent yet.
   // A copy that belongs to somebody else (a shared phone) is never mixed into this account.
   async function pull(combine) {
     const t = await token(); if (!t) return;
-    const n = edits, me = session.id, rows = await call("/rest/v1/progress?select=saved,done,seen&user_id=eq." + encodeURIComponent(me), {}, t), mine = rows && rows[0];
+    const n = edits, me = session.id, rows = await call("/rest/v1/progress?select=saved,done,seen,profile&user_id=eq." + encodeURIComponent(me), {}, t), mine = rows && rows[0];
     if (!session || session.id !== me) return;
     const owner = store.get("owner", null), other = !!owner && owner !== me;
     if (edits !== n) combine = true;
@@ -1049,6 +1225,9 @@
       (mine.saved || []).forEach((id) => saved.add(id)); (mine.done || []).forEach((id) => done.add(id));
       Object.entries(mine.seen || {}).forEach(([id, v]) => { if (v && typeof v.n === "number" && !(seen[id] && seen[id].n >= v.n)) seen[id] = { n: v.n, at: v.at || 0 }; });
     }
+    const theirs = (mine && mine.profile) || {}, list = (a) => (Array.isArray(a) ? a.filter((x) => typeof x === "string") : null);
+    profile = profile || cleanProfile(theirs);
+    if (!prefs && list(theirs.eras) && list(theirs.themes)) { prefs = { eras: list(theirs.eras), themes: list(theirs.themes) }; store.set("prefs", prefs); built = false; if (current === "welcome" || current === "onboard") route(); } // a new phone: no need to answer the first questions again
     store.set("owner", me); keepLocal();
     repaint();
     if (combine || !mine) await push();
@@ -1096,7 +1275,7 @@
   sheet.addEventListener("close", () => { afterSignIn = null; resetKey = ""; $("signin-pass").value = $("newpass").value = ""; $("signin-show").checked = false; $("signin-pass").type = "password"; });
   sheet.addEventListener("click", (e) => { if (e.target === sheet) closeSheet(); }); // a tap on the dimmed area
   // Nobody has to make an account to save: this keeps it on the phone, and Save stops asking.
-  $("signin-close").onclick = () => { const then = afterSignIn; closeSheet(); if (then) { store.set("phone-only", true); then(); toast("Saved on this phone. You can make an account later, on the You page."); } };
+  $("signin-close").onclick = () => { const then = afterSignIn; closeSheet(); if (then) { store.set("phone-only", true); then(); toast("Saved on this phone. You can make an account later, on your profile."); } };
   $("signin-switch").onclick = () => { mode = mode === "in" ? "create" : "in"; paintSheet(); $("signin-address").focus(); };
   $("signin-forgot").onclick = () => { mode = "forgot"; paintSheet(); $("signin-address").focus(); };
   $("signin-show").onchange = (e) => { $("signin-pass").type = e.target.checked ? "text" : "password"; };
@@ -1122,6 +1301,7 @@
       await pull(true).catch(() => {});
       if (then) then();
       repaint(); toast(then ? "Signed in and saved." : "Signed in as " + session.email + ".");
+      if (then || now === "create") setTimeout(offerProfile, 900);
     } catch (err) { say("signin-error", problem(err)); }
     busy(btn, false, words);
   });
@@ -1310,7 +1490,7 @@
   function route() {
     let name = (location.hash || "#feed").slice(1); try { name = decodeURIComponent(name); } catch (e) {}
     if (name.startsWith("t-") && RENAMED[name.slice(2)]) { name = "t-" + RENAMED[name.slice(2)]; history.replaceState(null, "", "#" + name); }
-    // Someone who arrives by a shared link gets that topic at once. They can choose interests later, on the You page.
+    // Someone who arrives by a shared link gets that topic at once. They can choose interests later, on their profile.
     if (!prefs && name.startsWith("t-") && TOPICS.some((t) => "t-" + t.id === name)) { prefs = { eras: [], themes: [] }; store.set("prefs", prefs); }
     if (!prefs) return show("welcome");
     if (leaveGreeting && name !== "feed") leaveGreeting(); // a link opened while the greeting is up
@@ -1322,6 +1502,8 @@
   }
   addEventListener("hashchange", route);
   buildEmblem(document.querySelector("#welcome .emblem"));
+  $("welcome-in").hidden = !accountsOn;
+  $("welcome-in").onclick = () => { askSignIn("", null); mode = "in"; paintSheet(); };
   route();
   opening();
   startAccount();

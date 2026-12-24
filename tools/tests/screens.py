@@ -18,7 +18,7 @@ with sync_playwright() as p:
     PREF="localStorage.setItem('bs-prefs','{\"eras\":[],\"themes\":[]}')"
     # first visit
     c,pg=ctx();pg.goto(U);pg.wait_for_selector("#welcome-go:visible");pg.wait_for_timeout(2600);pg.screenshot(path="shots/welcome.png")
-    pg.click("#welcome-go");ok("pick screen: eras",pg.locator(".choice").count()>=28);pg.wait_for_timeout(700);pg.screenshot(path="shots/pick.png");pg.locator(".choice").nth(3).click();pg.click("#onboard-next");ok("pick screen: kinds",pg.locator("#onboard-count").inner_text()=="Step 2 of 2");pg.click("#onboard-next");pg.wait_for_timeout(1600)
+    pg.click("#welcome-go");ok("pick screen: eras",pg.locator(".choice").count()>=28);pg.wait_for_timeout(700);pg.screenshot(path="shots/pick.png");pg.locator(".choice").nth(3).click();pg.click("#onboard-next");ok("pick screen: kinds",pg.locator("#onboard-count").inner_text()=="Step 2 of 3");pg.click("#onboard-next");ok("ready screen",pg.locator("#choices .row").count()==3);pg.click("#onboard-next");pg.wait_for_timeout(1600)
     ok("feed opens after picks",pg.locator("#feed .topic.on").count()==1);pg.screenshot(path="shots/cover.png")
     ok("daily leads",pg.evaluate("document.querySelector('.topic.on .chapter-today')!==null"))
     cur=".topic.on "
@@ -31,7 +31,7 @@ with sync_playwright() as p:
     wrong=pg.locator(cur+".answer").filter(has_not_text=right).first;wrong.click();ok("wrong answer handled","Not that one" in pg.locator(cur+".ask-note").inner_text())
     pg.locator(cur+".answer").filter(has_text=right).click();ok("right answer finishes topic",pg.evaluate("JSON.parse(localStorage['bs-done']).includes('%s')"%tid))
     ok("daily marked read",pg.evaluate("!!localStorage['bs-read']"));pg.wait_for_timeout(300)
-    pg.click(cur+".save");pg.wait_for_timeout(600);ok("save kept",pg.evaluate("JSON.parse(localStorage['bs-saved']).length")==1)
+    pg.click(cur+".save");pg.wait_for_timeout(600);ok("save kept",pg.evaluate("JSON.parse(localStorage['bs-saved']).length")==1);pg.wait_for_timeout(1300);ok("profile offered after first save",pg.locator("#profile-form").is_visible());pg.click("#profile-close");pg.wait_for_timeout(300)
     pg.keyboard.press("ArrowDown");pg.wait_for_timeout(1000);t2=pg.evaluate("document.querySelector('.topic.on').dataset.id");ok("down key next topic",t2!=tid)
     pg.keyboard.press("ArrowUp");pg.wait_for_timeout(1000);ok("up key back",pg.evaluate("document.querySelector('.topic.on').dataset.id")==tid)
     pg.keyboard.press("ArrowDown");pg.wait_for_timeout(900);pg.keyboard.press("ArrowRight");pg.wait_for_timeout(700)

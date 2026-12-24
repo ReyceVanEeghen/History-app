@@ -61,15 +61,16 @@
     <div class="onboard-actions">
       <button class="btn light" id="welcome-go" type="button">Choose what interests me</button>
       <button class="btn quiet" id="welcome-skip" type="button">Skip, show me everything</button>
+      <button class="btn quiet" id="welcome-in" type="button" hidden>I already have an account</button>
     </div>
   </section>
 
-  <!-- First open, steps 2 and 3: pick eras, then kinds of story -->
+  <!-- First open: pick eras, pick kinds of story, then see the feed that makes -->
   <section id="onboard" role="main" class="view" hidden>
     <div class="onboard-inner">
       <div class="onboard-top">
         <button class="back" id="onboard-back" type="button"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 4 6.5 10l6 6"/></svg>Back</button>
-        <p class="step-count" id="onboard-count">Step 1 of 2</p>
+        <p class="step-count" id="onboard-count">Step 1 of 3</p>
       </div>
       <h1 id="onboard-title" tabindex="-1">Which eras pull you in?</h1>
       <p class="lede" id="onboard-lede">Pick any that interest you. Your feed starts with these.</p>
@@ -101,25 +102,33 @@
   </section>
 
   <section id="you" role="main" class="view page" hidden>
-    <h1>You</h1>
+    <header class="me" id="me">
+      <div class="badge-art" id="me-art" hidden></div>
+      <div class="me-words">
+        <h1 id="me-name">Your profile</h1>
+        <p class="interests" id="me-since"></p>
+      </div>
+      <button class="btn" id="me-edit" type="button">Create your profile</button>
+    </header>
     <ul class="stats" id="stats"></ul>
     <div class="week-block">
       <ol class="week" id="week" aria-label="Days you opened History Lane this week"></ol>
       <p class="streak" id="streak-line"></p>
       <p class="today-line" id="today-line"></p>
     </div>
-    <div class="block" id="log-block">
-      <h2>Carry on reading</h2>
-      <p class="interests" id="log-line"></p>
-      <ul class="rows" id="log-list"></ul>
-    </div>
     <div class="block">
       <h2>Saved topics</h2>
       <ul class="grid" id="saved-list"></ul>
+      <button class="btn" id="saved-more" type="button" hidden></button>
       <div class="empty" id="saved-empty" hidden>
         <p>Nothing saved yet. Tap Save on any topic in the feed and it is kept here.</p>
         <a class="btn" href="#feed">Go to the feed</a>
       </div>
+    </div>
+    <div class="block" id="log-block">
+      <h2>Carry on reading</h2>
+      <p class="interests" id="log-line"></p>
+      <ul class="rows" id="log-list"></ul>
     </div>
     <div class="block" id="badges-block">
       <h2>Badges</h2>
@@ -161,6 +170,11 @@
       <p class="interests" id="account-line"></p>
       <button class="btn" id="account-action" type="button">Sign in</button>
       <button class="btn quiet" id="account-delete" type="button" hidden>Delete my account</button>
+    </div>
+    <div class="block" id="data-block">
+      <h2>Kept on this phone</h2>
+      <p class="interests">Your profile, saved topics, badges and reading log are stored here and nowhere else. If you delete the app they go with it.</p>
+      <button class="btn quiet" id="erase" type="button">Erase everything and start again</button>
     </div>
     <div class="block">
       <h2>About</h2>
@@ -228,6 +242,41 @@
     </form>
   </dialog>
 
+  <!-- Profile sheet: make or edit the profile, set a reminder (phone app only), or erase everything -->
+  <dialog id="profile" class="sheet" aria-labelledby="profile-title">
+    <form id="profile-form" novalidate>
+      <div class="badge-art" id="profile-art"></div>
+      <div class="sheet-head">
+        <h2 id="profile-title" tabindex="-1">Create your profile</h2>
+        <p class="sheet-lede" id="profile-lede"></p>
+      </div>
+      <label class="field"><span>Your name</span>
+        <input id="profile-name" name="nickname" type="text" maxlength="24" autocomplete="nickname" autocapitalize="words" spellcheck="false" enterkeyhint="done" aria-describedby="profile-error">
+      </label>
+      <p class="sheet-error" id="profile-error" role="alert" hidden></p>
+      <h3 class="faces-title" id="faces-title">Your picture</h3>
+      <ul class="faces" id="profile-faces" aria-labelledby="faces-title"></ul>
+      <p class="sheet-note" id="profile-where"></p>
+      <button class="btn primary" type="submit" id="profile-go">Create my profile</button>
+      <button class="btn quiet" type="button" id="profile-close">Not now</button>
+    </form>
+    <form id="remind-form" novalidate hidden>
+      <h2 id="remind-title" tabindex="-1">One new topic a day</h2>
+      <p class="sheet-lede">Pick a time and your phone tells you when it is ready. You can change or stop this on your profile.</p>
+      <label class="field time-field"><span>Time of day</span>
+        <input id="remind-time" name="remind-time" type="time" value="09:00">
+      </label>
+      <button class="btn primary" type="submit" id="remind-go">Remind me every day</button>
+      <button class="btn quiet" type="button" id="remind-no">Not now</button>
+    </form>
+    <form id="erase-form" novalidate hidden>
+      <h2 id="erase-title" tabindex="-1">Erase everything on this phone?</h2>
+      <p class="sheet-lede">This removes your profile, saved topics, badges, reading log and interests, and starts History Lane from the beginning. It cannot be undone.</p>
+      <button class="btn danger" type="submit" id="erase-go">Erase everything</button>
+      <button class="btn" type="button" id="erase-cancel">Keep it all</button>
+    </form>
+  </dialog>
+
   <!-- About a card: its article, the photograph's credit, and a way to report a mistake -->
   <dialog id="info" class="sheet" aria-labelledby="info-title">
     <h2 id="info-title" tabindex="-1"></h2>
@@ -259,7 +308,7 @@
   <!-- A short message, such as progress towards a badge -->
   <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
 
-  <!-- A badge was earned: shown over the feed a moment after the last topic of an era or kind is finished -->
+  <!-- Shown full screen when a badge is earned or a profile is made -->
   <section id="award" class="crest-screen award" hidden role="dialog" aria-modal="true" aria-labelledby="award-title">
     <div class="badge-art" id="award-art"></div>
     <div class="greet">
@@ -276,7 +325,7 @@
   <nav class="tabs" id="tabs" hidden aria-label="Main">
     <a href="#feed" data-tab="feed"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3.5" width="14" height="12" rx="1.5"/><path d="M7 19h10M9.5 22h5"/></svg>Feed</a>
     <a href="#explore" data-tab="explore"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>Explore</a>
-    <a href="#you" data-tab="you"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3.5h11v17l-5.5-4-5.5 4z"/></svg>You</a>
+    <a href="#you" data-tab="you"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4.2"/><path d="M4.5 20.5c.6-4 3.6-6.2 7.5-6.2s6.9 2.2 7.5 6.2"/></svg>Profile</a>
   </nav>
 </div>
 <noscript><p style="position:fixed;inset:auto 0 0;padding:20px;background:#F3EEE6;text-align:center">History Lane needs JavaScript. You can still read the start of every topic on the <a href="topics.html">list of topics</a>.</p></noscript>

@@ -9,6 +9,9 @@ create table if not exists public.progress (
   updated_at timestamptz not null default now()
 );
 
+-- The profile: { "name": …, "pic": …, "eras": […], "themes": […] }
+alter table public.progress add column if not exists profile jsonb not null default '{}';
+
 alter table public.progress enable row level security;
 
 -- Only signed-in people touch this table; a visitor who is not signed in gets nothing.
@@ -19,7 +22,8 @@ grant select, insert, update, delete on public.progress to authenticated;
 alter table public.progress drop constraint if exists progress_size;
 alter table public.progress add constraint progress_size
   check (cardinality(saved) <= 5000 and cardinality(done) <= 5000 and pg_column_size(seen) <= 400000
-         and pg_column_size(saved) <= 400000 and pg_column_size(done) <= 400000);
+         and pg_column_size(saved) <= 400000 and pg_column_size(done) <= 400000
+         and pg_column_size(profile) <= 8000);
 
 -- Each person can read and write their own row, and nobody else's.
 drop policy if exists "read own progress" on public.progress;
