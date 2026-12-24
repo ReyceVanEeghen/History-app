@@ -4578,5 +4578,425 @@
   "id": "american-crimes",
   "title": "Crimes That Shocked America",
   "fact": "The rhyme says she did it, the jury did not"
+ },
+ {
+  "id": "breakfast-table",
+  "title": "How Breakfast Got on the Table",
+  "fact": "First written down as a gift for new mothers"
+ },
+ {
+  "id": "sauces-and-heat",
+  "title": "The Sauces on the Shelf",
+  "fact": "The first bottles were for cologne"
+ },
+ {
+  "id": "famous-puddings",
+  "title": "Puddings With a Past",
+  "fact": "The ancient Greeks ate it too"
+ },
+ {
+  "id": "vegetable-tales",
+  "title": "The Trouble With Vegetables",
+  "fact": "The Supreme Court said it is a vegetable"
+ },
+ {
+  "id": "fruit-bowl",
+  "title": "Six Fruits and Their Secrets",
+  "fact": "The colour is named after the fruit"
+ },
+ {
+  "id": "famous-cocktails",
+  "title": "Who Mixed the First One?",
+  "fact": "Cellar workers had to wear iron masks"
+ },
+ {
+  "id": "flowers-with-stories",
+  "title": "Flowers That Made History",
+  "fact": "An empress collected them"
+ },
+ {
+  "id": "trees-that-lived",
+  "title": "Trees That Would Not Die",
+  "fact": "A living fossil that survived the bomb"
+ },
+ {
+  "id": "insects-that-mattered",
+  "title": "Small Bugs, Big Trouble",
+  "fact": "The most dangerous animal of all"
+ },
+ {
+  "id": "birds-of-note",
+  "title": "Birds With a Reputation",
+  "fact": "A news empire began with 45 birds"
+ },
+ {
+  "id": "sea-creatures",
+  "title": "Odd Creatures of the Sea",
+  "fact": "People paid a fortune for a unicorn's horn"
+ },
+ {
+  "id": "man-eaters",
+  "title": "Man-Eaters and the People They Met",
+  "fact": "Two lions stopped a railway"
+ },
+ {
+  "id": "dinosaur-mistakes",
+  "title": "Things We Got Wrong About Dinosaurs",
+  "fact": "A cartoon named the spikes on its tail"
+ },
+ {
+  "id": "weird-fossils",
+  "title": "Fossils That Puzzled Everyone",
+  "fact": "People wore them as lucky charms"
+ },
+ {
+  "id": "volcano-stories",
+  "title": "People Who Lived by Volcanoes",
+  "fact": "A volcano grew in his cornfield"
+ },
+ {
+  "id": "rocks-from-space",
+  "title": "Rocks That Fell From Space",
+  "fact": "She was hit by a meteorite in her sleep"
+ },
+ {
+  "id": "planet-stories",
+  "title": "How the Planets Got Their Stories",
+  "fact": "An 11-year-old girl gave it its name"
+ },
+ {
+  "id": "people-of-the-stars",
+  "title": "The People Who Counted the Stars",
+  "fact": "She found a way to measure space"
+ },
+ {
+  "id": "little-probes",
+  "title": "Small Ships, Long Journeys",
+  "fact": "The oldest thing we have in space"
+ },
+ {
+  "id": "toys-and-their-makers",
+  "title": "Where Your Toys Came From",
+  "fact": "It was made to clean wallpaper"
+ },
+ {
+  "id": "early-video-games",
+  "title": "The First Great Video Games",
+  "fact": "A weak chip made it exciting"
+ },
+ {
+  "id": "comic-book-people",
+  "title": "The People Who Drew the Heroes",
+  "fact": "He sold Superman for 130 dollars"
+ },
+ {
+  "id": "tv-people",
+  "title": "Faces From the Golden Age of TV",
+  "fact": "His quiet speech saved children's TV"
+ },
+ {
+  "id": "rock-legends",
+  "title": "Rock Stars Before and After Fame",
+  "fact": "He used to jump out of planes"
+ },
+ {
+  "id": "soul-greats",
+  "title": "The Voices of Soul",
+  "fact": "She stepped in for a great opera star"
+ },
+ {
+  "id": "country-and-blues",
+  "title": "Country, Folk and the Blues",
+  "fact": "He died in the back of his car at 29"
+ },
+ {
+  "id": "opera-stars",
+  "title": "The Great Voices of Opera",
+  "fact": "He sang to a sad king every night"
+ },
+ {
+  "id": "songs-everyone-knows",
+  "title": "Songs You Know, Stories You Don't",
+  "fact": "You once had to pay to sing it in a film"
+ },
+ {
+  "id": "nursery-rhymes",
+  "title": "What Nursery Rhymes Really Mean",
+  "fact": "The rhyme never says he is an egg"
+ },
+ {
+  "id": "film-star-lives",
+  "title": "Before They Were Film Stars",
+  "fact": "He was a champion of the cha-cha"
+ },
+ {
+  "id": "film-directors",
+  "title": "The People Behind the Camera",
+  "fact": "A secretary made the first story films"
+ },
+ {
+  "id": "making-the-movies",
+  "title": "Movie Magic and Movie Mistakes",
+  "fact": "Everyone said that it would ruin Disney"
+ },
+ {
+  "id": "american-poets",
+  "title": "America's Poets and Their Secrets",
+  "fact": "Her sister found the poems in a drawer"
+ },
+ {
+  "id": "women-of-letters",
+  "title": "The Women Who Wrote the Classics",
+  "fact": "Her name was not on her books"
+ },
+ {
+  "id": "crime-and-spy-writers",
+  "title": "The Writers Who Knew About Crime",
+  "fact": "James Bond was a bird expert"
+ },
+ {
+  "id": "makers-of-fairyland",
+  "title": "The Makers of Other Worlds",
+  "fact": "Oz came from a filing cabinet"
+ },
+ {
+  "id": "famous-streets",
+  "title": "Streets Everyone Has Heard Of",
+  "fact": "There really was a wall"
+ },
+ {
+  "id": "british-landmarks",
+  "title": "Six British Sights and Their Secrets",
+  "fact": "One poet is buried standing up"
+ },
+ {
+  "id": "towers-of-asia",
+  "title": "Asia's Towers and a Rock Palace",
+  "fact": "You can see the sun set twice there"
+ },
+ {
+  "id": "amazing-caves",
+  "title": "The World Under Our Feet",
+  "fact": "Shut off for five million years"
+ },
+ {
+  "id": "strange-waters",
+  "title": "Lakes and Falls With Strange Powers",
+  "fact": "The lake that killed without a sound"
+ },
+ {
+  "id": "lonely-islands",
+  "title": "Islands Almost Nobody Visits",
+  "fact": "The island that belongs to snakes"
+ },
+ {
+  "id": "famous-prisons",
+  "title": "Prisons and the People Inside Them",
+  "fact": "They left dummy heads in their beds"
+ },
+ {
+  "id": "extreme-places",
+  "title": "The Coldest, Hottest and Deepest",
+  "fact": "School shuts at minus 55"
+ },
+ {
+  "id": "money-thinkers",
+  "title": "The People Who Explained Money",
+  "fact": "He walked 15 miles in his nightgown"
+ },
+ {
+  "id": "prime-ministers",
+  "title": "Britain's Oddest Prime Ministers",
+  "fact": "From the Tower of London to Downing Street"
+ },
+ {
+  "id": "first-ladies",
+  "title": "First Ladies Behind the Scenes",
+  "fact": "She burned the president's letters"
+ },
+ {
+  "id": "forgotten-presidents",
+  "title": "Presidents Nobody Remembers",
+  "fact": "English was not his first language"
+ },
+ {
+  "id": "modern-presidents",
+  "title": "Presidents Before the White House",
+  "fact": "He was lowered into a broken reactor"
+ },
+ {
+  "id": "french-leaders",
+  "title": "Six Lives That Shook France",
+  "fact": "The president who fell off his train"
+ },
+ {
+  "id": "german-leaders",
+  "title": "Six Lives in German History",
+  "fact": "He could not stand being told what to do"
+ },
+ {
+  "id": "spain-and-portugal",
+  "title": "Spain and Portugal in the 1900s",
+  "fact": "No one dared tell him that he was sacked"
+ },
+ {
+  "id": "latin-leaders",
+  "title": "Rebels and Strongmen of Latin America",
+  "fact": "A doctor with asthma went to war"
+ },
+ {
+  "id": "latin-writers",
+  "title": "Writers of Latin America",
+  "fact": "The book came to him in the car"
+ },
+ {
+  "id": "peace-makers",
+  "title": "The People Who Tried to Stop War",
+  "fact": "Did he read that he was dead?"
+ },
+ {
+  "id": "deadly-diseases",
+  "title": "How We Fought the Great Diseases",
+  "fact": "The last person to die of it"
+ },
+ {
+  "id": "medical-inventions",
+  "title": "The Stories Behind Medical Marvels",
+  "fact": "She said that she had seen her own death"
+ },
+ {
+  "id": "company-beginnings",
+  "title": "Famous Firms With Surprising Beginnings",
+  "fact": "It began with paper and rubber boots"
+ },
+ {
+  "id": "cars-that-flopped",
+  "title": "Cars With a Story",
+  "fact": "A poet was asked to name it"
+ },
+ {
+  "id": "up-in-the-air",
+  "title": "Ways to Fly, Fall and Float",
+  "fact": "A great pianist paid for his planes"
+ },
+ {
+  "id": "kitchen-drawer",
+  "title": "What Is in Your Kitchen Drawer",
+  "fact": "The can came long before the opener"
+ },
+ {
+  "id": "on-the-desk",
+  "title": "Small Things That Changed Work",
+  "fact": "People used to rub out with bread"
+ },
+ {
+  "id": "stuff-we-make-things-from",
+  "title": "The Stuff the World Is Made Of",
+  "fact": "It was once worth more than gold"
+ },
+ {
+  "id": "in-the-bathroom",
+  "title": "The Odd History of Getting Clean",
+  "fact": "The Egyptians used powdered hooves"
+ },
+ {
+  "id": "music-machines",
+  "title": "The Machines That Play Our Music",
+  "fact": "His first words were a nursery rhyme"
+ },
+ {
+  "id": "signs-and-symbols",
+  "title": "Where Our Symbols Came From",
+  "fact": "Red for blood, white for bandages"
+ },
+ {
+  "id": "lucky-and-unlucky",
+  "title": "Lucky Charms and Unlucky Days",
+  "fact": "It is not as old as you think"
+ },
+ {
+  "id": "ghost-business",
+  "title": "Ghosts, Knocks and Clever Tricks",
+  "fact": "It was their toes"
+ },
+ {
+  "id": "vanished-people",
+  "title": "Six People Who Vanished",
+  "fact": "He walked out of his cabin and was gone"
+ },
+ {
+  "id": "painting-stories",
+  "title": "Paintings With a Past",
+  "fact": "He thought that it was a failure"
+ },
+ {
+  "id": "great-tricksters",
+  "title": "Con Artists Who Almost Got Away",
+  "fact": "A cobbler arrested the mayor"
+ },
+ {
+  "id": "gangland",
+  "title": "Gangsters of the Jazz Age",
+  "fact": "The man who is said to have fixed baseball"
+ },
+ {
+  "id": "byzantine-lives",
+  "title": "Emperors and Plots in Constantinople",
+  "fact": "He came back with a golden nose"
+ },
+ {
+  "id": "medieval-kings-of-england",
+  "title": "England's Unlucky Medieval Kings",
+  "fact": "Was it really an accident?"
+ },
+ {
+  "id": "medieval-warriors",
+  "title": "The Warriors of Medieval Europe",
+  "fact": "He led his army even when he was blind"
+ },
+ {
+  "id": "greek-myths",
+  "title": "The Truth Behind Greek Myths",
+  "fact": "Was it a horse at all?"
+ },
+ {
+  "id": "roman-beliefs",
+  "title": "What the Romans Believed",
+  "fact": "His doors were hardly ever shut"
+ },
+ {
+  "id": "american-tycoons",
+  "title": "The Tycoons Who Built America",
+  "fact": "He gave everyone a dime"
+ },
+ {
+  "id": "faces-on-the-packet",
+  "title": "The Real People on the Packet",
+  "fact": "Chef Boyardee was a real chef"
+ },
+ {
+  "id": "sporting-firsts",
+  "title": "People Who Changed Their Sport",
+  "fact": "The scoreboard could not show a ten"
+ },
+ {
+  "id": "winter-sports",
+  "title": "Heroes and Oddities of Winter Sport",
+  "fact": "He came last, and the world loved him"
+ },
+ {
+  "id": "strongest-people",
+  "title": "The Strongest People in the World",
+  "fact": "She lifted her husband with one arm"
+ },
+ {
+  "id": "generals-of-ww2",
+  "title": "The Odd Habits of Famous Generals",
+  "fact": "Onions and an alarm clock"
+ },
+ {
+  "id": "women-of-science",
+  "title": "Women Who Would Not Be Stopped",
+  "fact": "She set up a laboratory in her bedroom"
  }
 ]
