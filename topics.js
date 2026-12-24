@@ -92,7 +92,7 @@ window.TOPICS = [
       card("Pyrenean ibex", "The animal that went extinct twice",
         "The last Pyrenean ibex, Celia, was killed by a falling tree in 2000. Three years later scientists cloned her from frozen skin cells.",
         "The clone was born alive and died within minutes. It was the first animal ever brought back from extinction by cloning, and the only one to go extinct twice."),
-      card("Thylacine", "Protected 59 days too late",
+      card("Thylacine", "Protected 59 days before the end",
         "Tasmania gave the thylacine, or Tasmanian tiger, legal protection on 10 July 1936. The last known one died in a Hobart zoo 59 days later.",
         "The species had been hunted for a century, with bounties paid for each one killed. All that is left of the living animal is a few short clips of black-and-white film."),
       card("Steller's sea cow", "Discovered, then eaten, in 27 years",
@@ -479,7 +479,7 @@ window.TOPICS = [
     cards: [
       card("Yasuke", "The African warrior at the warlord's side",
         "An African man came to Japan in the service of a Jesuit missionary. In 1581 the warlord Oda Nobunaga met him and took him into his own service.",
-        "Nobunaga gave him the name Yasuke, a sword, a house and a salary. He was fighting at his lord's side when Nobunaga was attacked and killed the next year."),
+        "Nobunaga gave him the name Yasuke, a sword, a house and a salary. He was with his lord in Kyoto when Nobunaga was attacked and killed the next year."),
       card("Miyamoto Musashi", "Undefeated, armed with an oar",
         "The swordsman Miyamoto Musashi said he fought more than 60 duels and never lost. He won his first at about 13.",
         "For his most famous duel, in 1612, he is said to have turned up late and beaten his rival with a wooden sword carved from a boat oar."),
@@ -511,7 +511,7 @@ window.TOPICS = [
         "They did, and he broke through their centre. It was 2 December 1805, a year to the day after his coronation. The Holy Roman Empire, about a thousand years old, was dissolved months later."),
       card("Nicolas Appert", "The war that invented tinned food",
         "Napoleon's armies were hard to feed. In 1795 the French army had offered 12,000 francs for a way to keep food from spoiling. In 1810 the state paid that sum to a Paris confectioner, Nicolas Appert.",
-        "He sealed food in glass jars and boiled them. Nobody knew why it worked until Louis Pasteur, half a century later. The same year an Englishman patented the tin can."),
+        "He sealed food in glass jars and boiled them. Nobody knew why it worked until Louis Pasteur, half a century later. In 1810 an Englishman patented the tin can."),
       card("French invasion of Russia", "The march to Moscow",
         "In June 1812 Napoleon led an army of around half a million men into Russia. He reached Moscow in September and found it almost empty. Then it burned.",
         "No surrender came, and he turned back as winter set in. Hunger, cold, disease and Russian attacks destroyed the army. Perhaps one man in five came back."),
@@ -728,7 +728,7 @@ window.TOPICS = [
     ] },
 
   { id: "shipwrecks", title: "Ships on the sea floor", era: "Across the ages", theme: "Shipwrecks",
-    intro: "A warship that sank in twenty minutes, a treasure worth billions, and the worst shipwreck almost nobody has heard of.",
+    intro: "A warship that sank within a mile, a treasure worth billions, and the worst shipwreck almost nobody has heard of.",
     cards: [
       card("Vasa (ship)", "Sunk within a mile",
         "In 1628 Sweden's grand new warship Vasa set out on her first voyage. She sailed about 1,300 metres, leaned over in a gust of wind, and sank in front of the crowd.",
@@ -856,7 +856,7 @@ window.TOPICS = [
         "The stone wall that tourists walk on was built about 1,700 years later. It cannot be seen from the Moon."),
       card("Xu Fu", "The search for eternal life",
         "The emperor was terrified of dying. He sent a court magician, Xu Fu, to sea with thousands of young men and women to find the islands of the immortals.",
-        "Xu Fu never came back. The emperor died in 210 BC, aged 49, probably poisoned by the mercury pills he took to live for ever."),
+        "Xu Fu never came back. The emperor died in 210 BC, aged 49, perhaps poisoned by the mercury pills he took to live for ever."),
       card("Terracotta Army", "Found by farmers digging a well",
         "In 1974 farmers digging a well near the city of Xi'an hit a clay head. It belonged to an army of about 8,000 life-size soldiers buried to guard the emperor.",
         "The faces were made in moulds, then finished by hand so that they looked different. They were once brightly painted, but the colour can flake off within minutes of meeting the air."),
@@ -1004,7 +1004,7 @@ window.TOPICS = [
     ] },
 
   { id: "pirate-women", title: "Women who ran pirate ships", era: "The age of pirates", theme: "Rulers",
-    intro: "Two who fought in disguise, one who met a queen, and one who went to sea for revenge.",
+    intro: "Two who sailed with Calico Jack, one who met a queen, and one who went to sea for revenge.",
     cards: [
       card("Anne Bonny", "She left her husband for a pirate",
         "A book of 1724 says Anne Bonny was born in Ireland and grew up in the American colonies. In the Bahamas she left her husband and went to sea with the pirate captain Calico Jack.",
@@ -1589,7 +1589,7 @@ window.TOPICS = [
         "Books from its libraries were thrown into the Tigris in such numbers, the story goes, that the river ran black with ink."),
       card("Battle of Ain Jalut", "The battle that halted the Mongols",
         "In 1260 the army of the Mamluk sultans of Egypt met a Mongol force at Ain Jalut, in Galilee, and beat it.",
-        "The Mongol force was a small one, but their advance stopped there. The empire never pushed further into Africa."),
+        "The Mongol force was a small one, but their advance stopped there. The Mongols never reached Africa."),
       card("Kublai Khan", "The grandson who took China",
         "Kublai Khan, a grandson of Genghis, completed the conquest of China in 1279 and ruled it as emperor.",
         "He built his capital on the site of modern Beijing. It was the first time all of China had been ruled by outsiders."),
@@ -1896,7 +1896,7 @@ window.TOPICS = [
         "Shah Jahan also had a throne made of gold, covered in rubies, emeralds, diamonds and pearls. It is said to have cost twice as much as the Taj Mahal.",
         "A Persian army carried it away in 1739. It vanished after the Persian ruler was murdered in 1747, and was probably broken up for its jewels."),
       card("Agra Fort", "A view of the tomb",
-        "In 1658 Shah Jahan fell ill and his sons fought for the throne. The winner, Aurangzeb, locked his father up in the fort at Agra.",
+        "In 1657 Shah Jahan fell ill and his sons fought for the throne. The winner, Aurangzeb, locked his father up in the fort at Agra.",
         "Shah Jahan lived there for eight years. From his rooms he could see the Taj Mahal across the river. He is buried in it beside his wife.")
     ] },
 
@@ -2140,7 +2140,7 @@ window.TOPICS = [
         "Sailors had no way to tell how far east or west they were, and ships were wrecked because of it. Britain offered a fortune for a solution.",
         "A carpenter, John Harrison, spent forty years building a clock that kept time at sea. On an 81-day voyage in 1761 it lost about five seconds."),
       card("Alexander von Humboldt", "A name on maps all over the world",
-        "The Prussian scientist Alexander von Humboldt spent five years exploring South America. In 1802 he climbed higher than anyone was known to have climbed before.",
+        "The Prussian scientist Alexander von Humboldt spent five years exploring Latin America. In 1802 he climbed higher than anyone was known to have climbed before.",
         "His biographer says more natural features, plants and animals are named after him than after anyone else, including an ocean current and a penguin."),
       card("Lewis and Clark Expedition", "Across a continent, one man lost",
         "From 1804 to 1806 an American party crossed the continent to the Pacific and back, about 13,000 kilometres through land no map showed.",
@@ -2557,7 +2557,7 @@ window.TOPICS = [
         "Ashoka set up tall stone pillars topped with carved animals. At Sarnath, one ended in four lions sitting back to back.",
         "That carving is now the national emblem of India. It is printed on every Indian banknote and passport."),
       card("Iron pillar of Delhi", "Sixteen hundred years and almost no rust",
-        "An iron pillar more than 7 metres tall has stood in Delhi for about 1,600 years with hardly any rust.",
+        "An iron pillar more than 7 metres tall, now in Delhi, has stood for about 1,600 years with hardly any rust.",
         "Scientists found that its iron is rich in phosphorus, which helps form a thin protective skin on the surface."),
       card("Brahmagupta", "Zero becomes a number",
         "In 628 the mathematician Brahmagupta set out rules for working with zero as a number in its own right: adding it, subtracting it, multiplying by it.",
@@ -3612,7 +3612,7 @@ window.TOPICS = [
         "Pisistratus made himself tyrant of Athens three times. For one return, a tall woman named Phye, almost six feet in height, was dressed up as the goddess Athena and rode into the city in a chariot.",
         "Earlier, after he said his enemies had wounded him, the Athenians had given him a bodyguard of men armed with clubs. He ruled until he died in 527 BC."),
       card("Harmodius and Aristogeiton", "The heroes who did not free Athens",
-        "In 514 BC two lovers, Harmodius and Aristogeiton, killed the brother of the tyrant of Athens and were executed. The tyrant himself was forced out in 510 BC by a Spartan king.",
+        "In 514 BC two lovers, Harmodius and Aristogeiton, killed the brother of the tyrant of Athens and died for it. The tyrant himself was forced out in 510 BC by a Spartan king.",
         "Athens honoured the two men as its liberators anyway, partly to hide the part Sparta had played. Xerxes carried off their statue as loot in 480 BC."),
       card("Kleroterion", "A stone machine picked the jurors",
         "Athenians chose juries and most officials by lot, using a stone slab called a kleroterion. Name tokens went into rows of slots, and black and white dice dropped one by one down a tube.",
@@ -3925,7 +3925,7 @@ window.TOPICS = [
     ] },
 
   { id: "cathedrals", title: "The cathedrals reached too high", era: "The Middle Ages", theme: "Strange but true",
-    intro: "A spire taller than anything on Earth, a vault that fell twice and a crane that waited 400 years.",
+    intro: "A spire taller than anything on Earth, a cathedral that fell twice and a crane that waited 400 years.",
     cards: [
       card("Lincoln Cathedral", "For 238 years the tallest building on Earth",
         "The central spire of Lincoln Cathedral, finished in 1311, is said to have reached 160 metres. On that figure it was the tallest building in the world for 238 years.",
@@ -4461,7 +4461,7 @@ window.TOPICS = [
         "After the war he became a Christian and an evangelist, and travelled the United States telling his story. Historians doubt some of his wartime claims."),
       card("USS Lexington (CV-2)", "The carrier that powered a city",
         "USS Lexington was designed as a battlecruiser and finished as a carrier. During a drought in the winter of 1929 to 1930 she helped supply electricity to Tacoma, Washington.",
-        "She was at sea ferrying fighters to Midway when Pearl Harbor was attacked. Before the war she had staged mock surprise raids on Pearl Harbor herself."),
+        "She was at sea ferrying dive bombers to Midway when Pearl Harbor was attacked. Before the war she had staged mock surprise raids on Pearl Harbor herself."),
       card("Battle of the Coral Sea", "The fleets that never saw each other",
         "In May 1942 two carrier forces fought in the Coral Sea. It was the first naval battle in which the opposing ships neither sighted nor fired on one another.",
         "One evening they came within 130 kilometres without knowing it. Lexington was wrecked by explosions and scuttled. Her wreck was found in 2018."),
@@ -4998,7 +4998,7 @@ window.TOPICS = [
         "During a financial panic, Grover Cleveland had a tumour cut from his mouth in secret, aboard a friend's yacht called the Oneida. Surgeons removed parts of his upper left jaw.",
         "He kept it quiet so that news of a sick president would not make the panic worse."),
       card("Attempted assassination of Theodore Roosevelt", "Shot in the chest, he gave the speech",
-        "In Milwaukee in 1912 a gunman shot Theodore Roosevelt. The bullet went through his steel glasses case and a folded 50-page speech into his chest. He then spoke for 50 minutes.",
+        "In Milwaukee in 1912 a gunman shot Theodore Roosevelt. The bullet went through his steel glasses case and a folded 50-page speech into his chest. He then spoke for 50 minutes or more. Accounts differ.",
         "He reasoned that since he was not coughing blood, his lung was safe. Doctors later decided the bullet was less dangerous left where it was."),
       card("Edith Wilson", "The First Lady who ran the office",
         "In October 1919 Woodrow Wilson had a severe stroke. For the rest of his term his wife Edith decided which letters and matters of state were important enough to reach the bedridden president.",
@@ -5998,8 +5998,8 @@ window.TOPICS = [
     intro: "A captain cast adrift by his crew, a king asking for news on his last morning, and film found 33 years on.",
     cards: [
       card("Henry Hudson", "Cast adrift by his own crew",
-        "In June 1611, deep in northern Canada, most of Henry Hudson's crew mutinied. They cast Hudson, his son and six other men adrift and sailed for home.",
-        "What happened to the eight is unknown. Two years earlier he had sailed up the river at New York that now carries his name."),
+        "In June 1611, deep in northern Canada, most of Henry Hudson's crew mutinied. They cast Hudson, his son and seven other men adrift and sailed for home.",
+        "What happened to the nine is unknown. Two years earlier he had sailed up the river at New York that now carries his name."),
       card("Jean-François de Galaup, comte de Lapérouse", "The king's last question",
         "The French explorer Lapérouse reached Botany Bay in January 1788, met a British convoy there, sailed on and was never seen by Europeans again. His ships were wrecked on Vanikoro.",
         "A 16-year-old Napoleon Bonaparte had applied to join the voyage. Louis XVI is recorded as asking for news of Lapérouse on the morning of his execution."),
@@ -6275,10 +6275,10 @@ window.TOPICS = [
     cards: [
       card("Fu Hao", "The general in the unrobbed tomb",
         "Around 1200 BC Fu Hao, a wife of the Shang king Wu Ding, is said to have led up to 13,000 soldiers into battle. She was also a high priestess.",
-        "Almost everything known about her comes from her tomb, found intact in 1976 with more than 700 jade objects inside."),
+        "She is known from writing on oracle bones and from her tomb, found intact in 1976 with more than 700 jade objects inside."),
       card("Zenobia", "The queen who took Egypt from Rome",
         "In 270 AD Zenobia, queen of the desert city of Palmyra in Syria, sent her armies across the Roman East. By the next year she held land from central Turkey to southern Egypt.",
-        "The emperor Aurelian besieged and captured her in 272. She lived out her life in exile in Rome."),
+        "The emperor Aurelian besieged and captured her in 272. Most accounts say she lived on in exile in Rome."),
       card("Khutulun", "The princess said to out-wrestle every suitor",
         "Khutulun, daughter of Kublai Khan's cousin Kaidu, was trained from childhood to shoot, ride and wrestle. In Marco Polo's telling she out-wrestled her suitors and took their horses.",
         "Polo's story is fanciful, but the Persian historian Rashid al-Din wrote about her too."),
@@ -7252,7 +7252,7 @@ window.TOPICS = [
         "Nat Turner, an enslaved preacher in Virginia, took a solar eclipse in 1831 as a sign that God wanted the revolt to begin. That August he led a four-day rebellion in which 55 white people died.",
         "In retaliation soldiers and mobs killed as many as 120 Black people, many of whom had taken no part. Turner was captured in October and executed in November."),
       card("Baptist War", "A planned strike that became a rising",
-        "At Christmas 1831 up to 60,000 of Jamaica's 300,000 slaves rose, led by the Baptist deacon Samuel Sharpe. The original plan had been a peaceful general strike.",
+        "At Christmas 1831 up to 60,000 of Jamaica's 300,000 enslaved people rose, led by the Baptist deacon Samuel Sharpe. The original plan had been a peaceful general strike.",
         "The rising lasted eleven days. About 500 rebels died, most of them executed afterwards. It played a major part in ending slavery across the British Empire."),
       card("Creole mutiny", "The ship that reached free soil",
         "In November 1841 enslaved people being shipped along the American coast, led by Madison Washington, seized the brig Creole. It reached Nassau in the British Bahamas with 128 of them aboard.",
@@ -7874,7 +7874,7 @@ window.TOPICS = [
         "He was given the Victoria Cross two days later. He survived being shot down and a prison camp, then died of flu on 31 December 1918."),
       card("LZ 104 (L 59)", "The airship sent to Africa",
         "In November 1917 the Zeppelin L 59 left Bulgaria with about 14 tonnes of supplies for German troops in East Africa. The ship itself was to be cut up there for tents and bandages.",
-        "West of Khartoum a radio message recalled it. It landed after 95 hours and 6,800 kilometres without a stop, still the record for a military airship."),
+        "West of Khartoum a radio message recalled it. It landed after 95 hours and 6,800 kilometres without a stop, a record for a military airship then."),
       card("Tondern raid", "The first strike from an aircraft carrier",
         "On 19 July 1918 seven Sopwith Camels took off from HMS Furious and bombed the Zeppelin base at Tondern. Two airships, L 54 and L 60, were destroyed.",
         "It was the first attack ever flown from an aircraft carrier. Tondern was then in Germany. Today it is Tønder, in Denmark.")
@@ -8069,7 +8069,7 @@ window.TOPICS = [
     cards: [
       card("USS Nautilus (SSN-571)", "Underway on nuclear power",
         "USS Nautilus was the world's first nuclear-powered submarine. As she set out, her signalman flashed four words to the escorting tug: underway on nuclear power.",
-        "On 3 August 1958 she became the first submarine to pass submerged beneath the North Pole. She is named like the submarine in Jules Verne's novel."),
+        "On 3 August 1958 she became the first submarine to pass submerged beneath the North Pole. She shares her name with the submarine in Jules Verne's novel."),
       card("Soviet submarine K-19", "The submarine its crew called Hiroshima",
         "On 4 July 1961, on her first voyage, the Soviet missile submarine K-19 lost all coolant to one of her two reactors. A backup system in the design had never been fitted.",
         "Engineers rigged a cooling system by hand and stopped a meltdown, at the cost of their own lives. Twenty-two of the crew died over the next two years."),
@@ -8222,7 +8222,7 @@ window.TOPICS = [
         "Bithynia, in what is now Turkey, was where his long flight from Rome came to an end."),
       card("Libyssa", "Betrayed at the court of Bithynia",
         "Hannibal was betrayed to the Romans at the court of Bithynia. By the best known account he took poison before they could seize him. He died between 183 and 181 BC.",
-        "Others say a wound and fever killed him, or that the king had him poisoned. His tomb was said to be at Libyssa, in modern Turkey. Atatürk admired him and gave him a symbolic tomb near there.")
+        "Others say a wound and fever killed him, or that the king had him poisoned. His tomb was said to be at Libyssa, in modern Turkey. Atatürk admired him, and a memorial now stands near there.")
     ] },
 
   { id: "spartacus", title: "Spartacus against Rome", era: "Ancient Rome", theme: "Heroes",
@@ -8423,7 +8423,7 @@ window.TOPICS = [
         "Archaeologists have since found 27 bronze rams on the seabed there, along with helmets and storage jars. Some of the rams carry inscriptions."),
       card("Nemi ships", "Caligula's floating palace",
         "The emperor Caligula had two huge ships built on Lake Nemi, a small lake near Rome. The larger was 73 metres long, with marble, mosaic floors, heating, plumbing and baths.",
-        "In 1927 Mussolini ordered the lake drained to recover them. In 1944 a fire started by American artillery destroyed almost all of the wood."),
+        "In 1927 Mussolini ordered the lake drained to recover them. In 1944 a wartime fire destroyed almost all of the wood. Its cause is still disputed."),
       card("Naumachia", "A sea battle staged as a show",
         "Romans staged naval battles as mass entertainment. Julius Caesar gave the first known one in 46 BC, in a basin dug for the purpose in Rome.",
         "In AD 52 the emperor Claudius held one on a real lake, to mark the end of a drainage project. It involved 100 ships and 19,000 fighting men."),
@@ -8543,7 +8543,7 @@ window.TOPICS = [
         "Under Roman rule, upper-class people in Egypt had lifelike portraits painted on wooden boards and attached to their mummies. About 900 are known.",
         "Panel painting was one of the most admired arts of the classical world. These portraits are the only large body of it to survive."),
       card("Pharaohs' Golden Parade", "A parade for 22 dead royals",
-        "On 3 April 2021 the mummies of 22 kings and queens of the New Kingdom were carried through Cairo in procession, from the Egyptian Museum to a new museum in Fustat.",
+        "On 3 April 2021 the mummies of 22 ancient kings and queens were carried through Cairo in procession, from the Egyptian Museum to a new museum in Fustat.",
         "The parade was broadcast live on Egyptian television, with an orchestra playing. It was meant to encourage tourists to come back to Egypt.")
     ] },
 
@@ -8555,7 +8555,7 @@ window.TOPICS = [
         "Some Egyptologists think that is why the valley was chosen for royal tombs. The peak was linked to a cobra goddess, Meretseger, who guarded the burial ground."),
       card("Deir el-Medina", "The village of the tomb makers",
         "The craftsmen who made the royal tombs lived in their own village, Deir el-Medina. Its ancient name meant the Place of Truth, and they were its servants.",
-        "Digging began there in 1922, while the world's press watched Howard Carter. The finds document one community's daily life across almost 400 years."),
+        "A long French dig began there in 1922, while the world's press watched Howard Carter. The finds document one community's daily life across almost 400 years."),
       card("Abbott Papyrus", "A tomb robbery inquiry, 1100 BC",
         "A papyrus more than two metres long records an official inquiry into tomb robberies at Thebes around 1100 BC, in year 16 of Ramesses IX.",
         "It also reveals a scandal between two rival officials, Paser and Pawero. On the back are two lists of thieves."),
@@ -8686,7 +8686,7 @@ window.TOPICS = [
     ] },
 
   { id: "alexandria-library", title: "Inside the Library of Alexandria", era: "Ancient Greece", theme: "Lost places",
-    intro: "Scholars who paid no tax, a catalogue 120 scrolls long, and a rival library given away as a wedding gift.",
+    intro: "Scholars who paid no tax, a catalogue 120 scrolls long, and a rival library given to Cleopatra.",
     cards: [
       card("Mouseion", "Free meals, free servants, no tax",
         "The scholars of Alexandria worked at the Mouseion, a house of the Muses. It seems they drew a state salary and paid no taxes. The geographer Strabo says they got free room, board and servants.",
@@ -9027,7 +9027,7 @@ window.TOPICS = [
         "Local people honoured the dog as a saint and brought sick children to its shrine. The Church tried to end the custom. The last known visit was around the 1940s."),
       card("Thomas Aquinas", "Even then, scholars objected",
         "Thomas Aquinas wrote that animals cannot be subjects of law, because they cannot understand words or think rationally. In 1283 a French jurist added that a crime needs intent.",
-        "The trials went on regardless. Records of them in Europe run from the 1200s to the 1700s. Wild beasts such as wolves and bears were never tried.")
+        "The trials went on regardless. Records of them in Europe run from the 1200s to the 1700s. Wild beasts such as wolves and bears were hardly ever tried.")
     ] },
 
   { id: "kievan-rus", title: "Kievan Rus, from Vikings to Mongols", era: "The Middle Ages", theme: "Rulers",
@@ -9095,7 +9095,7 @@ window.TOPICS = [
         "In 1333 a group of students and tutors left Oxford and founded a university at Stamford in Lincolnshire. Oxford lobbied against it, and King Edward III suppressed it in 1335.",
         "Until the 1820s every Oxford graduate had to swear an oath not to lecture at Stamford."),
       card("St Scholastica Day riot", "Three days of riot over bad wine",
-        "On 10 February 1355 two Oxford students complained about the wine in a tavern. The brawl became a three-day riot that killed up to 63 members of the university and about 20 townsfolk.",
+        "On 10 February 1355 two Oxford students complained about the wine in a tavern. The brawl became a three-day riot that killed up to 63 members of the university and 20 or more townsfolk.",
         "The town had to do penance every year, with a fine of one penny for each scholar killed. The practice was dropped only in 1825.")
     ] },
 
@@ -9365,7 +9365,7 @@ window.TOPICS = [
         "Warren Hastings became governor of Bengal in 1772 and its first governor-general in 1774. In 1787 he was accused of corruption and impeached.",
         "The trial opened in 1788 and dragged on until 1795, when he was acquitted. He was later made a privy councillor."),
       card("Tipu's Tiger", "A wooden tiger that mauls a soldier",
-        "Tipu Sultan of Mysore, an enemy of the Company, owned a wooden tiger savaging a near life-size British man. Machinery inside makes the man's hand move and wail while the tiger grunts.",
+        "Tipu Sultan of Mysore, an enemy of the Company, owned a wooden tiger savaging a near life-size British man. Machinery inside moves the man's hand and makes him wail while the tiger grunts.",
         "A flap in its side hides a small organ with 18 notes. Company troops took it when they stormed his capital in 1799. It is now in the Victoria and Albert Museum."),
       card("East India Company College", "It ran a school for its future rulers",
         "In 1806 the Company opened its own college in Hertfordshire. Boys of sixteen to eighteen, nominated by the directors, trained there to become its administrators overseas.",
@@ -9402,7 +9402,7 @@ window.TOPICS = [
     intro: "Ten-tonne stone hats, a tsunami that scattered fifteen giants, and a race for a single egg.",
     cards: [
       card("Easter Island", "Named for the day a ship turned up",
-        "In 1722 the Dutch explorer Jacob Roggeveen, sent to find a southern continent, came upon an island instead. He landed on Easter Sunday and named it for the day.",
+        "In 1722 the Dutch explorer Jacob Roggeveen, sent to find a southern continent, came upon an island instead. He sighted it on Easter Sunday and named it for the day.",
         "About 2,000 to 3,000 people lived there. The famous story that they wrecked their island and collapsed is disputed. The forest went gradually, to land clearing and introduced rats."),
       card("Rano Raraku", "One crater made nearly all the statues",
         "About 95 per cent of the island's known statues were carved from the volcanic rock of a single crater, Rano Raraku. It was worked as a quarry for about 500 years.",
@@ -9662,7 +9662,7 @@ window.TOPICS = [
         "Hearst sensationalised Spanish atrocities in Cuba. The name yellow journalism came from the Yellow Kid, a comic strip that ran in both papers."),
       card("Capture of Guam (1898)", "They thought the attack was a salute",
         "In June 1898 an American cruiser fired 13 shots at the old Spanish fort on Guam. Spanish officials took it for a salute, rowed out, and apologised for having no ammunition to return it.",
-        "Nobody had told them there was a war. Their last message from Spain was dated 14 April. The island surrendered the next day without a fight."),
+        "Nobody had told them there was a war. Their last message from Spain was dated 14 April. The island surrendered on 21 June without a fight."),
       card("Rough Riders", "Cavalry without horses",
         "Theodore Roosevelt resigned from the Navy Department to help raise a volunteer cavalry regiment, the Rough Riders. Their horses were not sent to Cuba, so they fought on foot.",
         "They were nicknamed Wood's Weary Walkers after their first colonel. Of three such regiments raised, theirs was the only one to see combat."),
@@ -9809,7 +9809,7 @@ window.TOPICS = [
         "It was one of the first tall buildings held up by a fireproof metal frame, mostly of iron, instead of by its walls. It was demolished in 1931."),
       card("Chicago Sanitary and Ship Canal", "They made the river run backwards",
         "Chicago's sewage ran down its river into Lake Michigan, the source of the city's drinking water. So the city reversed the river.",
-        "A canal 51 kilometres long opened in 1900. Since then the river has flowed out of the lake and carried the waste inland instead.")
+        "A canal 45 kilometres long opened in 1900. Since then the river has flowed out of the lake and carried the waste inland instead.")
     ] },
 
   { id: "cortes-mexico", title: "How Cortés really took Mexico", era: "The age of exploration", theme: "Conquerors",
@@ -10013,7 +10013,7 @@ window.TOPICS = [
         "She was a former herring boat with a small engine, and she survives today as a museum ship."),
       card("St. Roch (ship)", "The Mounties did it the other way",
         "The second vessel through was St. Roch, a schooner of the Royal Canadian Mounted Police. She was the first to make the passage from west to east, Pacific to Atlantic.",
-        "She used Amundsen's route, 38 years after him. She was also the first ship to sail all the way round North America."),
+        "She used Amundsen's route and arrived in 1942. She was also the first ship to sail all the way round North America."),
       card("SS Manhattan (1961)", "Then came an oil tanker",
         "In 1969 the SS Manhattan, then the largest merchant vessel in the United States, became the first commercial ship to cross the Northwest Passage.",
         "She was an ordinary tanker, refitted with an icebreaker bow for the voyage. She stayed in service until 1987.")
@@ -10066,7 +10066,7 @@ window.TOPICS = [
     ] },
 
   { id: "alfred-the-great", title: "Alfred, the king in the marsh", era: "The Vikings", theme: "Rulers",
-    intro: "A fourth son who was never meant to rule, a winter in a swamp and a jewel for reading.",
+    intro: "A youngest son who was never meant to rule, a winter in a swamp and a jewel for reading.",
     cards: [
       card("Alfred the Great", "Three brothers were king before him",
         "Alfred was the youngest son of King Æthelwulf of Wessex. Three of his brothers reigned in turn before him. He became king in 871.",
@@ -10283,7 +10283,7 @@ window.TOPICS = [
         "Florence did not rise against the Medici as the plotters hoped. Eighty people were executed by October, some hanged from the windows of the town hall."),
       card("Medici giraffe", "A giraffe walks into Florence",
         "In November 1487 the Sultan of Egypt sent Lorenzo de' Medici a live giraffe, hoping to win his support. It was quite possibly the first seen alive in Europe since ancient Rome.",
-        "It died in January 1488. Europe did not see another giraffe for almost 300 years."),
+        "It died in January 1488. Europe did not see another giraffe for more than 300 years."),
       card("Catherine de' Medici", "A Medici girl on the French throne",
         "In 1533 Catherine de' Medici, aged 14, was married to a son of the King of France. Her cousin, Pope Clement VII, arranged the match.",
         "Her husband became king, and three of her sons were kings after him. Those years have been called the age of Catherine de' Medici."),
@@ -10660,7 +10660,7 @@ window.TOPICS = [
         "The heat singed Bill's hair and cracked his painted face. He is now on display at a museum in Bradford."),
       card("Philo Farnsworth", "Television, inspired by a ploughed field",
         "The American Philo Farnsworth got the idea of building a picture out of lines from the back-and-forth motion used to plough a field. He showed sketches of his system to his school science teacher.",
-        "He was granted the first American patent for television. When backers asked when they would see dollars from it, the first image shown to them was a dollar sign.")
+        "In 1930 he was granted an American patent for his television system. When backers asked when they would see dollars from it, the first image shown to them was a dollar sign.")
     ] },
 
   { id: "early-rockets", title: "Rockets before the space age", era: "Across the ages", theme: "Inventions",
@@ -11065,7 +11065,7 @@ window.TOPICS = [
         "The name means beyond the sea. Painters used it for the robes of the Virgin Mary, and it stayed costly until a synthetic version arrived in 1826."),
       card("Cochineal", "70,000 insects to the pound",
         "Cochineal red comes from an insect that lives on prickly pear cactus. It takes about 70,000 of them to make one pound of dye.",
-        "Once Europe wanted it, the dye became its home region's second most valuable export after silver. It still colours food and lipstick, as E120."),
+        "Once Europe wanted it, the dye became Mexico's second most valuable export after silver. It still colours food and lipstick, as E120."),
       card("Prussian blue", "A blue made by mistake",
         "Around 1706 the Berlin paint maker Johann Jacob Diesbach is believed to have created Prussian blue by accident, when he used contaminated potash.",
         "It counts as the first modern synthetic pigment. It is also a medicine, used as an antidote to poisoning by thallium and radioactive caesium."),
@@ -11349,7 +11349,7 @@ window.TOPICS = [
         "English settlers founded the Popham Colony in Maine in 1607, a few months after Jamestown. They abandoned it after only 14 months.",
         "While there they built the Virginia, the first English ocean-going ship made in the New World. She sailed back across the Atlantic to England."),
       card("La Belle (ship)", "La Salle missed by 400 miles",
-        "In 1685 the French explorer La Salle set out to found a colony at the mouth of the Mississippi. Bad maps and navigation put him on the coast of Texas, 400 miles too far west.",
+        "In 1684 the French explorer La Salle set out to found a colony at the mouth of the Mississippi. Bad maps and navigation put him on the coast of Texas, 400 miles too far west.",
         "His ship La Belle was wrecked in 1686, and in 1687 he was murdered by his own men. The wreck was found in 1995, with over a million artefacts.")
     ] },
 
@@ -11410,7 +11410,7 @@ window.TOPICS = [
         "The gang killed at least four people and injured several more. Jules Bonnot died in a shootout with police."),
       card("Herman Lamm", "The soldier who invented 'casing'",
         "Herman Lamm, a former Prussian soldier who moved to America, planned bank raids like military operations. He pioneered 'casing' a bank in advance and working out escape routes.",
-        "In 1930, after a raid went wrong in Illinois, he was surrounded and killed himself. Other robbers, John Dillinger among them, copied his methods."),
+        "In 1930, after a raid in Indiana went wrong, he was surrounded in Illinois and killed himself. Other robbers, John Dillinger among them, copied his methods."),
       card("Willie Sutton", "The line he said he never said",
         "Willie Sutton robbed banks for forty years, often in disguise, and stole an estimated $2 million. By one account, when asked why he robbed banks, he replied: 'Because that's where the money is.'",
         "Sutton denied ever saying it. He spent more than half his adult life in prison and escaped three times."),
@@ -11777,7 +11777,7 @@ window.TOPICS = [
         "A small chapel at Sedlec in the Czech Republic holds the bones of between 40,000 and 70,000 people. Many have been arranged into decorations and furnishings.",
         "The chandelier in the middle is said to contain at least one of every bone in the human body. More than 200,000 people visit each year."),
       card("Catacomb saints", "Skeletons dressed in gold and jewels",
-        "From the 1500s to the 1800s, the bodies of early Christians were carefully taken out of the catacombs of Rome and sent abroad as the relics of saints.",
+        "From the 1500s to the 1800s, bodies believed to be early Christians were carefully taken out of the catacombs of Rome and sent abroad as the relics of saints.",
         "The skeletons were usually decorated lavishly, with gold and precious stones."),
       card("Brno Ossuary", "50,000 people, forgotten under a church",
         "In 2001 an ossuary was rediscovered in the centre of Brno, in the Czech Republic, partly under a church. It is thought to hold the remains of more than 50,000 people.",
@@ -13459,7 +13459,7 @@ window.TOPICS = [
         "A fanged face stares out of the temple walls. It may be the main Moche god. In metalwork he can appear as a spider with a human face and a jaguar's teeth.",
         "He is known as Aiapæc, or creator. But the Moche left no writing. The word was first written down by the Spanish, who used it for the Christian God."),
       card("Moche portrait vessel", "Pots with real people's faces",
-        "Moche potters made jars in the shape of real heads, some with a harelip or a missing eye. More than 900 have been photographed. Nearly all show men. No adult woman has been found.",
+        "Moche potters made jars in the shape of real heads, some with a cleft lip or a missing eye. More than 900 have been photographed. Nearly all show men. No adult woman has been found.",
         "They were used in daily life and then buried with the dead. About 95 per cent were dug up by looters, so nobody knows which graves they came from."),
       card("Lady of Cao", "The tattooed woman with the weapons",
         "In the mid 2000s archaeologists unwrapped a bundle of 20 layers of cloth. Inside was a tattooed Moche woman in her twenties, buried with gold, crowns and weapons.",
@@ -14005,7 +14005,7 @@ window.TOPICS = [
         "In 1600 Ishida Mitsunari tried to seize the families of rival lords in Osaka. One was Gracia, a Catholic convert. Her faith forbade suicide, so a servant of the house killed her before she could be taken.",
         "People were so outraged that Ishida dropped the plan. She was also the daughter of the man who had betrayed Nobunaga, 18 years before."),
       card("Torii Mototada", "He stayed behind to lose slowly",
-        "Weeks before the battle, Torii Mototada held Fushimi Castle for Ieyasu with about 1,800 men. Some 40,000 came against him. He knew he would not get out, and wrote his son a last letter.",
+        "Weeks before the battle, Torii Mototada held Fushimi Castle for Ishida's rival Ieyasu with about 1,800 men. Some 40,000 came against him. He knew he would not get out, and wrote his son a last letter.",
         "He held on for well over a week, until only a few men were left. That gave Ieyasu time. Then he and the last of them killed themselves."),
       card("Ōtani Yoshitsugu", "Carried into battle, almost blind",
         "Otani Yoshitsugu told his friend Ishida Mitsunari that he could not win. Then he joined him anyway. He was so ill that he could barely see, and he went into battle in a chair carried by his men.",
@@ -14998,7 +14998,7 @@ window.TOPICS = [
         "He said cows were killed too, so that calves would know how it felt to lose a mother. Historians dispute his account, and the number may be badly exaggerated."),
       card("Mkabayi kaJama", "The princess who picked the kings",
         "By custom one of a pair of royal Zulu twins should have died. Mkabayi was allowed to live. When her father died in 1781 the heir was too young, so she ruled in his place.",
-        "She later helped her nephew Shaka to the throne, then took part in the plot to kill him in 1828. She lived until 1843, longer than either of the nephews who ruled in her time."),
+        "She later helped her nephew Shaka to the throne, then took part in the plot to kill him in 1828. She lived until 1843, outliving both Shaka and Dingane."),
       card("Henry Francis Fynn", "The trader who dressed in a blanket",
         "Henry Fynn had been a surgeon's apprentice before he arrived at Port Natal in 1824. He went about in a blanket and a straw hat that had lost its crown.",
         "He married four African women and had twelve children. Many stories about Shaka's court come from him, and historians doubt a good deal of what he wrote."),
@@ -16841,7 +16841,7 @@ window.TOPICS = [
         "It is often called the first rock concert. His career ended in a scandal over bribes to play records."),
       card("Elvis Presley", "He asked the president for a badge",
         "In December 1970 Elvis Presley turned up at the White House to see Richard Nixon. He wanted a badge from the federal drugs bureau.",
-        "A few years before, the television host Ed Sullivan had called him unfit for family viewing."),
+        "In 1956 the television host Ed Sullivan had called him unfit for family viewing."),
       card("Buddy Holly", "A coin toss for a seat on the plane",
         "On 3 February 1959 Buddy Holly's plane crashed in Iowa. The guitarist Tommy Allsup had lost his seat to Ritchie Valens on the toss of a coin.",
         "Holly, Valens and another singer, the Big Bopper, were all killed. Holly was 22."),
@@ -16897,7 +16897,7 @@ window.TOPICS = [
     ] },
 
   { id: "monster-movies", title: "How the first monster films were made", era: "1800s and 1900s", theme: "Horrors",
-    intro: "A film condemned to be destroyed, a rabbit-fur ape, and a roar made from a glove.",
+    intro: "A film condemned to be destroyed, a rabbit-fur ape, and a lion's roar played backwards.",
     cards: [
       card("Nosferatu", "The vampire a court ordered destroyed",
         "Nosferatu, a German film of 1922, was an unlicensed copy of Dracula with the names changed. Bram Stoker's widow sued.",
@@ -16912,7 +16912,7 @@ window.TOPICS = [
         "Bela Lugosi came from Hungary and played Dracula on stage and in the film of 1931. He never got away from the part.",
         "When he died in California in 1956 he was buried in full costume, with the Dracula cape and ring."),
       card("King Kong (1933 film)", "The giant ape was 18 inches tall",
-        "The King Kong of 1933 was a set of models no more than 18 inches high, made of metal, cotton, latex and rabbit fur.",
+        "The King Kong of 1933 was a set of models 18 to 24 inches high, made of metal, cotton, latex and rabbit fur.",
         "His roar was the sound of lions and tigers mixed together and played backwards, slowly."),
       card("Godzilla (1954 film)", "A monster made by the bomb",
         "In March 1954 a Japanese fishing boat was showered with fallout from an American hydrogen bomb test. Godzilla was filmed later that year.",
@@ -16920,7 +16920,7 @@ window.TOPICS = [
     ] },
 
   { id: "hollywood-classics", title: "Behind the scenes of great films", era: "Modern America", theme: "Strange but true",
-    intro: "Poisonous make-up, a segregated Oscars table, and plaster statues for the war years.",
+    intro: "Poisonous make-up, a segregated Oscars table, and a star who played chess for money.",
     cards: [
       card("The Wizard of Oz (1939 film)", "The Tin Man's make-up put him in hospital",
         "Buddy Ebsen was the first Tin Man in The Wizard of Oz. Ten days in, the aluminium dust in his make-up made him seriously ill.",
@@ -16989,7 +16989,7 @@ window.TOPICS = [
     ] },
 
   { id: "great-novelists", title: "Great novelists, odd lives", era: "1800s and 1900s", theme: "Strange but true",
-    intro: "A one-mark telegram, a suitcase lost at a station, and a man who arrived and left with a comet.",
+    intro: "A book that nobody bought, a suitcase lost at a station, and a man who arrived and left with a comet.",
     cards: [
       card("Alexandre Dumas", "The grandson of an enslaved woman",
         "Alexandre Dumas, who wrote The Three Musketeers, was the grandson of a French nobleman and an enslaved African woman in what is now Haiti.",
@@ -17004,7 +17004,7 @@ window.TOPICS = [
         "Mark Twain was born just after Halley's Comet passed in 1835. In 1909 he said he expected to go out with it when it came back.",
         "He died on 21 April 1910, the day after the comet came closest to the Sun."),
       card("F. Scott Fitzgerald", "Nobody bought The Great Gatsby",
-        "The Great Gatsby sold fewer than 23,000 copies in its first year. By 1936 all of F. Scott Fitzgerald's books together earned him 80 dollars.",
+        "The Great Gatsby sold fewer than 23,000 copies in its first year. In 1936 all of F. Scott Fitzgerald's books together earned him 80 dollars.",
         "He died in 1940 thinking he had failed. Free copies sent to soldiers in the war helped to make Gatsby a classic."),
       card("Ernest Hemingway", "His early work was lost at a station",
         "In December 1922 a suitcase holding almost everything Ernest Hemingway had written was lost at a Paris railway station. It has never turned up.",
@@ -17081,7 +17081,7 @@ window.TOPICS = [
     ] },
 
   { id: "impressionist-lives", title: "The painters everyone laughed at", era: "1800s and 1900s", theme: "Heroes",
-    intro: "An insult that became a name, canvases used as doormats, and a brush put into a crippled hand.",
+    intro: "An insult that became a name, canvases used as doormats, and a brush put into a stiff hand.",
     cards: [
       card("Salon des Refusés", "The exhibition of rejects",
         "In 1863 the jury of the Paris Salon turned down so many paintings that Emperor Napoleon III let the rejected ones have a show of their own.",
@@ -17099,7 +17099,7 @@ window.TOPICS = [
         "Mary Cassatt left Pennsylvania for Paris, because art schools at home would not let women draw from live models.",
         "Edgar Degas asked her to join the Impressionists. She lost most of her sight and had to stop painting after 1914."),
       card("Pierre-Auguste Renoir", "He painted when he could not pick up a brush",
-        "Arthritis crippled Pierre-Auguste Renoir's hands for his last 25 years. He could still hold a brush if someone put it between his fingers.",
+        "Arthritis twisted Pierre-Auguste Renoir's hands for his last 25 years. He could still hold a brush if someone put it between his fingers.",
         "It is often said that it was strapped to his hand, but that is a mistake. He went on painting until he died in 1919.")
     ] },
 
@@ -17477,11 +17477,11 @@ window.TOPICS = [
       card("Richard Trevithick", "A goose dinner burned the first engine",
         "Richard Trevithick, a Cornish wrestler and engineer, built a steam carriage. In 1801 his men left its fire burning while they went to a pub for roast goose, and it was destroyed.",
         "In 1804 his next engine pulled the world's first steam train, at an ironworks in Wales."),
-      card("George Stephenson", "The railway king could not read until 18",
+      card("George Stephenson", "The railway pioneer could not read until 18",
         "George Stephenson came from a mining family and was illiterate until he was 18, when he paid for lessons.",
         "In 1815 he designed a safe lamp for mines. In 1825 his engine drew the first passengers on a public steam railway."),
       card("Tay Bridge disaster", "The bridge that fell with a train on it",
-        "On 28 December 1879 a storm brought down part of Scotland's new Tay Bridge as a train was crossing. All of the 70 or more people on board were killed.",
+        "On 28 December 1879 a storm brought down part of Scotland's new Tay Bridge as a train was crossing. Everyone on board was killed, some 60 to 75 people.",
         "William McGonagall's poem about it is often called one of the worst ever written."),
       card("Orient Express", "The train of kings began in 1883",
         "On 5 June 1883 a luxury train left Paris for Vienna. The line was later extended to Istanbul and was called the Orient Express.",
@@ -17505,7 +17505,7 @@ window.TOPICS = [
         "The rider sat high up, almost over the front wheel. Hitting a stone threw him head first over the top. This was called taking a header."),
       card("Thomas Stevens (cyclist)", "Round the world on a penny-farthing",
         "In April 1884 Thomas Stevens left San Francisco on a penny-farthing, with socks, a spare shirt, a raincoat that doubled as a tent, and a revolver.",
-        "He was back in December 1886 after about 13,500 miles, and is seen as the first person to cycle round the world."),
+        "He finished in Japan in December 1886 after about 13,500 miles, and is seen as the first person to cycle round the world."),
       card("John Boyd Dunlop", "Air tyres for his son's tricycle",
         "John Dunlop was a vet in Belfast. In 1887 he fitted air-filled rubber tyres to his young son's tricycle to give him a smoother ride.",
         "Racing cyclists tried them and began to win. The Dunlop company went on to make tyres for the whole world."),
@@ -17581,7 +17581,7 @@ window.TOPICS = [
       card("PS General Slocum", "A church picnic that ended in fire",
         "On 15 June 1904 a church in New York's Little Germany hired the General Slocum for a trip. It caught fire on the East River.",
         "About 1,021 of the 1,342 people on board died, most of them women and children from the same few streets."),
-      card("SS Edmund Fitzgerald", "Six words, and then silence",
+      card("SS Edmund Fitzgerald", "Five words, and then silence",
         "On 10 November 1975 the freighter Edmund Fitzgerald was in a storm on Lake Superior. Her captain's last radio message was: \"We are holding our own.\"",
         "Minutes later she was gone, with all 29 men. Nobody knows for certain what sank her.")
     ] },
@@ -17715,7 +17715,7 @@ window.TOPICS = [
         "The patient lived for many years. Williams had founded the hospital himself, because others would not train Black nurses."),
       card("Frederick Banting", "The country doctor who tamed diabetes",
         "Frederick Banting had no research experience when he asked for a laboratory in Toronto in 1921. Within months his team had made insulin.",
-        "In January 1922 a dying boy of 14 was treated and recovered. The patent was sold to the university for a dollar each."),
+        "In January 1922 a dying boy of 14 was treated and recovered. Three of the team sold the patent to the university for a dollar each."),
       card("Virginia Apgar", "Five checks in a baby's first minute",
         "In 1952 Virginia Apgar thought up a quick way to score a newborn baby on five signs, so that staff would see at once which ones needed help.",
         "It is used in hospitals all over the world. In her spare time she helped to build violins and a cello."),
@@ -17866,7 +17866,7 @@ window.TOPICS = [
     intro: "A joke about oats, a spelling that failed, and an iron shed full of paper slips.",
     cards: [
       card("A Dictionary of the English Language", "A dictionary with jokes in it",
-        "Samuel Johnson said he could write his dictionary in three years. It took him seven, and came out in 1755.",
+        "Samuel Johnson said he could write his dictionary in three years. It took him more than eight, and came out in 1755.",
         "He called oats a grain that in England is given to horses, but in Scotland supports the people. A maker of dictionaries was \"a harmless drudge\"."),
       card("Encyclopédie", "The book that hid its rude remarks",
         "France's great Encyclopédie was stopped by royal order in 1752, accused of stirring up revolt against the king.",
@@ -17971,7 +17971,7 @@ window.TOPICS = [
         "No other copy has ever been found. In 2014 it was sold for nearly 9.5 million dollars."),
       card("Inverted Jenny", "One sheet of upside-down planes",
         "In May 1918 a collector called William Robey bought a sheet of the new American airmail stamp. On all 100 of them the plane was upside down.",
-        "Only that one sheet was ever found. A single stamp has sold for more than 900,000 dollars."),
+        "Only that one sheet was ever found. A single stamp has sold for about 2 million dollars."),
       card("Parcel post", "Americans posted their children",
         "America began to deliver parcels by post in January 1913. Within weeks parents were using it for small children, who went with a trusted postman.",
         "It cost less than a train ticket. A few made the trip with stamps on their coats before the post office put a stop to it.")
@@ -18488,7 +18488,7 @@ window.TOPICS = [
     cards: [
       card("Bennelong", "Kidnapped, then guest of London",
         "In 1789 the governor of the new British colony at Sydney had Bennelong, a man of the Eora people, kidnapped to learn his language.",
-        "He became a go-between and in 1792 sailed to London, where he stayed for three years. The Sydney Opera House stands on Bennelong Point."),
+        "He became a go-between and in 1792 sailed for London. He was back in Sydney in 1795. The Sydney Opera House stands on Bennelong Point."),
       card("Eureka Rebellion", "The dawn battle that changed Australia",
         "In December 1854 gold miners at Ballarat put up a stockade in protest at the fee they had to pay to dig. Soldiers stormed it at dawn.",
         "About 27 people died. The public took the miners' side, no jury would convict them, and they soon won the right to vote."),
@@ -18921,7 +18921,7 @@ window.TOPICS = [
     ] },
 
   { id: "cartoon-pioneers", title: "How Cartoons Learned to Move", era: "Modern America", theme: "Inventions",
-    intro: "A dinosaur that ate from its maker's hand, a film cut from paper, and a lost rabbit.",
+    intro: "A dinosaur that obeyed its maker, a film cut from paper, and a lost rabbit.",
     cards: [
       card("Winsor McCay", "He walked into his own cartoon",
         "In 1914 Winsor McCay stood on stage beside a film of a dinosaur he had drawn. He gave Gertie orders, and she seemed to obey.",
@@ -18990,7 +18990,7 @@ window.TOPICS = [
     ] },
 
   { id: "ethiopian-emperors", title: "The Emperors of Ethiopia", era: "African kingdoms", theme: "Rulers",
-    intro: "A queen who tore up a treaty, an unanswered letter, and a warning the world ignored.",
+    intro: "An empress who refused a treaty, an unanswered letter, and a warning the world ignored.",
     cards: [
       card("Queen of Sheba", "She came to test a king with riddles",
         "The Bible says the Queen of Sheba rode to Jerusalem with camels, gold and spices to test wise King Solomon with hard questions.",
@@ -19001,7 +19001,7 @@ window.TOPICS = [
       card("Menelik II", "The emperor who beat a European army",
         "Italy wanted to control Ethiopia. Menelik II bought modern guns, called up a vast army, and crushed the Italians at Adwa in March 1896.",
         "It was a shock to Europe, and Ethiopia stayed free. He also began the country's first railway and its first bank."),
-      card("Taytu Betul", "The empress who tore up the treaty",
+      card("Taytu Betul", "The empress who refused the treaty",
         "A treaty said one thing in Italian and another in Ethiopia's own language. Empress Taytu spotted the danger and would not accept it.",
         "She led her own soldiers in the war that followed. The capital, Addis Ababa, was founded by her and Menelik, and she gave it its name."),
       card("Haile Selassie", "He warned the world, and it did not listen",
@@ -19094,7 +19094,7 @@ window.TOPICS = [
         "On a voyage in 1921 C. V. Raman looked at the deep blue of the Mediterranean and did not believe the usual reason, that it only reflects the sky.",
         "His work on how light scatters won the Nobel Prize in 1930. He was so sure of it that he booked his tickets months before."),
       card("Rabindranath Tagore", "He gave two countries their national songs",
-        "In 1913 the poet Rabindranath Tagore became the first person from outside Europe to win a Nobel Prize. He wrote the anthems of India and Bangladesh.",
+        "In 1913 the poet Rabindranath Tagore became the first person from Asia to win a Nobel Prize. He wrote the anthems of India and Bangladesh.",
         "He gave back his British knighthood after soldiers shot unarmed people at Amritsar in 1919. His Nobel medal was stolen in 2004."),
       card("Jagadish Chandra Bose", "He showed that plants feel things",
         "Jagadish Chandra Bose sent signals with radio waves in the 1890s, and he did not care much for patents or money.",
@@ -19197,7 +19197,7 @@ window.TOPICS = [
     ] },
 
   { id: "ww1-remarkable-people", title: "Remarkable People of World War I", era: "World War I", theme: "Heroes",
-    intro: "A soldier who bit off his fingers, a poem about poppies, and a doctor who talked to animals.",
+    intro: "A soldier who pulled off his fingers, a poem about poppies, and a doctor who talked to animals.",
     cards: [
       card("Adrian Carton de Wiart", "He lost an eye and a hand and enjoyed the war",
         "Adrian Carton de Wiart was shot in the head, stomach and leg, among other places. When a doctor would not take off his ruined fingers, he pulled them off himself.",
@@ -19233,7 +19233,7 @@ window.TOPICS = [
         "His government ruined his career and he died poor in 1954. Many years later his country said that he had been right."),
       card("Corrie ten Boom", "A watchmaker's false wall hid six people",
         "Corrie ten Boom lived above the family watch shop in Haarlem. Behind a false wall in her bedroom was a space for six people.",
-        "The Nazis raided the house in 1944 and arrested the family. They never found the people behind the wall, but her father and sister died in prison."),
+        "The Nazis raided the house in 1944 and arrested the family. They never found the people behind the wall, but her father and sister died as prisoners."),
       card("Freddie Oversteegen", "A teenage girl with a gun in her basket",
         "Freddie Oversteegen was 14 when she joined the Dutch resistance with her sister. She looked so young that nobody suspected her.",
         "The girls carried messages, hid children and shot Nazis, sometimes from a moving bicycle. She did not like to talk about it later."),
@@ -19664,7 +19664,7 @@ window.TOPICS = [
         "She begged Leonardo da Vinci to paint her for years. He made one drawing and never finished the job."),
       card("Sofonisba Anguissola", "Michelangelo saw that she was special",
         "Michelangelo praised the drawings of young Sofonisba Anguissola. In 1559 the king of Spain asked her to come and teach his queen to paint.",
-        "The painter Anthony van Dyck visited her in 1629, when she was over 90. He drew her and wrote down her advice."),
+        "The painter Anthony van Dyck visited her in 1624, when she was over 90. He drew her and wrote down her advice."),
       card("Properzia de' Rossi", "She carved whole scenes on fruit stones",
         "Properzia de' Rossi of Bologna wanted to be a sculptor. She is said to have begun with tiny carvings on peach, apricot and cherry stones.",
         "She was then hired to carve marble for the city's great church. She was one of only four women in a famous book on artists' lives."),
@@ -19850,7 +19850,7 @@ window.TOPICS = [
         "Legend says the giant monk Benkei stood on a bridge in Kyoto and took 999 swords from passing warriors. The next man beat him.",
         "He served that man, Yoshitsune, for life. At the end he guarded a bridge alone, full of arrows, and the enemy found that he had died on his feet."),
       card("Minamoto no Yoshitsune", "His own brother hunted him down",
-        "In 1184 Yoshitsune led some 70 riders down a cliff to surprise the enemy camp. His brilliant wins put his brother in power.",
+        "In 1184, it is said, Yoshitsune led 70 riders down a cliff to surprise the enemy camp. His brilliant wins put his brother in power.",
         "His brother grew jealous and turned on him. Yoshitsune was trapped and took his own life in 1189, though some say he got away."),
       card("Date Masamune", "The One-Eyed Dragon with a moon on his helmet",
         "Smallpox left the boy Date Masamune blind in his right eye. He grew up to be a feared lord known as the One-Eyed Dragon.",
@@ -19896,7 +19896,7 @@ window.TOPICS = [
         "Daniel Morgan was a wagon driver for the British when he hit an officer. He was given 500 lashes, which killed many men.",
         "He liked to joke that they had miscounted and still owed him one. In 1781 he smashed a British force at Cowpens."),
       card("Nancy Hart", "She shot a guest over dinner",
-        "Several soldiers loyal to the king barged into Nancy Hart's cabin in Georgia and told her to cook her turkey. She served it with plenty of drink.",
+        "It is said that soldiers loyal to the king barged into Nancy Hart's cabin in Georgia and told her to cook her turkey. She served it with plenty of drink.",
         "While they ate she slid their guns out through a gap in the wall. She shot one who moved. Skeletons found near there later may back up the tale."),
       card("Joseph Warren", "He was known by his false tooth",
         "Dr Joseph Warren sent Paul Revere on his famous ride. He could have commanded at Bunker Hill, but he chose to fight as an ordinary soldier, and he was killed.",
@@ -19933,7 +19933,7 @@ window.TOPICS = [
     ] },
 
   { id: "victorian-artists", title: "The Odd Lives of Victorian Artists", era: "The Victorian age", theme: "Strange but true",
-    intro: "Poems dug out of a grave, a model in a cold bath, and lions that took eight years.",
+    intro: "Poems dug out of a grave, a model in a cold bath, and lions that came years late.",
     cards: [
       card("Dante Gabriel Rossetti", "He dug up his wife's grave to get his poems",
         "When his wife died in 1862 the painter Rossetti put the only full copy of his poems in her coffin. Seven years later he wanted them back.",
@@ -19947,7 +19947,7 @@ window.TOPICS = [
       card("William Morris", "The wallpaper king who hated machines",
         "William Morris made patterns of birds, fruit and leaves that people still put on their walls. He wanted everyday things to be made well by hand.",
         "He had blue arms from dyeing cloth. He was also a poet and a socialist, and he learned to weave, print and carve for himself."),
-      card("Henry Fox Talbot", "He could not draw, so he invented photography",
+      card("Henry Fox Talbot", "He could not draw, so he turned to light",
         "Henry Fox Talbot was bad at sketching on his honeymoon in Italy. He began to look for a way to make light draw the picture.",
         "In 1835 he took a tiny photo of a window at Lacock Abbey. His method made a negative, so one picture could be printed many times."),
       card("John Ruskin", "The critic whose wife left with the painter",
@@ -19989,7 +19989,7 @@ window.TOPICS = [
         "He also opened a match factory with fair pay, because the usual matches used a poison that rotted workers' jaws."),
       card("Angela Burdett-Coutts, 1st Baroness Burdett-Coutts", "The richest woman in England shocked everyone",
         "Angela Burdett-Coutts inherited a banking fortune at 23. With Charles Dickens as her adviser she gave away huge sums to homes, schools and churches.",
-        "She once proposed to the Duke of Wellington, who was 45 years older. At 67 she married her secretary, who was 29."),
+        "She once proposed to the Duke of Wellington, who was 45 years older. At 66 she married her secretary, who was 29."),
       card("Josephine Butler", "She fought a law that shamed women",
         "From the 1860s British police could stop any woman near an army base and force her to have a medical check. Josephine Butler said it was wrong.",
         "Mobs broke the windows of halls where she spoke, but she kept on. The law was ended in 1886."),
@@ -20038,7 +20038,7 @@ window.TOPICS = [
         "The girls played so well that visitors came from all over Europe. He died poor in 1741, and The Four Seasons was forgotten until the 1900s."),
       card("Wolfgang Amadeus Mozart", "He heard a secret piece and wrote it down",
         "At 14 Mozart heard a piece of music in the Sistine Chapel that was not supposed to leave it. He went home and wrote it out from memory.",
-        "He was not poisoned by a rival, as the film suggests. He died of an illness at 35 and was buried in a plain grave, as most people in Vienna were."),
+        "He was not poisoned by a rival, as the film Amadeus suggests. He died of an illness at 35 and was buried in a plain grave, as most people in Vienna were."),
       card("Ludwig van Beethoven", "He had to be turned round to see the cheering",
         "Beethoven was almost totally deaf when his Ninth Symphony was first played in May 1824. He stood on stage and beat time.",
         "He did not know that people were clapping. One of the singers gently turned him round so that he could see it."),
@@ -20064,7 +20064,7 @@ window.TOPICS = [
         "The trip gave him ideas for an opera about a ghost ship. A young king later paid his debts. He was also well known for his hatred of Jews."),
       card("Giacomo Puccini", "The opera that stopped before the end",
         "Giacomo Puccini died in 1924 before he could finish his opera Turandot. Someone else wrote the last part from his notes.",
-        "On the first night in 1926 the conductor put down his baton in the middle. He turned round and said that here the master had died."),
+        "On the first night in 1926 the conductor put down his baton in the last act. He turned round and said that here the master had died."),
       card("Erik Satie", "He wrote one page to be played 840 times",
         "Erik Satie wrote a short piece with a note about playing it 840 times in a row. In 1963 a team of pianists did it, and it took over 18 hours.",
         "He had a set of velvet suits that were all the same, and he joked that he ate only white food.")
@@ -20081,7 +20081,7 @@ window.TOPICS = [
         "He made a living by grinding lenses and turned down a job at a university. He wanted to be free to think."),
       card("David Hume", "A thinker who died in a good mood",
         "David Hume of Edinburgh said he did not believe in miracles or in life after death. People wondered how he would face the end.",
-        "A friend visited him in 1776 when he was dying, and found him cheerful and reading a funny book. It rather upset the friend."),
+        "A friend visited him in 1776 when he was dying, and found him calm and cheerful. It rather upset the friend."),
       card("Arthur Schopenhauer", "He liked poodles more than people",
         "Arthur Schopenhauer wrote that life was mostly suffering. He lived alone with a line of pet poodles, and called several of them Atman, a word for the soul.",
         "Hardly anyone read his books until he was over 60. Then he became famous, and he enjoyed it a great deal."),
@@ -20123,7 +20123,7 @@ window.TOPICS = [
         "Old papers told how one of his wives plotted to kill Ramesses III. In 2012 a scan of his mummy showed a deep cut across his throat, hidden by bandages.",
         "Some of the plotters were judges and guards. During his reign tomb builders also held the first strike on record, because their food was late."),
       card("Autobiography of Harkhuf", "A boy king could not wait for his dancer",
-        "More than 4,000 years ago the explorer Harkhuf brought a dancing pygmy home from the south. The child king Pepi II wrote to him in great excitement.",
+        "More than 4,000 years ago the explorer Harkhuf brought a very small dancer home from the south. The child king Pepi II wrote to him in great excitement.",
         "The letter says to have men watch the dancer on the boat in case he fell in the water. Harkhuf was so proud that he carved it on his tomb."),
       card("Sobekneferu", "The first woman we are sure was pharaoh",
         "Around 1800 BC Sobekneferu took the throne of Egypt. She is the first woman whose rule as a full pharaoh is certain.",
@@ -20259,7 +20259,7 @@ window.TOPICS = [
     cards: [
       card("Heracleion", "A whole Egyptian port was hiding in the sea",
         "Ancient writers told of a great port called Heracleion at the mouth of the Nile. For over a thousand years no one could find it.",
-        "In 2000 the diver Franck Goddio found it under the sea, with giant statues and dozens of ships. He also found this tall stone with writing about a king."),
+        "In 2000 the diver Franck Goddio found it under the sea, with giant statues and dozens of ships. He also found a tall stone carved with a king's orders."),
       card("Pavlopetri", "You can swim over 5,000-year-old streets",
         "Just off a beach in southern Greece lies Pavlopetri, the oldest drowned city we know of. It is about 5,000 years old.",
         "Its streets, houses and tombs can still be seen in water only a few metres deep. Earthquakes and rising seas put it there."),
@@ -20317,7 +20317,7 @@ window.TOPICS = [
         "A bishop wrote in the 1750s that fishermen liked to fish above it, as the catch was so good. The tale may come from giant squid."),
       card("Mermaid", "Columbus said mermaids were not that pretty",
         "In January 1493 Columbus wrote that he had seen three mermaids, but that they were not as beautiful as people said. They were probably manatees.",
-        "In 1842 the showman P. T. Barnum showed a real one in New York. It was half a monkey sewn to a fish."),
+        "In 1842 the showman P. T. Barnum showed one in New York. It was half a monkey sewn to a fish."),
       card("Vampire", "A family dug up their daughter",
         "In 1892 people in Exeter, Rhode Island, thought that a dead girl was making her brother ill. They dug up Mercy Brown and burned her heart.",
         "The real killer was tuberculosis. Stories like this were known around the world, and Bram Stoker kept a cutting about her.")
@@ -20393,7 +20393,7 @@ window.TOPICS = [
     ] },
 
   { id: "street-food-origins", title: "Where Fast Food Really Came From", era: "1800s and 1900s", theme: "Everyday life",
-    intro: "Fish left in rice for months, a snack named after a mine plug, and a burger with ten inventors.",
+    intro: "Fish left in rice for months, a snack named after a mine plug, and a burger with five inventors.",
     cards: [
       card("Sushi", "The rice used to be thrown away",
         "Early sushi was fish packed in rice to keep it for months. The rice went sour, and people ate the fish and threw the rice away.",
@@ -20557,7 +20557,7 @@ window.TOPICS = [
     intro: "A giraffe who walked to Paris, a rhino on tour, and elephants on a menu.",
     cards: [
       card("Zarafa (giraffe)", "A giraffe walked 550 miles to Paris",
-        "In 1827 the ruler of Egypt sent a giraffe to the king of France. She landed at Marseille and walked all the way to Paris in a raincoat.",
+        "In 1826 the ruler of Egypt sent a giraffe to the king of France. She landed at Marseille and in 1827 walked to Paris in a raincoat.",
         "Huge crowds came to see her. Women piled up their hair to match, and spots were in fashion. She lived in Paris for 18 years."),
       card("Clara (rhinoceros)", "A rhino who toured Europe for 17 years",
         "A Dutch sea captain brought Clara the rhinoceros from India in 1741. He took her round Europe in a special wagon for 17 years.",
@@ -20646,7 +20646,7 @@ window.TOPICS = [
     ] },
 
   { id: "second-empire-france", title: "France's Last Kings and Emperors", era: "1800s and 1900s", theme: "Rulers",
-    intro: "A king who once taught maths, an empress saved by a dentist, and a beauty who hid from mirrors.",
+    intro: "A king who once taught school, an empress saved by a dentist, and a beauty who hid from mirrors.",
     cards: [
       card("Louis Philippe I", "The king who had been a teacher",
         "When the Revolution turned on his family, the young Duke of Orléans fled. He taught at a school in Switzerland under a false name.",
@@ -20669,7 +20669,7 @@ window.TOPICS = [
     ] },
 
   { id: "french-writers-habits", title: "The Strange Habits of French Writers", era: "1800s and 1900s", theme: "Strange but true",
-    intro: "Fifty cups of coffee, a bedroom lined with cork, and a husband who locked the door.",
+    intro: "Cup after cup of coffee, a bedroom lined with cork, and a husband who locked the door.",
     cards: [
       card("Honoré de Balzac", "He ran on black coffee",
         "Balzac went to bed at six in the evening, got up at one in the morning and wrote for hours. He drank cup after cup of strong black coffee.",
@@ -20945,7 +20945,7 @@ window.TOPICS = [
     ] },
 
   { id: "signs-and-gestures", title: "Signs and Gestures We All Know", era: "1800s and 1900s", theme: "Everyday life",
-    intro: "A smile that earned 45 dollars, a hand with no weapon, and the letter that beat Hitler.",
+    intro: "A smile that earned 45 dollars, a hand with no weapon, and a letter that annoyed the Nazis.",
     cards: [
       card("Smiley", "The smiley earned its maker 45 dollars",
         "In 1963 an insurance firm in Massachusetts wanted to cheer up its workers. Harvey Ball drew a yellow smiling face in about ten minutes.",
@@ -21014,7 +21014,7 @@ window.TOPICS = [
     ] },
 
   { id: "home-comforts", title: "The Secret Past of Things at Home", era: "Across the ages", theme: "Everyday life",
-    intro: "A made-up history of the bath, a bed for a dozen people, and mirrors of black glass.",
+    intro: "A made-up history of the bath, a bed for four couples, and mirrors of black glass.",
     cards: [
       card("Bed", "A bed so big it was a tourist sight",
         "The Great Bed of Ware was made in England in the late 1500s and is over three metres wide. An inn used it to draw in guests.",
@@ -21198,7 +21198,7 @@ window.TOPICS = [
     ] },
 
   { id: "famous-cocktails", title: "Who Mixed the First One?", era: "Across the ages", theme: "Everyday life",
-    intro: "Cellar workers in iron masks, a drink made to look like juice, and three men's Bloody Mary.",
+    intro: "Cellar workers in iron masks, a drink made to look like juice, and two men's Bloody Mary.",
     cards: [
       card("Champagne", "Cellar workers had to wear iron masks",
         "At first the bubbles in champagne were seen as a fault. Bottles burst without warning, and people called it the devil's wine.",
@@ -21290,7 +21290,7 @@ window.TOPICS = [
     ] },
 
   { id: "birds-of-note", title: "Birds With a Reputation", era: "Across the ages", theme: "Animals",
-    intro: "A mother of 70, a parrot too fat to fly, and pigeons that beat the telegraph.",
+    intro: "A mother of 70, a parrot too fat to fly, and pigeons that beat the train.",
     cards: [
       card("Homing pigeon", "A news empire began with 45 birds",
         "Around 1850 the telegraph line had a gap between Brussels and Aachen. Paul Reuter filled it with a team of 45 pigeons carrying news and share prices.",
@@ -21300,7 +21300,7 @@ window.TOPICS = [
         "In 2011 she lived through a huge tsunami that killed 2,000 adult birds. Sailors did not really fear to kill them. They ate them."),
       card("Mute swan", "Can a swan really break your arm?",
         "In England any swan without a mark once belonged to the king or queen. There was even an officer called the Royal Swanherd.",
-        "People say that a swan can break a man's leg with its wing. The wings are strong, but not that strong."),
+        "People say that a swan can break a man's arm with its wing. The wings are strong, but not that strong."),
       card("Turkey (bird)", "It is named after the wrong country",
         "Turkeys come from America. The name belonged first to the guineafowl, an African bird that reached England by way of Turkey.",
         "People mixed the two up. William Strickland, who is said to have brought the first turkeys to England, put one on his coat of arms in 1550."),
@@ -21401,7 +21401,7 @@ window.TOPICS = [
         "It weighed about a tonne. A snake that size needs a lot of heat, so it also tells us that the jungle was hotter then than it is now."),
       card("Dunkleosteus", "The giant fish that keeps shrinking",
         "This fish had a head covered in bone and blades instead of teeth. Books used to say that it was up to 10 metres long.",
-        "Newer studies say that most grew to about 3.4 metres, as only the front half was ever found. It was still the terror of its sea.")
+        "Newer studies say that most grew to about 3.4 metres. Only the front half was ever found. It was still the terror of its sea.")
     ] },
 
   { id: "volcano-stories", title: "People Who Lived by Volcanoes", era: "Across the ages", theme: "Disasters",
@@ -21492,7 +21492,7 @@ window.TOPICS = [
         "Clyde Tombaugh grew up on a farm in Kansas and built telescopes from spare parts. He sent drawings to the Lowell Observatory, and it gave him a job.",
         "In 1930, aged 24, he found Pluto by comparing photographs. Some of his ashes flew past it on a space probe in 2015."),
       card("Maria Mitchell", "She won a medal from a king for a comet",
-        "Maria Mitchell was a librarian on the island of Nantucket. One night in 1847 she saw a comet that no one had reported from her father's roof.",
+        "Maria Mitchell was a librarian on the island of Nantucket. One night in 1847, from her father's roof, she saw a comet that no one had reported.",
         "The king of Denmark gave her a gold medal. She became America's first woman professor of astronomy, at Vassar College.")
     ] },
 
@@ -21621,7 +21621,7 @@ window.TOPICS = [
         "In 1962 a school friend, George Underwood, punched David Jones in the eye in a fight over a girl. One pupil stayed wide open for the rest of his life.",
         "It makes one eye look darker. They stayed friends, and Underwood drew art for his albums. Jones became David Bowie."),
       card("Freddie Mercury", "He was born on the island of Zanzibar",
-        "Freddie Mercury was born Farrokh Bulsara, to a Parsi family from India. He went to boarding school there, and fled with his parents to England in 1964.",
+        "Freddie Mercury was born Farrokh Bulsara, to a Parsi family from India. He went to school in India, and in 1964 fled Zanzibar with his parents for England.",
         "As a boy he kept a neat stamp album, which is now in a museum in London. As a star he had at least ten cats and used to phone them."),
       card("Bob Dylan", "The Nobel Prize could not find him",
         "In July 1966 Bob Dylan came off his motorbike near Woodstock. He was at the height of his fame, and he did not go on tour again for over seven years.",
@@ -21727,7 +21727,7 @@ window.TOPICS = [
     ] },
 
   { id: "nursery-rhymes", title: "What Nursery Rhymes Really Mean", era: "Across the ages", theme: "Mysteries",
-    intro: "Humpty is never called an egg, Mary was real, and nobody can find Mother Goose.",
+    intro: "Humpty is never called an egg, Mary may be real, and nobody can find Mother Goose.",
     cards: [
       card("Humpty Dumpty", "The rhyme never says he is an egg",
         "Read it again: nothing in the rhyme says that Humpty Dumpty is an egg. It was probably a riddle, and the egg was the answer.",
@@ -21842,7 +21842,7 @@ window.TOPICS = [
     ] },
 
   { id: "women-of-letters", title: "The Women Who Wrote the Classics", era: "1800s and 1900s", theme: "Heroes",
-    intro: "Books signed By a Lady, a manuscript thrown in the snow, and a honeymoon that went wrong.",
+    intro: "Books signed By a Lady, a manuscript thrown in the snow, and a brother who would not speak.",
     cards: [
       card("Jane Austen", "Her name was not on her books",
         "Jane Austen's novels came out without her name. The first one, in 1811, just said By a Lady. Few people knew who she was.",
@@ -22026,7 +22026,7 @@ window.TOPICS = [
     ] },
 
   { id: "lonely-islands", title: "Islands Almost Nobody Visits", era: "Across the ages", theme: "Lost places",
-    intro: "An island of snakes, a madman who called himself king, and a tomato that should not have been there.",
+    intro: "An island of snakes, a keeper who called himself king, and a tomato that should not have been there.",
     cards: [
       card("Ilha da Queimada Grande", "The island that belongs to snakes",
         "Off the coast of Brazil is an island with thousands of golden lancehead vipers. They live nowhere else, and their poison works fast enough to stop a bird.",
@@ -22133,7 +22133,7 @@ window.TOPICS = [
         "Benjamin Disraeli wrote popular novels, wore bright waistcoats and was deep in debt. No one thought that he could lead the party of rich landowners.",
         "When he got the top job in 1868 he said that he had climbed to the top of the greasy pole. Queen Victoria adored him and sent him flowers."),
       card("William Ewart Gladstone", "He walked the streets to save women",
-        "William Gladstone was prime minister four times, the last time at 84. At night he used to go out and try to talk prostitutes into a new life. He wrote their names in a notebook.",
+        "William Gladstone was prime minister four times, the last time at 82. At night he used to go out and try to talk prostitutes into a new life. He wrote their names in a notebook.",
         "People gossiped, but he did not stop. To relax, he cut down trees. Queen Victoria could not bear him and said he spoke to her like a public meeting."),
       card("Margaret Thatcher", "She worked on ice cream",
         "Margaret Thatcher trained as a chemist. In her twenties she had a job at a food company, where it is said that she helped to find ways to put more air into ice cream.",
@@ -22164,7 +22164,7 @@ window.TOPICS = [
     ] },
 
   { id: "forgotten-presidents", title: "Presidents Nobody Remembers", era: "1800s and 1900s", theme: "Rulers",
-    intro: "One scared of light switches, one who sewed his own suits, and one with English as a second language.",
+    intro: "One scared of light switches, one who began as a tailor, and one with English as a second language.",
     cards: [
       card("Martin Van Buren", "English was not his first language",
         "Martin Van Buren grew up in a Dutch village in New York, where everyone spoke Dutch. He is the only president who learned English as a second language.",
@@ -22297,7 +22297,7 @@ window.TOPICS = [
         "Getúlio Vargas ruled Brazil for 18 years, first as a dictator and then as an elected president. In August 1954 the army told him to go.",
         "He died that night in the palace. He left a letter that ended by saying that he was leaving life to enter history, and huge crowds came out to mourn."),
       card("Carlos Gardel", "The voice of the tango",
-        "Carlos Gardel took the tango from the back streets of Buenos Aires to the whole world. He would not say where he was from. It was Toulouse, in France.",
+        "Carlos Gardel took the tango from the back streets of Buenos Aires to the whole world. He would not say where he was from. It was probably Toulouse, in France.",
         "In June 1935 he died in a plane crash in Colombia at the top of his fame. Fans still put a lit cigarette in the hand of the statue on his grave.")
     ] },
 
@@ -22325,7 +22325,7 @@ window.TOPICS = [
     ] },
 
   { id: "peace-makers", title: "The People Who Tried to Stop War", era: "1800s and 1900s", theme: "Heroes",
-    intro: "A dynamite king, a banker in rags, and a woman fined by a judge whose lawyer paid.",
+    intro: "A dynamite king, a banker in rags, and a woman whose fine the other side paid.",
     cards: [
       card("Alfred Nobel", "Did he read that he was dead?",
         "Alfred Nobel made his fortune from dynamite. The story goes that in 1888 his brother died, and a French paper mixed them up and said that the merchant of death was dead.",
@@ -22454,7 +22454,7 @@ window.TOPICS = [
       card("Flight recorder", "The black box is orange",
         "In 1953 the Australian scientist David Warren was asked to find out why jets were crashing. He thought how useful it would be to hear what the pilots had said.",
         "His own country was not interested. A visitor from Britain was. The black box is painted bright orange, so that it can be found."),
-      card("Jet pack", "You only get about 30 seconds",
+      card("Jet pack", "You only get about 20 seconds",
         "For a century people have dreamed of flying with a pack on their back. The American army paid for one in the 1960s. It worked, but the fuel ran out in about 20 seconds.",
         "James Bond used one in Thunderball in 1965. In 1984 a man flew into the opening of the Los Angeles Olympics with one, and the world cheered."),
       card("Parachute", "The first jump was from a tower",
@@ -22739,7 +22739,7 @@ window.TOPICS = [
     ] },
 
   { id: "byzantine-lives", title: "Emperors and Plots in Constantinople", era: "The Middle Ages", theme: "Rulers",
-    intro: "An emperor with a golden nose, a princess who wrote history, and a last king turned to marble.",
+    intro: "An emperor with a golden nose, a princess who wrote history, and a last emperor turned to marble.",
     cards: [
       card("Justinian II", "He came back with a golden nose",
         "In 695 the emperor Justinian II was thrown out, and his nose was cut off. A man with a scarred face was not supposed to rule.",

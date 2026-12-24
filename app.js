@@ -315,16 +315,32 @@
     // Every topic gets an empty, full-height place in the feed. Its cards are built when it comes within two screens.
     if (maker) maker.disconnect();
     maker = new IntersectionObserver((entries) => entries.forEach((e) => { if (e.isIntersecting) raise(e.target); }), { root: feed, rootMargin: "200% 0px" });
-    ordered().forEach((t) => { const s = el("section", "topic waiting"); s.id = "t-" + t.id; s.dataset.id = t.id; s.setAttribute("aria-label", t.title); feed.append(s); maker.observe(s); });
+    up = [];
+    ordered().forEach((t) => { const s = place(t); feed.append(s); maker.observe(s); });
     built = true;
   }
   let maker = null, onStage = null;
-  function raise(place) {
-    if (!place || !place.classList.contains("waiting")) return place;
-    const t = BY_ID.get(place.dataset.id), s = topicSection(t);
-    if (maker) maker.unobserve(place);
-    place.replaceWith(s); watcher.observe(s); arrival.observe(s); onStage.observe(s);
+  // The topics that are built, oldest first. Only a few are kept: a long read would otherwise fill the phone's memory with photographs.
+  const KEEP = 12;
+  let up = [];
+  function place(t) { const s = el("section", "topic waiting"); s.id = "t-" + t.id; s.dataset.id = t.id; s.setAttribute("aria-label", t.title); return s; }
+  function raise(spot) {
+    if (!spot || !spot.classList.contains("waiting")) return spot;
+    const s = topicSection(BY_ID.get(spot.dataset.id));
+    if (maker) maker.unobserve(spot);
+    spot.replaceWith(s); watcher.observe(s); arrival.observe(s); onStage.observe(s);
+    up.push(s); if (up.length > KEEP) lower();
     return s;
+  }
+  // Topics more than four screens away go back to being an empty place of the same height, so nothing on screen moves.
+  function lower() {
+    const feed = $("feed"), high = feed.clientHeight; if (!high) return;
+    const far = up.slice(0, -3).filter((s) => !s.contains(document.activeElement) && Math.abs(s.offsetTop - feed.scrollTop) > high * 4).slice(0, up.length - KEEP);
+    far.forEach((s) => {
+      [watcher, arrival, onStage].forEach((o) => o.unobserve(s));
+      const p = place(BY_ID.get(s.dataset.id)); s.replaceWith(p); maker.observe(p);
+    });
+    if (far.length) up = up.filter((s) => !far.includes(s));
   }
   function topicSection(t) {
     const sec = el("section", "topic"); sec.id = "t-" + t.id; sec.dataset.id = t.id;
@@ -421,7 +437,7 @@
       const on = saved.has(t.id); label.textContent = on ? "Saved" : "Save"; save.setAttribute("aria-pressed", String(on));
       if (on) { const c = document.createElementNS(NS, "svg"), p = document.createElementNS(NS, "path"); c.setAttribute("viewBox", "0 0 16 16"); c.setAttribute("aria-hidden", "true"); p.setAttribute("d", "M3 8.5l3.2 3.2L13 4.8"); p.setAttribute("pathLength", "1"); c.append(p); label.prepend(c); }
     };
-    painters.push(paintSave);
+    sec.paintSave = paintSave;
     save.onclick = () => (accountsOn && !session && !saved.has(t.id) && !store.get("phone-only", false) ? askSignIn("save this", toggleSave) : toggleSave());
     const toggleSave = () => {
       saved.has(t.id) ? saved.delete(t.id) : saved.add(t.id); store.set("saved", [...saved]); changed();
@@ -927,8 +943,7 @@
   const CFG = window.HL_CONFIG || {}, API = String(CFG.supabaseUrl || "").replace(/\/+$/, ""), KEY = String(CFG.supabaseKey || "");
   const accountsOn = /^https:\/\//.test(API) && KEY.length > 0;
   let session = accountsOn ? store.get("session", null) : null; // { access, refresh, until, email, id }
-  const painters = [];                                           // repaint every Save button after a sync
-  const repaint = () => { painters.forEach((f) => f()); if (current === "you") renderYou(); };
+  const repaint = () => { up.forEach((s) => s.paintSave()); if (current === "you") renderYou(); }; // every Save button, after a sync
   async function call(path, opts = {}, bearer) {
     const res = await fetch(API + path, { method: opts.method || "GET", body: opts.body ? JSON.stringify(opts.body) : undefined,
       headers: Object.assign({ apikey: KEY, "Content-Type": "application/json" }, bearer ? { Authorization: "Bearer " + bearer } : {}, opts.headers) });
@@ -1118,7 +1133,7 @@
   function relock() { // the answer changed: rebuild the feed where the reader is
     if (!built) return;
     const feed = $("feed"), at = [...feed.children].find((s) => s.offsetTop + s.offsetHeight / 2 > feed.scrollTop);
-    painters.length = 0; buildFeed();
+    buildFeed();
     const back = at && document.getElementById(at.id); if (back) feed.scrollTop = back.offsetTop;
   }
   function setMember(info) {
