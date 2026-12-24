@@ -13020,7 +13020,7 @@ window.TOPICS = [
         "She counted eleven cannonballs hitting the house, and it still stands. When her fourth daughter was born in New York in 1780, she named her America."),
       card("Timothy Murphy (sniper)", "The famous shot may be a myth",
         "Timothy Murphy is honoured for shooting the British general Simon Fraser at Saratoga, from up a tree and 300 yards away. Fraser was shot that day. The trouble is the name of the man who did it.",
-        "Murphy was a real rifleman there. But no known account links him to the shot until 1845, 68 years after the battle, when a writer said one of Murphy's sons had told him."),
+        "Murphy was a real rifleman there. But the first accounts that link him to the shot came some 60 years after the battle, and one rests on what a son of his told a writer."),
       card("Lady Harriet Acland", "Across the enemy lines in a rowing boat",
         "When her husband was shot in both legs and captured, Lady Harriet Acland, several months pregnant, went after him. She set off down the Hudson at night in an open boat with a chaplain and a white flag.",
         "One account says American guards kept her waiting on the water until morning. The American general then let her through, and she nursed her husband back to health."),
@@ -31705,7 +31705,7 @@ window.TOPICS = [
         "In 1965 Duane Pearsall made a cheap one for homes. Most hold a tiny bit of a metal made in atomic reactors. They cut the number of people who die in fires at home by half."),
       card("Fire extinguisher", "The first one blew up on purpose",
         "In 1723 Ambrose Godfrey of London sold a barrel of water with gunpowder in it. You lit it and threw it in the fire. It is said to have put one out in London in 1729.",
-        "In 1818 George Manby, an army captain, saw firemen in Edinburgh who could not get up to the top floors. He made a copper bottle that a man could carry.")
+        "In the 1810s George Manby, an army captain, saw firemen in Edinburgh who could not get up to the top floors. He made a copper bottle that a man could carry.")
     ] },
 
   { id: "music-in-your-pocket", title: "Music and Pictures to Go", era: "Modern America", theme: "Inventions",
