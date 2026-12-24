@@ -4998,5 +4998,2505 @@
   "id": "women-of-science",
   "title": "Women Who Would Not Be Stopped",
   "fact": "She set up a laboratory in her bedroom"
+ },
+ {
+  "id": "waltz-and-march-kings",
+  "title": "Composers Who Lived Large",
+  "fact": "He told his boss off with music"
+ },
+ {
+  "id": "modern-composers",
+  "title": "Music That Broke the Rules",
+  "fact": "He put real taxi horns in the orchestra"
+ },
+ {
+  "id": "great-adventure-books",
+  "title": "The Books Behind the Adventures",
+  "fact": "It began with a map on a rainy day"
+ },
+ {
+  "id": "books-that-shook",
+  "title": "Books That Caused a Storm",
+  "fact": "The novel said to have started a war"
+ },
+ {
+  "id": "world-bridges",
+  "title": "Bridges Worth Crossing",
+  "fact": "The butchers were thrown out for the smell"
+ },
+ {
+  "id": "castles-of-europe",
+  "title": "Castles With Something Odd",
+  "fact": "He was killed on the toilet"
+ },
+ {
+  "id": "palaces-with-secrets",
+  "title": "Palaces and Their Secrets",
+  "fact": "The heaviest building in the world"
+ },
+ {
+  "id": "towers-and-monuments",
+  "title": "Monuments With a Twist",
+  "fact": "Lightning kept knocking the top off"
+ },
+ {
+  "id": "great-lakes-and-rivers",
+  "title": "Rivers That Shaped the World",
+  "fact": "It once ran backwards"
+ },
+ {
+  "id": "mountains-of-legend",
+  "title": "Mountains With a Past",
+  "fact": "Women were not allowed to climb it"
+ },
+ {
+  "id": "big-animals",
+  "title": "The Giants of the Animal World",
+  "fact": "We nearly lost the biggest animal ever"
+ },
+ {
+  "id": "clever-animals",
+  "title": "Animals That Outsmart Us",
+  "fact": "They remember your face"
+ },
+ {
+  "id": "strange-mammals",
+  "title": "Mammals That Break the Rules",
+  "fact": "It risks its life to go to the toilet"
+ },
+ {
+  "id": "cold-blooded",
+  "title": "Scales, Shells and Slime",
+  "fact": "He was born before the first stamps"
+ },
+ {
+  "id": "birds-with-power",
+  "title": "Birds That Rule the Sky",
+  "fact": "The kingdom may fall if they leave"
+ },
+ {
+  "id": "farm-animals",
+  "title": "Farmyard Animals That Made History",
+  "fact": "Every cow comes from about 80 animals"
+ },
+ {
+  "id": "extinct-animals",
+  "title": "Animals We Lost for Ever",
+  "fact": "The sabre-tooth was not a tiger"
+ },
+ {
+  "id": "plants-that-kill",
+  "title": "Plants With a Dark Side",
+  "fact": "It killed Socrates"
+ },
+ {
+  "id": "foods-from-america",
+  "title": "Foods the World Got From America",
+  "fact": "Without a trick it makes you ill"
+ },
+ {
+  "id": "grains-and-staples",
+  "title": "The Foods That Fed the World",
+  "fact": "People baked it before they farmed"
+ },
+ {
+  "id": "asian-dishes",
+  "title": "Dishes From Asia With a Story",
+  "fact": "It is named after a governor"
+ },
+ {
+  "id": "european-dishes",
+  "title": "Dishes From Europe With a Story",
+  "fact": "A poet wrote it a love letter"
+ },
+ {
+  "id": "street-food",
+  "title": "Food You Eat With Your Hands",
+  "fact": "The miner's lunch with its own handle"
+ },
+ {
+  "id": "sweet-things",
+  "title": "The Sweet Stories of Desserts",
+  "fact": "It means pick me up"
+ },
+ {
+  "id": "drinks-with-history",
+  "title": "Six Drinks and How They Were Born",
+  "fact": "It was a tax that ran an empire"
+ },
+ {
+  "id": "household-names",
+  "title": "People Who Became Words",
+  "fact": "A line on every ship, and a shoe"
+ },
+ {
+  "id": "words-from-places",
+  "title": "Things Named After Places",
+  "fact": "They come from Genoa and Nîmes"
+ },
+ {
+  "id": "old-jobs",
+  "title": "Jobs That No Longer Exist",
+  "fact": "A few of them are still at work"
+ },
+ {
+  "id": "uniforms-and-hats",
+  "title": "Hats, Coats and What They Say",
+  "fact": "It does not come from Panama"
+ },
+ {
+  "id": "fabrics-and-dyes",
+  "title": "The Threads That Bind Us",
+  "fact": "A vegetable lamb, said the travellers"
+ },
+ {
+  "id": "asian-cities",
+  "title": "Cities of Asia and How They Grew",
+  "fact": "The lion city that never had lions"
+ },
+ {
+  "id": "european-capitals",
+  "title": "Capitals of Europe and Their Quirks",
+  "fact": "A city built on a swamp and on bones"
+ },
+ {
+  "id": "american-cities",
+  "title": "How American Cities Got Their Start",
+  "fact": "A coin toss gave it its name"
+ },
+ {
+  "id": "canadian-and-latin-cities",
+  "title": "Cities of the Americas",
+  "fact": "It was built in under four years"
+ },
+ {
+  "id": "african-cities",
+  "title": "Great Cities of Africa",
+  "fact": "It is named after a planet"
+ },
+ {
+  "id": "country-names",
+  "title": "How Countries Got Their Names",
+  "fact": "It is named after shrimps"
+ },
+ {
+  "id": "odd-countries",
+  "title": "Countries That Do Things Differently",
+  "fact": "It measures happiness"
+ },
+ {
+  "id": "scripts-and-languages",
+  "title": "Languages With a Strange Story",
+  "fact": "It is related to nothing else"
+ },
+ {
+  "id": "writing-things-down",
+  "title": "From Clay to Keyboard",
+  "fact": "Workers in the desert may have invented it"
+ },
+ {
+  "id": "measuring-the-world",
+  "title": "How We Learned to Measure",
+  "fact": "Everyone's foot was different"
+ },
+ {
+  "id": "weather-watchers",
+  "title": "People Who Read the Weather",
+  "fact": "He gave the clouds their names"
+ },
+ {
+  "id": "storms-and-ice",
+  "title": "Wild Weather and What It Did",
+  "fact": "The forecaster said not to worry"
+ },
+ {
+  "id": "floods-and-waves",
+  "title": "When the Water Came",
+  "fact": "A fishing club's dam gave way"
+ },
+ {
+  "id": "great-fires",
+  "title": "Fires That Changed the Rules",
+  "fact": "It changed doors for ever"
+ },
+ {
+  "id": "air-disasters",
+  "title": "Lessons Learned in the Air",
+  "fact": "A landing on the Hudson"
+ },
+ {
+  "id": "railway-and-tunnel-woes",
+  "title": "Buildings That Fell Down",
+  "fact": "One small change doubled the load"
+ },
+ {
+  "id": "sea-rescues",
+  "title": "Lost at Sea and Found",
+  "fact": "133 days alone on a raft"
+ },
+ {
+  "id": "lost-in-the-wild",
+  "title": "Alive Against the Odds",
+  "fact": "He had five days to think about it"
+ },
+ {
+  "id": "polar-tales",
+  "title": "Lives at the Ends of the Earth",
+  "fact": "He took out his own appendix"
+ },
+ {
+  "id": "islands-with-secrets",
+  "title": "Islands With Something to Hide",
+  "fact": "An island poisoned on purpose"
+ },
+ {
+  "id": "american-states",
+  "title": "How Six States Got Their Oddities",
+  "fact": "It was its own country for 14 years"
+ },
+ {
+  "id": "more-states",
+  "title": "States With a Strange Past",
+  "fact": "A land boom that sold the sea"
+ },
+ {
+  "id": "amazing-buildings",
+  "title": "Buildings With a Surprise Inside",
+  "fact": "It took 41 years to build"
+ },
+ {
+  "id": "hotels-and-homes",
+  "title": "Houses With a Tale to Tell",
+  "fact": "A postman built a palace from stones"
+ },
+ {
+  "id": "parks-and-gardens",
+  "title": "Gardens With a Story",
+  "fact": "Do not touch, smell or taste"
+ },
+ {
+  "id": "undersea-wonders",
+  "title": "What Lies Beneath the Waves",
+  "fact": "You can see it from space"
+ },
+ {
+  "id": "deserts-and-canyons",
+  "title": "Dry Places, Strange Stories",
+  "fact": "The first visitors wrote it off"
+ },
+ {
+  "id": "wonders-of-nature",
+  "title": "Nature Doing Strange Things",
+  "fact": "A solar storm set the sky on fire"
+ },
+ {
+  "id": "night-sky-and-time",
+  "title": "Keeping Track of the Days",
+  "fact": "Women were allowed to propose"
+ },
+ {
+  "id": "maps-and-directions",
+  "title": "Finding the Way",
+  "fact": "A hand tool that mapped the world"
+ },
+ {
+  "id": "landmark-cases",
+  "title": "Trials That Made People Think",
+  "fact": "He told the judges to give him free dinners"
+ },
+ {
+  "id": "protests-that-worked",
+  "title": "People Who Would Not Give In",
+  "fact": "They walked in circles for their children"
+ },
+ {
+  "id": "hoaxes-and-pranks",
+  "title": "Jokes That Went Too Far",
+  "fact": "A holiday island that was all printing words"
+ },
+ {
+  "id": "forgers-and-fakes",
+  "title": "The Art of the Fake",
+  "fact": "He wrote a new play by Shakespeare"
+ },
+ {
+  "id": "spies-who-surprised",
+  "title": "Spies You Would Not Suspect",
+  "fact": "The catcher who was sent to shoot a scientist"
+ },
+ {
+  "id": "escape-artists",
+  "title": "They Got Away",
+  "fact": "They hid under a wood pile for three days"
+ },
+ {
+  "id": "assassins-foiled",
+  "title": "Killings That Nearly Happened",
+  "fact": "He shot at the queen on her drive"
+ },
+ {
+  "id": "notorious-women",
+  "title": "Women Who Broke the Law",
+  "fact": "Did she bathe in blood?"
+ },
+ {
+  "id": "law-and-lawyers",
+  "title": "Strange Laws and Stranger Lawyers",
+  "fact": "He won his case and lost his life"
+ },
+ {
+  "id": "prison-stories",
+  "title": "Behind Bars",
+  "fact": "The Birdman of Alcatraz had no birds there"
+ },
+ {
+  "id": "football-odd-tales",
+  "title": "Football's Strangest Tales",
+  "fact": "He won the cup with a broken neck"
+ },
+ {
+  "id": "cricket-and-rugby",
+  "title": "Odd Moments in Sport",
+  "fact": "He needed four runs and got none"
+ },
+ {
+  "id": "olympic-champions",
+  "title": "Olympic Champions Like No Others",
+  "fact": "Six medals with a wooden leg"
+ },
+ {
+  "id": "olympic-mishaps",
+  "title": "Olympic Moments That Went Astray",
+  "fact": "He had never seen a pool that long"
+ },
+ {
+  "id": "extreme-sports",
+  "title": "Races for the Slightly Mad",
+  "fact": "Everyone falls down"
+ },
+ {
+  "id": "explorers-of-asia",
+  "title": "They Went East",
+  "fact": "He went to war in Tibet and found peace"
+ },
+ {
+  "id": "explorers-of-africa",
+  "title": "They Went Into Africa",
+  "fact": "He went back once too often"
+ },
+ {
+  "id": "explorers-of-the-americas",
+  "title": "They Went West",
+  "fact": "He walked across America for eight years"
+ },
+ {
+  "id": "lost-expeditions",
+  "title": "Expeditions That Went Badly Wrong",
+  "fact": "The army tried camels"
+ },
+ {
+  "id": "mountain-people",
+  "title": "Lives Spent on the Heights",
+  "fact": "She climbed the Matterhorn in a white dress"
+ },
+ {
+  "id": "ancient-cities",
+  "title": "Ancient Cities You Should Know",
+  "fact": "A desert city that took on Rome"
+ },
+ {
+  "id": "ancient-oddities",
+  "title": "Ancient Objects Nobody Can Explain",
+  "fact": "A Roman puzzle in bronze"
+ },
+ {
+  "id": "ancient-tech",
+  "title": "Ancient People Were Clever",
+  "fact": "A river on stilts"
+ },
+ {
+  "id": "engineers-of-iron",
+  "title": "Machines That Built the Modern World",
+  "fact": "Gentle enough to crack an egg"
+ },
+ {
+  "id": "on-the-farm",
+  "title": "Machines That Fed the World",
+  "fact": "A Chinese idea that took 2,000 years to arrive"
+ },
+ {
+  "id": "kitchen-machines",
+  "title": "The Machines in Your Kitchen",
+  "fact": "A bandleader made it famous"
+ },
+ {
+  "id": "everyday-objects",
+  "title": "Ordinary Things, Odd Beginnings",
+  "fact": "For 3,000 years it was only for show"
+ },
+ {
+  "id": "games-people-play",
+  "title": "Games From Around the World",
+  "fact": "There are more games than atoms"
+ },
+ {
+  "id": "playgrounds-and-parks",
+  "title": "Fun That Went Round and Round",
+  "fact": "It was built to keep people from sin"
+ },
+ {
+  "id": "holiday-history",
+  "title": "How We Learned to Take a Break",
+  "fact": "A hut on wheels for modest swimmers"
+ },
+ {
+  "id": "strange-illnesses",
+  "title": "Illnesses That Puzzled Doctors",
+  "fact": "The disease of kings"
+ },
+ {
+  "id": "old-cures",
+  "title": "Cures From the Past",
+  "fact": "Smoke in the wrong end"
+ },
+ {
+  "id": "body-stories",
+  "title": "What People Believed About the Body",
+  "fact": "Four juices ruled your mood"
+ },
+ {
+  "id": "famous-patients",
+  "title": "Patients Who Taught the Doctors",
+  "fact": "A hole in his stomach"
+ },
+ {
+  "id": "women-doctors",
+  "title": "Women Who Fought to Heal",
+  "fact": "She found a gap in the rules"
+ },
+ {
+  "id": "chemists-and-elements",
+  "title": "Elements With a Story",
+  "fact": "All of it would fit in a few swimming pools"
+ },
+ {
+  "id": "glow-and-shine",
+  "title": "Metals That Changed Everyday Life",
+  "fact": "The mine that saved Greece"
+ },
+ {
+  "id": "plants-and-people",
+  "title": "The People Who Hunted Plants",
+  "fact": "He died in a pit with a bull"
+ },
+ {
+  "id": "scientists-at-odds",
+  "title": "Scientists Who Were Laughed At",
+  "fact": "He said that the continents move"
+ },
+ {
+  "id": "discoverers-of-the-tiny",
+  "title": "Small Worlds, Big Finds",
+  "fact": "He gave us the enemy's face"
+ },
+ {
+  "id": "classic-children-books",
+  "title": "Children's Books and How They Began",
+  "fact": "A real boy had a real bear"
+ },
+ {
+  "id": "heroes-of-fiction",
+  "title": "Where Famous Characters Came From",
+  "fact": "There really is a lake under the opera"
+ },
+ {
+  "id": "famous-diaries",
+  "title": "Diaries That Made History",
+  "fact": "A young teacher who went south in the war"
+ },
+ {
+  "id": "great-libraries-of-words",
+  "title": "Books That Tell Us Everything",
+  "fact": "It began with a row over a bird"
+ },
+ {
+  "id": "newspapers-and-news",
+  "title": "Stop the Press",
+  "fact": "The most famous wrong headline"
+ },
+ {
+  "id": "advertising-tales",
+  "title": "The People Who Sold Us Things",
+  "fact": "A cigarette for ladies turned into a cowboy"
+ },
+ {
+  "id": "brand-origins",
+  "title": "The Stories Behind the Brands",
+  "fact": "The first soles were made in a waffle iron"
+ },
+ {
+  "id": "toys-of-all-ages",
+  "title": "The Toys That Lasted",
+  "fact": "One helped to build a bridge at Niagara"
+ },
+ {
+  "id": "music-crazes",
+  "title": "Dances That Shocked the Parents",
+  "fact": "Too close for decent people"
+ },
+ {
+  "id": "national-dress",
+  "title": "Clothes That Tell a Story",
+  "fact": "One long cloth and over 80 ways to wear it"
+ },
+ {
+  "id": "odd-rulers",
+  "title": "Rulers With Odd Habits",
+  "fact": "I am the emperor, and I want dumplings"
+ },
+ {
+  "id": "queens-with-courage",
+  "title": "Queens in Dangerous Times",
+  "fact": "She shut Europe out of her island"
+ },
+ {
+  "id": "royals-who-fell",
+  "title": "Royal Lives Cut Short",
+  "fact": "Two bodies in a hunting lodge"
+ },
+ {
+  "id": "popes-with-stories",
+  "title": "Popes Who Stood Out",
+  "fact": "A hermit who did not want the job"
+ },
+ {
+  "id": "saints-and-symbols",
+  "title": "Saints and Their Stranger Stories",
+  "fact": "England's saint never saw England"
+ },
+ {
+  "id": "holy-relics",
+  "title": "Holy Things People Searched For",
+  "fact": "A chest that must not be touched"
+ },
+ {
+  "id": "faiths-apart",
+  "title": "Small Faiths With Big Ideas",
+  "fact": "They danced, and they never had children"
+ },
+ {
+  "id": "creatures-of-the-night",
+  "title": "Creatures of the Night",
+  "fact": "Men were put on trial for it"
+ },
+ {
+  "id": "beasts-of-legend",
+  "title": "Beasts That Never Were",
+  "fact": "Its bones were sold as medicine"
+ },
+ {
+  "id": "great-composers-more",
+  "title": "Composers and Their Quirks",
+  "fact": "A walk round a dead friend's pictures"
+ },
+ {
+  "id": "opera-stories",
+  "title": "Operas and Their First Nights",
+  "fact": "He died thinking that it had failed"
+ },
+ {
+  "id": "ballet-stories",
+  "title": "The Hard Life of Ballet",
+  "fact": "The first show was a flop"
+ },
+ {
+  "id": "hit-musicals",
+  "title": "Musicals That Made It",
+  "fact": "The real family took the train"
+ },
+ {
+  "id": "bands-that-lasted",
+  "title": "Bands Everybody Knows",
+  "fact": "Their clothes were a tax trick"
+ },
+ {
+  "id": "pop-icons",
+  "title": "The Stars of Pop",
+  "fact": "He did not invent the moonwalk"
+ },
+ {
+  "id": "hip-hop-beginnings",
+  "title": "How Hip Hop Began",
+  "fact": "A party for his sister's school clothes"
+ },
+ {
+  "id": "jazz-giants",
+  "title": "The Giants of Jazz",
+  "fact": "He wrote on trains and in the bath"
+ },
+ {
+  "id": "great-players",
+  "title": "Great Players and Their Ways",
+  "fact": "He took his own chair everywhere"
+ },
+ {
+  "id": "stars-of-the-screen",
+  "title": "Hollywood Stars Off the Set",
+  "fact": "The monster read stories to children"
+ },
+ {
+  "id": "more-screen-legends",
+  "title": "More Legends of the Screen",
+  "fact": "He got his name from a dog"
+ },
+ {
+  "id": "blockbusters",
+  "title": "How Famous Films Nearly Failed",
+  "fact": "The horse's head was real"
+ },
+ {
+  "id": "tv-classics",
+  "title": "The Stories Behind the Shows",
+  "fact": "A comedian saved it"
+ },
+ {
+  "id": "masters-of-cinema",
+  "title": "Directors Who Changed the Movies",
+  "fact": "He said that he fled the same night"
+ },
+ {
+  "id": "funny-people",
+  "title": "The People Who Made Us Laugh",
+  "fact": "A piano, a flight of steps and an Oscar"
+ },
+ {
+  "id": "modern-sculptors",
+  "title": "Sculptors Who Saw Things Their Own Way",
+  "fact": "Is it a bird, or is it a kitchen tool?"
+ },
+ {
+  "id": "dreamers-and-shapes",
+  "title": "Painters of Strange Worlds",
+  "fact": "A picture on its side changed art"
+ },
+ {
+  "id": "british-painters",
+  "title": "Britain's Best Loved Painters",
+  "fact": "Was he really tied to a mast?"
+ },
+ {
+  "id": "old-masters",
+  "title": "Old Masters With Secrets",
+  "fact": "An emperor picked up his brush"
+ },
+ {
+  "id": "great-architects",
+  "title": "Architects and Their Battles",
+  "fact": "If you want his monument, look around you"
+ },
+ {
+  "id": "letters-we-read",
+  "title": "The Letters You Read Every Day",
+  "fact": "A Swiss letter that took over the world"
+ },
+ {
+  "id": "masters-of-physics",
+  "title": "The People Who Rewrote Physics",
+  "fact": "He picked the locks on the atom bomb"
+ },
+ {
+  "id": "minds-of-math",
+  "title": "The Odd World of Great Mathematicians",
+  "fact": "He had no home, only a suitcase"
+ },
+ {
+  "id": "naturalists-and-apes",
+  "title": "People Who Watched Animals",
+  "fact": "She learned to talk like a gorilla"
+ },
+ {
+  "id": "doctors-and-names",
+  "title": "Doctors Whose Names Became Illnesses",
+  "fact": "He was questioned over a plot on the king"
+ },
+ {
+  "id": "tests-of-the-mind",
+  "title": "Experiments That Went Too Far",
+  "fact": "It was stopped after six days"
+ },
+ {
+  "id": "edison-and-rivals",
+  "title": "The Inventors Behind the Modern World",
+  "fact": "He named his children after dots and dashes"
+ },
+ {
+  "id": "unlucky-inventors",
+  "title": "Inventors Who Missed Out",
+  "fact": "Did he miss the deal of the century?"
+ },
+ {
+  "id": "strange-universe",
+  "title": "Strange Things in Space",
+  "fact": "The first photo of nothing"
+ },
+ {
+  "id": "sun-moon-stars",
+  "title": "What We Saw in the Sky",
+  "fact": "Galileo saw mountains where none should be"
+ },
+ {
+  "id": "comets-and-galaxies",
+  "title": "Lights in the Deep Sky",
+  "fact": "A goddess spilled her milk"
+ },
+ {
+  "id": "famous-commanders",
+  "title": "Commanders With Unusual Stories",
+  "fact": "He cried after his greatest win"
+ },
+ {
+  "id": "odd-battles",
+  "title": "Battles That Went Oddly",
+  "fact": "Did an army beat itself?"
+ },
+ {
+  "id": "women-of-war",
+  "title": "Women Who Went to War",
+  "fact": "Her sister carried her away"
+ },
+ {
+  "id": "great-war-oddities",
+  "title": "Odd Corners of World War I",
+  "fact": "A short story that people took for the truth"
+ },
+ {
+  "id": "ww2-oddities",
+  "title": "Odd Corners of World War II",
+  "fact": "A giant wheel that chased its makers"
+ },
+ {
+  "id": "cold-war-oddities",
+  "title": "Odd Corners of the Cold War",
+  "fact": "A turtle told children what to do"
+ },
+ {
+  "id": "modern-money",
+  "title": "Money in Modern Times",
+  "fact": "The most expensive pizzas ever"
+ },
+ {
+  "id": "great-crashes",
+  "title": "Companies That Came Crashing Down",
+  "fact": "One man broke the queen's bank"
+ },
+ {
+  "id": "modern-sea-disasters",
+  "title": "Lost at Sea in Our Time",
+  "fact": "The ship that few people have heard of"
+ },
+ {
+  "id": "rescue-stories",
+  "title": "Rescues the World Watched",
+  "fact": "Twelve boys and a flooded cave"
+ },
+ {
+  "id": "sacred-places",
+  "title": "Holy Places and Their Secrets",
+  "fact": "Thieves once took its black stone"
+ },
+ {
+  "id": "big-festivals",
+  "title": "Festivals Gone Wild",
+  "fact": "It began on a beach with 20 people"
+ },
+ {
+  "id": "good-manners",
+  "title": "Where Good Manners Came From",
+  "fact": "There really was toast in it"
+ },
+ {
+  "id": "phrases-we-use",
+  "title": "Sayings and the Stories Behind Them",
+  "fact": "It never fooled any dogs"
+ },
+ {
+  "id": "numbers-with-stories",
+  "title": "Numbers With a Story",
+  "fact": "A state tried to change it by law"
+ },
+ {
+  "id": "colours-with-stories",
+  "title": "What Colours Have Meant",
+  "fact": "It used to be for boys"
+ },
+ {
+  "id": "hair-stories",
+  "title": "Tales of Hair and Beards",
+  "fact": "You had to carry a token to keep it"
+ },
+ {
+  "id": "things-we-wear",
+  "title": "Small Things We Wear",
+  "fact": "Real men did not wear one"
+ },
+ {
+  "id": "clothes-we-need",
+  "title": "Clothes You Would Not Go Out Without",
+  "fact": "They were for barbarians"
+ },
+ {
+  "id": "all-about-sleep",
+  "title": "The Strange World of Sleep",
+  "fact": "Some great ideas came in the night"
+ },
+ {
+  "id": "early-presidents",
+  "title": "America's Early Presidents",
+  "fact": "He sent his cook to France"
+ },
+ {
+  "id": "later-presidents",
+  "title": "Presidents of the Last Century",
+  "fact": "He learned to read late"
+ },
+ {
+  "id": "vice-presidents",
+  "title": "The Men One Heartbeat Away",
+  "fact": "His wife was a slave"
+ },
+ {
+  "id": "also-rans",
+  "title": "They Ran for President and Lost",
+  "fact": "She ran before women could vote"
+ },
+ {
+  "id": "british-leaders-more",
+  "title": "Prime Ministers You May Not Know",
+  "fact": "A piece of paper and a promise"
+ },
+ {
+  "id": "commonwealth-leaders",
+  "title": "Leaders From Across the Commonwealth",
+  "fact": "He asked his dead mother for advice"
+ },
+ {
+  "id": "asian-leaders",
+  "title": "Leaders of Modern Asia",
+  "fact": "He taught his daughter by letter from prison"
+ },
+ {
+  "id": "african-leaders",
+  "title": "Leaders of Modern Africa",
+  "fact": "He was an extra in a film"
+ },
+ {
+  "id": "dictators-at-home",
+  "title": "Dictators and Their Strange Ways",
+  "fact": "He left the light on all night"
+ },
+ {
+  "id": "revolutionaries",
+  "title": "People Who Wanted to Change Everything",
+  "fact": "His Rolls-Royce ran on skis"
+ },
+ {
+  "id": "unsolved-cases",
+  "title": "Cases That Were Never Closed",
+  "fact": "He sent puzzles to the papers"
+ },
+ {
+  "id": "dark-mysteries",
+  "title": "Mysteries That Still Trouble Us",
+  "fact": "Footprints that led only one way"
+ },
+ {
+  "id": "big-heists",
+  "title": "The Biggest Robberies",
+  "fact": "A sandwich gave them away"
+ },
+ {
+  "id": "world-class-liars",
+  "title": "Liars Who Lived Well",
+  "fact": "Did he make up his own lies?"
+ },
+ {
+  "id": "gangs-of-the-world",
+  "title": "Gangs and Their Codes",
+  "fact": "Did they really hide razors in their caps?"
+ },
+ {
+  "id": "solving-crime",
+  "title": "How Crimes Get Solved",
+  "fact": "A thumb on a cash box"
+ },
+ {
+  "id": "home-entertainment",
+  "title": "The Gadgets on Your Sofa",
+  "fact": "A ray gun for people who hated adverts"
+ },
+ {
+  "id": "internet-tales",
+  "title": "How the Internet Got This Way",
+  "fact": "The first video was at the zoo"
+ },
+ {
+  "id": "game-legends",
+  "title": "The Stories Behind Famous Games",
+  "fact": "It came from a boy who caught beetles"
+ },
+ {
+  "id": "medical-machines",
+  "title": "Things That Changed Medicine",
+  "fact": "He copied the sting of a bee"
+ },
+ {
+  "id": "getting-around",
+  "title": "How We Got Around Town",
+  "fact": "It is named after a machine that counts"
+ },
+ {
+  "id": "rules-of-the-road",
+  "title": "How the Roads Got Their Rules",
+  "fact": "He was caught by a policeman on a bicycle"
+ },
+ {
+  "id": "under-the-sink",
+  "title": "Things Under Your Sink",
+  "fact": "It took 40 tries"
+ },
+ {
+  "id": "office-drawer",
+  "title": "In the Office Cupboard",
+  "fact": "The first one was made for a king"
+ },
+ {
+  "id": "everyday-materials",
+  "title": "What Things Are Wrapped In",
+  "fact": "A spilled glass of wine"
+ },
+ {
+  "id": "lights-of-life",
+  "title": "Things That Glow",
+  "fact": "One has been on since 1901"
+ },
+ {
+  "id": "us-cities-more",
+  "title": "Great American Cities",
+  "fact": "There are ships under the streets"
+ },
+ {
+  "id": "europe-cities-two",
+  "title": "More Cities of Europe",
+  "fact": "It stands on millions of wooden legs"
+ },
+ {
+  "id": "italian-places",
+  "title": "Places in Italy With a Tale",
+  "fact": "A horse race with almost no rules"
+ },
+ {
+  "id": "spain-places",
+  "title": "Cities of Spain and Its Neighbours",
+  "fact": "It turned its back on the sea"
+ },
+ {
+  "id": "german-cities",
+  "title": "Cities of Germany",
+  "fact": "A city of art that burned in a night"
+ },
+ {
+  "id": "british-cities",
+  "title": "Cities of Britain",
+  "fact": "There is a street below the street"
+ },
+ {
+  "id": "middle-east-cities",
+  "title": "Cities of the Middle East",
+  "fact": "A ladder that has not moved since the 1700s"
+ },
+ {
+  "id": "south-asian-cities",
+  "title": "Cities of South Asia",
+  "fact": "There were at least seven of them"
+ },
+ {
+  "id": "islands-of-nations",
+  "title": "Island Countries and Their Stories",
+  "fact": "A whole country won a medal"
+ },
+ {
+  "id": "big-cats",
+  "title": "The Great Cats",
+  "fact": "They used to live in Europe"
+ },
+ {
+  "id": "wild-dogs-and-bears",
+  "title": "Wild and Clever Beasts",
+  "fact": "They changed the rivers, some say"
+ },
+ {
+  "id": "monkeys-and-apes",
+  "title": "Our Closest Relatives",
+  "fact": "He worked on the railway for nine years"
+ },
+ {
+  "id": "sea-life-more",
+  "title": "Wonders of the Deep",
+  "fact": "A film made us afraid of it"
+ },
+ {
+  "id": "working-dogs-more",
+  "title": "Dogs With a Job",
+  "fact": "A tax man made it to guard him"
+ },
+ {
+  "id": "fish-tales",
+  "title": "Fish That Changed History",
+  "fact": "It took Europe to America"
+ },
+ {
+  "id": "insects-and-us",
+  "title": "Small Things With Six Legs",
+  "fact": "Their light gives off no heat"
+ },
+ {
+  "id": "snakes-and-lizards",
+  "title": "Reptiles With a Reputation",
+  "fact": "It weeps for a good reason"
+ },
+ {
+  "id": "birds-of-legend",
+  "title": "Birds With a Story",
+  "fact": "If they go, the kingdom falls"
+ },
+ {
+  "id": "farm-animals-more",
+  "title": "Beasts That Work and Feed Us",
+  "fact": "Their eyes change colour"
+ },
+ {
+  "id": "famous-trees",
+  "title": "Trees With a Past",
+  "fact": "One of them was used as a pub"
+ },
+ {
+  "id": "flowers-with-a-past",
+  "title": "Flowers and Their Stories",
+  "fact": "Men fell to their deaths for it"
+ },
+ {
+  "id": "orchard-tales",
+  "title": "Tales From the Orchard",
+  "fact": "A mango was worshipped in China"
+ },
+ {
+  "id": "vegetables-with-a-past",
+  "title": "Vegetables and Their Secrets",
+  "fact": "An emperor gave up power to grow them"
+ },
+ {
+  "id": "herbs-and-spices-more",
+  "title": "A Pinch of Something",
+  "fact": "A jealous wife turned her into a plant"
+ },
+ {
+  "id": "midwest-cities",
+  "title": "Cities of the American Heartland",
+  "fact": "It lifted itself out of the mud"
+ },
+ {
+  "id": "southern-cities",
+  "title": "Cities of the American South",
+  "fact": "The Mississippi, the blues and ducks"
+ },
+ {
+  "id": "western-cities",
+  "title": "Cities of the American West",
+  "fact": "A city that rose from old canals"
+ },
+ {
+  "id": "states-south",
+  "title": "States With Strange Tales",
+  "fact": "It was a country for ten years"
+ },
+ {
+  "id": "states-north",
+  "title": "Northern States With a Twist",
+  "fact": "It has a lot more than 10,000 lakes"
+ },
+ {
+  "id": "swiss-and-belgian-cities",
+  "title": "Cities of the Lowlands and Alps",
+  "fact": "It kept bears for 500 years"
+ },
+ {
+  "id": "french-cities",
+  "title": "Cities of France",
+  "fact": "The song came from somewhere else"
+ },
+ {
+  "id": "baltic-and-polish-cities",
+  "title": "Cities of the Baltic and Poland",
+  "fact": "It was rebuilt from old paintings"
+ },
+ {
+  "id": "british-towns-more",
+  "title": "Towns of Britain and Ireland",
+  "fact": "Its bell rings 101 times at 9.05"
+ },
+ {
+  "id": "italian-cities-more",
+  "title": "More Cities of Italy",
+  "fact": "It gave us banks, ice cream and David"
+ },
+ {
+  "id": "japanese-cities",
+  "title": "Cities of Japan",
+  "fact": "It was a fishing village"
+ },
+ {
+  "id": "chinese-cities",
+  "title": "Cities of China",
+  "fact": "It was a city of three rulers"
+ },
+ {
+  "id": "southeast-asian-cities",
+  "title": "Cities of Southeast Asia",
+  "fact": "The rat tails that came with no rats"
+ },
+ {
+  "id": "central-asian-cities",
+  "title": "Cities of the Silk Road Lands",
+  "fact": "It taught the world to make paper"
+ },
+ {
+  "id": "gulf-and-caucasus-cities",
+  "title": "From Baghdad to Baku",
+  "fact": "It was built as a perfect circle"
+ },
+ {
+  "id": "north-african-cities",
+  "title": "Cities of North Africa",
+  "fact": "The film never went there"
+ },
+ {
+  "id": "african-cities-more",
+  "title": "More Cities of Africa",
+  "fact": "A vegetable garden for ships"
+ },
+ {
+  "id": "south-american-cities",
+  "title": "Cities of South America",
+  "fact": "It was once the capital of Portugal"
+ },
+ {
+  "id": "australian-and-nz-cities",
+  "title": "Cities Down Under",
+  "fact": "It was meant to be somewhere else"
+ },
+ {
+  "id": "canadian-cities",
+  "title": "Cities of Canada and the Caribbean",
+  "fact": "It was started by a barman"
+ },
+ {
+  "id": "martial-arts",
+  "title": "How to Fight Without a Sword",
+  "fact": "The empty hand came from an island"
+ },
+ {
+  "id": "ball-games",
+  "title": "Games With a Ball",
+  "fact": "It was made for tired business men"
+ },
+ {
+  "id": "ice-and-stones",
+  "title": "Sports for a Cold Day or a Pub",
+  "fact": "All the stones come from one island"
+ },
+ {
+  "id": "throwers-and-jumpers",
+  "title": "Run, Jump and Throw",
+  "fact": "One throw went too far"
+ },
+ {
+  "id": "famous-races",
+  "title": "The Greatest Races and Cups",
+  "fact": "It was a trick to sell newspapers"
+ },
+ {
+  "id": "more-famous-contests",
+  "title": "Contests That Stop the World",
+  "fact": "It was under a bed in the war"
+ },
+ {
+  "id": "cowboys-bulls-and-riders",
+  "title": "Beasts, Riders and Crowds",
+  "fact": "He bit the steer on the lip"
+ },
+ {
+  "id": "in-the-air-and-water",
+  "title": "Dare to Jump",
+  "fact": "He tied two boards to his feet"
+ },
+ {
+  "id": "keep-fit",
+  "title": "How We Learned to Exercise",
+  "fact": "It was a punishment"
+ },
+ {
+  "id": "playing-at-home-and-park",
+  "title": "Sports That Began by Chance",
+  "fact": "A pull from the sky"
+ },
+ {
+  "id": "olympus-family",
+  "title": "The Family on Mount Olympus",
+  "fact": "His father ate his brothers and sisters"
+ },
+ {
+  "id": "greek-heroes",
+  "title": "Heroes of the Greek Tales",
+  "fact": "Twelve jobs to make up for a crime"
+ },
+ {
+  "id": "greek-tragedies",
+  "title": "Greek Tales With Sad Endings",
+  "fact": "He looked back too soon"
+ },
+ {
+  "id": "gods-of-egypt-lives",
+  "title": "The Gods of the Nile",
+  "fact": "She put her husband back together"
+ },
+ {
+  "id": "slavic-tales",
+  "title": "Spirits of the Eastern Woods",
+  "fact": "His statue was beaten with sticks"
+ },
+ {
+  "id": "hindu-gods",
+  "title": "Gods and Heroes of India",
+  "fact": "How he got his elephant head"
+ },
+ {
+  "id": "east-asian-gods",
+  "title": "Gods and Tricksters of the East",
+  "fact": "The Sun went into a cave"
+ },
+ {
+  "id": "gods-of-oceans-and-forests",
+  "title": "Tricksters and Makers of the World",
+  "fact": "A spider bought all the stories"
+ },
+ {
+  "id": "british-and-irish-legends",
+  "title": "Legends of Britain and Ireland",
+  "fact": "A girl locked him up with his own spell"
+ },
+ {
+  "id": "german-and-french-legends",
+  "title": "Legends of Old Europe",
+  "fact": "A fool who took people at their word"
+ },
+ {
+  "id": "caribbean-nations",
+  "title": "Nations of the Caribbean",
+  "fact": "James Bond was born here"
+ },
+ {
+  "id": "central-american-nations",
+  "title": "Nations of the Isthmus",
+  "fact": "Pure life"
+ },
+ {
+  "id": "southern-american-nations",
+  "title": "Nations of South America",
+  "fact": "It has a navy but no sea"
+ },
+ {
+  "id": "baltic-and-balkan-nations",
+  "title": "Small Nations of Europe",
+  "fact": "You can be a citizen of it online"
+ },
+ {
+  "id": "lands-of-the-caucasus-and-steppe",
+  "title": "From the Caucasus to the Steppe",
+  "fact": "The first Christian country"
+ },
+ {
+  "id": "asian-nations",
+  "title": "Nations of Asia",
+  "fact": "Its flag is not a rectangle"
+ },
+ {
+  "id": "pacific-nations",
+  "title": "Nations of the South Seas",
+  "fact": "Some people there prayed to Prince Philip"
+ },
+ {
+  "id": "arab-nations",
+  "title": "Nations of Arabia and the Levant",
+  "fact": "It sold its trees' tears"
+ },
+ {
+  "id": "west-african-nations",
+  "title": "Nations of Africa and Its Islands",
+  "fact": "Freed slaves from America founded it"
+ },
+ {
+  "id": "east-and-southern-african-nations",
+  "title": "Nations of East and Southern Africa",
+  "fact": "A whole country above 1,400 metres"
+ },
+ {
+  "id": "peoples-of-the-plains",
+  "title": "Peoples of the Great Plains and West",
+  "fact": "They stopped Spain, Mexico and Texas"
+ },
+ {
+  "id": "peoples-of-the-woodlands",
+  "title": "Peoples of the Eastern Woods",
+  "fact": "They buried their weapons under a tree"
+ },
+ {
+  "id": "peoples-of-north-and-coast",
+  "title": "Peoples of the North and the Coast",
+  "fact": "They made glasses against snow"
+ },
+ {
+  "id": "peoples-of-the-andes-and-amazon",
+  "title": "Peoples of South and Middle America",
+  "fact": "Spain could not beat them in 300 years"
+ },
+ {
+  "id": "peoples-of-the-sahara",
+  "title": "Peoples of the Sahara and the Horn",
+  "fact": "The men wear the veil"
+ },
+ {
+  "id": "peoples-of-africa",
+  "title": "Peoples of Africa",
+  "fact": "They gave America 14 cows"
+ },
+ {
+  "id": "peoples-of-asia",
+  "title": "Peoples of Asia's Hills and Seas",
+  "fact": "Their bodies are made for diving"
+ },
+ {
+  "id": "peoples-of-europe",
+  "title": "Small Peoples of Europe",
+  "fact": "Their language has no relatives"
+ },
+ {
+  "id": "peoples-of-oceania",
+  "title": "Peoples of Oceania",
+  "fact": "A dance before the fight"
+ },
+ {
+  "id": "communities-apart",
+  "title": "People Who Went Their Own Way",
+  "fact": "They were thrown out of Canada"
+ },
+ {
+  "id": "precious-stones",
+  "title": "Stones That People Killed For",
+  "fact": "Nero may have watched fights through one"
+ },
+ {
+  "id": "stones-with-stories",
+  "title": "Stones With a Past",
+  "fact": "It has a dinosaur's tail in it"
+ },
+ {
+  "id": "plain-stones",
+  "title": "Plain Stuff That Changed the World",
+  "fact": "People dug mines for it 5,000 years ago"
+ },
+ {
+  "id": "things-worth-a-fortune",
+  "title": "Scents and Riches",
+  "fact": "It is worth a camel's journey"
+ },
+ {
+  "id": "sacred-books",
+  "title": "Holy Books and Their Journeys",
+  "fact": "It was said to be on its way to the fire"
+ },
+ {
+  "id": "epics-of-the-east",
+  "title": "Great Tales of the East",
+  "fact": "A war that began with a game of dice"
+ },
+ {
+  "id": "old-tales-of-the-west",
+  "title": "Great Tales of the West",
+  "fact": "It ends before the horse"
+ },
+ {
+  "id": "books-of-wisdom",
+  "title": "Books of Rules and Wisdom",
+  "fact": "A border guard asked for it"
+ },
+ {
+  "id": "treasures-of-the-past",
+  "title": "Treasures of the Ancient World",
+  "fact": "It was found in a bog in bits"
+ },
+ {
+  "id": "telling-the-future",
+  "title": "How We Tried to See the Future",
+  "fact": "It was just a card game"
+ },
+ {
+  "id": "great-killers",
+  "title": "Diseases That Shaped History",
+  "fact": "A doctor took the handle off a pump"
+ },
+ {
+  "id": "drugs-that-changed-us",
+  "title": "Pills and Powders",
+  "fact": "It let Europeans into Africa"
+ },
+ {
+  "id": "doctors-tools",
+  "title": "What the Doctor Uses",
+  "fact": "He was too shy to put his ear there"
+ },
+ {
+  "id": "odd-treatments",
+  "title": "Does It Really Work?",
+  "fact": "He lay for a week with worms in his leg"
+ },
+ {
+  "id": "your-body-one",
+  "title": "Strange Things Your Body Does",
+  "fact": "One man had them for 68 years"
+ },
+ {
+  "id": "your-body-two",
+  "title": "From Your Head to Your Toes",
+  "fact": "Scientists found a jungle in it"
+ },
+ {
+  "id": "your-body-three",
+  "title": "Blood, Bones and Brains",
+  "fact": "It uses as much power as a lamp"
+ },
+ {
+  "id": "medical-heroes-more",
+  "title": "People Who Changed Medicine",
+  "fact": "A slave told Boston how to stop smallpox"
+ },
+ {
+  "id": "keeping-healthy",
+  "title": "How We Learned to Stay Well",
+  "fact": "It was made for wine, not milk"
+ },
+ {
+  "id": "hospitals-and-helpers",
+  "title": "Hospitals and Helpers",
+  "fact": "Baghdad had the best in the world"
+ },
+ {
+  "id": "old-trades",
+  "title": "Trades as Old as Time",
+  "fact": "He cut hair, pulled teeth and let blood"
+ },
+ {
+  "id": "people-in-uniform",
+  "title": "Jobs With a Uniform",
+  "fact": "They had to be nurses"
+ },
+ {
+  "id": "dangerous-jobs",
+  "title": "Jobs That Could Kill You",
+  "fact": "A stone pulled them down"
+ },
+ {
+  "id": "under-the-big-top",
+  "title": "Stars of the Circus",
+  "fact": "He put his head in the lion's mouth"
+ },
+ {
+  "id": "stage-arts",
+  "title": "People Who Speak Without Words",
+  "fact": "He used it to save children"
+ },
+ {
+  "id": "food-of-the-brave",
+  "title": "Food for the Brave",
+  "fact": "It is only a few weeks old"
+ },
+ {
+  "id": "pricey-food",
+  "title": "Food for the Rich",
+  "fact": "It was free in American bars"
+ },
+ {
+  "id": "bread-of-the-world",
+  "title": "Bread of the World",
+  "fact": "A tale about fights in the metro"
+ },
+ {
+  "id": "cheeses-of-the-world",
+  "title": "The Stories of Cheese",
+  "fact": "A bank takes it as money"
+ },
+ {
+  "id": "drinks-of-many-lands",
+  "title": "Drinks From Many Lands",
+  "fact": "It drove London mad"
+ },
+ {
+  "id": "strings-and-keys",
+  "title": "Instruments With Strings",
+  "fact": "One was left in a taxi"
+ },
+ {
+  "id": "blown-instruments",
+  "title": "Instruments You Blow",
+  "fact": "One is 40,000 years old"
+ },
+ {
+  "id": "odd-instruments",
+  "title": "Odd Ways to Make Music",
+  "fact": "You play it with no touch"
+ },
+ {
+  "id": "dances-of-latin-america",
+  "title": "Dances That Shocked and Shook",
+  "fact": "The police locked up the drummers"
+ },
+ {
+  "id": "dances-up-north",
+  "title": "More Ways to Move",
+  "fact": "Irish feet met African feet"
+ },
+ {
+  "id": "famous-paintings-one",
+  "title": "Pictures That Everyone Knows",
+  "fact": "It has been stolen twice"
+ },
+ {
+  "id": "famous-paintings-two",
+  "title": "More Pictures With a Past",
+  "fact": "A cheese gave him the idea"
+ },
+ {
+  "id": "films-with-a-past",
+  "title": "Famous Films and Their Secrets",
+  "fact": "The set burned down, all but one room"
+ },
+ {
+  "id": "more-films-with-a-past",
+  "title": "How the Great Films Were Made",
+  "fact": "They threw real birds at her"
+ },
+ {
+  "id": "films-the-world-loves",
+  "title": "Films With a Long Life",
+  "fact": "It flopped, and then a mistake saved it"
+ },
+ {
+  "id": "more-us-cities",
+  "title": "More American Cities",
+  "fact": "It has 712 sets of public stairs"
+ },
+ {
+  "id": "old-american-towns",
+  "title": "Old American Towns",
+  "fact": "Its whale oil lit London"
+ },
+ {
+  "id": "western-states",
+  "title": "States of the Wide West",
+  "fact": "It is named after a book"
+ },
+ {
+  "id": "middle-states",
+  "title": "States in the Middle",
+  "fact": "It really is flatter than a pancake"
+ },
+ {
+  "id": "eastern-states",
+  "title": "States Back East",
+  "fact": "Lobster was food for prisoners"
+ },
+ {
+  "id": "far-states",
+  "title": "From Alaska to the Bayou",
+  "fact": "It cost two cents an acre"
+ },
+ {
+  "id": "great-rivers-one",
+  "title": "Great Rivers of Europe",
+  "fact": "People held a fair on the ice"
+ },
+ {
+  "id": "great-rivers-two",
+  "title": "Great Rivers of the World",
+  "fact": "A king took it to London in jars"
+ },
+ {
+  "id": "straits-and-seas",
+  "title": "Seas and Straits",
+  "fact": "It is no worse than other seas"
+ },
+ {
+  "id": "islands-with-tales",
+  "title": "Islands With a Tale",
+  "fact": "A woman of 80 fought off paratroopers"
+ },
+ {
+  "id": "dog-breeds-one",
+  "title": "Dogs and How They Came About",
+  "fact": "It was made to hang on to a bull"
+ },
+ {
+  "id": "dog-breeds-two",
+  "title": "More Dogs With a History",
+  "fact": "It never carried a barrel"
+ },
+ {
+  "id": "cat-breeds",
+  "title": "Cats and How They Came About",
+  "fact": "It gets darker in the cold"
+ },
+ {
+  "id": "horse-breeds",
+  "title": "Horses of the World",
+  "fact": "It slept in the tent"
+ },
+ {
+  "id": "birds-of-song",
+  "title": "Birds Close to Home",
+  "fact": "You have heard it in Tarzan films"
+ },
+ {
+  "id": "birds-of-the-wild",
+  "title": "Birds of Faraway Places",
+  "fact": "It can sound like a chain saw"
+ },
+ {
+  "id": "small-beasts",
+  "title": "Small Beasts With Big Stories",
+  "fact": "The Egyptians put it on their heads"
+ },
+ {
+  "id": "odd-mammals-two",
+  "title": "Beasts That Look Made Up",
+  "fact": "It rolls up like a ball"
+ },
+ {
+  "id": "swimmers-of-the-deep",
+  "title": "Giants and Oddities of the Sea",
+  "fact": "It carried a spear from the 1800s"
+ },
+ {
+  "id": "fish-and-shells",
+  "title": "Smaller Things From the Sea",
+  "fact": "One sold for 1.8 million dollars"
+ },
+ {
+  "id": "elements-of-life",
+  "title": "Elements That Keep Us Alive",
+  "fact": "It was in a soft drink"
+ },
+ {
+  "id": "elements-with-a-dark-side",
+  "title": "Elements With a Dark Side",
+  "fact": "It is named after a goblin"
+ },
+ {
+  "id": "great-ideas-and-puzzles",
+  "title": "Puzzles That Make Your Head Spin",
+  "fact": "10,000 people told her that she was wrong"
+ },
+ {
+  "id": "ideas-of-mind-and-chance",
+  "title": "Laws and Ideas With a Name",
+  "fact": "A coffee break changed the weather"
+ },
+ {
+  "id": "ideas-about-people",
+  "title": "Why People Do What They Do",
+  "fact": "Would you push him?"
+ },
+ {
+  "id": "little-marks",
+  "title": "Little Marks With a Big Job",
+  "fact": "It was the last letter of the alphabet"
+ },
+ {
+  "id": "languages-one",
+  "title": "Languages With a Tale",
+  "fact": "A priest could not sleep and made a language"
+ },
+ {
+  "id": "languages-two",
+  "title": "More Ways of Speaking",
+  "fact": "Deaf children made one on their own"
+ },
+ {
+  "id": "playing-with-words",
+  "title": "Playing With Words",
+  "fact": "It is in the ashes of Pompeii"
+ },
+ {
+  "id": "words-gone-wrong",
+  "title": "Slips, Tricks and Soft Words",
+  "fact": "A fox jumps over a dog"
+ },
+ {
+  "id": "ancient-battles",
+  "title": "Battles of the Ancient World",
+  "fact": "The Persian king watched from a throne"
+ },
+ {
+  "id": "battles-of-late-rome",
+  "title": "Battles That Changed the Map",
+  "fact": "An emperor's body was never found"
+ },
+ {
+  "id": "medieval-battles",
+  "title": "Battles of Knights and Farmers",
+  "fact": "The English crossed two at a time"
+ },
+ {
+  "id": "turks-and-hungary",
+  "title": "Battles on the Edge of Two Worlds",
+  "fact": "Both leaders died on the same day"
+ },
+ {
+  "id": "battles-of-kings",
+  "title": "Battles of Kings and Generals",
+  "fact": "A king of France was taken prisoner"
+ },
+ {
+  "id": "young-america-fights",
+  "title": "Battles of Young America",
+  "fact": "It was fought on another hill"
+ },
+ {
+  "id": "napoleon-battles",
+  "title": "Napoleon's Best and Worst Days",
+  "fact": "A ship blew up and all went silent"
+ },
+ {
+  "id": "ww1-battles",
+  "title": "Great Battles of World War I",
+  "fact": "It took only 93 minutes"
+ },
+ {
+  "id": "ww2-battles-more",
+  "title": "Lesser Known Battles of World War II",
+  "fact": "It was fought at the edge of India"
+ },
+ {
+  "id": "cold-war-battles",
+  "title": "Battles After 1945",
+  "fact": "It was won before breakfast"
+ },
+ {
+  "id": "stars-of-sport",
+  "title": "Stars of Football and Baseball",
+  "fact": "No other goalkeeper has won it"
+ },
+ {
+  "id": "more-stars-of-sport",
+  "title": "Champions With a Twist",
+  "fact": "He saved eight men with his board"
+ },
+ {
+  "id": "bands-one",
+  "title": "Bands and How They Got Loud",
+  "fact": "A lost fingertip gave them their sound"
+ },
+ {
+  "id": "bands-two",
+  "title": "More Bands With a Story",
+  "fact": "They swore on TV at tea time"
+ },
+ {
+  "id": "voices-of-the-century",
+  "title": "Voices of the Century",
+  "fact": "She sang in the street as a child"
+ },
+ {
+  "id": "men-of-the-screen",
+  "title": "Men of the Big Screen",
+  "fact": "He knew what a stabbed man sounds like"
+ },
+ {
+  "id": "stars-in-spite-of-it",
+  "title": "Stars Who Went Their Own Way",
+  "fact": "He has a hole in his skull"
+ },
+ {
+  "id": "men-of-mystery",
+  "title": "People Who Made a Myth of Themselves",
+  "fact": "He said that he never died"
+ },
+ {
+  "id": "islands-of-tales-two",
+  "title": "Six Islands to Get Lost On",
+  "fact": "A shipwreck may have made a play"
+ },
+ {
+  "id": "boats-of-the-world",
+  "title": "Boats From Everywhere",
+  "fact": "It is crooked on purpose"
+ },
+ {
+  "id": "men-of-forces",
+  "title": "People Behind the Units",
+  "fact": "He weighed the Earth and hid from his maids"
+ },
+ {
+  "id": "minds-of-the-bomb-age",
+  "title": "Minds of the Modern Age",
+  "fact": "Machines broke when he came in"
+ },
+ {
+  "id": "great-thinkers-greece",
+  "title": "Thinkers Who Taught the World",
+  "fact": "It may only be his nickname"
+ },
+ {
+  "id": "modern-thinkers",
+  "title": "Thinkers of Our Own Age",
+  "fact": "Football taught him about duty"
+ },
+ {
+  "id": "churches-and-palaces",
+  "title": "Palaces and Great Houses",
+  "fact": "A palace that was used for seven weeks"
+ },
+ {
+  "id": "landmarks-east-and-west",
+  "title": "Landmarks of the World",
+  "fact": "They hid the top inside"
+ },
+ {
+  "id": "things-we-carry",
+  "title": "Things We Carry and Wear",
+  "fact": "Women had to fight for them"
+ },
+ {
+  "id": "safe-on-the-road",
+  "title": "Things That Save Your Life",
+  "fact": "Before the dummies there were real bodies"
+ },
+ {
+  "id": "music-in-your-pocket",
+  "title": "Music and Pictures to Go",
+  "fact": "A song with no music in it"
+ },
+ {
+  "id": "take-a-break",
+  "title": "Things for a Day Off",
+  "fact": "Women gave birth in it"
+ },
+ {
+  "id": "italian-and-spanish-plates",
+  "title": "Plates From Italy and Spain",
+  "fact": "Soldiers' bacon may have made it"
+ },
+ {
+  "id": "tables-of-the-middle-sea",
+  "title": "Plates From the Middle East and Greece",
+  "fact": "Two countries fought over it"
+ },
+ {
+  "id": "british-plates",
+  "title": "Strange Food From Britain",
+  "fact": "The fish look out of it"
+ },
+ {
+  "id": "french-plates",
+  "title": "Plates From France",
+  "fact": "It was made of what no one would buy"
+ },
+ {
+  "id": "southern-us-plates",
+  "title": "Plates From the American South",
+  "fact": "It is an African word"
+ },
+ {
+  "id": "between-two-slices",
+  "title": "What Goes in a Sandwich",
+  "fact": "Poker players wanted a snack"
+ },
+ {
+  "id": "asian-plates-one",
+  "title": "Plates From China and Korea",
+  "fact": "They blow it up like a balloon"
+ },
+ {
+  "id": "asian-plates-two",
+  "title": "Plates From Japan and the Islands",
+  "fact": "Monks from Portugal brought it"
+ },
+ {
+  "id": "indian-plates",
+  "title": "Plates From India and Around",
+  "fact": "A queen saw thin soldiers"
+ },
+ {
+  "id": "sweet-shop",
+  "title": "Things From the Sweet Shop",
+  "fact": "It means rest for the throat"
+ },
+ {
+  "id": "feasts-of-the-year",
+  "title": "Feasts Through the Year",
+  "fact": "The first parades were not in Ireland"
+ },
+ {
+  "id": "winter-feasts",
+  "title": "Feasts in the Dark of Winter",
+  "fact": "The oil lasted for eight days"
+ },
+ {
+  "id": "days-in-america",
+  "title": "Special Days in America",
+  "fact": "It came out of a deadly strike"
+ },
+ {
+  "id": "birthdays-and-weddings",
+  "title": "Parties, Cards and Cakes",
+  "fact": "It has seven points for seven sins"
+ },
+ {
+  "id": "cities-of-the-balkans",
+  "title": "Cities of the Balkans",
+  "fact": "A tunnel kept it alive"
+ },
+ {
+  "id": "northern-capitals",
+  "title": "Cities of the North",
+  "fact": "A feast ended in a bloodbath"
+ },
+ {
+  "id": "cities-of-the-east",
+  "title": "Cities of Eastern Europe",
+  "fact": "They burned it to get rid of Napoleon"
+ },
+ {
+  "id": "german-speaking-cities",
+  "title": "Berlin, Zürich and Their Neighbours",
+  "fact": "It has a mountain made of ruins"
+ },
+ {
+  "id": "western-european-cities",
+  "title": "Cities by the Western Sea",
+  "fact": "Wine for England for 300 years"
+ },
+ {
+  "id": "islands-far-and-wide",
+  "title": "Islands Far and Wide",
+  "fact": "The women dive and the men stay home"
+ },
+ {
+  "id": "round-the-house",
+  "title": "Things Round the House",
+  "fact": "No hook was free"
+ },
+ {
+  "id": "kitchen-tools",
+  "title": "Tools From the Kitchen",
+  "fact": "It saves fuel"
+ },
+ {
+  "id": "at-the-till",
+  "title": "Buying and Saving",
+  "fact": "His own men stole from him"
+ },
+ {
+  "id": "rides-with-a-difference",
+  "title": "Rides With a Difference",
+  "fact": "A preacher's wife could not walk"
+ },
+ {
+  "id": "on-wheels-for-fun",
+  "title": "Wheels of All Kinds",
+  "fact": "Its colour was picked in a week"
+ },
+ {
+  "id": "travel-tales",
+  "title": "How We Learned to Travel",
+  "fact": "First came the grand tour"
+ },
+ {
+  "id": "on-the-telly",
+  "title": "How Television Filled Our Days",
+  "fact": "One man owned the laughs"
+ },
+ {
+  "id": "fans-and-fun",
+  "title": "A Night Out",
+  "fact": "She made masks of the dead"
+ },
+ {
+  "id": "odd-nature",
+  "title": "Odd Things in Nature",
+  "fact": "Two men with a plank made them"
+ },
+ {
+  "id": "sky-and-time-more",
+  "title": "Skies and Clocks",
+  "fact": "It could be seen by day"
+ },
+ {
+  "id": "empires-of-west-africa",
+  "title": "Empires of West Africa",
+  "fact": "Gold was traded without a word"
+ },
+ {
+  "id": "leaders-who-resisted-africa",
+  "title": "African Leaders Who Fought Back",
+  "fact": "He held off France for 17 years"
+ },
+ {
+  "id": "kingdoms-in-the-heart-of-africa",
+  "title": "Kingdoms From the Sahara to the Lakes",
+  "fact": "They farmed the Sahara"
+ },
+ {
+  "id": "riders-of-the-steppe",
+  "title": "States of the Steppe",
+  "fact": "The first people to call themselves Turks"
+ },
+ {
+  "id": "kingdoms-of-iran-and-beyond",
+  "title": "Between Iran and India",
+  "fact": "They shot as they rode away"
+ },
+ {
+  "id": "kingdoms-of-southeast-asia",
+  "title": "Kingdoms of Southeast Asia",
+  "fact": "A princess drank the sea"
+ },
+ {
+  "id": "kingdoms-of-india",
+  "title": "Kingdoms of India",
+  "fact": "Their kings had their mothers' names"
+ },
+ {
+  "id": "korea-through-time",
+  "title": "Korea's Kingdoms",
+  "fact": "China sent a million men and lost"
+ },
+ {
+  "id": "peoples-on-the-move",
+  "title": "Peoples Who Changed the Map of Europe",
+  "fact": "A Goth kept Rome going"
+ },
+ {
+  "id": "forgotten-ancient-states",
+  "title": "Forgotten States of the Ancient World",
+  "fact": "It was a rival that Assyria could not break"
+ },
+ {
+  "id": "rebels-against-spain",
+  "title": "They Rose Against Spain and Portugal",
+  "fact": "Four horses could not pull him apart"
+ },
+ {
+  "id": "rebels-against-slavery",
+  "title": "They Broke Their Chains",
+  "fact": "He led a free state of runaway slaves"
+ },
+ {
+  "id": "women-of-latin-america",
+  "title": "Women Who Shaped Latin America",
+  "fact": "She paid for a revolution"
+ },
+ {
+  "id": "freedom-leaders-of-asia",
+  "title": "Makers of New Nations in Asia",
+  "fact": "He was arrested when he came to talk"
+ },
+ {
+  "id": "builders-of-modern-africa",
+  "title": "African Lives of Courage",
+  "fact": "She was shown to crowds like an animal"
+ },
+ {
+  "id": "kingdoms-of-old-mexico",
+  "title": "Kingdoms of Old Mexico and the Andes",
+  "fact": "The Aztecs said they had invented everything"
+ },
+ {
+  "id": "islands-and-coasts-of-the-old-pacific",
+  "title": "Old States Between Two Oceans",
+  "fact": "A state that lived from good manners"
+ },
+ {
+  "id": "workers-win-their-rights",
+  "title": "How Workers Won Their Rights",
+  "fact": "A petition five kilometres long"
+ },
+ {
+  "id": "schools-of-greek-thought",
+  "title": "How the Greeks Said We Should Live",
+  "fact": "Only our choices are in our hands"
+ },
+ {
+  "id": "schools-of-asian-thought",
+  "title": "How Asia Thought About Life",
+  "fact": "Engineers who stopped wars"
+ },
+ {
+  "id": "ideas-that-moved-the-world",
+  "title": "Ideas That Moved the World",
+  "fact": "It was written in a library"
+ },
+ {
+  "id": "movements-for-change",
+  "title": "People Who Wanted to Change the World",
+  "fact": "It began in a print shop"
+ },
+ {
+  "id": "money-and-power",
+  "title": "How Money Changed History",
+  "fact": "Strangers could own a ship together"
+ },
+ {
+  "id": "how-society-worked",
+  "title": "How Society Was Built",
+  "fact": "Land for loyalty"
+ },
+ {
+  "id": "turning-points-of-peace",
+  "title": "Meetings That Drew the Map",
+  "fact": "It danced its way to a peace"
+ },
+ {
+  "id": "protest-that-won",
+  "title": "When Crowds Changed the World",
+  "fact": "Nuns knelt in front of tanks"
+ },
+ {
+  "id": "states-that-care",
+  "title": "How States Began to Look After People",
+  "fact": "An iron chancellor did it first"
+ },
+ {
+  "id": "how-we-found-the-truth",
+  "title": "Experiments That Shook the World",
+  "fact": "They laughed at a weather man"
+ },
+ {
+  "id": "machines-of-the-mills",
+  "title": "Machines That Made the Factories",
+  "fact": "A wheel that fell over gave him the idea"
+ },
+ {
+  "id": "the-land-that-fed-us",
+  "title": "How Farmers Changed the World",
+  "fact": "One field in three slept"
+ },
+ {
+  "id": "women-who-changed-science",
+  "title": "Women Who Changed Science",
+  "fact": "A word was made up because of her"
+ },
+ {
+  "id": "scholars-of-islam",
+  "title": "Scholars of the Muslim World",
+  "fact": "He found the path of blood 300 years early"
+ },
+ {
+  "id": "thinkers-of-india",
+  "title": "Voices of India",
+  "fact": "He made a boy into an emperor"
+ },
+ {
+  "id": "builders-of-india",
+  "title": "Kings and Scientists of India",
+  "fact": "He gave away all that he had"
+ },
+ {
+  "id": "sages-of-china",
+  "title": "Sages of China",
+  "fact": "His mother moved three times"
+ },
+ {
+  "id": "china-meets-the-modern-world",
+  "title": "Writers and Reformers of China",
+  "fact": "He died before his novel was finished"
+ },
+ {
+  "id": "makers-of-japanese-culture",
+  "title": "Shapers of Japan",
+  "fact": "He drew a mouse with his tears"
+ },
+ {
+  "id": "minds-of-the-enlightenment",
+  "title": "Minds of the Enlightenment",
+  "fact": "Power must stop power"
+ },
+ {
+  "id": "thinkers-on-society",
+  "title": "How Thinkers Explained Society",
+  "fact": "Why did Protestants get rich?"
+ },
+ {
+  "id": "voices-of-the-ancients",
+  "title": "Voices of the Ancient World",
+  "fact": "His songs set prisoners free"
+ },
+ {
+  "id": "lost-cities-of-the-near-east",
+  "title": "Lost Cities of the Near East",
+  "fact": "The gods were said to have started here"
+ },
+ {
+  "id": "lost-cities-of-asia",
+  "title": "Lost Cities of South and East Asia",
+  "fact": "A Greek thought it finer than Persia"
+ },
+ {
+  "id": "cities-of-the-maya",
+  "title": "Cities of the Maya",
+  "fact": "A dwarf built it in one night"
+ },
+ {
+  "id": "cities-round-the-middle-sea",
+  "title": "Cities Round the Middle Sea",
+  "fact": "Giants must have built the walls"
+ },
+ {
+  "id": "old-cities-of-africa",
+  "title": "Old Cities of Africa",
+  "fact": "A great city with no king"
+ },
+ {
+  "id": "big-political-ideas",
+  "title": "Big Political Ideas and Their Beginnings",
+  "fact": "People agree to be ruled"
+ },
+ {
+  "id": "science-that-changed-everything",
+  "title": "Science That Changed Everything",
+  "fact": "He saw the book on the day he died"
+ },
+ {
+  "id": "science-of-our-time",
+  "title": "Science of Our Own Time",
+  "fact": "A paper clip and some gold foil"
+ },
+ {
+  "id": "defenders-of-the-pacific",
+  "title": "They Stood Up for Their Land",
+  "fact": "One king, so that no more land is sold"
+ },
+ {
+  "id": "rulers-of-asia",
+  "title": "They Shaped Asia",
+  "fact": "He hung up a bell for complaints"
+ },
+ {
+  "id": "they-met-the-conquistadors",
+  "title": "They Faced the Conquistadors",
+  "fact": "She welcomed them, and they burned her guests"
+ },
+ {
+  "id": "lives-from-the-muslim-world",
+  "title": "Lives From the Muslim World",
+  "fact": "He taught Spain to eat in three courses"
+ },
+ {
+  "id": "modern-voices-of-the-middle-east",
+  "title": "Modern Voices of the Middle East",
+  "fact": "She took off her veil at the station"
+ },
+ {
+  "id": "homes-of-the-world",
+  "title": "Homes Around the World",
+  "fact": "It is up in an hour"
+ },
+ {
+  "id": "places-where-people-met",
+  "title": "Places Where People Met",
+  "fact": "The Romans' baths lived on in the East"
+ },
+ {
+  "id": "soldiers-of-the-past",
+  "title": "Soldiers of the Past",
+  "fact": "Come back with your shield or on it"
+ },
+ {
+  "id": "medieval-people-you-might-meet",
+  "title": "People of the Medieval Town",
+  "fact": "He sang to a lady whom he could not have"
+ },
+ {
+  "id": "rivers-and-ranges",
+  "title": "Rivers, Falls and Mountains",
+  "fact": "Columbus thought that it came from paradise"
+ },
+ {
+  "id": "islands-of-asia-and-the-south",
+  "title": "Islands of Asia and the South",
+  "fact": "Japan's wild north"
+ },
+ {
+  "id": "inventions-in-your-hand",
+  "title": "Inventions in Your Hand",
+  "fact": "An oil firm began it, and he finished it at 57"
+ },
+ {
+  "id": "battles-of-the-old-world",
+  "title": "Battles of the Old World",
+  "fact": "400,000 men gave up and were killed"
+ },
+ {
+  "id": "battles-of-the-modern-age",
+  "title": "Battles of the Modern Age",
+  "fact": "Iron ships rammed each other like galleys"
+ },
+ {
+  "id": "rebels-of-the-caribbean",
+  "title": "Rebels Against Slavery",
+  "fact": "He made Britain sign a peace"
+ },
+ {
+  "id": "ideas-to-live-by",
+  "title": "Ideas to Live By",
+  "fact": "I am because we are"
+ },
+ {
+  "id": "thinkers-of-the-enlightenment",
+  "title": "Thinkers of the Enlightenment",
+  "fact": "He beat Kant for a prize"
+ },
+ {
+  "id": "minds-of-economics",
+  "title": "Minds of Economics",
+  "fact": "He got rich and then read a book"
+ },
+ {
+  "id": "weird-weather-and-stone",
+  "title": "Strange Weather and Stone",
+  "fact": "1,000 English soldiers died of it"
+ },
+ {
+  "id": "islands-of-europe",
+  "title": "Islands of Europe",
+  "fact": "Boys got no bread until they hit it"
+ },
+ {
+  "id": "trading-towns-of-africa",
+  "title": "Lost Trading Towns of Africa",
+  "fact": "A tower of mud with wooden spikes"
+ },
+ {
+  "id": "modern-faces-of-asia",
+  "title": "Modern Faces of Asia",
+  "fact": "His idea came in a sleepless night"
+ },
+ {
+  "id": "scientists-of-asia",
+  "title": "Scientists of Asia",
+  "fact": "He found what Europe found, alone"
+ },
+ {
+  "id": "scientists-of-latin-america",
+  "title": "Scientists of Latin America",
+  "fact": "Rio rioted against his needles"
+ },
+ {
+  "id": "sports-from-everywhere",
+  "title": "Sports From Everywhere",
+  "fact": "You must not breathe in"
+ },
+ {
+  "id": "sounds-of-the-world",
+  "title": "Instruments of the World",
+  "fact": "21 strings on half a gourd"
+ },
+ {
+  "id": "kings-of-eastern-europe",
+  "title": "Kings of Eastern Europe",
+  "fact": "He found Poland in wood and left it in stone"
+ },
+ {
+  "id": "women-who-spoke-up",
+  "title": "Women Who Spoke Up",
+  "fact": "This woman's place is in the House"
+ },
+ {
+  "id": "strange-vehicles",
+  "title": "Strange Vehicles",
+  "fact": "The Caspian Sea monster"
+ },
+ {
+  "id": "temples-of-south-and-east-asia",
+  "title": "Temples of South and East Asia",
+  "fact": "They cut a temple out of a hill from the top"
+ },
+ {
+  "id": "thinkers-of-africa-and-the-east",
+  "title": "Voices of Old Africa and the East",
+  "fact": "She led a revolt against a new faith"
+ },
+ {
+  "id": "islands-between-the-seas",
+  "title": "Islands Between the Seas",
+  "fact": "A giant of stone still lies there"
+ },
+ {
+  "id": "stories-of-eastern-europe",
+  "title": "Stories of Eastern Europe",
+  "fact": "Come and rule us, they said"
+ },
+ {
+  "id": "kingdoms-of-africa-two",
+  "title": "Royal Houses of Africa",
+  "fact": "Castles in Africa"
+ },
+ {
+  "id": "last-odds-and-ends",
+  "title": "Everyday Things With a Past",
+  "fact": "Did Isaac Newton make two holes?"
+ },
+ {
+  "id": "rulers-of-old-europe",
+  "title": "Kings Between East and West",
+  "fact": "His hand is still carried through the streets"
+ },
+ {
+  "id": "great-ruins-and-castles",
+  "title": "Great Ruins and Castles",
+  "fact": "You kiss a stone upside down"
+ },
+ {
+  "id": "makers-of-latin-american-nations",
+  "title": "Makers of Latin American Nations",
+  "fact": "He won the last great battle at 29"
+ },
+ {
+  "id": "red-sea-and-desert-lands",
+  "title": "Red Sea and Desert Lands",
+  "fact": "An army vanished on the way there"
+ },
+ {
+  "id": "cars-that-went-wrong",
+  "title": "Cars That Went Their Own Way",
+  "fact": "Two of them drove over the Channel"
+ },
+ {
+  "id": "voices-of-the-1900s",
+  "title": "Voices of the 1900s",
+  "fact": "He saved songs, dances and carving"
+ },
+ {
+  "id": "crowns-of-central-europe",
+  "title": "Crowns of Central Europe",
+  "fact": "The only king Lithuania ever had"
  }
 ]
