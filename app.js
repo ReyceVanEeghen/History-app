@@ -3,6 +3,7 @@
 (() => {
   const TOPICS = window.TOPICS || [];
   const QUIZ = window.QUIZ || {};
+  const RELATED = window.RELATED || {};
   const BY_ID = new Map(TOPICS.map((t) => [t.id, t]));
   const $ = (id) => document.getElementById(id);
   const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
@@ -30,6 +31,7 @@
   const mailed = /[#&](access_token|error_code)=/.test(location.hash) ? new URLSearchParams(location.hash.slice(1)) : null;
   if (mailed) history.replaceState(null, "", location.pathname + location.search + "#feed");
   const reduced = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const mouse = () => matchMedia("(hover: hover) and (pointer: fine)").matches;
   const moves = () => window.gsap && !reduced();
   const NS = "http://www.w3.org/2000/svg";
   // Each era has its own colours on a topic's cover: the wash over the photograph, and the accent for the rule and label.
@@ -355,7 +357,7 @@
     num.setAttribute("aria-label", "Topic " + n); line.append(era, num);
     if (t === daily) line.prepend(el("span", "chapter-today", "Today"));
     cover.text.append(line, el("h2", "", t.title), el("p", "desc", t.intro || t.cards.length + " photographs. Swipe to see them."));
-    const hint = el("button", "hint", "Swipe for the story"); hint.type = "button"; hint.append(chevron(1));
+    const hint = el("button", "hint", mouse() ? "Read the story" : "Swipe for the story"); hint.type = "button"; hint.append(chevron(1));
     cover.text.append(hint);
     slides.append(cover.root);
     // Without a subscription, a topic shows its first card and then a card that offers the rest. Today's topic is always whole.
@@ -400,17 +402,18 @@
             if (moves()) gsap.fromTo(b, { x: 0 }, { keyframes: { x: [0, -7, 6, -4, 2, 0] }, duration: 0.36, ease: "power1.out", clearProps: "transform" });
             return;
           }
-          settle(tries === 1 ? "Right, first time." : "Right.");
+          const far = complete(t, true); // how far along its era this topic takes you
+          settle((tries === 1 ? "Right, first time." : "Right.") + (far ? " " + far : ""));
           if (moves()) {
             gsap.fromTo(tick, { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.45, delay: 0.1, ease: "power2.out" });
             gsap.fromTo(seal, { scale: 1 }, { scale: 1.14, duration: 0.16, ease: "power2.out", yoyo: true, repeat: 1, clearProps: "transform" });
             gsap.fromTo(b, { scale: 0.97 }, { scale: 1, duration: 0.35, ease: "back.out(2.2)", clearProps: "transform" });
           }
-          complete(t);
         };
         return b;
       });
-      const settle = (words) => { buttons.forEach((b, i) => { b.disabled = true; if (order[i].right) b.classList.add("right"); }); seal.classList.add("won"); note.textContent = words; };
+      const settle = (words) => { buttons.forEach((b, i) => { b.disabled = true; if (order[i].right) b.classList.add("right"); }); seal.classList.add("won"); note.textContent = words;
+        const on = related(t)[0]; if (on) { const a = el("a", "read-next"); a.href = "#t-" + on.id; a.append(el("span", "", "Next: "), el("b", "", on.title), chevron(1)); note.append(" ", a); } };
       q.text.append(seal, el("p", "ask-lead", "One question to finish"), el("h3", "", ask[0]), ...buttons, note);
       if (done.has(t.id)) settle("You have answered this one.");
       slides.append(q.root);
@@ -540,6 +543,8 @@
     if (ring) { const c = document.createElementNS(NS, "circle"); c.setAttribute("cx", 12); c.setAttribute("cy", 12); c.setAttribute("r", 9); svg.append(c); }
     svg.append(p); b.append(svg); return b;
   }
+  // The topics closest to this one, the unfinished ones first.
+  const related = (t) => { const near = (RELATED[t.id] || []).map((id) => BY_ID.get(id)).filter(Boolean); return [...near.filter((x) => !done.has(x.id)), ...near.filter((x) => done.has(x.id))]; };
   // The article behind the card, who took the photograph and under what licence, and a way to report a mistake.
   function openInfo(t, node) {
     const sheet = $("info"), a = (node && node.about) || {}, card = node && typeof node.card === "object" ? node.card : null;
@@ -549,6 +554,8 @@
     read.hidden = !a.link; if (a.link) { read.href = a.link; read.onclick = (e) => { e.preventDefault(); shut(); openReader(a.title); }; }
     pic.hidden = !a.credit; if (a.credit) { pic.href = a.credit.page; pic.onclick = (e) => { e.preventDefault(); shut(); openReader("", a.credit.page, "About this photograph"); }; }
     rep.href = "support.html?" + new URLSearchParams({ id: t.id, topic: t.title, card: card ? card.title : a.title || "" }) + "#report-title";
+    const near = related(t); $("info-near").hidden = !near.length;
+    $("info-list").replaceChildren(...near.map((x) => { const li = el("li"), a = el("a", "", x.title); a.href = "#t-" + x.id; a.onclick = shut; li.append(a); return li; }));
     if (!sheet.open) sheet.showModal();
     $("info-title").focus();
   }
@@ -584,21 +591,16 @@
     return parts;
   }
   let pendingAward = null, awardTimer = 0;
-  function complete(t) {
-    if (done.has(t.id)) return;
+  function complete(t, quiet) {
+    if (done.has(t.id)) return "";
     const before = COLLECTIONS.filter(whole);
     done.add(t.id); store.set("done", [...done]); changed();
     const won = COLLECTIONS.filter((c) => whole(c) && !before.includes(c));
-    if (!won.length) return progressNote(t);
+    if (!won.length) { const c = COLLECTIONS.find((x) => x.key === "era" && x.name === t.era), text = c ? have(c) + " of " + c.topics.length + " in " + c.name + "." : ""; if (text && !quiet) toast("Topic finished. " + text); return text; }
     pendingAward = { t, won };
     // leave time to read the last card; moving on sooner shows it at once
     clearTimeout(awardTimer); awardTimer = setTimeout(celebrate, 4000);
-  }
-  // A topic was finished but no badge yet: say how far along its era is.
-  function progressNote(t) {
-    const c = COLLECTIONS.find((x) => x.key === "era" && x.name === t.era); if (!c) return;
-    const left = c.topics.length - have(c);
-    toast("Topic finished. " + have(c) + " of " + c.topics.length + " in " + c.name + ": " + left + " more to earn the badge.");
+    return "";
   }
   function celebrate() {
     clearTimeout(awardTimer);
@@ -670,7 +672,7 @@
   async function shareTopic(t, card) {
     const cfg = window.HL_CONFIG || {};
     const site = String(cfg.siteUrl || location.origin + location.pathname).replace(/index\.html$/, ""), get = String(cfg.downloadUrl || "");
-    const link = site + "#t-" + t.id;
+    const link = site + "t/" + t.id + ".html"; // a page of its own, so the message shows the photograph and title
     const what = card && typeof card === "object" ? "\u201C" + card.title + "\u201D, from \u201C" + t.title + "\u201D on " + APP + ". " + card.top
       : "\u201C" + t.title + "\u201D on " + APP + ". " + (t.intro || "");
     const text = what + "\n\n" + (get ? "Read it here: " + link + "\nGet " + APP + ": " + get : "Get " + APP + " and read the rest:");
@@ -803,6 +805,7 @@
   }
   $("reminder-set").onclick = setReminder;
   $("reminder-off").onclick = stopReminder;
+  if (window.Capacitor) $("all-topics").remove(); // the web pages are not part of the phone app
 
   // ---------- explore and you ----------
   let eraFilter = "";
@@ -827,6 +830,44 @@
     return " " + t + " " + more.join(" ");
   }
   const SMALL = new Set(["the", "a", "an", "of", "and", "in", "on", "to", "for", "is", "was", "who", "what", "how", "about"]);
+  // Places and people that go by more than one name. Typing either finds both.
+  const NAMES = [["istanbul", "constantinople", "byzantium"], ["iran", "persia"], ["iraq", "mesopotamia"], ["sri lanka", "ceylon"], ["myanmar", "burma"], ["thailand", "siam"], ["beijing", "peking"], ["mumbai", "bombay"], ["kolkata", "calcutta"], ["chennai", "madras"], ["guangzhou", "canton"], ["ho chi minh city", "saigon"], ["st petersburg", "leningrad", "petrograd"], ["volgograd", "stalingrad"], ["tokyo", "edo"], ["taiwan", "formosa"], ["ethiopia", "abyssinia"], ["zimbabwe", "rhodesia"], ["ussr", "soviet"], ["usa", "america"], ["uk", "britain"], ["genghis", "chinggis"], ["jfk", "kennedy"], ["fdr", "franklin roosevelt"], ["mlk", "martin luther king"], ["black death", "plague"], ["moon landing", "apollo 11"], ["aeroplane", "airplane"], ["movie", "film"], ["soccer", "football"]];
+  // A century or a decade is looked for as a year: "1920s", "19th century".
+  const yearsIn = (q) => {
+    const d = q.match(/\b(\d{2,3})0s\b/), c = q.match(/\b(\d{1,2})(st|nd|rd|th) century( bc)?\b/);
+    if (d) return [q.replace(d[0], " ").trim(), new RegExp(" " + d[1] + (d[1].endsWith("0") ? "\\d|" + " " + d[1].slice(0, -1) + "\\d\\d" : "\\d") + "\\b")]; // 1800s is the whole century, 1920s ten years
+    if (!c || +c[1] < 1) return [q, null];
+    const n = c[1] - 1, y = (n || "") + "\\d\\d"; // three-figure years need AD or BC beside them, or every "194 men" would count
+    return [q.replace(c[0], " ").trim(), new RegExp(" " + c[0] + "\\b|" + (c[3] ? " " + y + " bc\\b" : n < 10 ? " " + y + " ad\\b| ad " + y + "\\b" : " " + y + "s?\\b(?! bc)"))];
+  };
+  // How many letters apart two words are, up to a limit. Swapped neighbours count as one.
+  function apart(a, b, most) {
+    if (Math.abs(a.length - b.length) > most) return most + 1;
+    let two = [], one = Array.from({ length: b.length + 1 }, (_, i) => i);
+    for (let i = 1; i <= a.length; i++) {
+      const row = [i];
+      for (let j = 1; j <= b.length; j++) {
+        row[j] = Math.min(row[j - 1] + 1, one[j] + 1, one[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+        if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) row[j] = Math.min(row[j], two[j - 2] + 1);
+      }
+      if (Math.min(...row) > most) return most + 1;
+      two = one; one = row;
+    }
+    return one[b.length];
+  }
+  // Nothing found: the nearest words the library does use, commonest first. Returns the corrected text, or "".
+  let known2 = null;
+  function mended(q) {
+    if (!known2) { known2 = new Map(); searchIndex.forEach(([, parts]) => new Set(parts.map(([, x]) => x).join(" ").split(" ")).forEach((w) => { if (w.length > 2) known2.set(w, (known2.get(w) || 0) + 1); })); }
+    let changed = false;
+    const words = q.split(" ").map((w) => {
+      if (w.length < 4 || known2.has(w) || /\d/.test(w)) return w;
+      const most = w.length > 6 ? 2 : 1; let best = "", score = 99;
+      known2.forEach((n, x) => { const d = apart(w, x, most); if (d > most) return; const v = d + (x[0] === w[0] ? 0 : 0.6) - Math.min(n, 40) / 100; if (v < score) { score = v; best = x; } });
+      if (best) changed = true; return best || w;
+    });
+    return changed ? words.join(" ") : "";
+  }
   let searchIndex = null;
   function readyIndex() {
     if (!searchIndex) searchIndex = TOPICS.map((t) => [t, [[9, indexed(t.title)], [6, indexed(t.era + " " + t.theme)], [4, indexed(t.cards.map((c) => c.title + " " + c.wiki).join(" "))], [3, indexed(t.intro)], [1, indexed(t.cards.map((c) => c.top + " " + c.bottom).join(" "))]]]);
@@ -834,18 +875,30 @@
   function search(text) {
     let q = plainText(text); if (!q) return TOPICS;
     WARS.forEach(([re, w]) => { q = q.replace(re, w); });
-    let words = q.split(" "); const main = words.filter((w) => !SMALL.has(w)); if (main.length) words = main;
+    let years; [q, years] = yearsIn(q);
+    const other = NAMES.map((set) => [set, set.find((n) => (" " + q + " ").includes(" " + n + " "))]).filter((x) => x[1]);
+    if (other.length) { // the same search under each name, best score kept
+      const all = new Map();
+      other[0][0].forEach((n) => find((" " + q + " ").replace(" " + other[0][1] + " ", " " + n + " ").trim(), years).forEach(([s, i, t]) => { const v = s + (n === other[0][1] ? 0.5 : 0); if (!all.has(i) || all.get(i)[0] < v) all.set(i, [v, i, t]); }));
+      return ranked([...all.values()]);
+    }
+    return ranked(find(q, years));
+  }
+  const ranked = (found) => found.sort((x, y) => y[0] - x[0] || x[1] - y[1]).map((x) => x[2]);
+  function find(q, years) {
+    let words = q ? q.split(" ") : []; const main = words.filter((w) => !SMALL.has(w)); if (main.length) words = main;
     words = words.map((w) => " " + (w.length > 4 && /[^s]s$/.test(w) ? w.slice(0, -1) : w)); // pyramids also finds pyramid
     readyIndex();
     const phrase = " " + q, found = [];
     searchIndex.forEach(([t, parts], i) => {
       let score = 0;
+      if (years) { const hit = parts.find(([, x]) => years.test(x)); if (!hit) return; score += hit[0]; }
       for (const w of words) { const hit = parts.find(([, x]) => x.includes(w)); if (!hit) return; score += hit[0]; }
-      score /= words.length;
+      score /= words.length + (years ? 1 : 0);
       if (words.length > 1) { const whole = parts.find(([, x]) => x.includes(phrase)); if (whole) score += whole[0]; } // the exact words together
       found.push([score, i, t]);
     });
-    return found.sort((x, y) => y[0] - x[0] || x[1] - y[1]).map((x) => x[2]);
+    return found;
   }
   // A long list is laid out a page at a time as you scroll, so typing stays quick with the whole library in it.
   const PAGE = 40;
@@ -868,9 +921,11 @@
     });
     [...chips.children].forEach((c) => c.setAttribute("aria-pressed", String(c.dataset.era === eraFilter)));
     const chosen = [...chips.children].find((c) => c.dataset.era === eraFilter); if (chosen) chips.scrollLeft = Math.max(0, chosen.offsetLeft - 20);
-    const q = $("search").value, every = search(q), hits = every.filter((t) => !eraFilter || t.era === eraFilter);
+    const q = $("search").value; let every = search(q), fix = "";
+    if (!every.length) { fix = mended(plainText(q)); if (fix) every = search(fix); if (!every.length) fix = ""; }
+    const hits = every.filter((t) => !eraFilter || t.era === eraFilter);
     listMore(hits);
-    $("explore-count").textContent = hits.length ? hits.length + (hits.length === 1 ? " topic" : " topics") : "";
+    $("explore-count").textContent = hits.length ? hits.length.toLocaleString("en") + (hits.length === 1 ? " topic" : " topics") + (fix ? " for \u201C" + fix + "\u201D" : "") : "";
     $("explore-empty").hidden = hits.length > 0;
     const elsewhere = !hits.length && eraFilter ? every.length : 0; // the words match, but not in the era that is chosen
     $("explore-empty").textContent = elsewhere ? "Nothing in " + eraFilter + "." : "Nothing matches that search. Try fewer words, or a different spelling.";

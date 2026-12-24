@@ -2,7 +2,7 @@
 // The app's own files are fetched fresh when there is a connection and served from the copy when there is not.
 // Wikipedia text and photographs already seen are kept, so topics you have opened still work offline.
 const SHELL = "hl-shell-v81", DATA = "hl-data-v1", PHOTOS = "hl-photos-v1", PHOTO_LIMIT = 180, DATA_LIMIT = 60;
-const FILES = ["./", "styles.css", "app.js", "music.js", "config.js", "topics.js", "photos.js", "quiz.js", "privacy.html", "terms.html", "legal.js", "manifest.webmanifest", "assets/fonts/cinzel-700.woff2", "assets/fonts/newsreader.woff2", "assets/icon-192.png",
+const FILES = ["./", "styles.css", "app.js", "music.js", "config.js", "topics.js", "photos.js", "quiz.js", "related.js", "privacy.html", "terms.html", "legal.js", "manifest.webmanifest", "assets/fonts/cinzel-700.woff2", "assets/fonts/newsreader.woff2", "assets/icon-192.png",
   "support.html", "support.js", "assets/gsap.min.js"];
 
 self.addEventListener("install", (e) => {

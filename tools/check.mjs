@@ -4,7 +4,7 @@ import path from "node:path";
 import { createHash } from "node:crypto";
 import { fileURLToPath } from "node:url";
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), ".."), w = {}, bad = [], soft = process.argv.includes("--allow-missing-photos");
-for (const f of ["topics.js", "quiz.js", "photos.js"]) new Function("window", fs.readFileSync(path.join(root, f), "utf8"))(w);
+for (const f of ["topics.js", "quiz.js", "photos.js", "related.js"]) new Function("window", fs.readFileSync(path.join(root, f), "utf8"))(w);
 const T = w.TOPICS, Q = w.QUIZ, P = w.PHOTO_DATA, ids = new Set(), titles = new Set(), arts = new Set(), heads = new Map(), eras = new Set(w.ERA_GROUPS.flatMap((g) => g.eras)), missing = [];
 const FREE = /^(cc|public domain|pd|no restrictions|gfdl|fal|copyrighted free use|attribution|ogl|kogl|godl|gpl|lgpl|mit|open government)/i;
 for (const t of T) {
@@ -23,10 +23,12 @@ for (const t of T) {
     if (!p) return missing.push(at + ": " + (c.photo || c.wiki));
     if (createHash("md5").update(p[1]).digest("hex").slice(0, 2) !== p[0]) bad.push(at + ": photo folder does not match its name");
     if (!FREE.test(p[5])) bad.push(at + ": photo licence is not free: " + p[5]);
+    if (p[5].length > 40) bad.push(at + ": licence text looks broken: " + p[5].slice(0, 40)); if (/^(cc by|gfdl|fal|attribution)/i.test(p[5]) && !p[4]) bad.push(at + ": this licence needs the author's name");
     if (!(p[2] >= 250 && p[3] > 0)) bad.push(at + ": photo size");
   });
 }
 Object.keys(Q).forEach((k) => ids.has(k) || bad.push("question for a topic that does not exist: " + k));
+T.forEach((t) => { const near = (w.RELATED || {})[t.id]; if (!near || near.length !== 3 || near.some((x) => !ids.has(x) || x === t.id)) bad.push(t.id + ": related topics missing or broken, run tools/build-related.mjs"); });
 if (missing.length && !soft) bad.push(...missing.map((m) => "no saved photo, " + m));
 console.log(T.length + " topics, " + T.reduce((n, t) => n + t.cards.length, 0) + " cards, " + Object.keys(Q).length + " questions, " + missing.length + " cards without a saved photo");
 if (bad.length) { console.log(bad.slice(0, 80).join("\n")); process.exit(1); }
