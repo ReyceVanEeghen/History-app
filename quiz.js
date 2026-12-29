@@ -1581,5 +1581,19 @@ window.QUIZ = {
   "florentine-diamond": ["Where was the diamond?","In a bank in Canada","At the bottom of the sea","In a thief's grave"],
   "fromelles": ["Who worked out where the grave was?","An art teacher","A general","A dog"],
   "franklins-ships": ["Who had known where to look?","The Inuit","The navy","Whalers"],
-  "fingerprint-mother": ["What did the inspector cut out?","A piece of the door","A piece of carpet","A lock of hair"]
+  "fingerprint-mother": ["What did the inspector cut out?","A piece of the door","A piece of carpet","A lock of hair"],
+  "spies-turned": ["What did George Blake's ladder have for steps?","Knitting needles","Broom handles","Chair legs"],
+  "agents-behind-the-lines": ["What had Eddie Chapman done before he became a spy?","He blew open safes","He flew planes","He taught languages"],
+  "secrets-that-changed-history": ["What mistake let the Venona team read Soviet messages?","Some code pages were used twice","A spy lost his notebook","A radio was left switched on"],
+  "spy-tricks": ["What did a chalk mark on the mailbox tell the Russians?","Ames wanted to pass something on","The police were watching","The mail had been collected"],
+  "viking-treasure": ["What did a storm help to uncover on the island of Hiddensee?","Gold jewelry","A longship","A stone church"],
+  "viking-places": ["What is the French region of Normandy named after?","The Northmen, or Vikings","A Roman general","The north wind"],
+  "viking-kings-and-battles": ["How long was Swein Forkbeard king of England?","About five weeks","About five years","Twenty years"],
+  "egypt-objects": ["Why were three legs of the blue hippo broken?","So it couldn't hurt the dead","It fell off a shelf","To fit it in a box"],
+  "pirate-myths": ["Who gave pirates their look with head scarves and sashes?","An American artist","A French king","A Spanish tailor"],
+  "pirates-of-asia": ["What did people hear when Gan Ning was near?","Bells","Drums","Dogs"],
+  "pirates-before-the-caribbean": ["Where was Polycrates' lost ring found, in the story?","In a fish","In a tree","On a beach"],
+  "last-caribbean-pirates": ["Where does the pirate José Gaspar come from?","A hotel ad","A Spanish prison record","A shipwreck"],
+  "modern-pirates": ["What opened on the island where Albert Hicks was hanged?","The Statue of Liberty","A prison museum","The first New York zoo"],
+  "rogue-captains": ["Why did Edward England's crew leave him on an island?","He was too kind to prisoners","He lost at cards","He couldn't swim"]
 };
