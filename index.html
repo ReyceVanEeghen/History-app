@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#5A1414">
-<meta name="description" content="History, one photograph at a time. Scroll for a new topic, swipe for the story. 1,500 short topics from the first cities to the space age.">
+<meta name="description" content="History, one photograph at a time. 1,580 short true stories in plain English, from the first cities to the space age, plus 80 case files.">
 <link rel="canonical" href="https://historyapp-three.vercel.app/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://historyapp-three.vercel.app/">
 <meta property="og:site_name" content="History Lane">
 <meta property="og:title" content="History Lane">
-<meta property="og:description" content="History, one photograph at a time. Scroll for a new topic, swipe for the story.">
+<meta property="og:description" content="Short true stories in plain English. Six cards and two minutes each, with a new one every day.">
 <meta property="og:image" content="https://historyapp-three.vercel.app/assets/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -34,16 +34,9 @@
       <svg class="emblem" data-emblem></svg>
       <p class="wordmark" translate="no">History Lane</p>
     </div>
-    <!-- Coming back: a greeting under the crest, then swipe up to lift the screen off the feed. Filled in by app.js. -->
-    <div class="greet" hidden>
-      <h1 id="greet-title"></h1>
-      <p id="greet-line"></p>
-      <p class="greet-note" id="greet-note"></p>
-    </div>
-    <button class="swipe-up" id="greet-go" type="button" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 14l6-6 6 6"/></svg><span>Swipe up to start</span></button>
   </div>
 
-  <a class="skip" href="#feed">Skip to the feed</a>
+  <a class="skip" href="#home">Skip to the start page</a>
 
   <!-- First open, step 1: what this is -->
   <section id="welcome" role="main" class="view crest-screen" hidden>
@@ -52,28 +45,29 @@
       <p class="wordmark" translate="no">History Lane</p>
     </div>
     <div class="welcome-body">
-      <h1>History, one photograph at a time.</h1>
+      <h1>True stories, one photograph at a time.</h1>
       <ul class="gestures">
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15M6 13l6 6 6-6"/></svg><span>Scroll down for a new topic.</span></li>
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg><span>Swipe sideways for its six cards, then one question.</span></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg><span>Each story is six short cards. Swipe to read them.</span></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg><span>About two minutes each, in plain English.</span></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10v16l-5-4-5 4z"/></svg><span>Save the good ones for later.</span></li>
       </ul>
     </div>
     <div class="onboard-actions">
-      <button class="btn light" id="welcome-go" type="button">Choose what interests me</button>
+      <button class="btn light" id="welcome-go" type="button">Pick what I like</button>
       <button class="btn quiet" id="welcome-skip" type="button">Skip, show me everything</button>
       <button class="btn quiet" id="welcome-in" type="button" hidden>I already have an account</button>
     </div>
   </section>
 
-  <!-- First open: pick eras, pick kinds of story, then see the feed that makes -->
+  <!-- First open: pick sections, then see the first stories -->
   <section id="onboard" role="main" class="view" hidden>
     <div class="onboard-inner">
       <div class="onboard-top">
         <button class="back" id="onboard-back" type="button"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 4 6.5 10l6 6"/></svg>Back</button>
-        <p class="step-count" id="onboard-count">Step 1 of 3</p>
+        <p class="step-count" id="onboard-count">Step 1 of 2</p>
       </div>
-      <h1 id="onboard-title" tabindex="-1">Which eras pull you in?</h1>
-      <p class="lede" id="onboard-lede">Pick any that interest you. Your feed starts with these.</p>
+      <h1 id="onboard-title" tabindex="-1">What do you want to read about?</h1>
+      <p class="lede" id="onboard-lede">Tap as many as you like. You can change them later.</p>
       <div class="choices" id="choices"></div>
       <div class="onboard-actions">
         <button class="btn primary" id="onboard-next" type="button">Next</button>
@@ -82,23 +76,97 @@
     </div>
   </section>
 
-  <!-- Feed: scroll down for topics, swipe sideways inside a topic -->
+  <!-- Home: today's story, what you were reading, and shelves to pick from -->
+  <section id="home" role="main" class="view page" hidden>
+    <header class="hello">
+      <p class="brand" translate="no">History Lane</p>
+      <h1 id="hello">Hello.</h1>
+      <p class="interests" id="hello-line"></p>
+    </header>
+    <div id="today"></div>
+    <div class="block" id="home-on" hidden>
+      <h2>Keep reading</h2>
+      <ul class="rows" id="home-on-list"></ul>
+    </div>
+    <div class="block" id="home-cases">
+      <div class="shelf-top"><h2>Case files</h2><span class="flag" id="cases-flag" hidden>New</span></div>
+      <p class="interests">True crime, missing people and mysteries. Each one has a timeline, the evidence and the theories.</p>
+      <ul class="sects" id="home-cases-list"></ul>
+    </div>
+    <div id="shelves"></div>
+    <div class="block home-end">
+      <h2>Not sure what to read?</h2>
+      <div class="pair"><button class="btn primary" id="surprise" type="button">Surprise me</button><a class="btn" href="#explore">See every section</a></div>
+    </div>
+  </section>
+
+  <!-- Feed: scroll down for stories, swipe sideways inside a story -->
   <main id="feed" class="view feed" hidden tabindex="-1" aria-label="Feed"></main>
   <!-- Music on or off, in the corner of the feed -->
   <button id="sound" class="sound" type="button" aria-label="Music" aria-pressed="true" hidden>
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.2L12 18.5v-13L7.2 9.5H4Z"/><path class="on" d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a7.8 7.8 0 0 1 0 11"/><path class="off" d="M15.5 9.5l5 5M20.5 9.5l-5 5"/></svg>
   </button>
 
+  <!-- Back to the list this story was opened from -->
+  <a id="leave" class="leave" href="#home" hidden><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 4 6.5 10l6 6"/></svg><span></span></a>
+
   <section id="explore" role="main" class="view page" hidden>
     <h1>Explore</h1>
-    <label class="field"><span>Search topics</span>
-      <input id="search" name="search" type="search" placeholder="Rome, shipwrecks, Enigma…" autocomplete="off" spellcheck="false">
+    <label class="field"><span>Search every story</span>
+      <input id="search" name="search" type="search" placeholder="Rome, Titanic, pizza…" autocomplete="off" spellcheck="false" enterkeyhint="search">
     </label>
-    <div class="chips" id="era-chips" role="group" aria-label="Filter by era"></div>
-    <p class="count" id="explore-count" role="status"></p>
-    <ul class="rows" id="explore-list"></ul>
-    <p class="empty" id="explore-empty" hidden>Nothing matches that search. Try a shorter word.</p>
-    <button class="btn" id="explore-wide" type="button" hidden></button>
+    <div id="explore-found" hidden>
+      <p class="count" id="explore-count" role="status"></p>
+      <label class="check"><input type="checkbox" id="explore-unread"> Hide the ones I have read</label>
+      <ul class="rows" id="explore-list"></ul>
+      <p class="empty" id="explore-empty" hidden></p>
+    </div>
+    <div id="explore-sections"></div>
+  </section>
+
+  <!-- One section: what it is, how far you are, and its stories -->
+  <section id="section" role="main" class="view page" hidden>
+    <a class="back" id="section-back" href="#explore"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 4 6.5 10l6 6"/></svg>All sections</a>
+    <header class="sect-head" id="sect-head">
+      <div class="sect-photo" id="sect-photo"></div>
+      <div class="sect-words">
+        <h1 id="sect-name" tabindex="-1"></h1>
+        <p class="lede" id="sect-desc"></p>
+        <p class="sect-far" id="sect-far"></p>
+        <span class="meter" aria-hidden="true"><i id="sect-meter"></i></span>
+        <a class="btn primary" id="sect-start" href="#feed">Start reading</a>
+      </div>
+    </header>
+    <div class="tools">
+      <label class="field"><span>Search in this section</span><input id="sect-search" name="sect-search" type="search" autocomplete="off" spellcheck="false" enterkeyhint="search"></label>
+      <label class="field"><span>Order</span><select id="sect-sort"><option value="best">Best first</option><option value="new">Not read first</option><option value="az">A to Z</option></select></label>
+    </div>
+    <label class="check"><input type="checkbox" id="sect-unread"> Hide the ones I have read</label>
+    <p class="count" id="sect-count" role="status"></p>
+    <ul class="rows" id="sect-list"></ul>
+    <p class="empty" id="sect-empty" hidden>Nothing here matches. Clear the search or show the ones you have read.</p>
+  </section>
+
+  <section id="saved" role="main" class="view page" hidden>
+    <h1>Saved</h1>
+    <div class="block" id="log-block">
+      <h2>Keep reading</h2>
+      <ul class="rows" id="log-list"></ul>
+    </div>
+    <div class="block">
+      <h2>Saved for later</h2>
+      <ul class="grid" id="saved-list"></ul>
+      <button class="btn" id="saved-more" type="button" hidden></button>
+      <div class="empty" id="saved-empty" hidden>
+        <p>Nothing saved yet. Tap Save on any story and it is kept here.</p>
+        <a class="btn" href="#home">Find a story</a>
+      </div>
+    </div>
+    <div class="block" id="done-block" hidden>
+      <h2>Finished</h2>
+      <p class="interests" id="done-line"></p>
+      <ul class="rows" id="done-list"></ul>
+    </div>
   </section>
 
   <section id="you" role="main" class="view page" hidden>
@@ -116,20 +184,7 @@
       <p class="streak" id="streak-line"></p>
       <p class="today-line" id="today-line"></p>
     </div>
-    <div class="block">
-      <h2>Saved topics</h2>
-      <ul class="grid" id="saved-list"></ul>
-      <button class="btn" id="saved-more" type="button" hidden></button>
-      <div class="empty" id="saved-empty" hidden>
-        <p>Nothing saved yet. Tap Save on any topic in the feed and it is kept here.</p>
-        <a class="btn" href="#feed">Go to the feed</a>
-      </div>
-    </div>
-    <div class="block" id="log-block">
-      <h2>Carry on reading</h2>
-      <p class="interests" id="log-line"></p>
-      <ul class="rows" id="log-list"></ul>
-    </div>
+    <p class="interests" id="log-line"></p>
     <div class="block" id="badges-block">
       <h2>Badges</h2>
       <p class="interests" id="badge-count"></p>
@@ -139,14 +194,22 @@
         <h3 class="sub">Eras</h3>
         <ul class="badges" id="badge-list"></ul>
         <h3 class="sub">Kinds of story</h3>
-        <p class="interests">Finish every topic of one kind, in any era.</p>
+        <p class="interests">Finish every story of one kind.</p>
         <ul class="badges" id="collection-list"></ul>
       </details>
     </div>
     <div class="block">
       <h2>Your interests</h2>
       <p class="interests" id="interests"></p>
-      <button class="btn" id="reset" type="button">Change eras and topics</button>
+      <button class="btn" id="reset" type="button">Change what I like</button>
+    </div>
+    <div class="block">
+      <h2>Text size</h2>
+      <div class="sizes" id="sizes" role="group" aria-label="Text size">
+        <button class="chip" type="button" data-size="1">Normal</button>
+        <button class="chip" type="button" data-size="1.12">Large</button>
+        <button class="chip" type="button" data-size="1.25">Extra large</button>
+      </div>
     </div>
     <div class="block" id="reminder-block">
       <h2>Daily reminder</h2>
@@ -173,13 +236,13 @@
     </div>
     <div class="block" id="data-block">
       <h2>Kept on this phone</h2>
-      <p class="interests">Your profile, saved topics, badges and reading log are stored here and nowhere else. If you delete the app they go with it.</p>
+      <p class="interests">Your profile, saved stories, badges and reading log are stored here and nowhere else. If you delete the app they go with it.</p>
       <button class="btn quiet" id="erase" type="button">Erase everything and start again</button>
     </div>
     <div class="block">
       <h2>About</h2>
       <p class="interests">The words are written for History Lane. The photographs come from Wikimedia Commons, and the About button on each card names its author and licence.</p>
-      <p class="legal"><a href="topics.html" id="all-topics">All topics</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="support.html">Help</a></p>
+      <p class="legal"><a href="topics.html" id="all-topics">All stories</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="support.html">Help</a></p>
     </div>
   </section>
 
@@ -187,7 +250,7 @@
        a second confirms deleting the account. -->
   <dialog id="paywall" class="sheet" aria-labelledby="paywall-title">
     <div class="pay">
-      <h2 id="paywall-title" tabindex="-1">Read every topic to the end</h2>
+      <h2 id="paywall-title" tabindex="-1">Read every story to the end</h2>
       <p class="sheet-lede" id="paywall-lede"></p>
       <ul class="pay-list">
         <li id="paywall-all"></li>
@@ -205,7 +268,7 @@
   <dialog id="signin" class="sheet" aria-labelledby="signin-title">
     <form id="signin-form" novalidate>
       <h2 id="signin-title">Create an account to save this</h2>
-      <p class="sheet-lede" id="signin-lede">Your saved topics, badges and reading log stay with your account, on any phone.</p>
+      <p class="sheet-lede" id="signin-lede">Your saved stories, badges and reading log stay with your account, on any phone.</p>
       <label class="field"><span>Email</span>
         <input id="signin-address" name="email" type="email" autocomplete="email" inputmode="email" spellcheck="false" autocapitalize="none" required>
       </label>
@@ -234,7 +297,7 @@
     </form>
     <form id="delete-form" novalidate hidden>
       <h2 id="delete-title" tabindex="-1">Delete your account?</h2>
-      <p class="sheet-lede">This removes your account and everything kept with it: saved topics, badges and reading log. It cannot be undone.</p>
+      <p class="sheet-lede">This removes your account and everything kept with it: saved stories, badges and reading log. It cannot be undone.</p>
       <p class="sheet-note" id="delete-plan" hidden></p>
       <p class="sheet-error" id="delete-error" role="alert" hidden></p>
       <button class="btn danger" type="submit" id="delete-go">Delete my account</button>
@@ -261,7 +324,7 @@
       <button class="btn quiet" type="button" id="profile-close">Not now</button>
     </form>
     <form id="remind-form" novalidate hidden>
-      <h2 id="remind-title" tabindex="-1">One new topic a day</h2>
+      <h2 id="remind-title" tabindex="-1">One new story a day</h2>
       <p class="sheet-lede">Pick a time and your phone tells you when it is ready. You can change or stop this on your profile.</p>
       <label class="field time-field"><span>Time of day</span>
         <input id="remind-time" name="remind-time" type="time" value="09:00">
@@ -271,7 +334,7 @@
     </form>
     <form id="erase-form" novalidate hidden>
       <h2 id="erase-title" tabindex="-1">Erase everything on this phone?</h2>
-      <p class="sheet-lede">This removes your profile, saved topics, badges, reading log and interests, and starts History Lane from the beginning. It cannot be undone.</p>
+      <p class="sheet-lede">This removes your profile, saved stories, badges, reading log and interests, and starts History Lane from the beginning. It cannot be undone.</p>
       <button class="btn danger" type="submit" id="erase-go">Erase everything</button>
       <button class="btn" type="button" id="erase-cancel">Keep it all</button>
     </form>
@@ -287,10 +350,16 @@
       <li><a id="info-report" href="support.html">Report a mistake</a></li>
     </ul>
     <div id="info-near" class="near" hidden>
-      <h3>Related topics</h3>
+      <h3>Related stories</h3>
       <ul class="menu" id="info-list"></ul>
     </div>
     <button class="btn" id="info-close" type="button">Close</button>
+  </dialog>
+
+  <!-- The file behind a case: timeline, people, evidence, theories, outcome and sources -->
+  <dialog id="case" class="sheet case" aria-labelledby="case-title">
+    <div class="case-top"><h2 id="case-title" tabindex="-1"></h2><button class="reader-close" id="case-close" type="button">Close</button></div>
+    <div id="case-body"></div>
   </dialog>
 
   <!-- Read more: the article opens here, inside the app -->
@@ -323,18 +392,21 @@
   </section>
 
   <nav class="tabs" id="tabs" hidden aria-label="Main">
-    <a href="#feed" data-tab="feed"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3.5" width="14" height="12" rx="1.5"/><path d="M7 19h10M9.5 22h5"/></svg>Feed</a>
+    <a href="#home" data-tab="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.2 12 4l8 7.2V20h-5.5v-5h-5v5H4z"/></svg>Home</a>
+    <a href="#feed" data-tab="feed"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3.5" width="14" height="12" rx="1.5"/><path d="M7 19h10M9.5 22h5"/></svg>Scroll</a>
     <a href="#explore" data-tab="explore"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>Explore</a>
+    <a href="#saved" data-tab="saved"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3.5h11V21L12 16.6 6.5 21z"/></svg>Saved</a>
     <a href="#you" data-tab="you"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4.2"/><path d="M4.5 20.5c.6-4 3.6-6.2 7.5-6.2s6.9 2.2 7.5 6.2"/></svg>Profile</a>
   </nav>
 </div>
-<noscript><p style="position:fixed;inset:auto 0 0;padding:20px;background:#F3EEE6;text-align:center">History Lane needs JavaScript. You can still read the start of every topic on the <a href="topics.html">list of topics</a>.</p></noscript>
+<noscript><p style="position:fixed;inset:auto 0 0;padding:20px;background:#F3EEE6;text-align:center">History Lane needs JavaScript. You can still read the start of every story on the <a href="topics.html">list of stories</a>.</p></noscript>
 <script src="assets/gsap.min.js" defer></script>
 <script src="config.js" defer></script>
 <script src="topics.js" defer></script>
 <script src="photos.js" defer></script>
 <script src="quiz.js" defer></script>
 <script src="related.js" defer></script>
+<script src="sections.js" defer></script>
 <script src="music.js" defer></script>
 <script src="app.js" defer></script>
 </body>

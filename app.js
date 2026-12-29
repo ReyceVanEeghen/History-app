@@ -5,10 +5,16 @@
   const QUIZ = window.QUIZ || {};
   const RELATED = window.RELATED || {};
   const BY_ID = new Map(TOPICS.map((t) => [t.id, t]));
+  // The sections on Explore (sections.js), each with its topics best first, and the one section every topic calls home.
+  const SECTIONS = (window.SECTIONS || []).map((s) => ({ ...s, topics: s.ids.map((id) => BY_ID.get(id)).filter(Boolean) })), SECTION = new Map(SECTIONS.map((s) => [s.id, s]));
+  const homeOf = (t) => SECTION.get((window.SECTION_OF || {})[t.id]);
+  const labelOf = (t) => (homeOf(t) || { name: t.theme }).name;
   const $ = (id) => document.getElementById(id);
   const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
 
   // ---------- saved choices (kept in this browser only) ----------
+  // Things worth counting one day are announced here and go nowhere: no analytics service is connected.
+  const note = (what, detail) => { try { dispatchEvent(new CustomEvent("historylane", { detail: Object.assign({ what }, detail) })); } catch (e) {} };
   const store = {
     get(key, fallback) { try { const v = JSON.parse(localStorage.getItem("bs-" + key)); return v == null ? fallback : v; } catch (e) { return fallback; } },
     set(key, value) { try { localStorage.setItem("bs-" + key, JSON.stringify(value)); } catch (e) {} }
@@ -21,7 +27,13 @@
   ["saved", "done", "known"].forEach((k) => { const v = store.get(k, null); if (Array.isArray(v) && v.some((id) => RENAMED[id])) store.set(k, [...new Set(v.map((id) => RENAMED[id] || id))]); });
   { const v = store.get("seen", null); if (v && typeof v === "object" && Object.keys(RENAMED).some((id) => v[id])) { Object.entries(RENAMED).forEach(([a, b]) => { if (v[a]) { v[b] = v[b] || v[a]; delete v[a]; } }); store.set("seen", v); } }
   let prefs = store.get("prefs", null);
-  if (prefs && !(Array.isArray(prefs.eras) && Array.isArray(prefs.themes))) prefs = null; // { eras: [], themes: [] } or null before onboarding
+  if (prefs && !(Array.isArray(prefs.eras) && Array.isArray(prefs.themes))) prefs = null; // { eras: [], themes: [], sections: [] } or null before onboarding
+  if (prefs && !Array.isArray(prefs.sections)) prefs.sections = sectionsFrom(prefs); // chosen before there were sections
+  function sectionsFrom(p) {
+    const at = (names, key) => names.map((n) => { const count = new Map(); TOPICS.forEach((t) => { if (t[key] === n) { const s = homeOf(t); if (s) count.set(s.id, (count.get(s.id) || 0) + 1); } }); return ([...count].sort((x, y) => y[1] - x[1])[0] || [])[0]; });
+    return [...new Set([...at(p.eras, "era"), ...at(p.themes, "theme")].filter(Boolean))];
+  }
+  const liked = () => (prefs ? prefs.sections.map((id) => SECTION.get(id)).filter(Boolean) : []);
   let saved = new Set(ids("saved"));
   const seen = log("seen");               // the reading log: topic id -> { n: cards read, at: when }
 
@@ -34,7 +46,7 @@
   document.title = APP;
   // A link from one of our emails carries a short-lived key after the #. Take it out of the address before anything else looks.
   const mailed = /[#&](access_token|error_code)=/.test(location.hash) ? new URLSearchParams(location.hash.slice(1)) : null;
-  if (mailed) history.replaceState(null, "", location.pathname + location.search + "#feed");
+  if (mailed) history.replaceState(null, "", location.pathname + location.search + "#home");
   const reduced = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
   const mouse = () => matchMedia("(hover: hover) and (pointer: fine)").matches;
   const moves = () => window.gsap && !reduced();
@@ -58,11 +70,6 @@
     let h = 0; for (const ch of String(t.theme || t.id)) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
     return THEME_TINTS[h % THEME_TINTS.length];
   }
-  function roman(n) {
-    let out = "";
-    [[1000, "M"], [900, "CM"], [500, "D"], [400, "CD"], [100, "C"], [90, "XC"], [50, "L"], [40, "XL"], [10, "X"], [9, "IX"], [5, "V"], [4, "IV"], [1, "I"]].forEach(([v, s]) => { while (n >= v) { out += s; n -= v; } });
-    return out;
-  }
 
   // The days the app was opened, newest last, for the week row on the profile page.
   const dayKey = (d) => d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
@@ -79,7 +86,7 @@
   const isFresh = new Set(fresh.map((t) => t.id));
   store.set("known", TOPICS.map((t) => t.id));
 
-  // Today's topic: one a day, the same for everyone on the same date. It walks the library in long steps, so
+  // Today's story: one a day, the same for everyone on the same date. It walks the library in long steps, so
   // neighbouring days are not neighbouring topics, and every topic gets its turn before any comes round again.
   // It leads the feed, the greeting names it, and reading its last card marks the day as read.
   // The day's choice is kept, so topics added during the day do not change it.
@@ -131,34 +138,28 @@
   // ---------- opening ----------
   // The wreath grows from the bottom up, the letters arrive, then the app is revealed.
   // On a first visit the crest stays where it is and the welcome screen forms around it.
-  // On a return visit to the feed a greeting forms under the crest, and a swipe up lifts the screen away.
+  // On a return visit it is short, and Home says hello.
   let opened = false, waiting = null;
-  let leaveGreeting = null; // set while the greeting is up
   function openApp() { opened = true; if (waiting) { arrive(waiting); waiting = null; } }
   function opening() {
-    const node = $("splash"), first = !prefs, greet = !first && /^(#feed)?$/.test(location.hash);
-    if (greet) node.classList.add("greeting"); else if (!first) node.classList.add("returning");
+    const node = $("splash"), first = !prefs;
+    if (!first) node.classList.add("returning");
     const parts = buildEmblem(node.querySelector("svg")), crest = node.querySelector(".crest"), word = node.querySelector(".wordmark");
-    const lines = first ? [...document.querySelectorAll("#welcome .welcome-body > *, #welcome .onboard-actions > *")] : greet ? [...node.querySelectorAll(".greet > *, .swipe-up")] : [];
+    const lines = first ? [...document.querySelectorAll("#welcome .welcome-body > *, #welcome .onboard-actions > *")] : [];
     const finish = () => { node.remove(); openApp(); };
-    if (greet) greeting(node, () => tl && tl.progress(1));
     let tl = null;
-    if (!moves()) { if (!greet) setTimeout(finish, window.gsap ? 500 : 0); return; }
+    if (!moves()) { setTimeout(finish, window.gsap ? 500 : 0); return; }
     gsap.set(parts.stems, { strokeDasharray: 1, strokeDashoffset: 1 });
     gsap.set(lines, { autoAlpha: 0, y: 16 });
-    tl = gsap.timeline({ defaults: { ease: "expo.out" }, onComplete: greet ? null : finish });
+    tl = gsap.timeline({ defaults: { ease: "expo.out" }, onComplete: finish });
     tl.to(parts.stems, { strokeDashoffset: 0, duration: 0.8, ease: "power2.out" }, 0)
       .from(parts.leaves, { scale: 0, duration: 0.55, svgOrigin: (i, t) => t.dataset.o, stagger: (i, t) => 0.08 + t.dataset.i * 0.05 }, 0)
       .from(parts.letters, { autoAlpha: 0, scale: 0.88, svgOrigin: "60 60", duration: 0.7 }, 0.5)
       .from(word, { autoAlpha: 0, y: 8, duration: 0.6 }, 0.75)
-      .addLabel("out", 1.45);
+      .addLabel("out", first ? 1.45 : 1.05);
     if (first) {
       tl.to(node, { autoAlpha: 0, duration: 0.3, ease: "power1.out" }, "out")
         .to(lines, { autoAlpha: 1, y: 0, duration: 0.7, stagger: 0.07, clearProps: "all" }, "out+=0.05");
-    } else if (greet) {
-      const arrow = node.querySelector(".swipe-up svg");
-      tl.to(lines, { autoAlpha: 1, y: 0, duration: 0.7, stagger: 0.09, clearProps: "all" }, "out-=0.3")
-        .call(() => gsap.to(arrow, { y: -5, duration: 0.7, ease: "sine.inOut", repeat: -1, yoyo: true }));
     } else {
       tl.call(openApp, null, "out")
         .to(crest, { scale: 0.9, autoAlpha: 0, duration: 0.25, ease: "power2.in" }, "out-=0.15")
@@ -166,54 +167,8 @@
         .call(() => node.classList.add("iris"), null, "out")
         .to(node, { "--hole": Math.ceil(Math.hypot(node.clientWidth, node.clientHeight)) + "px", duration: 0.6, ease: "power2.inOut" }, "out");
     }
-    if (!greet) node.addEventListener("pointerdown", () => tl.progress(1), { once: true }); // tap to skip
+    node.addEventListener("pointerdown", () => tl.progress(1), { once: true }); // tap to skip
   }
-  // The greeting: says hello, says what is new, and waits for a swipe up (or a tap, a scroll or a key).
-  function greeting(node, skipIntro) {
-    const hour = new Date().getHours(), run = streak();
-    $("greet-title").textContent = (hour < 5 ? "Welcome back" : hour < 12 ? "Good morning" : hour < 18 ? "Good afternoon" : "Good evening") + (profile ? ", " + profile.name : "") + ".";
-    $("greet-line").textContent = !daily ? "History is waiting. Swipe to start learning."
-      : readToday() ? "You have read today's topic. A new one arrives tomorrow."
-      : "Today: " + daily.title + ".";
-    const note = fresh.length === 1 ? "New since your last visit: " + fresh[0].title + "."
-      : fresh.length ? fresh.length + " new topics since your last visit."
-      : run > 1 ? run + " days in a row." : "";
-    $("greet-note").textContent = note;
-    node.querySelectorAll("[hidden]").forEach((n) => (n.hidden = false));
-    $("greet-note").hidden = !note;
-    node.removeAttribute("aria-hidden");
-    node.setAttribute("role", "dialog"); node.setAttribute("aria-modal", "true"); node.setAttribute("aria-labelledby", "greet-title");
-    const under = [$("feed"), $("tabs")]; under.forEach((n) => (n.inert = true));
-    themeColor("#5A1414");
-    let startY = null, dy = 0, gone = false;
-    leaveGreeting = leave;
-    const onKey = (e) => { if (["Enter", " ", "ArrowDown", "ArrowUp", "Escape"].includes(e.key)) { e.preventDefault(); leave(); } };
-    function leave() {
-      if (gone) return; gone = true; leaveGreeting = null;
-      skipIntro(); removeEventListener("keydown", onKey);
-      under.forEach((n) => (n.inert = false));
-      themeColor("#1B1814"); openApp();
-      const done = () => { if (window.gsap) gsap.killTweensOf(node.querySelectorAll("*")); node.remove(); };
-      if (reduced()) return done();
-      node.style.pointerEvents = "none";
-      node.style.transition = "transform .5s cubic-bezier(.65, 0, .35, 1)";
-      node.style.transform = "translateY(-100%)";
-      setTimeout(done, 540);
-    }
-    node.addEventListener("pointerdown", (e) => { startY = e.clientY; dy = 0; node.style.transition = "none"; });
-    node.addEventListener("pointermove", (e) => { if (startY == null) return; dy = Math.min(0, e.clientY - startY); if (!reduced()) node.style.transform = "translateY(" + dy + "px)"; });
-    const release = () => {
-      if (startY == null) return; startY = null;
-      if (dy < -50 || dy > -8) return leave(); // a real swipe up, or a plain tap
-      node.style.transition = "transform .3s cubic-bezier(.2, .8, .2, 1)"; node.style.transform = "";
-    };
-    node.addEventListener("pointerup", release);
-    node.addEventListener("pointercancel", () => { startY = null; node.style.transition = "transform .3s cubic-bezier(.2, .8, .2, 1)"; node.style.transform = ""; });
-    $("greet-go").onclick = leave;
-    node.addEventListener("wheel", (e) => { if (e.deltaY > 0) leave(); }, { passive: true });
-    addEventListener("keydown", onKey);
-  }
-
   // ---------- the photograph and source for one article ----------
   // photos.js already holds each card's photograph, its author and its licence, so nothing has to be fetched to show a card.
   // tools/check.mjs fails if any card has no saved photograph, so a picture never changes by itself.
@@ -257,19 +212,20 @@
     "Lost relics": ["Mask of Tutankhamun", 50, 30], "Medicine": ["Plague doctor", 50, 3], "Mysteries": ["Voynich manuscript", 50, 40],
     "Horrors": ["Malleus Maleficarum", 50, 30], "Disasters": ["1883 eruption of Krakatoa", 50, 40], "Shipwrecks": ["Vasa (ship)", 50, 45],
     "Rulers": ["Elizabeth I", 50, 8], "Everyday life": ["Turnspit dog", 50, 50], "Explorers": ["Roald Amundsen", 50, 20],
+    "Unsolved Case": ["Wall Street bombing", 50, 40], "Missing Persons": ["Charles Kingsford Smith", 50, 25], "Murder Mystery": ["Thelma Todd", 50, 20], "Mystery Solved": ["Racetrack Playa", 50, 60],
     "Spies": ["Mata Hari", 50, 20], "Heroes": ["Harriet Tubman", 50, 20]
   };
-  let step = 0, editing = false, picks = { eras: new Set(), themes: new Set() };
-  // First time: eras, kinds of story, then a look at the feed that makes. Later, from the profile: the two questions only.
+  let step = 0, editing = false, picks = new Set();
+  // First time: pick sections, then a look at the first stories. Later, from the profile: the picking only.
   function showOnboard() {
-    editing = !!prefs; step = 0; picks = { eras: new Set(prefs ? prefs.eras : []), themes: new Set(prefs ? prefs.themes : []) };
+    editing = !!prefs; step = 0; picks = new Set(prefs ? prefs.sections : []);
     renderStep(); show("onboard");
   }
   function choice(name, set) {
-    const b = el("button", "choice"), look = LOOKS[name], row = look && photoRow(look[0]); b.type = "button";
+    const s = SECTION.get(name), b = el("button", "choice"), look = s.pic, row = photoRow(look[0]); b.type = "button";
     if (row) { const img = el("img"); img.alt = ""; img.loading = "lazy"; img.style.objectPosition = look[1] + "% " + look[2] + "%"; img.onerror = () => img.remove(); img.src = row.sm; b.append(img); }
     const tick = document.createElementNS(NS, "svg"), p = document.createElementNS(NS, "path"); tick.setAttribute("viewBox", "0 0 16 16"); tick.setAttribute("aria-hidden", "true"); p.setAttribute("d", "M3 8.5l3.2 3.2L13 4.8"); tick.append(p);
-    b.append(el("span", "", name), tick);
+    b.append(el("span", "", s.name), tick);
     b.setAttribute("aria-pressed", String(set.has(name)));
     b.onclick = () => {
       set.has(name) ? set.delete(name) : set.add(name); b.setAttribute("aria-pressed", String(set.has(name))); paintNext(); buzz();
@@ -278,57 +234,44 @@
     return b;
   }
   function paintNext() {
-    const n = (step === 0 ? picks.eras : picks.themes).size;
-    $("onboard-next").textContent = step === 2 ? "Start reading" : (step === 1 && editing ? "Save" : "Next") + (n ? " (" + n + " chosen)" : "");
+    $("onboard-next").textContent = step === 1 ? "Start reading" : (editing ? "Save" : "Next") + (picks.size ? " (" + picks.size + " chosen)" : "");
   }
   function renderStep() {
-    if (step === 2) return renderReady();
-    const eras = step === 0, set = eras ? picks.eras : picks.themes;
-    $("onboard-count").textContent = "Step " + (step + 1) + " of " + (editing ? 2 : 3);
-    $("onboard-title").textContent = eras ? "Which eras pull you in?" : "And what kind of story?";
-    $("onboard-lede").textContent = eras ? "Pick any that interest you. Your feed starts with these." : editing ? "Pick any that interest you." : "Pick any. You can change these later from your profile.";
-    $("onboard-skip").hidden = false; $("onboard-skip").textContent = editing ? "Show me everything" : "Skip, show me everything";
+    if (step === 1) return renderReady();
+    $("onboard-count").textContent = editing ? "" : "Step 1 of 2";
+    $("onboard-title").textContent = "What do you want to read about?";
+    $("onboard-lede").textContent = editing ? "Tap as many as you like. Home and Scroll start with these." : "Tap as many as you like. You can change them later.";
+    $("onboard-skip").hidden = false; $("onboard-skip").textContent = editing ? "Show me a bit of everything" : "Skip, show me everything";
     paintNext();
-    const box = $("choices"); box.replaceChildren();
-    box.className = eras ? "groups" : "choices";
-    // eras are shown in a few named groups so a long list is easy to scan; themes are one short list
-    const all = uniq(eras ? "era" : "theme"), groups = [];
-    if (eras) {
-      const left = new Set(all);
-      (window.ERA_GROUPS || []).forEach((g) => { const names = g.eras.filter((e) => left.delete(e)); if (names.length) groups.push({ name: g.name, names }); });
-      if (left.size) groups.push({ name: "More", names: [...left] });
-    } else groups.push({ name: "", names: all });
-    groups.forEach((g) => {
-      const into = eras ? el("div", "choices") : box;
-      if (eras) { const wrap = el("section", "group"); wrap.append(el("h2", "group-name", g.name), into); box.append(wrap); }
-      g.names.forEach((name) => into.append(choice(name, set)));
-    });
-    if (moves()) gsap.fromTo(box.children, { autoAlpha: 0, y: 8 }, { autoAlpha: 1, y: 0, duration: 0.4, ease: "expo.out", stagger: 0.02, clearProps: "all" });
+    const box = $("choices"); box.replaceChildren(); box.className = "groups";
+    groupsOf(SECTIONS).forEach(([name, list]) => { const wrap = el("section", "group"), into = el("div", "choices"); into.append(...list.map((s) => choice(s.id, picks))); wrap.append(el("h2", "group-name", name), into); box.append(wrap); });
+    if (moves()) gsap.fromTo(box.children, { autoAlpha: 0, y: 8 }, { autoAlpha: 1, y: 0, duration: 0.4, ease: "expo.out", stagger: 0.04, clearProps: "all" });
   }
-  // The last step of the first run: what those answers opened up, with the first three topics to tap straight into.
+  // The last step of the first run: the first three stories, to tap straight into.
   function renderReady() {
-    const mine = [...picks.eras, ...picks.themes], n = TOPICS.filter((t) => picks.eras.has(t.era) || picks.themes.has(t.theme)).length;
-    $("onboard-count").textContent = "Step 3 of 3";
-    $("onboard-title").textContent = "Your feed is ready.";
-    $("onboard-lede").textContent = mine.length ? n.toLocaleString("en") + (n === 1 ? " topic matches" : " topics match") + " what you picked, and they come first. It opens with these." : "You left everything open, so all " + TOPICS.length.toLocaleString("en") + " topics are in it. It opens with these.";
+    const names = [...picks].map((id) => SECTION.get(id).name);
+    $("onboard-count").textContent = "Step 2 of 2";
+    $("onboard-title").textContent = "You are all set.";
+    $("onboard-lede").textContent = names.length ? "You start with " + short(names) + ". Here are the first three stories." : "You get a bit of everything from all " + TOPICS.length.toLocaleString("en") + " stories. Here are the first three.";
     $("onboard-skip").hidden = true; paintNext();
     const box = $("choices"), list = el("ul", "rows"); box.className = "ready"; box.replaceChildren(list);
-    list.append(...ordered().slice(0, 3).map((t) => row(t, t === daily ? "Today\u2019s topic, the same for everyone." : "")));
+    list.append(...ordered().slice(0, 3).map((t) => row(t)));
     if (moves()) gsap.fromTo(list.children, { autoAlpha: 0, y: 14 }, { autoAlpha: 1, y: 0, duration: 0.6, ease: "expo.out", stagger: 0.08, clearProps: "all" });
   }
+  const groupsOf = (list) => { const g = new Map(); list.forEach((s) => { if (!g.has(s.group)) g.set(s.group, []); g.get(s.group).push(s); }); return [...g]; };
+  const short = (names) => (names.length > 3 ? names.slice(0, 3).join(", ") + " and " + (names.length - 3) + " more" : listOf(names));
   function keepPrefs(skip) {
-    prefs = skip ? { eras: [], themes: [] } : { eras: [...picks.eras], themes: [...picks.themes] };
-    store.set("prefs", prefs); built = false; changed();
+    prefs = { eras: [], themes: [], sections: skip ? [] : [...picks] };
+    store.set("prefs", prefs); built = false; changed(); note("picked", { n: prefs.sections.length });
   }
   function finishOnboard() {
     // a shared link to one topic still opens that topic after the first-run questions
-    if (editing) { route(); return toast(prefs.eras.length + prefs.themes.length ? "Saved. Your feed starts with these now." : "Saved. Your feed shows everything."); }
-    location.hash = "#feed"; route();
+    if (editing) { route(); return toast(prefs.sections.length ? "Saved. You start with these now." : "Saved. You get a bit of everything."); }
+    location.hash = "#home"; route();
   }
   const toStep = (n) => { step = n; renderStep(); $("onboard").scrollTop = 0; $("onboard-title").focus({ preventScroll: true }); };
   $("onboard-next").onclick = () => {
-    if (step === 0) return toStep(1);
-    if (step === 1) { keepPrefs(false); if (!editing) return toStep(2); }
+    if (step === 0) { keepPrefs(false); if (!editing) return toStep(1); }
     finishOnboard();
   };
   $("onboard-back").onclick = () => { if (step) toStep(step - 1); else if (editing) route(); else show("welcome"); };
@@ -338,11 +281,22 @@
   $("reset").onclick = () => { showOnboard(); $("onboard").scrollTop = 0; $("onboard-title").focus(); };
 
   // ---------- feed ----------
-  // Topics matching the chosen eras and themes come first; everything else follows.
+  // Today's story leads. Then one from each section you like in turn, best first, a few new ones among them; then the rest
+  // of the library the same way. What you have finished goes to the end.
+  // Opened from a list (a section, a search, saved stories), the feed follows that list instead, so the next story is the next in it.
+  let lane = null; // { key, name, topics } while reading from a list
+  function turns(lists, used) {
+    const out = [], at = lists.map(() => 0); let going = true;
+    while (going) { going = false; lists.forEach((l, k) => { while (at[k] < l.length && used.has(l[at[k]])) at[k]++; if (at[k] < l.length) { used.add(l[at[k]]); out.push(l[at[k]++]); going = true; } }); }
+    return out;
+  }
   function ordered() {
-    if (!prefs) return TOPICS;
-    const score = (t) => (t === daily ? 8 : 0) + (isFresh.has(t.id) ? 4 : 0) + (prefs.eras.includes(t.era) ? 2 : 0) + (prefs.themes.includes(t.theme) ? 1 : 0);
-    return TOPICS.map((t, i) => ({ t, i, s: score(t) })).sort((a, b) => b.s - a.s || a.i - b.i).map((x) => x.t);
+    const used = new Set(lane ? lane.topics : daily ? [daily] : []), first = [...used];
+    if (lane) return [...first, ...TOPICS.filter((t) => !used.has(t))];
+    const old = TOPICS.filter((t) => done.has(t.id) && !used.has(t)); old.forEach((t) => used.add(t));
+    const like = liked().map((s) => s.topics), news = fresh.filter((t) => !used.has(t)).slice(0, 4);
+    const mine = turns([...like, ...(news.length && like.length ? [news] : [])], used);
+    return [...first, ...mine, ...turns(SECTIONS.map((s) => s.topics), used), ...TOPICS.filter((t) => !used.has(t)), ...old];
   }
   let built = false, watcher = null, arrival = null;
   // The one piece of motion: when a topic lands, its photo settles and its title rises once.
@@ -406,19 +360,25 @@
     const sec = el("section", "topic"); sec.id = "t-" + t.id; sec.dataset.id = t.id;
     sec.setAttribute("aria-label", t.title);
     const slides = el("div", "slides"); slides.tabIndex = 0; slides.setAttribute("role", "group");
-    slides.setAttribute("aria-label", t.title + ", " + t.cards.length + " cards. Left and right arrow keys move between cards, up and down between topics.");
+    slides.setAttribute("aria-label", t.title + ", " + t.cards.length + " cards. Left and right arrow keys move between cards, up and down between stories.");
     // cover
     const cover = slide(); cover.root.classList.add("cover");
     cover.root.style.setProperty("--tint", tintOf(t)[1]); // the era's colour, used only on the rule and era label
-    // A chapter opening: the topic's number in the library and its era, small, then the title in large letters.
-    const n = TOPICS.indexOf(t) + 1, line = el("p", "chapter"), num = el("span", "chapter-num", roman(n)), era = el("span", "chapter-era", t.era === "Across the ages" ? t.theme : t.era);
-    num.setAttribute("aria-label", "Topic " + n); line.append(era, num);
+    // Above the title: which section it belongs to and how long it takes. A case also says whether it was solved.
+    const line = el("p", "chapter"), s0 = homeOf(t), where = el(s0 ? "a" : "span", "chapter-era", labelOf(t)); if (s0) where.href = "#s-" + s0.id;
+    line.append(where); if (t.status || t !== daily) line.append(el("span", "chapter-num", t.status || "2 min read"));
     if (t === daily) line.prepend(el("span", "chapter-today", "Today"));
-    cover.text.append(line, el("h2", "", t.title), el("p", "desc", t.intro || t.cards.length + " photographs. Swipe to see them."));
-    const hint = el("button", "hint", mouse() ? "Read the story" : "Swipe for the story"); hint.type = "button"; hint.append(chevron(1));
-    cover.text.append(hint);
+    if (subsOn && !member) line.append(el("span", "chapter-num", t === daily ? "Free today" : "Members"));
+    const name = el("h2", "", t.title); name.setAttribute("aria-level", "1"); // each story is a page of its own to a screen reader
+    cover.text.append(line, name, el("p", "desc", t.intro || t.cards.length + " photographs. Swipe to see them."));
+    if (t.warn) cover.text.append(el("p", "warn", "Before you read: " + t.warn.charAt(0).toLowerCase() + t.warn.slice(1)));
+    const part = (seen[t.id] || { n: 0 }).n, on = !done.has(t.id) && part > 0 && part < t.cards.length;
+    const hint = el("button", "hint", on ? "Keep reading, card " + (part + 1) : mouse() ? "Read the story" : "Swipe for the story"); hint.type = "button"; hint.append(chevron(1));
+    const acts = el("div", "cover-acts"); acts.append(hint);
+    if (t.status) { const f = el("button", "hint ghost", "Case file"); f.type = "button"; f.onclick = () => openCase(t); acts.append(f); }
+    cover.text.append(acts);
     slides.append(cover.root);
-    // Without a subscription, a topic shows its first card and then a card that offers the rest. Today's topic is always whole.
+    // Without a subscription, a topic shows its first card and then a card that offers the rest. Today's story is always whole.
     const locked = !unlocked(t) && t.cards.length > FREE_CARDS, shown = locked ? FREE_CARDS : t.cards.length;
     // A whole topic ends with one question. Answering it right is what finishes the topic.
     const ask = !locked && Array.isArray(QUIZ[t.id]) && QUIZ[t.id].length === 4 ? QUIZ[t.id] : null, last = shown + (locked || ask ? 1 : 0);
@@ -428,6 +388,8 @@
       else { // written card: the words are ready before Wikipedia answers
         s.text.append(el("h3", "", card.title), el("p", "desc", card.top));
         if (card.bottom) s.text.append(el("p", "after", card.bottom));
+        if (card.cap) s.text.append(el("p", "cap", "Pictured: " + card.cap));
+        if (t.status && card === t.cards[t.cards.length - 1]) { const f = el("button", "file-link", "Open the case file"); f.type = "button"; f.append(chevron(1)); f.onclick = () => openCase(t); s.text.append(f); }
       }
       slides.append(s.root);
     });
@@ -435,7 +397,7 @@
       const g = slide(), left = t.cards.length - shown; g.root.classList.add("gate"); g.photo.replaceChildren();
       const mark = document.createElementNS(NS, "svg"); mark.setAttribute("class", "emblem"); mark.setAttribute("aria-hidden", "true"); buildEmblem(mark); g.photo.append(mark);
       const see = el("button", "btn", "See the subscription"); see.type = "button"; see.onclick = () => openPaywall();
-      g.text.append(el("h3", "", left + " more " + (left === 1 ? "card" : "cards") + " in this topic"), el("p", "desc", "Subscribers read every topic to the end. Today\u2019s topic is free for everyone."), see);
+      g.text.append(el("h3", "", left + " more " + (left === 1 ? "card" : "cards") + " in this story"), el("p", "desc", "Subscribers read every story to the end. Today\u2019s story is free for everyone."), see);
       slides.append(g.root);
     }
     if (ask) {
@@ -471,7 +433,7 @@
         return b;
       });
       const settle = (words) => { buttons.forEach((b, i) => { b.disabled = true; if (order[i].right) b.classList.add("right"); }); seal.classList.add("won"); note.textContent = words;
-        const on = related(t)[0]; if (on) { const a = el("a", "read-next"); a.href = "#t-" + on.id; a.append(el("span", "", "Next: "), el("b", "", on.title), chevron(1)); note.append(" ", a); } };
+        const inLane = lane && lane.topics.indexOf(t), on = (lane && inLane >= 0 && lane.topics.slice(inLane + 1).find((x) => !done.has(x.id))) || related(t)[0]; if (on) { const a = el("a", "read-next"); a.href = "#t-" + on.id; a.append(el("span", "", "Next: "), el("b", "", on.title), chevron(1)); note.append(" ", a); } };
       q.text.append(seal, el("p", "ask-lead", "One question to finish"), el("h3", "", ask[0]), ...buttons, note);
       if (done.has(t.id)) settle("You have answered this one.");
       slides.append(q.root);
@@ -486,7 +448,7 @@
     prev.type = next.type = save.type = "button";
     prev.setAttribute("aria-label", "Previous card"); next.setAttribute("aria-label", "Next card");
     const go = (d) => slides.scrollBy({ left: d * slides.clientWidth, behavior: reduced() ? "auto" : "smooth" });
-    prev.onclick = () => go(-1); next.onclick = () => go(1); hint.onclick = () => go(1);
+    prev.onclick = () => go(-1); next.onclick = () => go(1); hint.onclick = () => (on ? go(part + 1) : go(1));
     sec.go = go;
     const here = () => Math.round(slides.scrollLeft / Math.max(1, slides.clientWidth));
     const cardHere = () => { const node = slides.children[here()]; return node && node.card ? node : null; };
@@ -503,7 +465,7 @@
     const toggleSave = () => {
       saved.has(t.id) ? saved.delete(t.id) : saved.add(t.id); store.set("saved", [...saved]); changed();
       const on = saved.has(t.id);
-      if (on) { buzz(); setTimeout(offerProfile, 900); }
+      if (on) { buzz(); setTimeout(offerProfile, 900); note("save", { id: t.id }); }
       if (!moves()) return paintSave();
       // the old label blurs out, the new one blurs in, and the button pulses once to confirm
       gsap.timeline()
@@ -525,12 +487,12 @@
       if (i === at || !slides.clientWidth) return;
       at = i;
       [...slides.children].forEach((node, k) => { node.inert = k !== i; node.classList.toggle("now", k === i); });
-      count.textContent = i === 0 ? t.cards.length + " cards" : i > shown ? (locked ? "For subscribers" : "One question") : i + " of " + t.cards.length;
+      count.textContent = i === 0 ? t.cards.length + " short cards" : i > shown ? (locked ? "For subscribers" : "One question") : i + " of " + t.cards.length;
       prev.disabled = i === 0; next.disabled = i === last; about.hidden = i > shown;
       ready(i);
       const read = Math.min(i, shown);
       if (read > 0 && !(seen[t.id] && seen[t.id].n >= read)) { seen[t.id] = { n: read, at: Date.now() }; store.set("seen", seen); changed(); }
-      if (i === 3 && !saved.size && !store.get("tip-save", false)) { store.set("tip-save", true); toast("Worth keeping? Tap Save and this topic goes on your profile."); }
+      if (i === 3 && !saved.size && !store.get("tip-save", false)) { store.set("tip-save", true); toast("Like this one? Tap Save and it is kept on the Saved tab."); }
       if (t === daily && i === t.cards.length) markRead();
       if (!locked && !ask && i === t.cards.length) complete(t);
       else if (pendingAward && pendingAward.t === t) celebrate();
@@ -621,6 +583,7 @@
   $("info-close").onclick = () => $("info").close();
   $("info").addEventListener("click", (e) => { if (e.target === $("info")) $("info").close(); });
   function openTopic(id) {
+    if (lane && !lane.topics.includes(BY_ID.get(id))) { lane = null; built = false; }
     show("feed"); if (!built) buildFeed();
     requestAnimationFrame(() => { const s = raise($("t-" + id)); if (s) { s.scrollIntoView({ behavior: "instant" }); s.querySelector(".slides").scrollLeft = 0; } });
   }
@@ -653,9 +616,9 @@
   function complete(t, quiet) {
     if (done.has(t.id)) return "";
     const before = COLLECTIONS.filter(whole);
-    done.add(t.id); store.set("done", [...done]); changed();
+    done.add(t.id); store.set("done", [...done]); changed(); note("finished", { id: t.id });
     const won = COLLECTIONS.filter((c) => whole(c) && !before.includes(c));
-    if (!won.length) { const c = COLLECTIONS.find((x) => x.key === "era" && x.name === t.era), text = c ? have(c) + " of " + c.topics.length + " in " + c.name + "." : ""; if (text && !quiet) toast("Topic finished. " + text); return text; }
+    if (!won.length) { const c = COLLECTIONS.find((x) => x.key === "era" && x.name === t.era), text = c ? have(c) + " of " + c.topics.length + " in " + c.name + "." : ""; if (text && !quiet) toast("Story finished. " + text); return text; }
     pendingAward = { t, won };
     // leave time to read the last card; moving on sooner shows it at once
     clearTimeout(awardTimer); awardTimer = setTimeout(celebrate, 4000);
@@ -670,7 +633,7 @@
     buzz(true);
     crestMoment({
       draw: (art) => badgeArt(art, first, true), title: "Congratulations.",
-      line: "You finished all " + first.topics.length + " topics in " + first.name + " and earned its badge.",
+      line: "You finished all " + first.topics.length + " stories in " + first.name + " and earned its badge.",
       extra: rest.length ? "That also earns the " + listOf(rest.map((c) => c.name)) + (rest.length > 1 ? " badges." : " badge.") : earned + " of " + COLLECTIONS.length + " badges earned.",
       yes: "See all your badges", onYes: () => { location.hash = "#you"; show("you"); renderYou(); $("badges-block").scrollIntoView(); }
     });
@@ -681,7 +644,7 @@
     const parts = m.draw(art);
     $("award-title").textContent = m.title; $("award-line").textContent = m.line; $("award-extra").textContent = m.extra || ""; $("award-extra").hidden = !m.extra;
     $("award-see").textContent = m.yes;
-    const under = ["feed", "explore", "you", "tabs"].map($); under.forEach((n) => (n.inert = true));
+    const under = [...VIEWS, "tabs"].map($); under.forEach((n) => (n.inert = true));
     node.hidden = false; node.scrollTop = 0; themeColor("#5A1414");
     const close = (yes) => {
       node.hidden = true; under.forEach((n) => (n.inert = false)); removeEventListener("keydown", onKey);
@@ -702,14 +665,11 @@
       .fromTo(parts.photo, { scale: 0.6, autoAlpha: 0 }, { scale: 1, autoAlpha: 1, duration: 0.7, ease: "back.out(1.6)", clearProps: "all" }, 0.45)
       .fromTo(lines, { autoAlpha: 0, y: 16 }, { autoAlpha: 1, y: 0, duration: 0.7, stagger: 0.08, clearProps: "all" }, 0.7);
   }
-  // A badge in the list. Tapping it opens Explore on the topics it needs.
+  // A badge in the list. Tapping it opens the list of topics it needs.
   function badgeItem(item) {
     const got = whole(item), li = el("li"), box = el("button", "badge" + (got ? "" : " locked")), art = el("span", "badge-art");
     box.type = "button";
-    box.onclick = () => {
-      if (item.key === "era") { eraFilter = item.name; $("search").value = ""; } else { eraFilter = ""; $("search").value = item.name; }
-      location.hash = "#explore";
-    };
+    box.onclick = () => { location.hash = "#b-" + COLLECTIONS.indexOf(item); };
     badgeArt(art, item, got);
     const label = el("span", "", item.name);
     label.append(el("small", "", got ? "Earned" : have(item) + " of " + item.topics.length + " finished"));
@@ -863,7 +823,7 @@
     const kept = saved.size === 1 ? TOPICS.find((t) => saved.has(t.id)) : null;
     $("profile-title").textContent = firstTime ? "Create your profile" : "Edit your profile";
     $("profile-lede").textContent = !firstTime ? "Your name and picture, as they show in the app."
-      : (kept ? "\u201C" + kept.title + "\u201D is saved. " : saved.size ? saved.size.toLocaleString("en") + " topics are saved. " : "") + "Add a name and a picture, and what you save, read and earn is kept together there.";
+      : (kept ? "\u201C" + kept.title + "\u201D is saved. " : saved.size ? saved.size.toLocaleString("en") + " stories are saved. " : "") + "Add a name and a picture, and what you save, read and earn is kept together there.";
     $("profile-where").textContent = session ? "Kept with your account." : "This stays on your phone. No email needed.";
     $("profile-go").textContent = firstTime ? "Create my profile" : "Save";
     const pick = (pic, words, art) => {
@@ -878,7 +838,7 @@
   // After the first save, once: everything is already kept, this only gives it a home. Turning it down is remembered.
   function offerProfile() {
     if (profile || store.get("asked-profile", false) || !saved.size) return;
-    if (document.querySelector("dialog[open]") || !$("award").hidden || leaveGreeting) return;
+    if (document.querySelector("dialog[open]") || !$("award").hidden) return;
     store.set("asked-profile", true); editProfile();
   }
   makeForm.addEventListener("submit", (e) => {
@@ -895,12 +855,12 @@
   $("remind-no").onclick = () => { closeMine(); welcomeMember(); };
   $("profile-close").onclick = () => { const later = firstTime; closeMine(); if (later) toast("You can do this any time, on the Profile tab."); };
   function welcomeMember() {
-    const n = saved.size, mine = prefs ? [...prefs.eras, ...prefs.themes] : [];
+    const n = saved.size, mine = liked().map((s) => s.name);
     buzz(true);
     crestMoment({
       draw: (art) => crestFace(art, profile), title: "Welcome, " + profile.name + ".",
-      line: n ? (n === 1 ? "Your first saved topic is" : "Your " + n.toLocaleString("en") + " saved topics are") + " on your profile, with your badges and reading days." : "Your saved topics, badges and reading days are all on your profile.",
-      extra: mine.length ? "Your feed starts with " + (mine.length > 3 ? mine.slice(0, 3).join(", ") + " and " + (mine.length - 3) + " more" : listOf(mine)) + "." : "",
+      line: n ? (n === 1 ? "Your first saved story is" : "Your " + n.toLocaleString("en") + " saved stories are") + " on the Saved tab, and your badges and reading days are on your profile." : "Your badges and reading days are on your profile.",
+      extra: mine.length ? "You start with " + short(mine) + "." : "",
       yes: "See my profile", onYes: () => { location.hash = "#you"; route(); $("you").scrollTop = 0; }
     });
   }
@@ -934,9 +894,9 @@
     const app = !!notifier();
     $("reminder-time").value = (reminder && reminder.time) || "09:00";
     $("reminder-line").textContent = reminder
-      ? "Your reminder is set for " + reminder.time + " every day." + (reminder.how === "calendar" ? " It lives in your calendar as \u201C" + APP + ": today\u2019s topic\u201D." : "")
-      : app ? "Pick a time and " + APP + " will tell you each day when the new topic is ready."
-      : "Pick a time. We add a repeating reminder to your calendar, with a link to the day\u2019s topic.";
+      ? "Your reminder is set for " + reminder.time + " every day." + (reminder.how === "calendar" ? " It lives in your calendar as \u201C" + APP + ": today\u2019s story\u201D." : "")
+      : app ? "Pick a time and " + APP + " will tell you each day when the new story is ready."
+      : "Pick a time. We add a repeating reminder to your calendar, with a link to the day\u2019s story.";
     $("reminder-set").textContent = reminder ? "Change the time" : "Remind me every day";
     $("reminder-off").hidden = !reminder;
   }
@@ -946,8 +906,8 @@
     const day = "" + now.getFullYear() + two(now.getMonth() + 1) + two(now.getDate());
     const stamp = now.toISOString().replace(/[-:]/g, "").replace(/\.\d+/, "");
     const ics = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//" + APP + "//Daily reminder//EN", "BEGIN:VEVENT", "UID:daily-reminder@" + APP.toLowerCase().replace(/\W+/g, "-"),
-      "DTSTAMP:" + stamp, "DTSTART:" + day + "T" + two(h) + two(m) + "00", "DURATION:PT5M", "RRULE:FREQ=DAILY", "SUMMARY:" + APP + ": today\u2019s topic",
-      "DESCRIPTION:A new topic is ready. Open " + APP + ": " + site, "URL:" + site, "BEGIN:VALARM", "ACTION:DISPLAY", "DESCRIPTION:" + APP + ": today\u2019s topic is ready", "TRIGGER:PT0M", "END:VALARM",
+      "DTSTAMP:" + stamp, "DTSTART:" + day + "T" + two(h) + two(m) + "00", "DURATION:PT5M", "RRULE:FREQ=DAILY", "SUMMARY:" + APP + ": today\u2019s story",
+      "DESCRIPTION:A new story is ready. Open " + APP + ": " + site, "URL:" + site, "BEGIN:VALARM", "ACTION:DISPLAY", "DESCRIPTION:" + APP + ": today\u2019s story is ready", "TRIGGER:PT0M", "END:VALARM",
       "END:VEVENT", "END:VCALENDAR"].join("\r\n");
     const a = el("a"); a.href = URL.createObjectURL(new Blob([ics], { type: "text/calendar" })); a.download = "history-lane-reminder.ics";
     document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 10000);
@@ -959,7 +919,7 @@
         const ok = await plugin.requestPermissions();
         if (ok.display !== "granted") return toast("Notifications are turned off for " + APP + ". Turn them on in your phone\u2019s settings.");
         await plugin.cancel({ notifications: [{ id: 1 }] }).catch(() => {});
-        await plugin.schedule({ notifications: [{ id: 1, title: APP, body: "Today\u2019s topic is ready.", schedule: { on: { hour: h, minute: m }, allowWhileIdle: true } }] });
+        await plugin.schedule({ notifications: [{ id: 1, title: APP, body: "Today\u2019s story is ready.", schedule: { on: { hour: h, minute: m }, allowWhileIdle: true } }] });
         reminder = { time, how: "app" };
       } catch (e) { return toast("The reminder could not be set. Try again."); }
     } else {
@@ -979,11 +939,16 @@
   if (window.Capacitor) $("all-topics").remove(); // the web pages are not part of the phone app
 
   // ---------- explore and you ----------
-  let eraFilter = "";
-  function row(t, meta) {
+  // Over a title in a list: its section, whether a case was solved, and, where there is a subscription, whether it is free.
+  function tagLine(t, here) {
+    const p = el("span", "row-era", labelOf(t) === here ? "" : labelOf(t));
+    if (t.status && t.status !== "Solved") p.append(el("i", "tag", t.status)); if (done.has(t.id)) p.append(el("i", "tag read", "Read"));
+    if (subsOn && !member) p.append(el("i", "tag " + (t === daily ? "free" : "lock"), t === daily ? "Free today" : "Members")); return p;
+  }
+  function row(t, meta, here) {
     const li = el("li"), b = el("a", "row"), thumb = el("span", "thumb"), body = el("span");
     b.href = "#t-" + t.id;
-    body.append(el("span", "row-era", t.era === "Across the ages" ? t.theme : t.era), el("span", "row-title", t.title), el("span", "row-meta", meta || (done.has(t.id) ? "Finished" : t.intro || "")));
+    body.append(tagLine(t, here), el("span", "row-title", t.title), el("span", "row-meta", meta || t.intro || ""));
     b.append(thumb, body); li.append(b);
     summary(picOf(t.cards[0])).then((d) => { if (d.thumb) { const img = el("img"); img.alt = ""; img.loading = "lazy"; img.width = 72; img.height = 72; img.onerror = () => img.remove(); img.src = d.thumb; thumb.append(img); } }).catch(() => {});
     return li;
@@ -1041,7 +1006,7 @@
   }
   let searchIndex = null;
   function readyIndex() {
-    if (!searchIndex) searchIndex = TOPICS.map((t) => [t, [[9, indexed(t.title)], [6, indexed(t.era + " " + t.theme)], [4, indexed(t.cards.map((c) => c.title + " " + c.wiki).join(" "))], [3, indexed(t.intro)], [1, indexed(t.cards.map((c) => c.top + " " + c.bottom).join(" "))]]]);
+    if (!searchIndex) searchIndex = TOPICS.map((t) => [t, [[9, indexed(t.title)], [6, indexed(t.era + " " + t.theme + " " + labelOf(t) + " " + (t.tags || []).join(" "))], [4, indexed(t.cards.map((c) => c.title + " " + c.wiki).join(" "))], [3, indexed(t.intro)], [1, indexed(t.cards.map((c) => c.top + " " + c.bottom).join(" "))]]]);
   }
   function search(text) {
     let q = plainText(text); if (!q) return TOPICS;
@@ -1072,43 +1037,144 @@
     return found;
   }
   // A long list is laid out a page at a time as you scroll, so typing stays quick with the whole library in it.
-  const PAGE = 40;
-  let rest = [], nearEnd = null;
-  function listMore(hits) {
-    const list = $("explore-list");
-    if (hits) { rest = hits; list.replaceChildren(); }
-    const page = rest.slice(0, PAGE); rest = rest.slice(PAGE);
-    list.append(...page.map((t) => row(t)));
-    if (!nearEnd) nearEnd = new IntersectionObserver((entries) => { if (entries.some((e) => e.isIntersecting) && rest.length) listMore(); }, { root: $("explore"), rootMargin: "1200px 0px" });
-    nearEnd.disconnect(); if (rest.length) nearEnd.observe(list.lastElementChild);
+  // Opening a story from a list keeps the list: the feed carries on through it, and Back returns to the same place.
+  const PAGE = 40, pagers = {};
+  function fillList(id, view, topics, from) {
+    const list = $(id); let p = pagers[id];
+    if (!p) {
+      p = pagers[id] = { more: () => {
+        const page = p.rest.slice(0, PAGE); p.rest = p.rest.slice(PAGE); list.append(...page.map((t) => row(t, "", p.from.name)));
+        p.eye.disconnect(); if (p.rest.length) p.eye.observe(list.lastElementChild);
+      } };
+      p.eye = new IntersectionObserver((entries) => { if (entries.some((e) => e.isIntersecting) && p.rest.length) p.more(); }, { root: $(view), rootMargin: "1200px 0px" });
+      list.addEventListener("click", (e) => { if (e.target.closest("a.row")) follow(p.from, p.all); });
+    }
+    p.all = topics; p.rest = topics; p.from = from; list.replaceChildren(); p.more();
+  }
+  // The feed will follow this list. from: { key, name } of the page it is on.
+  function follow(from, topics) {
+    if (!lane || lane.key !== from.key || lane.topics !== topics) { lane = { key: from.key, name: from.name, topics }; built = false; }
+    cameFrom = { hash: "#" + from.key.split("?")[0], name: from.name };
+  }
+  // Rows that are already on the page, after something was read
+  const refresh = (list) => list.querySelectorAll("a.row").forEach((a) => { const t = BY_ID.get(a.hash.slice(3)), now = a.querySelector(".row-era"); if (t && now) now.replaceWith(tagLine(t, shown.name)); });
+  const stories = (n) => n.toLocaleString("en") + (n === 1 ? " story" : " stories");
+
+  // One section as a photograph with its name
+  function sectCard(s) {
+    const li = el("li"), a = el("a", "sect"), pic = photoRow(s.pic[0]), words = el("span", "sect-text"), read = s.topics.filter((t) => done.has(t.id)).length;
+    a.href = "#s-" + s.id;
+    if (pic) { const img = el("img"); img.alt = ""; img.loading = "lazy"; img.style.objectPosition = s.pic[1] + "% " + s.pic[2] + "%"; img.onerror = () => img.remove(); img.src = pic.sm; if (pic.src !== pic.sm) img.srcset = pic.sm + " " + Math.min(pic.w, 330) + "w, " + pic.src + " " + pic.w + "w"; img.sizes = "(min-width: 1000px) 260px, 45vw"; a.append(img); }
+    words.append(el("b", "", s.name), el("small", "", read ? read + " of " + s.topics.length + " read" : stories(s.topics.length)));
+    a.append(words); li.append(a); return li;
   }
   function renderExplore() {
-    const chips = $("era-chips");
-    const inOrder = (window.ERA_GROUPS || []).flatMap((g) => g.eras).filter((e) => TOPICS.some((t) => t.era === e));
-    if (!chips.children.length) ["", ...inOrder, ...uniq("era").filter((e) => !inOrder.includes(e))].forEach((era) => {
-      const c = el("button", "chip", era || "All eras"); c.type = "button"; c.dataset.era = era;
-      c.onclick = () => { eraFilter = era; renderExplore(); $("explore").scrollTop = 0; };
-      chips.append(c);
-    });
-    [...chips.children].forEach((c) => c.setAttribute("aria-pressed", String(c.dataset.era === eraFilter)));
-    const chosen = [...chips.children].find((c) => c.dataset.era === eraFilter); if (chosen) chips.scrollLeft = Math.max(0, chosen.offsetLeft - 20);
-    const q = $("search").value; let every = search(q), fix = "";
+    const box = $("explore-sections"), q = $("search").value.trim();
+    $("explore-found").hidden = !q; box.hidden = !!q;
+    if (!q) {
+      box.replaceChildren(...groupsOf(SECTIONS).map(([name, list]) => { const w = el("section", "sect-group"), ul = el("ul", "sects"); ul.append(...list.map(sectCard)); w.append(el("h2", "", name), ul); return w; }));
+      return;
+    }
+    let every = search(q), fix = "";
     if (!every.length) { fix = mended(plainText(q)); if (fix) every = search(fix); if (!every.length) fix = ""; }
-    const hits = every.filter((t) => !eraFilter || t.era === eraFilter);
-    listMore(hits);
-    $("explore-count").textContent = hits.length ? hits.length.toLocaleString("en") + (hits.length === 1 ? " topic" : " topics") + (fix ? " for \u201C" + fix + "\u201D" : "") : "";
+    const hits = $("explore-unread").checked ? every.filter((t) => !done.has(t.id)) : every;
+    fillList("explore-list", "explore", hits, { key: "explore", name: "Search" });
+    $("explore-count").textContent = hits.length ? stories(hits.length) + (fix ? " for \u201C" + fix + "\u201D" : "") : "";
     $("explore-empty").hidden = hits.length > 0;
-    const elsewhere = !hits.length && eraFilter ? every.length : 0; // the words match, but not in the era that is chosen
-    $("explore-empty").textContent = elsewhere ? "Nothing in " + eraFilter + "." : "Nothing matches that search. Try fewer words, or a different spelling.";
-    $("explore-wide").hidden = !elsewhere;
-    $("explore-wide").textContent = "Show " + (elsewhere === 1 ? "the topic" : "the " + elsewhere + " topics") + " in other eras";
+    $("explore-empty").textContent = every.length ? "You have read all " + every.length + " of these." : "Nothing matches that. Try one word, or a different spelling.";
   }
   $("search").addEventListener("input", () => { renderExplore(); $("explore").scrollTop = 0; });
-  $("explore-wide").onclick = () => { eraFilter = ""; renderExplore(); $("explore").scrollTop = 0; };
+  $("explore-unread").addEventListener("change", renderExplore);
+
+  // ---------- one section ----------
+  let shown = null; // the section on the page now
+  function renderSection(s) {
+    const same = shown && shown.key === s.key, read = s.topics.filter((t) => done.has(t.id)).length, next = s.topics.find((t) => !done.has(t.id)) || s.topics[0];
+    $("sect-far").textContent = stories(s.topics.length) + (read ? ". You have read " + read + "." : "");
+    $("sect-meter").style.transform = "scaleX(" + read / s.topics.length + ")";
+    $("sect-start").textContent = read === s.topics.length ? "Read them again" : read ? "Read the next one" : "Start reading";
+    $("sect-start").href = "#t-" + next.id; $("sect-start").onclick = () => follow({ key: s.key, name: s.name }, inOrder(s));
+    if (same) return refresh($("sect-list")); // back from a story: the list and its place are as they were
+    shown = s;
+    $("sect-name").textContent = s.name; $("sect-desc").textContent = s.desc;
+    const photo = $("sect-photo"), pic = s.pic && photoRow(s.pic[0]); photo.replaceChildren();
+    if (pic) { const img = el("img"); img.alt = ""; img.style.objectPosition = s.pic[1] + "% " + s.pic[2] + "%"; img.onerror = () => img.remove(); img.src = pic.src; photo.append(img); }
+    $("sect-search").value = ""; $("sect-unread").checked = false; $("section").scrollTop = 0;
+    paintSection();
+  }
+  const inOrder = (s) => { const by = $("sect-sort").value, l = [...s.topics]; return by === "az" ? l.sort((x, y) => x.title.localeCompare(y.title)) : by === "new" ? [...l.filter((t) => !done.has(t.id)), ...l.filter((t) => done.has(t.id))] : l; };
+  function paintSection() {
+    const q = $("sect-search").value.trim(), found = q ? new Set(search(q)) : null;
+    const list = inOrder(shown).filter((t) => (!found || found.has(t)) && !($("sect-unread").checked && done.has(t.id)));
+    $("sect-count").textContent = list.length === shown.topics.length ? "" : stories(list.length);
+    $("sect-empty").hidden = list.length > 0;
+    fillList("sect-list", "section", list, { key: shown.key, name: shown.name });
+  }
+  $("sect-search").addEventListener("input", paintSection); $("sect-sort").addEventListener("change", paintSection); $("sect-unread").addEventListener("change", paintSection);
+
+  // ---------- home ----------
+  // A row of stories to flick through, from one section
+  function shelf(s) {
+    const box = el("div", "block"), top = el("div", "shelf-top"), all = el("a", "more", "See all " + s.topics.length), list = el("ul", "shelf");
+    all.href = "#s-" + s.id; all.setAttribute("aria-label", "See all " + s.topics.length + " stories in " + s.name);
+    top.append(el("h2", "", s.name), all);
+    const order = [...s.topics.filter((t) => !done.has(t.id) && t !== daily), ...s.topics.filter((t) => done.has(t.id))];
+    list.append(...order.slice(0, 8).map(tile)); list.addEventListener("click", (e) => { if (e.target.closest("a")) { follow({ key: "s-" + s.id, name: s.name }, order); cameFrom = { hash: "#home", name: "Home" }; } });
+    box.append(top, list); return box;
+  }
+  const partway = () => TOPICS.filter((t) => { const n = (seen[t.id] || { n: 0 }).n; return n > 0 && n < t.cards.length && !done.has(t.id); }).sort((a, b) => seen[b.id].at - seen[a.id].at);
+  const farIn = (t) => "You are on card " + Math.min(t.cards.length, seen[t.id].n + 1) + " of " + t.cards.length + ".";
+  function renderHome() {
+    const hour = new Date().getHours(), run = streak();
+    $("hello").textContent = (hour < 5 ? "Welcome back" : hour < 12 ? "Good morning" : hour < 18 ? "Good afternoon" : "Good evening") + (profile ? ", " + profile.name : "") + ".";
+    $("hello-line").textContent = run > 1 ? run + " days in a row." : "One new story picked for you every day.";
+    const box = $("today"); box.replaceChildren();
+    if (daily) {
+      const a = el("a", "hero"), pic = photoRow(picOf(daily.cards[0])), words = el("span", "hero-text"), n = (seen[daily.id] || { n: 0 }).n, over = readToday() || done.has(daily.id);
+      a.href = "#t-" + daily.id;
+      if (pic) { const img = el("img"); img.alt = ""; img.fetchPriority = "high"; img.onerror = () => img.remove(); img.src = pic.src; a.append(img); }
+      words.append(el("span", "hero-day", over ? "Today\u2019s story, done" : "Today\u2019s story" + (subsOn && !member ? ", free for everyone" : "")), el("strong", "", daily.title), el("span", "hero-intro", daily.intro),
+        el("span", "hint", over ? "Read it again" : n ? "Keep reading, card " + Math.min(6, n + 1) : "Read it, 2 minutes"));
+      a.append(words); a.onclick = () => { if (lane) { lane = null; built = false; } cameFrom = { hash: "#home", name: "Home" }; }; box.append(a);
+    }
+    const mid = partway().filter((t) => t !== daily).slice(0, 3); $("home-on").hidden = !mid.length;
+    if (mid.length) $("home-on-list").replaceChildren(...mid.map((t) => row(t, farIn(t))));
+    $("home-cases-list").replaceChildren(...["unsolved", "missing", "murder", "solved"].map((id) => SECTION.get(id)).filter(Boolean).map(sectCard));
+    $("cases-flag").hidden = !SECTIONS.slice(0, 4).every((s) => !s.topics.some((t) => seen[t.id]));
+    // the sections you picked; with none, a different few each day
+    const mine = liked(), rest = SECTIONS.filter((s) => s.group !== "Case files" && s.topics.length >= 20), from = ((dayNumber * 3) % rest.length + rest.length) % rest.length;
+    const some = (mine.length ? mine : [...rest.slice(from), ...rest]).filter((s, i, l) => l.indexOf(s) === i).slice(0, 5);
+    $("shelves").replaceChildren(...some.map(shelf));
+  }
+  $("home-on-list").addEventListener("click", (e) => { if (e.target.closest("a.row")) cameFrom = { hash: "#home", name: "Home" }; });
+  $("surprise").onclick = () => {
+    const left = TOPICS.filter((t) => !done.has(t.id) && !seen[t.id]), pool = left.length ? left : TOPICS, t = pool[Math.floor(Math.random() * pool.length)];
+    cameFrom = { hash: "#home", name: "Home" }; location.hash = "#t-" + t.id;
+  };
+
+  // ---------- the file behind a case ----------
+  // cases.js is only fetched when somebody opens a file.
+  let filing = null;
+  const caseFiles = () => (filing = filing || new Promise((ok, no) => { const s = el("script"); s.src = "cases.js"; s.onload = () => (window.CASES ? ok(window.CASES) : no()); s.onerror = () => { filing = null; s.remove(); no(); }; document.head.append(s); }));
+  async function openCase(t) {
+    const sheet = $("case"), body = $("case-body"); $("case-title").textContent = t.title; body.replaceChildren(el("p", "sheet-lede", "Opening the file\u2026"));
+    if (!sheet.open) { if (sheet.showModal) sheet.showModal(); else sheet.setAttribute("open", ""); } sheet.scrollTop = 0; $("case-title").focus({ preventScroll: true });
+    let c; try { c = (await caseFiles())[t.id]; } catch (e) { return body.replaceChildren(el("p", "sheet-lede", "The file could not be loaded. Check your connection and try again.")); }
+    const part = (name, list) => { const s = el("section"); s.append(el("h3", "", name), list); return s; }, ul = (items, cls) => { const u = el("ul", cls || "facts"); u.append(...items.map((x) => (typeof x === "string" ? el("li", "", x) : x))); return u; };
+    const facts = el("dl", "case-facts"); [["Status", t.status], ["Reading level", t.level], ["Contains", t.warn]].forEach(([k, v]) => { if (v) { const d = el("div"); d.append(el("dt", "", k), el("dd", "", v)); facts.append(d); } });
+    const when = c.timeline.map((x) => { const m = /^([^:]{3,40}(?::\d\d[^:]*)?): (.+)$/.exec(x), li = el("li"); if (m) li.append(el("b", "", m[1]), " " + m[2]); else li.textContent = x; return li; });
+    const theories = c.theories.map(([label, text]) => { const li = el("li"); li.append(el("i", "tag", label), " " + text); return li; });
+    const sources = c.sources.map(([name, url, who]) => { const li = el("li"), a = el("a", "", name); a.href = url; a.target = "_blank"; a.rel = "noopener"; li.append(a, ", " + who); return li; });
+    body.replaceChildren(facts, part("How it ended", el("p", "", c.outcome)), part("Timeline", ul(when)), part("The people", ul(c.people)), part("The evidence", ul(c.evidence)), part("The theories", ul(theories, "facts theories")), part("Sources", ul(sources)),
+      el("p", "sheet-note", "Checked on " + (window.CASES_CHECKED || "") + ". A theory is an idea, not a fact. Nobody named here should be seen as guilty unless a court said so."));
+    note("case", { id: t.id });
+  }
+  $("case-close").onclick = () => $("case").close();
+  $("case").addEventListener("click", (e) => { if (e.target === $("case")) $("case").close(); });
   function tile(t) {
     const li = el("li"), a = el("a", "tile"), photo = el("span", "tile-photo"), body = el("span");
     a.href = "#t-" + t.id;
-    body.append(el("span", "tile-title", t.title), el("br"), el("span", "tile-meta", t.era === "Across the ages" ? t.theme : t.era));
+    body.append(el("span", "tile-title", t.title), el("br"), el("span", "tile-meta", done.has(t.id) ? "Read" : labelOf(t)));
     a.append(photo, body); li.append(a);
     summary(picOf(t.cards[0])).then((d) => { if (d.thumb) { const img = el("img"); img.alt = ""; img.loading = "lazy"; img.onerror = () => img.remove(); img.src = d.thumb; photo.append(img); } }).catch(() => {});
     return li;
@@ -1119,8 +1185,28 @@
     p.setAttribute("d", "M8 25C2.2 18.5 2.2 7.5 8 1C13.8 7.5 13.8 18.5 8 25z"); svg.append(p); return svg;
   }
   const listOf = (a) => (a.length < 2 ? a.join("") : a.slice(0, -1).join(", ") + " and " + a[a.length - 1]);
+  // ---------- saved ----------
   let allSaved = false;
-  $("saved-more").onclick = () => { allSaved = true; renderYou(); const next = $("saved-list").querySelectorAll("a")[6]; if (next) next.focus({ preventScroll: true }); };
+  $("saved-more").onclick = () => { allSaved = true; renderSaved(); const next = $("saved-list").querySelectorAll("a")[6]; if (next) next.focus({ preventScroll: true }); };
+  const kept = () => [...saved].reverse().map((id) => BY_ID.get(id)).filter(Boolean); // newest first
+  function renderSaved() {
+    const mid = partway().slice(0, 8), list = kept(), some = allSaved ? list : list.slice(0, 6), read = TOPICS.filter((t) => done.has(t.id));
+    $("log-block").hidden = !mid.length; $("log-list").replaceChildren(...mid.map((t) => row(t, farIn(t))));
+    $("saved-list").replaceChildren(...some.map(tile)); $("saved-list").hidden = !list.length; $("saved-empty").hidden = list.length > 0;
+    $("saved-more").hidden = some.length === list.length; $("saved-more").textContent = "Show all " + list.length.toLocaleString("en");
+    $("done-block").hidden = !read.length; $("done-line").textContent = "You have finished " + stories(read.length) + ".";
+    if (read.length) fillList("done-list", "saved", [...done].reverse().map((id) => BY_ID.get(id)).filter(Boolean), { key: "saved", name: "Saved" });
+  }
+  $("saved-list").addEventListener("click", (e) => { if (e.target.closest("a")) follow({ key: "saved", name: "Saved" }, kept()); });
+  $("log-list").addEventListener("click", (e) => { if (e.target.closest("a")) cameFrom = { hash: "#saved", name: "Saved" }; });
+
+  // ---------- text size ----------
+  // Every size in the app is set from this one, so larger text scales the whole page.
+  const sizeNow = () => { const s = Number(store.get("size", 1)); return [1, 1.12, 1.25].includes(s) ? s : 1; };
+  function paintSize() { const s = sizeNow(); document.documentElement.style.fontSize = s === 1 ? "" : s * 100 + "%"; $("sizes").querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", String(Number(b.dataset.size) === s))); }
+  $("sizes").addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) { store.set("size", Number(b.dataset.size)); paintSize(); } });
+  paintSize();
+
   function renderYou() {
     paintMe();
     // the week, Monday to Sunday: a filled leaf for each day the app was opened
@@ -1136,36 +1222,28 @@
     const line = $("today-line"); line.replaceChildren();
     if (daily) {
       const a = el("a", "", daily.title); a.href = "#t-" + daily.id;
-      line.append(readToday() ? "You have read today's topic, " : "Today's topic is ", a, readToday() ? ". A new one arrives tomorrow." : ". Read its six cards to mark the day.");
+      line.append(readToday() ? "You have read today's story, " : "Today's story is ", a, readToday() ? ". A new one arrives tomorrow." : ". Read it to mark the day.");
     }
     // the reading log: how many facts have been read, and the topics that are part-way through
     const read = (t) => Math.min(t.cards.length, done.has(t.id) ? t.cards.length : (seen[t.id] || { n: 0 }).n);
     const facts = TOPICS.reduce((n, t) => n + read(t), 0), total = TOPICS.reduce((n, t) => n + t.cards.length, 0), begun = TOPICS.filter((t) => read(t) > 0);
-    $("log-line").textContent = facts ? "You have read " + facts.toLocaleString("en") + " of " + total.toLocaleString("en") + " facts, across " + begun.length + (begun.length === 1 ? " topic." : " topics.") : "Nothing read yet. Every fact you swipe to is counted here.";
-    const partway = begun.filter((t) => read(t) < t.cards.length).sort((a, b) => (seen[b.id] || {}).at - (seen[a.id] || {}).at).slice(0, 5);
-    $("log-list").replaceChildren(...partway.map((t) => row(t, read(t) + " of " + t.cards.length + " read. Tap to carry on.")));
-    $("log-list").hidden = !partway.length;
+    $("log-line").textContent = facts ? "You have read " + facts.toLocaleString("en") + " of " + total.toLocaleString("en") + " cards, across " + begun.length + (begun.length === 1 ? " story." : " stories.") : "Nothing read yet. Every card you swipe to is counted here.";
     $("account-block").hidden = !accountsOn;
-    $("account-line").textContent = session ? "Signed in as " + session.email + ". Your saved topics, badges and reading log are kept with your account." : "Sign in to keep your saved topics, badges and reading log on any phone.";
+    $("account-line").textContent = session ? "Signed in as " + session.email + ". Your saved stories, badges and reading log are kept with your account." : "Sign in to keep your saved stories, badges and reading log on any phone.";
     $("account-action").textContent = session ? "Sign out" : "Sign in or create an account";
     // badges: earned first, then the ones closest to being earned
     const earned = COLLECTIONS.filter(whole).length, near = (a, b) => have(b) / b.topics.length - have(a) / a.topics.length;
-    $("badge-count").textContent = earned ? earned + " of " + COLLECTIONS.length + " earned. These are the closest." : "Finish every topic in an era to earn its badge. These are the quickest to start with.";
+    $("badge-count").textContent = earned ? earned + " of " + COLLECTIONS.length + " earned. These are the closest." : "Finish every story in a set to earn its badge. These are the quickest to start with.";
     // first the three nearest to being earned (or, before anything is finished, the three quickest); the rest on request
     const left = (c) => c.topics.length - have(c), quick = (a, b) => left(a) - left(b) || near(a, b); // fewest topics still to read
     $("badge-near").replaceChildren(...COLLECTIONS.filter((c) => !whole(c)).sort(quick).slice(0, 3).map(badgeItem));
     $("badge-list").replaceChildren(...COLLECTIONS.filter((c) => c.key === "era").sort(near).map(badgeItem));
     $("collection-list").replaceChildren(...COLLECTIONS.filter((c) => c.key === "theme").sort(near).map(badgeItem));
-    $("stats").replaceChildren(...[[run, run === 1 ? "day" : "days in a row"], [facts, facts === 1 ? "fact read" : "facts read"], [TOPICS.filter((t) => done.has(t.id)).length, TOPICS.filter((t) => done.has(t.id)).length === 1 ? "topic finished" : "topics finished"], [earned, earned === 1 ? "badge" : "badges"]].map(([v, words]) => { const li = el("li"); li.append(el("b", "", String(v)), el("span", "", words)); return li; }));
+    $("stats").replaceChildren(...[[run, run === 1 ? "day" : "days in a row"], [facts, facts === 1 ? "card read" : "cards read"], [TOPICS.filter((t) => done.has(t.id)).length, TOPICS.filter((t) => done.has(t.id)).length === 1 ? "story finished" : "stories finished"], [earned, earned === 1 ? "badge" : "badges"]].map(([v, words]) => { const li = el("li"); li.append(el("b", "", String(v)), el("span", "", words)); return li; }));
     paintReminder();
     $("account-delete").hidden = !session;
-    // newest first, a few rows at a time
-    const list = [...saved].reverse().map((id) => BY_ID.get(id)).filter(Boolean), some = allSaved ? list : list.slice(0, 6);
-    $("saved-list").replaceChildren(...some.map(tile));
-    $("saved-more").hidden = some.length === list.length; $("saved-more").textContent = "Show all " + list.length.toLocaleString("en") + " saved topics";
-    $("saved-list").hidden = !list.length; $("saved-empty").hidden = list.length > 0;
-    const mine = prefs ? [...prefs.eras, ...prefs.themes] : [];
-    $("interests").textContent = mine.length ? "Your feed starts with " + listOf(mine) + "." : "You are seeing every era and every kind of story.";
+    const mine = liked().map((s) => s.name);
+    $("interests").textContent = mine.length ? "You start with " + listOf(mine) + "." : "You get a bit of everything.";
   }
 
   // ---------- account ----------
@@ -1227,7 +1305,7 @@
     }
     const theirs = (mine && mine.profile) || {}, list = (a) => (Array.isArray(a) ? a.filter((x) => typeof x === "string") : null);
     profile = profile || cleanProfile(theirs);
-    if (!prefs && list(theirs.eras) && list(theirs.themes)) { prefs = { eras: list(theirs.eras), themes: list(theirs.themes) }; store.set("prefs", prefs); built = false; if (current === "welcome" || current === "onboard") route(); } // a new phone: no need to answer the first questions again
+    if (!prefs && list(theirs.eras) && list(theirs.themes)) { prefs = { eras: list(theirs.eras), themes: list(theirs.themes), sections: list(theirs.sections) || sectionsFrom({ eras: list(theirs.eras), themes: list(theirs.themes) }) }; store.set("prefs", prefs); built = false; if (current === "welcome" || current === "onboard") route(); } // a new phone: no need to answer the first questions again
     store.set("owner", me); keepLocal();
     repaint();
     if (combine || !mine) await push();
@@ -1257,7 +1335,7 @@
     only(form); say("signin-error"); say("signin-done");
     const make = mode === "create", lost = mode === "forgot";
     $("signin-title").textContent = lost ? "Forgot your password?" : (make ? "Create an account" : "Sign in") + (reason ? " to " + reason : "");
-    $("signin-lede").textContent = lost ? "Enter your email and we will send you a link to choose a new one." : "Your saved topics, badges and reading log stay with your account, on any phone.";
+    $("signin-lede").textContent = lost ? "Enter your email and we will send you a link to choose a new one." : "Your saved stories, badges and reading log stay with your account, on any phone.";
     $("signin-pass-row").hidden = $("signin-show-row").hidden = lost;
     $("signin-pass-label").textContent = make ? "Choose a password (8 characters or more)" : "Password";
     $("signin-pass").autocomplete = make ? "new-password" : "current-password";
@@ -1390,8 +1468,8 @@
   }
   function paintPaywall(problem) {
     const n = TOPICS.length, buy = $("paywall-buy"), err = $("paywall-error");
-    $("paywall-lede").textContent = "Today\u2019s topic is free for everyone. A subscription opens the other " + (n - 1) + ", and each new one as it is added.";
-    $("paywall-all").textContent = "All " + n + " topics, every card";
+    $("paywall-lede").textContent = "Today\u2019s story is free for everyone. A subscription opens the other " + (n - 1) + ", and each new one as it is added.";
+    $("paywall-all").textContent = "All " + n + " stories, every card";
     buy.disabled = !offer || paying;
     buy.textContent = paying ? "One moment\u2026" : !offer ? "Subscribe" : offer.trial ? "Try it free for " + offer.trial : "Subscribe for " + offer.price + (offer.every ? " " + offer.every : "");
     $("paywall-terms").textContent = offer
@@ -1418,7 +1496,7 @@
     try {
       const r = restoring ? await s.restorePurchases() : await s.purchasePackage({ aPackage: offer.pack });
       setMember(r && r.customerInfo);
-      if (member) { closePaywall(); buzz(true); toast(restoring ? "Your subscription is back. Every topic is open." : "You are subscribed. Every topic is open."); }
+      if (member) { closePaywall(); buzz(true); toast(restoring ? "Your subscription is back. Every story is open." : "You are subscribed. Every story is open."); }
       else if (restoring) problem = "No subscription was found for this " + storeName() + ".";
     } catch (e) {
       if (!(e && (e.userCancelled || (e.data && e.data.userCancelled)))) problem = restoring ? "Your purchases could not be checked. Try again." : "The purchase did not go through. You have not been charged. Try again.";
@@ -1428,8 +1506,8 @@
   }
   function paintPlan() {
     $("plan-block").hidden = !subsOn;
-    $("plan-line").textContent = member ? "You are subscribed, and every topic is open. To change or cancel it, go to your " + storeName() + " settings."
-      : "Today\u2019s topic is free. A subscription opens every topic to the end.";
+    $("plan-line").textContent = member ? "You are subscribed, and every story is open. To change or cancel it, go to your " + storeName() + " settings."
+      : "Today\u2019s story is free. A subscription opens every story to the end.";
     $("plan-open").hidden = member; $("plan-restore").hidden = member; $("plan-restore").disabled = paying;
     $("delete-plan").hidden = !member;
     $("delete-plan").textContent = "Deleting your account does not cancel your subscription. Cancel that in your " + storeName() + " settings.";
@@ -1463,7 +1541,7 @@
   // ---------- keyboard ----------
   // Arrow keys work anywhere on the feed: left and right between cards, up and down between topics.
   addEventListener("keydown", (e) => {
-    if (current !== "feed" || e.defaultPrevented || e.altKey || e.ctrlKey || e.metaKey || leaveGreeting || !$("award").hidden || document.querySelector("dialog[open]")) return;
+    if (current !== "feed" || e.defaultPrevented || e.altKey || e.ctrlKey || e.metaKey || !$("award").hidden || document.querySelector("dialog[open]")) return;
     if (/^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) return;
     const f = $("feed"), behavior = reduced() ? "auto" : "smooth", sec = [...f.children][Math.round(f.scrollTop / Math.max(1, f.clientHeight))];
     if (e.key === "ArrowRight" || e.key === "ArrowLeft") { if (sec && sec.go) sec.go(e.key === "ArrowRight" ? 1 : -1); }
@@ -1474,31 +1552,37 @@
   });
 
   // ---------- views ----------
-  let current = "";
+  const VIEWS = ["welcome", "onboard", "home", "feed", "explore", "section", "saved", "you"];
+  let current = "", cameFrom = null; // cameFrom: the page a story was opened from, for the Back button
   function show(name) {
-    ["welcome", "onboard", "feed", "explore", "you"].forEach((v) => ($(v).hidden = v !== name));
+    VIEWS.forEach((v) => ($(v).hidden = v !== name));
     const setup = name === "welcome" || name === "onboard";
     $("tabs").hidden = setup;
     themeColor(name === "welcome" ? "#5A1414" : name === "feed" ? "#1B1814" : "#F3EEE6");
-    document.querySelectorAll(".tabs a").forEach((a) => (a.dataset.tab === name ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current")));
+    document.querySelectorAll(".tabs a").forEach((a) => (a.dataset.tab === (name === "section" ? "explore" : name) ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current")));
     // a quick fade when changing screens, so the change reads as a move and not a jump
     if (current && current !== name && opened && window.gsap) gsap.fromTo($(name), { autoAlpha: 0 }, { autoAlpha: 1, duration: 0.2, ease: "power1.out", clearProps: "opacity,visibility" });
     if (current !== name) $("toast").hidden = true;
     current = name;
-    tune();
+    const back = name === "feed" && cameFrom; $("leave").hidden = !back; if (back) { $("leave").href = back.hash; $("leave").lastElementChild.textContent = back.name; }
+    tune(); note("view", { name });
   }
   function route() {
-    let name = (location.hash || "#feed").slice(1); try { name = decodeURIComponent(name); } catch (e) {}
+    let name = (location.hash || "#home").slice(1); try { name = decodeURIComponent(name); } catch (e) {}
     if (name.startsWith("t-") && RENAMED[name.slice(2)]) { name = "t-" + RENAMED[name.slice(2)]; history.replaceState(null, "", "#" + name); }
-    // Someone who arrives by a shared link gets that topic at once. They can choose interests later, on their profile.
-    if (!prefs && name.startsWith("t-") && TOPICS.some((t) => "t-" + t.id === name)) { prefs = { eras: [], themes: [] }; store.set("prefs", prefs); }
+    const topic = name.startsWith("t-") && BY_ID.get(name.slice(2)), sect = name.startsWith("s-") && SECTION.get(name.slice(2)), badge = /^b-\d+$/.test(name) && COLLECTIONS[+name.slice(2)];
+    // Someone who arrives by a shared link gets that page at once. They can choose what they like later, on their profile.
+    if (!prefs && (topic || sect)) { prefs = { eras: [], themes: [], sections: [] }; store.set("prefs", prefs); }
     if (!prefs) return show("welcome");
-    if (leaveGreeting && name !== "feed") leaveGreeting(); // a link opened while the greeting is up
-    if (name.startsWith("t-") && TOPICS.some((t) => "t-" + t.id === name)) return openTopic(name.slice(2));
-    if (name.startsWith("t-")) { history.replaceState(null, "", "#feed"); show("feed"); if (!built) buildFeed(); return toast("That topic is not here any more. Here is the feed instead."); }
+    if (topic) return openTopic(topic.id);
+    if (name.startsWith("t-")) { history.replaceState(null, "", "#home"); show("home"); renderHome(); return toast("That story is not here any more. Here is the start page instead."); }
+    if (sect) { show("section"); return renderSection({ key: "s-" + sect.id, name: sect.name, desc: sect.desc, pic: sect.pic, topics: sect.topics }); }
+    if (badge) { show("section"); return renderSection({ key: name, name: badge.name, desc: "Finish all " + badge.topics.length + " of these to earn this badge.", pic: LOOKS[badge.name], topics: badge.topics }); }
     if (name === "explore") { show("explore"); renderExplore(); setTimeout(readyIndex, 400); } // ready before the first letter is typed
-    else if (name === "you" || name === "saved") { show("you"); renderYou(); }
-    else { show("feed"); if (!built) buildFeed(); }
+    else if (name === "saved") { show("saved"); renderSaved(); }
+    else if (name === "you") { show("you"); renderYou(); }
+    else if (name === "feed") { cameFrom = null; if (lane) { lane = null; built = false; } show("feed"); if (!built) buildFeed(); }
+    else { show("home"); renderHome(); }
   }
   addEventListener("hashchange", route);
   buildEmblem(document.querySelector("#welcome .emblem"));

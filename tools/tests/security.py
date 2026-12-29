@@ -17,10 +17,10 @@ with sync_playwright() as p:
         pg.evaluate("location.hash='#you'");pg.wait_for_timeout(300);vis=pg.evaluate("document.body.innerText.length")
         print("storage",bad,"errors",err[n:],"text",vis)
     pg.evaluate("localStorage.clear();localStorage.setItem('bs-prefs','{\"eras\":[],\"themes\":[]}')")
-    t=time.time();pg.goto(U);pg.wait_for_selector(".topic.on");print("start s",round(time.time()-t,2))
+    t=time.time();pg.goto("about:blank");pg.goto(U+"#feed");pg.wait_for_selector(".topic.on");print("start s",round(time.time()-t,2))
     print("nav",pg.evaluate("(()=>{const n=performance.getEntriesByType('navigation')[0];return [n.domInteractive|0,n.domContentLoadedEventEnd|0,document.querySelectorAll('*').length]})()"))
     cd=c.new_cdp_session(pg);cd.send("Emulation.setCPUThrottlingRate",{"rate":4})
-    t=time.time();pg.goto(U);pg.wait_for_selector(".topic.on");print("start 4x slower cpu s",round(time.time()-t,2))
+    t=time.time();pg.goto("about:blank");pg.goto(U+"#feed");pg.wait_for_selector(".topic.on");print("start 4x slower cpu s",round(time.time()-t,2))
     pg.evaluate("location.hash='#explore'");pg.wait_for_timeout(1500)
     for q in ["r","roman","ww2","zzzz",""]:
         print("explore",q,pg.evaluate("q=>{const s=document.getElementById('search');s.value=q;const t=performance.now();s.dispatchEvent(new Event('input'));document.body.offsetHeight;return [Math.round(performance.now()-t)+'ms',document.querySelectorAll('#explore-list li').length,document.getElementById('explore-count').textContent]}",q))

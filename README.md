@@ -8,6 +8,8 @@ The name lives in `topics.js` (`APP_NAME`), the `<title>` of `index.html` and `m
 
 - `index.html`: the page.
 - `styles.css`: the whole look. The six colours and the font at the top are the design system.
+- `sections.js`: the sections on Explore and which stories are in each, best first. Made by `node tools/build-sections.mjs`; do not edit by hand.
+- `cases.js`: the case files (timeline, people, evidence, theories, status, sources) of the 80 crime and missing-person stories. Loaded only when one is opened.
 - `topics.js`: the content. Each topic is six written cards, each tied to a Wikipedia article; add a topic by copying a block.
 - `photos.js`: each card's photograph: its file on Wikimedia Commons, size, author and licence. Chosen once and fixed, so a picture never changes under a card.
 - `tools/check.mjs`: run `node tools/check.mjs` after any change to the content. It fails on duplicates, missing quiz questions, missing or unlicensed photographs and text that is too long.
