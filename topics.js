@@ -37087,7 +37087,7 @@ window.TOPICS = [
         "Big Pier was a farmer in the north of the Netherlands. In 1515 soldiers burned his farm. He became a pirate to get revenge, and took dozens of ships.",
         "He was said to be a giant. Prisoners had to say a line in his language, about butter, bread and cheese. If they couldn't, they were the enemy. A sword over 2 meters long is said to be his.")
     ] },
-  { id: "last-caribbean-pirates", title: "The Last Pirates of the Caribbean", era: "1800s and 1900s", theme: "Gone wrong",
+  { id: "last-caribbean-pirates", title: "The Last Pirates of the Caribbean", era: "The age of pirates", theme: "Gone wrong",
     intro: "Pirates didn't end with Blackbeard. In the 1820s a new, rougher lot turned up. Most were hanged or shot, and one of them never existed.",
     cards: [
       card("Roberto Cofresí", "Puerto Rico's Robin Hood",
@@ -37109,7 +37109,7 @@ window.TOPICS = [
         "Charles Gibbs was an American pirate, hanged in New York in 1831. In prison he said that he had helped to kill about 400 people.",
         "The story sold very well. Historians aren't so sure. His real name was James Jeffers, and he made up other parts of his life. What is certain is that he helped to kill a captain for the money on board.")
     ] },
-  { id: "modern-pirates", title: "Pirates After the Age of Sail", era: "1800s and 1900s", theme: "Gone wrong",
+  { id: "modern-pirates", title: "Pirates After the Age of Sail", era: "The age of pirates", theme: "Gone wrong",
     intro: "Pirates are not just history. They were hanged where the Statue of Liberty stands now, and a captain was held for ransom in 2009.",
     cards: [
       card("Albert W. Hicks", "Hanged on Liberty Island",
