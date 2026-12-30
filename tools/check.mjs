@@ -3,6 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { createHash } from "node:crypto";
 import { fileURLToPath } from "node:url";
+import { american, SKIP } from "./us-spelling.mjs";
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), ".."), w = {}, bad = [], soft = process.argv.includes("--allow-missing-photos");
 for (const f of ["topics.js", "quiz.js", "photos.js", "related.js", "cases.js"]) new Function("window", fs.readFileSync(path.join(root, f), "utf8"))(w);
 const T = w.TOPICS, Q = w.QUIZ, P = w.PHOTO_DATA, ids = new Set(), titles = new Set(), arts = new Set(), heads = new Map(), eras = new Set(w.ERA_GROUPS.flatMap((g) => g.eras)), missing = [];
@@ -35,6 +36,8 @@ T.filter((t) => t.status).forEach((t) => { const c = w.CASES[t.id]; if (!c || ["
 Object.keys(w.CASES).forEach((k) => ids.has(k) || bad.push("case file for a topic that does not exist: " + k));
 Object.keys(Q).forEach((k) => ids.has(k) || bad.push("question for a topic that does not exist: " + k));
 T.forEach((t) => { const near = (w.RELATED || {})[t.id]; if (!near || near.length !== 3 || near.some((x) => !ids.has(x) || x === t.id)) bad.push(t.id + ": related topics missing or broken, run tools/build-related.mjs"); });
+// American spelling everywhere, except names and quotations (the list is in tools/us-spelling.mjs)
+T.forEach((t) => { if (!SKIP.has(t.id)) for (const x of [t.title, t.intro, t.warn, ...t.cards.flatMap((c) => [c.title, c.top, c.bottom, c.cap]), ...(Q[t.id] || [])]) if (x && american(x) !== x) bad.push(t.id + ": British spelling: " + x.slice(0, 90)); });
 if (missing.length && !soft) bad.push(...missing.map((m) => "no saved photo, " + m));
 console.log(T.length + " topics, " + T.reduce((n, t) => n + t.cards.length, 0) + " cards, " + Object.keys(Q).length + " questions, " + missing.length + " cards without a saved photo");
 if (bad.length) { console.log(bad.slice(0, 80).join("\n")); process.exit(1); }
