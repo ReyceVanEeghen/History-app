@@ -18,7 +18,7 @@ h1 { font-size: clamp(2.375rem, 7vw, 3.75rem); line-height: 1; font-weight: 600;
 .open { display: inline-flex; align-items: center; min-height: 52px; margin-top: 24px; padding: 0 24px; border-radius: 999px; background: #5A1414; color: #F3EEE6; text-decoration: none; font-weight: 600; }
 section { margin-top: 52px; }
 figure { margin: 0 0 22px; }
-figure img { display: block; width: 100%; height: auto; max-height: 78vh; object-fit: contain; object-position: 0 50%; background: #1B1814; }
+figure img { display: block; width: auto; max-width: 100%; height: auto; max-height: 78vh; border-radius: 6px; }
 figcaption, .src { font-size: 0.9375rem; color: #655C52; margin-top: 8px; overflow-wrap: anywhere; }
 figcaption a, .src a { color: inherit; }
 h2 { font-size: 1.875rem; line-height: 1.1; font-weight: 600; letter-spacing: -0.015em; margin-bottom: 12px; text-wrap: balance; }
