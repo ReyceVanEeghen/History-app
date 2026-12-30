@@ -238,7 +238,7 @@ window.QUIZ = {
   "nuremberg-aftermath": ["Who was the last prisoner held in Spandau Prison?", "Rudolf Hess", "Albert Speer", "Hermann Göring"],
   "spanish-civil-war": ["Where was George Orwell shot in Spain?", "In the throat", "In the leg", "In the hand"],
   "war-in-asia": ["What did the fighting at Kohima rage around?", "A tennis court", "A cricket pitch", "A railway station"],
-  "cuba-revolution": ["What did the first Moscow–Washington hotline use?", "Teletype machines", "Red telephones", "Radio sets"],
+  "cuba-revolution": ["What did the first Moscow-Washington hotline use?", "Teletype machines", "Red telephones", "Radio sets"],
   "nuclear-accidents": ["How many hydrogen bombs fell at Palomares in 1966?", "Four", "One", "Twelve"],
   "mao-china": ["Which bird did China's Four Pests campaign target?", "The sparrow", "The crow", "The pigeon"],
   "soviet-bloc-falls": ["How long was the Baltic Way human chain of 1989?", "About 675 km", "About 75 km", "About 2,000 km"],
