@@ -34,3 +34,7 @@ main > .jump { margin-top: 24px; display: flex; flex-wrap: wrap; gap: 4px 18px; 
 .jump a { min-height: 40px; display: inline-flex; align-items: center; }
 footer { border-top: 1px solid #D9D0C3; padding: 28px max(22px, calc((100% - 720px) / 2)) 48px; font-size: 1rem; color: #655C52; }
 footer a { margin-right: 20px; display: inline-flex; align-items: center; min-height: 44px; }
+.app h1 { max-width: 15ch; }
+.soon { display: inline-flex; align-items: center; min-height: 52px; margin: 24px 10px 0 0; padding: 0 24px; border-radius: 999px; border: 1.5px solid #5A1414; color: #5A1414; font-weight: 600; }
+.shots { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(210px, 1fr); gap: 18px; margin-top: 44px; overflow-x: auto; padding-bottom: 6px; scroll-snap-type: x proximity; }
+.shots img { width: 100%; height: auto; border-radius: 26px; border: 1px solid #D9D0C3; scroll-snap-align: start; }

@@ -29,6 +29,10 @@ for (const [n, ok] of [[-1, 1], [0, 1], [1, 1], [-3, 0], [3, 0], [40, 0]]) { r =
 for (const bad of ["", "x", "2026-02-31", "2026-13-01", "../words"]) { r = await get("/api/stories?day=" + encodeURIComponent(bad)); t("bad day '" + bad + "'", r.s === 400, r.s); }
 const lib = {}; new Function("window", fs.readFileSync(www + "/lib.js", "utf8"))(lib); t("the app's own files hold no paid text", lib.TOPICS.every((x) => x.cards.slice(1).every((c) => !("top" in c) && !("bottom" in c))) && !fs.existsSync(www + "/words.json") && !fs.existsSync(www + "/cases.js") && !fs.existsSync(www + "/topics.js"));
 fs.writeFileSync("/tmp/gate_day.txt", storyOf(Math.round((Date.UTC(...((d) => [d.getFullYear(), d.getMonth(), d.getDate()])(new Date())) - Date.UTC(2026, 0, 1)) / 864e5)));
+// The website on the day the subscription goes on sale (tools/close-library.mjs): a sampler, with the paid files gone.
+const closed = http.createServer((q, s) => { const u = new URL(q.url, "http://x"), n = u.pathname; if (n === "/api/stories") return api(q, s);
+  const f = path.join(R, n === "/" ? "index.html" : decodeURIComponent(n)); if (/^\/(topics\.js|words\.json|cases\.js)$/.test(n) || !f.startsWith(R) || !fs.existsSync(f)) { s.statusCode = 404; return s.end(); }
+  s.setHeader("Content-Type", TYPES[path.extname(f)] || "text/plain"); let b = fs.readFileSync(f); if (n === "/config.js") b = Buffer.from(b.toString().replace(/^  samples: false/m, "  samples: true")); s.end(b); }).listen(8771);
 const { spawn } = await import("node:child_process"); const py = spawn("python3", [R + "tools/tests/gate.py"], { stdio: ["ignore", "pipe", "inherit"] }); let out = ""; py.stdout.on("data", (x) => (out += x));
 await new Promise((ok) => py.on("close", ok)); process.stdout.write(out); pass += (out.match(/^PASS/gm) || []).length; fail += (out.match(/^FAIL/gm) || []).length;
-console.log(pass + " of " + (pass + fail) + " pass"); server.close(); process.exit(fail ? 1 : 0);
+console.log(pass + " of " + (pass + fail) + " pass"); server.close(); closed.close(); process.exit(fail ? 1 : 0);

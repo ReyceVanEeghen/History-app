@@ -13,7 +13,7 @@
 <main class="doc">
   <p><a href="./#you">Back to History Lane</a></p>
   <h1>Privacy</h1>
-  <p class="updated">Last updated 24 December 2026</p>
+  <p class="updated">Last updated 29 December 2026</p>
 
   <p>History Lane is a history feed. It is built to work without knowing who you are. This page says what is kept, where, and what leaves your phone.</p>
   <p data-if="no-accounts" hidden>This version has no accounts. We do not collect your name, email address or any other personal information through the app.</p>
@@ -26,9 +26,11 @@
     <li>the stories you saved and finished, which badges that earns, and how far you have read in each story;</li>
     <li>the days you opened the app, for the streak;</li>
     <li>your reminder time and sound setting, if you set them, and which story was today’s;</li>
-    <li>a copy of photographs and articles you have already opened, so they load faster and work without a connection.</li>
+    <li>a copy of photographs and articles you have already opened, so they load faster and work without a connection;</li>
+    <li>if something in the app breaks, a short note of the last few errors, so that you can choose to add it to a report on the Help page.</li>
   </ul>
-  <p>Deleting the app, or clearing the site's data in your browser, removes all of it. So does “Erase everything and start again” on your profile.</p>
+  <p data-if="subs" hidden>In the iPhone app a second copy of the same things is kept in the app’s own settings on your phone, in case the phone clears the first. If you subscribe, the text of the stories is kept there too, so you can read without a connection.</p>
+  <p>Deleting the app, or clearing the site's data in your browser, removes all of it. So does “Erase everything and start again” on your profile. “Save a copy” on your profile gives you a file of what is kept.</p>
 
   <section data-if="accounts" hidden>
     <h2>If you sign in</h2>
@@ -39,7 +41,7 @@
   <section data-if="subs" hidden>
     <h2>If you subscribe</h2>
     <p>Payment is handled by Apple. We never see your card or bank details, your name or your Apple account's email address.</p>
-    <p>To know whether your subscription is active, the app uses RevenueCat, a subscription service. RevenueCat receives a random identifier made for this app and a record of your purchases from Apple, such as which plan, when it started and when it renews. It is not linked to your name or email, and we use it only to open the stories you have paid for.</p>
+    <p>To know whether your subscription is active, the app uses RevenueCat, a subscription service. RevenueCat receives a random identifier made for this app and a record of your purchases from Apple, such as which plan, when it started and when it renews. It is not linked to your name or email, and we use it only to open the stories you have paid for. When the app fetches those stories from our server it sends the same identifier, and the server asks RevenueCat whether it has a subscription. Our server does not store it.</p>
   </section>
 
   <h2>If you write to us</h2>
@@ -57,7 +59,7 @@
   <p>To show you the app, your device makes requests to the services below. As with any request on the internet, each one sees your IP address and basic details of your device. We do not send them anything else about you.</p>
   <ul>
     <li>Wikimedia (Wikipedia and Wikimedia Commons), which serves the photographs, and the full article or licence page when you open one.</li>
-    <li>Vercel, which hosts the website version of the app and these pages.</li>
+    <li>Vercel, which hosts the website version of the app, these pages and the text of the stories.</li>
     <li data-if="accounts" hidden>Supabase, only if you sign in.</li>
     <li data-if="subs" hidden>Apple and RevenueCat, for the subscription.</li>
   </ul>

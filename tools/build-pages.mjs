@@ -69,9 +69,27 @@ fs.writeFileSync(new URL("topics.html", R), head("All stories | History Lane", d
 ${groups.map(([x, l]) => `<section id="${x.id}"><h2>${esc(x.name)}</h2><p>${esc(x.desc)}</p><ul>${l.map((t) => `<li><a href="/t/${t.id}.html">${esc(t.title)}</a></li>`).join("")}</ul></section>`).join("\n")}
 </main>
 ` + foot);
+// The page about the iPhone app. Until downloadUrl is set in config.js it says the app is coming and links to the website;
+// once it holds the App Store address the button goes there. Apple's own badge artwork can replace the button then.
+const store = String(w.HL_CONFIG.downloadUrl || ""), count = T.length.toLocaleString("en"), cases = T.filter((t) => t.status).length;
+const shots = [["home", "Home, with today\u2019s story at the top"], ["card", "One card of a story: a photograph, a headline and a few lines"], ["explore", "Explore, with the sections"]].filter(([f]) => fs.existsSync(new URL("assets/app/" + f + ".jpg", R)));
+const about = `${count} true stories from history, each told in six short cards with real photographs. One is free every day.`;
+fs.writeFileSync(new URL("app.html", R), head("History Lane for iPhone", about, SITE + "app.html", `<meta property="og:type" content="website">
+<meta property="og:image" content="${SITE}assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+`) + `<main class="app">
+<h1>True stories from history, six short cards at a time.</h1>
+<p class="intro">${esc(about)}</p>
+<p>${store ? `<a class="open" href="${esc(store)}">Get it on the App Store</a>` : `<span class="soon">Coming to the App Store</span> <a class="open" href="/">Read it on the web now</a>`}</p>
+${shots.length ? `<div class="shots">${shots.map(([f, alt], i) => `<img src="/assets/app/${f}.jpg" width="660" height="1434" alt="${esc(alt)}"${i ? ' loading="lazy"' : ' fetchpriority="high"'} decoding="async">`).join("")}</div>
+` : ""}<section><h2>How it works</h2><p>Scroll down for a new story. Swipe sideways to read it. The last card asks one question, and a right answer counts towards a badge.</p></section>
+<section><h2>What is in it</h2><p>${w.SECTIONS.length} sections, from Ancient Rome to Codes and Spies, and ${cases} case files on real crimes and missing people, with timelines, evidence and sources. No adverts and no account.</p></section>
+<section><h2>What it costs</h2><p>Today\u2019s story is free for everyone, every day. In the iPhone app a subscription opens all the others. The price is shown before you buy, and you can cancel at any time in your Apple account settings.</p></section>
+</main>
+` + foot.replace(/(support|privacy|terms)\.html/g, "$1.html?for=iphone"));
 fs.writeFileSync(new URL("sitemap.xml", R), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${["", "topics.html", ...T.map((t) => "t/" + t.id + ".html"), "support.html", "privacy.html", "terms.html"].map((u) => `<url><loc>${SITE}${u}</loc></url>`).join("\n")}
+${["", "app.html", "topics.html", ...T.map((t) => "t/" + t.id + ".html"), "support.html", "privacy.html", "terms.html"].map((u) => `<url><loc>${SITE}${u}</loc></url>`).join("\n")}
 </urlset>
 `);
 fs.writeFileSync(new URL("robots.txt", R), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}sitemap.xml\n`);

@@ -237,6 +237,7 @@
     <div class="block" id="data-block">
       <h2>Kept on this phone</h2>
       <p class="interests">Your profile, saved stories, badges and reading log are stored here and nowhere else. If you delete the app they go with it.</p>
+      <button class="btn quiet" id="keep-copy" type="button">Save a copy</button>
       <button class="btn quiet" id="erase" type="button">Erase everything and start again</button>
     </div>
     <div class="block">
@@ -254,15 +255,15 @@
       <p class="sheet-lede" id="paywall-lede"></p>
       <ul class="pay-list">
         <li id="paywall-all"></li>
-        <li>Every badge within reach</li>
+        <li>80 case files, with timelines and sources</li>
         <li>No adverts</li>
       </ul>
+      <p class="pay-price" id="paywall-price"></p>
       <p class="sheet-error" id="paywall-error" role="alert" hidden></p>
       <button class="btn" id="paywall-buy" type="button">Subscribe</button>
       <p class="sheet-note" id="paywall-terms"></p>
-      <button class="btn quiet" id="paywall-restore" type="button">Restore purchases</button>
-      <p class="legal"><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a></p>
       <button class="btn quiet" id="paywall-close" type="button">Not now</button>
+      <p class="legal"><button class="btn quiet" id="paywall-restore" type="button">Restore purchases</button><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a></p>
     </div>
   </dialog>
   <dialog id="signin" class="sheet" aria-labelledby="signin-title">

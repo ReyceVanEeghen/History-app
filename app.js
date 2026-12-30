@@ -887,6 +887,16 @@
     $("data-block").hidden = !!session;
   }
   $("me-edit").onclick = editProfile;
+  // A copy of what is kept here, in plain words, for the person whose it is.
+  $("keep-copy").onclick = async () => {
+    const day = (at) => new Date(at).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" }), name = (id) => (BY_ID.get(id) || { title: id }).title, me = store.get("profile", null);
+    const text = [APP + ": a copy of what this app keeps on this device", day(Date.now()), "",
+      "Name: " + (me && me.name || "none"), "Sections chosen: " + (liked().map((s) => s.name).join(", ") || "none"), "Days opened: " + (store.get("days", []).join(", ") || "none"), "",
+      "Saved stories", ...ids("saved").map((id) => "- " + name(id)), "", "Finished stories", ...ids("done").map((id) => "- " + name(id)), "",
+      "Reading log", ...Object.entries(log("seen")).sort((a, b) => b[1].at - a[1].at).map(([id, e]) => "- " + name(id) + ", " + (e.at ? day(e.at) : "no date"))].join("\n");
+    const sheet = phone("Share"); if (sheet) { try { await sheet.share({ title: APP, text }); } catch (e) {} return; }
+    const a = el("a"); a.href = URL.createObjectURL(new Blob([text], { type: "text/plain" })); a.download = "history-lane-my-copy.txt"; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+  };
   // Erasing: asks first, then clears everything this app has kept here and starts from the beginning.
   $("erase").onclick = () => openMine(eraseForm);
   $("erase-cancel").onclick = closeMine;
@@ -895,6 +905,7 @@
     const plugin = notifier(); if (plugin) await plugin.cancel({ notifications: [{ id: 1 }] }).catch(() => {});
     try { Object.keys(localStorage).filter((k) => k.startsWith("bs-")).forEach((k) => localStorage.removeItem(k)); } catch (err) {}
     try { if (window.caches) await Promise.all((await caches.keys()).filter((k) => !k.startsWith("hl-shell")).map((k) => caches.delete(k))); } catch (err) {}
+    await Promise.race([cupboard("clear"), new Promise((r) => setTimeout(r, 1500))]).catch(() => {});
     clearTimeout(backing); try { const P = phone("Preferences"); if (P) await P.remove({ key: "history-lane" }); sessionStorage.setItem("restored", "1"); } catch (err) {}
     history.replaceState(null, "", location.pathname); location.reload();
   });
@@ -1487,10 +1498,12 @@
   }
   function paintPaywall(problem) {
     const n = TOPICS.length, buy = $("paywall-buy"), err = $("paywall-error");
-    $("paywall-lede").textContent = "Today\u2019s story is free for everyone. A subscription opens the other " + (n - 1) + ", and each new one as it is added.";
-    $("paywall-all").textContent = "All " + n + " stories, every card";
+    $("paywall-lede").textContent = "Today\u2019s story is free for everyone. A subscription opens the other " + (n - 1).toLocaleString("en") + ", and each new one as it is added.";
+    $("paywall-all").textContent = "All " + n.toLocaleString("en") + " stories, every card";
     buy.disabled = !offer || paying;
     buy.textContent = paying ? "One moment\u2026" : !offer ? "Subscribe" : offer.trial ? "Try it free for " + offer.trial : "Subscribe for " + offer.price + (offer.every ? " " + offer.every : "");
+    // Apple wants the amount charged to be the plainest thing on the sheet, plainer than the free trial.
+    $("paywall-price").replaceChildren(...(offer ? [el("strong", "", offer.price + (offer.every ? " " + offer.every : "")), el("span", "", offer.trial ? "after " + offer.trial + " free" : APP + " subscription")] : [])); $("paywall-price").hidden = !offer;
     $("paywall-terms").textContent = offer
       ? (offer.trial ? "Free for " + offer.trial + ", then " : "") + offer.price + (offer.every ? " " + offer.every : "") + ". It renews until you cancel, and you can cancel at any time in your " + storeName() + " settings."
       : "";
