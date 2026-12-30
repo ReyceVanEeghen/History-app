@@ -1473,7 +1473,6 @@
     paintPlan();
   }
   const SPAN = { D: "day", W: "week", M: "month", Y: "year", DAY: "day", WEEK: "week", MONTH: "month", YEAR: "year" };
-  const span = (n, unit) => (n === 1 ? "" : n + " ") + unit + (n === 1 ? "" : "s");
   async function loadOffer() {
     const s = shop(); if (!s || offer) return;
     try {
@@ -1481,7 +1480,7 @@
       if (!pack || !pack.product) return;
       const p = pack.product, m = /^P(\d+)([DWMY])$/.exec(p.subscriptionPeriod || ""), intro = p.introPrice;
       offer = { pack, price: p.priceString, every: m ? (m[1] === "1" ? "a " + SPAN[m[2]] : "every " + m[1] + " " + SPAN[m[2]] + "s") : "",
-        trial: intro && intro.price === 0 && SPAN[intro.periodUnit] ? span(intro.periodNumberOfUnits, SPAN[intro.periodUnit]) : "" };
+        trial: intro && intro.price === 0 && SPAN[intro.periodUnit] ? (SPAN[intro.periodUnit] === "week" ? intro.periodNumberOfUnits * 7 + " days" : intro.periodNumberOfUnits + " " + SPAN[intro.periodUnit] + (intro.periodNumberOfUnits === 1 ? "" : "s")) : "" };
       // Only offer the free trial to somebody the store would give it to: it is once per person.
       if (offer.trial && s.checkTrialOrIntroductoryPriceEligibility) try { const e = (await s.checkTrialOrIntroductoryPriceEligibility({ productIdentifiers: [p.identifier] }))[p.identifier]; if (e && (e.status === 1 || e.status === 3)) offer.trial = ""; } catch (e) {}
     } catch (e) {}

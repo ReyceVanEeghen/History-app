@@ -17,10 +17,12 @@ jobs:
       - name: Tools
         run: |
           mkdir -p out && xcodebuild -version | tee out/xcode.txt && xcrun simctl list devices available | grep iPhone | tee out/devices.txt
-          gem list -i xcodeproj || sudo gem install xcodeproj --no-document
+          ruby -v; gem install xcodeproj --no-document --user-install || sudo gem install xcodeproj --no-document || true
       - name: Put the app together
         working-directory: native
-        run: npm ci && node scripts/copy.mjs && npx cap sync ios && ruby scripts/project.rb
+        run: |
+          set -o pipefail
+          { npm ci && node scripts/copy.mjs && npx cap sync ios && (ruby scripts/project.rb || $(brew --prefix)/opt/ruby/bin/ruby scripts/project.rb || { G=$(ls -d /opt/homebrew/Cellar/cocoapods/*/libexec | tail -1); GEM_HOME=$G GEM_PATH=$G $(brew --prefix)/opt/ruby/bin/ruby scripts/project.rb; }) ; } 2>&1 | tee $GITHUB_WORKSPACE/out/setup.log
       - name: Release build for real phones, unsigned
         working-directory: native/ios/App
         run: |
@@ -29,7 +31,6 @@ jobs:
           tail -3 $GITHUB_WORKSPACE/out/archive.log
           A=$(ls -d $RUNNER_TEMP/HistoryLane.xcarchive/Products/Applications/*.app); du -sh "$A" | cut -f1 > $GITHUB_WORKSPACE/out/app-size.txt; ls "$A" "$A/PlugIns" > $GITHUB_WORKSPACE/out/app-contents.txt; plutil -p "$A/Info.plist" > $GITHUB_WORKSPACE/out/app-info.txt
       - name: Run it on simulators
-        if: always()
         working-directory: native/ios/App
         run: |
           for want in "iPhone 17 Pro Max|69" "iPhone 17|63" "iPhone 17e|61"; do
