@@ -18934,9 +18934,9 @@ window.TOPICS = [
       card("Max Fleischer", "His brother in a clown suit made it work",
         "Max Fleischer invented a machine to trace real film, one picture at a time, so cartoons moved like people. His brother Dave danced in a clown suit for it.",
         "The clown became a cartoon star, Koko. Max's studio went on to make Betty Boop, Popeye and the bouncing ball for sing-alongs."),
-      card("Felix the Cat", "A black cat was a star before the mouse",
+      shot("Felix the Cat", "A black cat was a star before the mouse",
         "Felix the Cat, a black cartoon cat, was the biggest cartoon star of the 1920s, when films had no sound. He walked, thought and got into trouble without saying a word.",
-        "The pilot Ruth Elder took a Felix doll when she tried to fly to Paris. When sound arrived, he was slow to change and faded."),
+        "The pilot Ruth Elder took a Felix doll when she tried to fly to Paris. When sound arrived, he was slow to change and faded.", "A real black cat"),
       shot("Oswald the Lucky Rabbit", "Disney lost his rabbit and got him back",
         "Walt Disney's first hit was a cartoon, Oswald the Lucky Rabbit. But the Universal film company owned the rights. In 1928 Disney lost him, so he needed a new hero.",
         "That was a mouse. In 2006 Disney's company finally got Oswald back. In return it let a sports announcer move to a rival TV channel.", "A real rabbit"),
@@ -27174,9 +27174,9 @@ window.TOPICS = [
       card("Somerton Man", "It is ended, said the paper in his pocket",
         "On 1 December 1948 a man in a smart suit was found dead on a beach in Adelaide, Australia. The labels had been cut from his clothes. A hidden pocket held a scrap reading Tamám shud: it is ended.",
         "In 2022 a scientist used hairs stuck in a plaster copy of his face. He said the man was Carl Webb, an engineer who liked poems. The police have not said they agree."),
-      card("Max Headroom signal hijacking", "A masked man broke into TV",
+      shot("Max Headroom signal hijacking", "A masked man broke into TV",
         "In November 1987 Chicago TV screens went black during the sports news. Someone had broken into the signal. A man appeared, rocking around in a rubber mask of Max Headroom, a TV character.",
-        "Two hours later he was back, cutting into the show Doctor Who. He hummed, held up a can and got spanked with a fly swatter. Police hunted him for years but never found him.")
+        "Two hours later he was back, cutting into the show Doctor Who. He hummed, held up a can and got spanked with a fly swatter. Police hunted him for years but never found him.", "Chicago in the late 1980s")
     ] },
 
   { id: "dark-mysteries", title: "Mysteries That Still Trouble Us", era: "1800s and 1900s", theme: "Mysteries",
