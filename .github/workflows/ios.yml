@@ -13,7 +13,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
-        with: { node-version: 22 }
+        with: { node-version: 24 }
       - name: Tools
         run: |
           mkdir -p out && xcodebuild -version | tee out/xcode.txt && xcrun simctl list devices available | grep iPhone | tee out/devices.txt

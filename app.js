@@ -1468,7 +1468,7 @@
   }
   function setMember(info) {
     const now = !!(info && info.entitlements && info.entitlements.active && info.entitlements.active[PLAN]);
-    if (now !== member) { member = now; store.set("member", now); asked = null; if (!now) shelf("clear"); relock(); }
+    if (now !== member) { member = now; store.set("member", now); asked = null; if (!now) cupboard("clear"); relock(); }
     if (now) getWords().catch(() => {});
     paintPlan();
   }
@@ -1543,7 +1543,7 @@
   // comes after: from words.json on the open website, and from the server when there is a subscription. The server gives
   // everybody today's story, and the rest only to a subscriber (api/stories.mjs). What it gave is kept on the phone.
   let asked = null, version = "";
-  function shelf(what, value) { // one small store in IndexedDB, because the library is too big for localStorage
+  function cupboard(what, value) { // one small store in IndexedDB, because the library is too big for localStorage
     return new Promise((ok) => { try {
       const o = indexedDB.open("history-lane", 1); o.onupgradeneeded = () => o.result.createObjectStore("words"); o.onerror = () => ok(null);
       o.onsuccess = () => { const t = o.result.transaction("words", "readwrite"), b = t.objectStore("words"), q = what === "get" ? b.get("all") : what === "put" ? b.put(value, "all") : b.clear(); q.onsuccess = () => ok(q.result || null); q.onerror = () => ok(null); t.oncomplete = () => o.result.close(); };
@@ -1564,9 +1564,9 @@
     asked = (async () => {
       if (payPreview || !gated) { if (!TOPICS.every(ready)) takeWords(await fetchJson("words.json")); return; }
       if (member) {
-        if (!version) takeWords(await shelf("get"));
+        if (!version) takeWords(await cupboard("get"));
         const s = shop(), id = s && (await s.getAppUserID()).appUserID;
-        try { const d = await fetchJson(url + (version ? "?v=" + version : ""), { headers: { Authorization: "Bearer " + id } }); if (!d.same) { takeWords(d); shelf("put", d); } }
+        try { const d = await fetchJson(url + (version ? "?v=" + version : ""), { headers: { Authorization: "Bearer " + id } }); if (!d.same) { takeWords(d); cupboard("put", d); } }
         catch (e) { if (!version) throw e; } // no connection: the copy on the phone will do
       } else if (!ready(daily)) {
         const was = store.get("dayWords", null);
