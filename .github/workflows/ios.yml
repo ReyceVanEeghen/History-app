@@ -1,0 +1,52 @@
+name: iPhone app
+# Builds the app on one of GitHub's Macs (free for this public repo), runs it on simulators and keeps the screenshots.
+# Runs only for the ios-proof branch or by hand, never for the website.
+on:
+  push: { branches: [ios-proof] }
+  workflow_dispatch:
+permissions: { contents: write }
+concurrency: { group: ios, cancel-in-progress: true }
+jobs:
+  build:
+    runs-on: macos-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Tools
+        run: |
+          mkdir -p out && xcodebuild -version | tee out/xcode.txt && xcrun simctl list devices available | grep iPhone | tee out/devices.txt
+          gem list -i xcodeproj || sudo gem install xcodeproj --no-document
+      - name: Put the app together
+        working-directory: native
+        run: npm ci && node scripts/copy.mjs && npx cap sync ios && ruby scripts/project.rb
+      - name: Release build for real phones, unsigned
+        working-directory: native/ios/App
+        run: |
+          set -o pipefail
+          xcodebuild -project App.xcodeproj -scheme App -configuration Release -destination 'generic/platform=iOS' -archivePath $RUNNER_TEMP/HistoryLane.xcarchive CODE_SIGNING_ALLOWED=NO archive > $GITHUB_WORKSPACE/out/archive.log 2>&1 || { grep -E "error:|warning: .*deprecated|BUILD|ARCHIVE" $GITHUB_WORKSPACE/out/archive.log | sort -u | tail -40; exit 1; }
+          tail -3 $GITHUB_WORKSPACE/out/archive.log
+          A=$(ls -d $RUNNER_TEMP/HistoryLane.xcarchive/Products/Applications/*.app); du -sh "$A" | cut -f1 > $GITHUB_WORKSPACE/out/app-size.txt; ls "$A" "$A/PlugIns" > $GITHUB_WORKSPACE/out/app-contents.txt; plutil -p "$A/Info.plist" > $GITHUB_WORKSPACE/out/app-info.txt
+      - name: Run it on simulators
+        if: always()
+        working-directory: native/ios/App
+        run: |
+          for want in "iPhone 17 Pro Max|69" "iPhone 17|63" "iPhone 17e|61"; do
+            name="${want%%|*}"; tag="${want##*|}"
+            xcrun simctl list devices available | grep -q "    $name (" || { echo "no $name"; continue; }
+            id=$(xcrun simctl list devices available | grep "    $name (" | head -1 | sed -E 's/.*\(([0-9A-F-]{36})\).*/\1/')
+            xcrun simctl boot "$id" || true; xcrun simctl bootstatus "$id" -b > /dev/null
+            xcrun simctl status_bar "$id" override --time 9:41 --batteryState charged --batteryLevel 100 --cellularBars 4 --wifiBars 3 || true
+            xcodebuild -project App.xcodeproj -scheme App -configuration Debug -destination "id=$id" -resultBundlePath $RUNNER_TEMP/r$tag.xcresult -derivedDataPath $RUNNER_TEMP/dd test > $GITHUB_WORKSPACE/out/test-$tag.log 2>&1 || true
+            grep -E "Test Case|error:|not found|TEST (SUCC|FAIL)|BUILD FAIL" $GITHUB_WORKSPACE/out/test-$tag.log | sort -u | tail -30 | tee $GITHUB_WORKSPACE/out/test-$tag.txt
+            mkdir -p $GITHUB_WORKSPACE/out/shots-$tag && xcrun xcresulttool export attachments --path $RUNNER_TEMP/r$tag.xcresult --output-path $GITHUB_WORKSPACE/out/shots-$tag || true
+            xcrun simctl shutdown "$id" || true
+          done
+      - name: Keep the results on their own branch
+        if: always()
+        run: |
+          cp -R native/ios/App/App.xcodeproj out/ ; cp native/package-lock.json out/ || true
+          for f in out/*.log; do tail -c 60000 "$f" > "$f.t" && mv "$f.t" "$f"; done
+          cd out && echo '{"git":{"deploymentEnabled":false}}' > vercel.json && git init -q -b ios-proof-results && git add -A && git -c user.name=github-actions -c user.email=actions@users.noreply.github.com commit -qm "Results for ${GITHUB_SHA::7}"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" ios-proof-results

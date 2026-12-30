@@ -25,5 +25,10 @@ window.HL_CONFIG = {
   // sheet in a browser with a sample price, to check the design; keep it false on the live site.
   revenueCatKey: "",
   entitlement: "member",
-  paywallPreview: false
+  paywallPreview: false,
+  // storyApi: where subscribers' stories come from (api/stories.mjs). Only used when there is a subscription.
+  // samples: true turns the website into a sampler: today's story whole, and the first card of the others with a way to
+  // the app. Turn it on, with tools/close-library.mjs, on the day the subscription goes on sale.
+  storyApi: "api/stories",
+  samples: false
 };

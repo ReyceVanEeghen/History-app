@@ -29,6 +29,7 @@
     const lines = [text, "", "About: " + kind];
     if (place) lines.push("Topic or card: " + place + (id ? " (" + id + ")" : ""));
     lines.push("Sent from: History Lane " + (native ? "iPhone app" : "website"));
+    if (/not working/i.test(kind)) { let l = []; try { l = JSON.parse(localStorage.getItem("bs-errors") || "[]"); } catch (e) {} if (l.length) lines.push("", "Notes for us (delete them if you like):", ...l); }
     return { subject: "History Lane: " + kind, body: lines.join("\n"), text };
   }
 

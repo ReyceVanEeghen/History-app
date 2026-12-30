@@ -15,10 +15,22 @@
   // ---------- saved choices (kept in this browser only) ----------
   // Things worth counting one day are announced here and go nowhere: no analytics service is connected.
   const note = (what, detail) => { try { dispatchEvent(new CustomEvent("historylane", { detail: Object.assign({ what }, detail) })); } catch (e) {} };
+  const WAIT = "One moment\u2026", OFFLINE = "This card needs a connection the first time. It fills in by itself when you are back online.";
   const store = {
     get(key, fallback) { try { const v = JSON.parse(localStorage.getItem("bs-" + key)); return v == null ? fallback : v; } catch (e) { return fallback; } },
-    set(key, value) { try { localStorage.setItem("bs-" + key, JSON.stringify(value)); } catch (e) {} }
+    set(key, value) { try { localStorage.setItem("bs-" + key, JSON.stringify(value)); } catch (e) {} backUp(); }
   };
+  // iPhones may clear a web view's storage when space runs low. Inside the phone app a second copy goes into the
+  // phone's own settings store (plugins.js puts it back before this file runs, if the first copy is gone).
+  let backing = 0;
+  function backUp() {
+    const P = window.Capacitor && Capacitor.isNativePlatform && Capacitor.isNativePlatform() && Capacitor.Plugins && Capacitor.Plugins.Preferences; if (!P) return;
+    clearTimeout(backing); backing = setTimeout(() => { const all = {}; for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k.startsWith("bs-") && !/^bs-(dayWords|known|auth|session)/.test(k)) all[k] = localStorage.getItem(k); } P.set({ key: "history-lane", value: JSON.stringify(all) }).catch(() => {}); }, 800);
+  }
+  // Something broke: keep a short note of it on the phone, so the Help page can add it to a report. It is sent only if the person sends it.
+  const trouble = (what) => { try { const l = JSON.parse(localStorage.getItem("bs-errors") || "[]"); l.push(new Date().toISOString().slice(0, 16) + " " + String(what).slice(0, 200)); localStorage.setItem("bs-errors", JSON.stringify(l.slice(-5))); } catch (e) {} };
+  addEventListener("error", (e) => { if (e.message) trouble(e.message + " at " + String(e.filename || "").split("/").pop() + ":" + e.lineno); });
+  addEventListener("unhandledrejection", (e) => trouble("promise: " + (e.reason && e.reason.message || e.reason)));
   // What is kept can be old, cut short or changed by hand, so each piece is checked before it is trusted.
   const ids = (key) => { const v = store.get(key, []); return Array.isArray(v) ? v.filter((x) => typeof x === "string") : []; };
   const log = (key) => { const v = store.get(key, {}), out = {}; if (v && typeof v === "object" && !Array.isArray(v)) Object.entries(v).forEach(([id, e]) => { if (e && Number.isFinite(e.n)) out[id] = { n: e.n, at: Number(e.at) || 0 }; }); return out; };
@@ -386,8 +398,9 @@
       const s = slide(), title = wikiOf(card); s.root.dataset.card = title; s.root.card = card; s.root.topic = t;
       if (typeof card === "string") s.text.append(el("h3", "", title.replace(/ \(.*\)$/, "")));
       else { // written card: the words are ready before Wikipedia answers
-        s.text.append(el("h3", "", card.title), el("p", "desc", card.top));
-        if (card.bottom) s.text.append(el("p", "after", card.bottom));
+        s.text.append(el("h3", "", card.title), el("p", "desc", card.top || WAIT));
+        if (card.bottom || !card.top) s.text.append(el("p", "after", card.bottom || ""));
+        if (!card.top) { s.root.classList.add("waiting"); getWords().catch(() => {}); }
         if (card.cap) s.text.append(el("p", "cap", "Pictured: " + card.cap));
         if (t.status && card === t.cards[t.cards.length - 1]) { const f = el("button", "file-link", "Open the case file"); f.type = "button"; f.append(chevron(1)); f.onclick = () => openCase(t); s.text.append(f); }
       }
@@ -396,8 +409,8 @@
     if (locked) {
       const g = slide(), left = t.cards.length - shown; g.root.classList.add("gate"); g.photo.replaceChildren();
       const mark = document.createElementNS(NS, "svg"); mark.setAttribute("class", "emblem"); mark.setAttribute("aria-hidden", "true"); buildEmblem(mark); g.photo.append(mark);
-      const see = el("button", "btn", "See the subscription"); see.type = "button"; see.onclick = () => openPaywall();
-      g.text.append(el("h3", "", left + " more " + (left === 1 ? "card" : "cards") + " in this story"), el("p", "desc", "Subscribers read every story to the end. Today\u2019s story is free for everyone."), see);
+      const see = el("button", "btn", samples ? "Get the app" : "See the subscription"); see.type = "button"; see.onclick = () => openPaywall();
+      g.text.append(el("h3", "", left + " more " + (left === 1 ? "card" : "cards") + " in this story"), el("p", "desc", samples ? "The rest is in the " + APP + " app. Today\u2019s story is free here, all of it." : "Subscribers read every story to the end. Today\u2019s story is free for everyone."), see);
       slides.append(g.root);
     }
     if (ask) {
@@ -882,6 +895,7 @@
     const plugin = notifier(); if (plugin) await plugin.cancel({ notifications: [{ id: 1 }] }).catch(() => {});
     try { Object.keys(localStorage).filter((k) => k.startsWith("bs-")).forEach((k) => localStorage.removeItem(k)); } catch (err) {}
     try { if (window.caches) await Promise.all((await caches.keys()).filter((k) => !k.startsWith("hl-shell")).map((k) => caches.delete(k))); } catch (err) {}
+    clearTimeout(backing); try { const P = phone("Preferences"); if (P) await P.remove({ key: "history-lane" }); sessionStorage.setItem("restored", "1"); } catch (err) {}
     history.replaceState(null, "", location.pathname); location.reload();
   });
 
@@ -1006,7 +1020,8 @@
   }
   let searchIndex = null;
   function readyIndex() {
-    if (!searchIndex) searchIndex = TOPICS.map((t) => [t, [[9, indexed(t.title)], [6, indexed(t.era + " " + t.theme + " " + labelOf(t) + " " + (t.tags || []).join(" "))], [4, indexed(t.cards.map((c) => c.title + " " + c.wiki).join(" "))], [3, indexed(t.intro)], [1, indexed(t.cards.map((c) => c.top + " " + c.bottom).join(" "))]]]);
+    getWords().catch(() => {});
+    if (!searchIndex) searchIndex = TOPICS.map((t) => [t, [[9, indexed(t.title)], [6, indexed(t.era + " " + t.theme + " " + labelOf(t) + " " + (t.tags || []).join(" "))], [4, indexed(t.cards.map((c) => c.title + " " + c.wiki).join(" "))], [3, indexed(t.intro)], [1, indexed(t.cards.map((c) => (c.top || "") + " " + (c.bottom || "")).join(" "))]]]);
   }
   function search(text) {
     let q = plainText(text); if (!q) return TOPICS;
@@ -1155,11 +1170,12 @@
   // ---------- the file behind a case ----------
   // cases.js is only fetched when somebody opens a file.
   let filing = null;
-  const caseFiles = () => (filing = filing || new Promise((ok, no) => { const s = el("script"); s.src = "cases.js"; s.onload = () => (window.CASES ? ok(window.CASES) : no()); s.onerror = () => { filing = null; s.remove(); no(); }; document.head.append(s); }));
+  const caseFiles = () => (gated ? getWords().then(() => window.CASES || {}) : filing = filing || new Promise((ok, no) => { const s = el("script"); s.src = "cases.js"; s.onload = () => (window.CASES ? ok(window.CASES) : no()); s.onerror = () => { filing = null; s.remove(); no(); }; document.head.append(s); }));
   async function openCase(t) {
+    if (!unlocked(t)) return openPaywall();
     const sheet = $("case"), body = $("case-body"); $("case-title").textContent = t.title; body.replaceChildren(el("p", "sheet-lede", "Opening the file\u2026"));
     if (!sheet.open) { if (sheet.showModal) sheet.showModal(); else sheet.setAttribute("open", ""); } sheet.scrollTop = 0; $("case-title").focus({ preventScroll: true });
-    let c; try { c = (await caseFiles())[t.id]; } catch (e) { return body.replaceChildren(el("p", "sheet-lede", "The file could not be loaded. Check your connection and try again.")); }
+    let c; try { c = (await caseFiles())[t.id]; if (!c) throw 0; } catch (e) { return body.replaceChildren(el("p", "sheet-lede", "The file could not be loaded. Check your connection and try again.")); }
     const part = (name, list) => { const s = el("section"); s.append(el("h3", "", name), list); return s; }, ul = (items, cls) => { const u = el("ul", cls || "facts"); u.append(...items.map((x) => (typeof x === "string" ? el("li", "", x) : x))); return u; };
     const facts = el("dl", "case-facts"); [["Status", t.status], ["Reading level", t.level], ["Contains", t.warn]].forEach(([k, v]) => { if (v) { const d = el("div"); d.append(el("dt", "", k), el("dd", "", v)); facts.append(d); } });
     const when = c.timeline.map((x) => { const m = /^([^:]{3,40}(?::\d\d[^:]*)?): (.+)$/.exec(x), li = el("li"); if (m) li.append(el("b", "", m[1]), " " + m[2]); else li.textContent = x; return li; });
@@ -1438,7 +1454,8 @@
   const RC_KEY = String(CFG.revenueCatKey || ""), PLAN = String(CFG.entitlement || "member"), FREE_CARDS = 1;
   const payPreview = CFG.paywallPreview === true; // shows the lock and the sheet in a browser with a sample price, to check the design
   const shop = () => (RC_KEY ? phone("Purchases") : null);
-  const subsOn = !!shop() || payPreview;
+  const samples = CFG.samples === true && !shop(); // the website once the subscription is on: today's story and first cards, and the way to the app
+  const subsOn = !!shop() || payPreview || samples, gated = !payPreview && subsOn;
   let member = subsOn && !payPreview && store.get("member", false) === true; // last known answer, checked again with the store on every start
   let offer = payPreview ? { price: "$3.99", every: "a month", trial: "" } : null, paying = false;
   function unlocked(t) { return !subsOn || member || t === daily; }
@@ -1451,7 +1468,8 @@
   }
   function setMember(info) {
     const now = !!(info && info.entitlements && info.entitlements.active && info.entitlements.active[PLAN]);
-    if (now !== member) { member = now; store.set("member", now); relock(); }
+    if (now !== member) { member = now; store.set("member", now); asked = null; if (!now) shelf("clear"); relock(); }
+    if (now) getWords().catch(() => {});
     paintPlan();
   }
   const SPAN = { D: "day", W: "week", M: "month", Y: "year", DAY: "day", WEEK: "week", MONTH: "month", YEAR: "year" };
@@ -1464,6 +1482,8 @@
       const p = pack.product, m = /^P(\d+)([DWMY])$/.exec(p.subscriptionPeriod || ""), intro = p.introPrice;
       offer = { pack, price: p.priceString, every: m ? (m[1] === "1" ? "a " + SPAN[m[2]] : "every " + m[1] + " " + SPAN[m[2]] + "s") : "",
         trial: intro && intro.price === 0 && SPAN[intro.periodUnit] ? span(intro.periodNumberOfUnits, SPAN[intro.periodUnit]) : "" };
+      // Only offer the free trial to somebody the store would give it to: it is once per person.
+      if (offer.trial && s.checkTrialOrIntroductoryPriceEligibility) try { const e = (await s.checkTrialOrIntroductoryPriceEligibility({ productIdentifiers: [p.identifier] }))[p.identifier]; if (e && (e.status === 1 || e.status === 3)) offer.trial = ""; } catch (e) {}
     } catch (e) {}
   }
   function paintPaywall(problem) {
@@ -1480,7 +1500,8 @@
   }
   async function openPaywall() {
     if (!subsOn) return;
-    const sheet = $("paywall");
+    if (samples) { if (CFG.downloadUrl) location.href = CFG.downloadUrl; else location.href = "app.html"; return; }
+    const sheet = $("paywall"); note("paywall");
     paintPaywall(offer ? "" : " "); $("paywall-error").hidden = true;
     if (!sheet.open) { if (sheet.showModal) sheet.showModal(); else sheet.setAttribute("open", ""); }
     $("paywall-title").focus();
@@ -1505,7 +1526,7 @@
     if (problem && !$("paywall").open) toast(problem);
   }
   function paintPlan() {
-    $("plan-block").hidden = !subsOn;
+    $("plan-block").hidden = !subsOn || samples;
     $("plan-line").textContent = member ? "You are subscribed, and every story is open. To change or cancel it, go to your " + storeName() + " settings."
       : "Today\u2019s story is free. A subscription opens every story to the end.";
     $("plan-open").hidden = member; $("plan-restore").hidden = member; $("plan-restore").disabled = paying;
@@ -1518,6 +1539,49 @@
   $("plan-open").onclick = () => openPaywall();
   $("paywall-close").onclick = closePaywall;
   $("paywall").addEventListener("click", (e) => { if (e.target === $("paywall")) closePaywall(); });
+  // ---------- the words ----------
+  // lib.js brings every title, photograph and headline and the first card of each story. The text of the other cards
+  // comes after: from words.json on the open website, and from the server when there is a subscription. The server gives
+  // everybody today's story, and the rest only to a subscriber (api/stories.mjs). What it gave is kept on the phone.
+  let asked = null, version = "";
+  function shelf(what, value) { // one small store in IndexedDB, because the library is too big for localStorage
+    return new Promise((ok) => { try {
+      const o = indexedDB.open("history-lane", 1); o.onupgradeneeded = () => o.result.createObjectStore("words"); o.onerror = () => ok(null);
+      o.onsuccess = () => { const t = o.result.transaction("words", "readwrite"), b = t.objectStore("words"), q = what === "get" ? b.get("all") : what === "put" ? b.put(value, "all") : b.clear(); q.onsuccess = () => ok(q.result || null); q.onerror = () => ok(null); t.oncomplete = () => o.result.close(); };
+    } catch (e) { ok(null); } });
+  }
+  function takeWords(d) {
+    if (!d || !d.words) return;
+    Object.entries(d.words).forEach(([id, list]) => { const t = BY_ID.get(id); if (t && Array.isArray(list)) list.forEach(([top, bottom], i) => { const c = t.cards[i + 1]; if (c) { c.top = top; c.bottom = bottom; } }); });
+    if (d.cases) { window.CASES = Object.assign(window.CASES || {}, d.cases); window.CASES_CHECKED = d.checked || window.CASES_CHECKED; }
+    if (d.v) { version = d.v; searchIndex = null; known2 = null; }
+    document.querySelectorAll(".slide.waiting").forEach((s) => { if (s.card && s.card.top) { s.classList.remove("waiting"); s.querySelector(".desc").textContent = s.card.top; s.querySelector(".after").textContent = s.card.bottom || ""; } });
+  }
+  const ready = (t) => !t || t.cards.every((c) => typeof c === "string" || c.top);
+  const fetchJson = async (url, opt) => { const r = await fetch(url, opt); if (!r.ok) throw Object.assign(new Error("HTTP " + r.status), { status: r.status }); return r.json(); };
+  function getWords() {
+    if (asked) return asked;
+    const url = String(CFG.storyApi || "api/stories");
+    asked = (async () => {
+      if (payPreview || !gated) { if (!TOPICS.every(ready)) takeWords(await fetchJson("words.json")); return; }
+      if (member) {
+        if (!version) takeWords(await shelf("get"));
+        const s = shop(), id = s && (await s.getAppUserID()).appUserID;
+        try { const d = await fetchJson(url + (version ? "?v=" + version : ""), { headers: { Authorization: "Bearer " + id } }); if (!d.same) { takeWords(d); shelf("put", d); } }
+        catch (e) { if (!version) throw e; } // no connection: the copy on the phone will do
+      } else if (!ready(daily)) {
+        const was = store.get("dayWords", null);
+        if (was && was.id === daily.id) return takeWords(was);
+        const d = await fetchJson(url + "?day=" + todayKey); takeWords(d);
+        if (d.id === daily.id) store.set("dayWords", d);
+      }
+    })();
+    asked.catch(() => { asked = null; document.querySelectorAll(".slide.waiting .desc").forEach((p) => { p.textContent = OFFLINE; }); });
+    return asked;
+  }
+  addEventListener("online", () => getWords().catch(() => {}));
+  document.addEventListener("visibilitychange", () => { if (!document.hidden && document.querySelector(".slide.waiting")) getWords().catch(() => {}); });
+
   async function startShop() {
     paintPlan();
     const s = shop(); if (!s) return;
@@ -1592,6 +1656,7 @@
   opening();
   startAccount();
   startShop();
+  getWords().catch(() => {});
   // Keep a copy of the app, and of the cards already seen, so it opens without a connection.
   if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
 })();
