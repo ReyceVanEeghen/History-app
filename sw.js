@@ -20,11 +20,16 @@ async function trim(name, limit) {
   for (const k of keys.slice(0, Math.max(0, keys.length - limit))) await c.delete(k);
 }
 
+// No connection and no copy of this page: open the app instead, at the same story or section if the link names one.
+function away(url) {
+  const m = /\/([ts])\/([a-z0-9-]+)(?:\.html)?$/.exec(new URL(url).pathname);
+  return Response.redirect(new URL("./" + (m ? "#" + m[1] + "-" + m[2] : ""), self.registration.scope).href, 302);
+}
 // Fresh if the network answers within a few seconds, otherwise the copy.
 async function freshFirst(req) {
-  const copy = await caches.match(req.url, { ignoreSearch: true, ignoreVary: true }) || (req.mode === "navigate" ? await caches.match("./", { ignoreVary: true }) : undefined);
+  const copy = await caches.match(req.url, { ignoreSearch: true, ignoreVary: true });
   const net = fetch(req).then((res) => keep(SHELL, req, res));
-  if (!copy) return net;
+  if (!copy) return req.mode === "navigate" ? net.catch(() => away(req.url)) : net; // a page with no copy is waited for, however slow the line
   const slow = new Promise((done) => setTimeout(() => done(copy), 3000));
   return Promise.race([net.catch(() => copy), slow]);
 }

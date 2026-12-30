@@ -14,7 +14,7 @@
   if (iphone) document.querySelectorAll('a[href="privacy.html"],a[href="terms.html"],a[href="support.html"]').forEach((a) => { a.href += "?for=iphone"; });
   const mode = {
     accounts: has(CFG.supabaseUrl) && has(CFG.supabaseKey),
-    subs: has(CFG.revenueCatKey) || CFG.paywallPreview === true || iphone
+    subs: has(CFG.revenueCatKey) || CFG.paywallPreview === true || CFG.samples === true || iphone // samples: the website once the library is closed
   };
   const show = { accounts: mode.accounts, "no-accounts": !mode.accounts, subs: mode.subs, free: !mode.subs };
   document.querySelectorAll("[data-if]").forEach((n) => { n.hidden = !show[n.dataset.if]; });

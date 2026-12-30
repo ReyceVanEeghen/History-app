@@ -1,7 +1,15 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "git": { "deploymentEnabled": { "ios-proof": false, "ios-proof-results": false } },
+  "git": { "deploymentEnabled": { "ios-proof": false, "ios-proof-results": false, "held/web-funnel": false } },
   "functions": { "api/stories.mjs": { "includeFiles": "api/_data/**" } },
+  "redirects": [
+    { "source": "/t/jack-the-ripper.html", "destination": "/t/whitechapel-1888.html", "permanent": true },
+    { "source": "/:page(app|topics|support|privacy|terms)", "destination": "/:page.html", "permanent": false },
+    { "source": "/:kind(t|s)/:id([a-z0-9-]+)", "destination": "/:kind/:id.html", "permanent": false },
+    { "source": "/yt", "destination": "/app.html?utm_source=youtube&utm_medium=social&utm_campaign=shorts", "permanent": false },
+    { "source": "/tt", "destination": "/app.html?utm_source=tiktok&utm_medium=social&utm_campaign=shorts", "permanent": false },
+    { "source": "/ig", "destination": "/app.html?utm_source=instagram&utm_medium=social&utm_campaign=shorts", "permanent": false }
+  ],
   "headers": [
     {
       "source": "/(.*)",

@@ -18,6 +18,10 @@ window.HL_CONFIG = {
   siteUrl: "https://historyapp-three.vercel.app/",
   downloadUrl: "",
   contactEmail: "support@vaneeghen.co",
+  // appleProvider: the number after pt= in a campaign link made in App Store Connect (Analytics > Acquisition > Campaigns).
+  // Apple only shows that page once the app has had downloads. With it set, App Store links on the web pages carry a label
+  // (ct=) and Apple counts downloads per label. Nothing is counted on this website. Run tools/build-pages.mjs afterwards.
+  appleProvider: "",
   // Subscription. Leave revenueCatKey empty and every topic is open to everyone. Put RevenueCat's PUBLIC Apple key
   // here (it starts with "appl_") and, inside the phone app, topics other than today's show one card and then offer
   // the subscription. Never put a RevenueCat secret key (it starts with "sk_") in this file.

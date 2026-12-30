@@ -17,7 +17,9 @@ The name lives in `topics.js` (`APP_NAME`), the `<title>` of `index.html` and `m
 - `tools/build.sh`: run `sh tools/build.sh` after any change to the content. It makes every generated file, copies the app into `native/` and runs the checks.
 - `tools/licences.mjs`: counts the photograph licences and fails on any a paid app may not use.
 - `tools/close-library.mjs`: for the day the subscription goes on sale. Turns the website into a sampler.
-- `app.html`: the page about the iPhone app, made by `tools/build-pages.mjs`.
+- `app.html`: the page about the iPhone app, made by `tools/build-pages.mjs`, like the pages in `t/` (stories) and `s/` (sections). Their buttons follow `downloadUrl` and `samples` in `config.js`.
+- `store.js`: labels the App Store button with where the visitor came from, once `appleProvider` is set. Keeps and sends nothing.
+- `tools/set-domain.mjs`: moves the website to its own address, and back.
 - `tools/check.mjs`: run `node tools/check.mjs` after any change to the content. It fails on duplicates, missing quiz questions, missing or unlicensed photographs and text that is too long.
 - `app.js`: the app logic.
 - `config.js`: account keys, the links used when sharing, and the contact address for the legal pages.
@@ -100,6 +102,6 @@ To switch it on:
 3. Put RevenueCat's public Apple key (starts `appl_`) in `native/app-config.json`. The website keeps its own, empty setting in `config.js`. Never put the secret key (`sk_`) in a file: it goes in Vercel as `RC_SECRET_KEY`, with `RC_ENTITLEMENT` set to `member`.
 4. `cd native && npm run sync`, then test a purchase on a real iPhone with a sandbox Apple account before submitting. Submit the subscription product for review together with the app version.
 
-5. On launch day, make the repository private, run `node tools/close-library.mjs` and push. Until then every story is free on the website.
+5. On launch day, make the repository private, put the App Store address in `downloadUrl` in `config.js`, run `node tools/close-library.mjs`, check with `node tools/tests/pages.mjs` and push. Until then every story is free on the website.
 
 Set `paywallPreview: true` to see the lock and the sheet in a browser with a sample price. Keep it false on the live site.
