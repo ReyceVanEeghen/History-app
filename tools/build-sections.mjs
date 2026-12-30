@@ -74,6 +74,8 @@ const BROAD = new Set(["Across the ages", "1800s and 1900s", "The Victorian age"
 for (const t of T) home.set(t.id, t.status || BROAD.has(t.era) ? themeHome.get(t.theme) : eraHome.get(t.era));
 // The 1600s and 1700s share an era with the pirates, but the ones with no pirates in them belong with their kind of story.
 for (const t of T) if (home.get(t.id) === "pirates" && !/pirat|corsair|buccaneer|privateer/i.test(t.title + t.intro + t.cards.map((c) => c.title + c.wiki).join(" "))) { home.set(t.id, themeHome.get(t.theme)); noPirates.add(t.id); }
+// Read by hand: these say "she" often, of a ship, an animal or a passing name, but are not about women.
+const NOT_WOMEN = new Set("ss-waratah dunkirk-boats cold-war-subs uss-cyclops ocean-liners russo-japanese-war falklands-war german-raiders ghost-ships enterprise-cv6 shipwrecks tirpitz hood-royal-navy monitor-merrimack yamato-musashi leningrad-siege animals-on-tour creatures-of-the-night medical-inventions precious-stones silk-secret whitehall-mystery deadly-beauty".split(" "));
 const CASES = new Set(["unsolved", "missing", "murder", "solved"]);
 for (const t of T) {
   const head = [t.title, t.intro].join(" . "), heads = head + " . " + t.cards.map((c) => c.title + " . " + (t.status ? "" : c.wiki)).join(" . "), all = t.cards.map((c) => c.top + " " + c.bottom).join(" ");
@@ -86,7 +88,7 @@ for (const t of T) {
       if (r.kin && r.not.test(t.title)) continue;
       if (r.kin && r.title.test(t.title)) { about.set(id + t.id, Math.max(deep, 4)); set.add(id); }
       if (r.kin ? id !== "travel" && (r.words.test(t.title) && deep >= 2 || r.words.test(head) && deep >= 3 || deep >= 5) : r.words.test(t.title) && k >= 1 || r.words.test(head) && k >= 2 || k >= 3) set.add(id); }
-    if (r.women) { const she = (all.match(/\b(she|her|hers|herself|queen|empress|women|woman)\b/gi) || []).length, he = (all.match(/\b(he|his|him|himself|king|emperor|men|man)\b/gi) || []).length; if (she >= 9 && she > he * 1.6) set.add(id); }
+    if (r.women) { const she = (all.match(/\b(she|her|hers|herself|queen|empress|women|woman)\b/gi) || []).length, he = (all.match(/\b(he|his|him|himself|king|emperor|men|man)\b/gi) || []).length; if (she >= 9 && she > he * 1.6 && !NOT_WOMEN.has(t.id)) set.add(id); }
   }
   // a topic about everyday things that is mostly about food, animals or ships belongs there first
   if (["daily-life", "strange", "heroes"].includes(home.get(t.id))) for (const id of ["food", "ships", "animals"]) if (set.has(id) && strong.get(id + t.id) >= 4) { set.add(home.get(t.id)); home.set(t.id, id); break; }
