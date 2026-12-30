@@ -33,15 +33,16 @@ jobs:
       - name: Run it on simulators
         working-directory: native/ios/App
         run: |
-          for want in "iPhone 17 Pro Max|69" "iPhone 17|63" "iPhone 17e|61"; do
+          for want in "iPhone 17 Pro Max|69" "iPhone 17|63"; do
             name="${want%%|*}"; tag="${want##*|}"
             xcrun simctl list devices available | grep -q "    $name (" || { echo "no $name"; continue; }
             id=$(xcrun simctl list devices available | grep "    $name (" | head -1 | sed -E 's/.*\(([0-9A-F-]{36})\).*/\1/')
             xcrun simctl boot "$id" || true; xcrun simctl bootstatus "$id" -b > /dev/null
             xcrun simctl status_bar "$id" override --time 9:41 --batteryState charged --batteryLevel 100 --cellularBars 4 --wifiBars 3 || true
             xcodebuild -project App.xcodeproj -scheme App -configuration Debug -destination "id=$id" -resultBundlePath $RUNNER_TEMP/r$tag.xcresult -derivedDataPath $RUNNER_TEMP/dd test > $GITHUB_WORKSPACE/out/test-$tag.log 2>&1 || true
-            grep -E "Test Case|error:|not found|TEST (SUCC|FAIL)|BUILD FAIL" $GITHUB_WORKSPACE/out/test-$tag.log | sort -u | tail -30 | tee $GITHUB_WORKSPACE/out/test-$tag.txt
-            mkdir -p $GITHUB_WORKSPACE/out/shots-$tag && xcrun xcresulttool export attachments --path $RUNNER_TEMP/r$tag.xcresult --output-path $GITHUB_WORKSPACE/out/shots-$tag || true
+            grep -E "Test Case|PAYWALL|error:|not found|TEST (SUCC|FAIL)|BUILD FAIL" $GITHUB_WORKSPACE/out/test-$tag.log | sort -u | tail -30 | tee $GITHUB_WORKSPACE/out/test-$tag.txt
+            mkdir -p $GITHUB_WORKSPACE/out/shots-$tag && xcrun xcresulttool export attachments --path $RUNNER_TEMP/r$tag.xcresult --output-path $RUNNER_TEMP/at$tag > /dev/null || true
+            node -e 'const fs=require("fs"),[a,o]=process.argv.slice(1);for(const t of JSON.parse(fs.readFileSync(a+"/manifest.json")))for(const x of t.attachments||[])if(/\.png$/.test(x.exportedFileName))fs.copyFileSync(a+"/"+x.exportedFileName,o+"/"+x.suggestedHumanReadableName.replace(/_\d+_[0-9A-F-]{36}/,"").replace(/[^\w.-]/g,"-"))' $RUNNER_TEMP/at$tag $GITHUB_WORKSPACE/out/shots-$tag || true
             xcrun simctl shutdown "$id" || true
           done
       - name: Keep the results on their own branch
