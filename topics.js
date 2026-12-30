@@ -5414,8 +5414,8 @@ window.TOPICS = [
         "In April 1937, German and Italian planes bombed Guernica, a town in Spain's Basque region. They were helping General Franco's rebels in the civil war. The attack was one of the first air raids to shock the world.",
         "Counts of the dead still differ, from 126 to over 1,600. That year the artist Picasso painted a famous picture of it, Guernica."),
       shot("George Orwell", "Orwell was shot through the throat",
-        "George Orwell was a British writer. He went to Spain to fight for the Republic, the elected government, in its civil war. A sniper shot him through the throat. At 6 foot 2, he stood taller than his Spanish comrades.",
-        "He survived. Then his side's political party was banned, and he fled to France. He wrote about it in a book, Homage to Catalonia.", "the sign on George Orwell Square, Barcelona"),
+        "George Orwell was a British writer. He went to Spain to fight for the Republic, the elected government, in its civil war. A sniper shot him through the throat. At 6 foot 2, he was taller than the others.",
+        "He survived. Then his party was banned and he fled to France. He told the story in his book Homage to Catalonia.", "George Orwell Square, Barcelona"),
       card("Valley of the Fallen", "Franco was moved in 2019",
         "Franco ordered a vast memorial to the war dead built in the mountains near Madrid. Work ran from 1940 to 1958. When he died in 1975 he was buried in it.",
         "After a long legal fight, Spain dug him up on 24 October 2019 and moved him. In 2022 the site was renamed the Valley of Cuelgamuros.")
