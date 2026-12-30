@@ -1496,9 +1496,19 @@
     return { id: p.identifier, price: p.priceString, amount: p.price, money: p.currencyCode, every: m ? (m[1] === "1" ? "a " + SPAN[m[2]] : "every " + m[1] + " " + SPAN[m[2]] + "s") : "",
       trial: intro && intro.price === 0 && span ? (span === "week" ? n * 7 + " days" : n + " " + span + (n === 1 ? "" : "s")) : "" };
   }
-  async function loadOffer() {
-    const s = shop(); if (!s || offer) return;
+  // RevenueCat has to be set up before anything is asked of it. If that failed, for want of a connection, it is tried again.
+  let set = null;
+  const shopReady = () => (set = set || Promise.resolve(shop().configure({ apiKey: RC_KEY })).catch((e) => { set = null; throw e; }));
+  // One search for the price at a time, three tries. Straight after a first install the store can need a moment.
+  let looking = null;
+  function loadOffer() {
+    if (!shop() || offer) return Promise.resolve();
+    return (looking = looking || (async () => { for (const wait of [0, 1500, 4000]) { if (wait) await new Promise((r) => setTimeout(r, wait)); await askOffer(); if (offer) break; } looking = null; })());
+  }
+  async function askOffer() {
+    const s = shop();
     try {
+      await shopReady();
       const all = await s.getOfferings(), cur = all && all.current, pack = cur && (cur.monthly || cur.annual || (cur.availablePackages || [])[0]);
       if (!pack || !pack.product) return;
       const found = [{ ...planOf(pack.product), pack }];
@@ -1528,14 +1538,15 @@
     const n = TOPICS.length, buy = $("paywall-buy"), err = $("paywall-error");
     $("paywall-lede").textContent = "Today\u2019s story is free for everyone. A subscription opens the other " + (n - 1).toLocaleString("en") + ".";
     $("paywall-all").textContent = "All " + n.toLocaleString("en") + " stories, every card";
-    buy.disabled = !offer || paying;
-    buy.textContent = paying ? "One moment\u2026" : !offer ? "Subscribe" : offer.trial ? "Try it free for " + offer.trial : "Subscribe for " + offer.price + (offer.every ? " " + offer.every : "");
+    const busyNow = paying || (!offer && !!looking);
+    buy.disabled = busyNow;
+    buy.textContent = busyNow ? "One moment\u2026" : !offer ? "Try again" : offer.trial ? "Try it free for " + offer.trial : "Subscribe for " + offer.price + (offer.every ? " " + offer.every : "");
     // Apple wants the amount charged to be the plainest thing on the sheet, plainer than the free trial.
     $("paywall-price").replaceChildren(...(offer ? [el("strong", "", offer.price + (offer.every ? " " + offer.every : "")), el("span", "", offer.trial ? "after " + offer.trial + " free" : APP + " subscription")] : [])); paintPlans();
     $("paywall-terms").textContent = offer
       ? (offer.trial ? "Free for " + offer.trial + ", then " : "") + offer.price + (offer.every ? " " + offer.every : "") + ". It renews " + (offer.every.startsWith("a ") ? "every " + offer.every.slice(2) + " " : "") + "until you cancel, and you can cancel at any time in your " + storeName() + " settings."
       : "";
-    const text = problem || (!offer ? "The subscription could not be loaded. Check your connection and try again." : "");
+    const text = problem || (!offer && !looking ? "The price could not be loaded. Check your connection, then tap Try again." : "");
     err.textContent = text; err.hidden = !text;
   }
   async function openPaywall() {
@@ -1545,8 +1556,9 @@
     paintPaywall(offer ? "" : " "); $("paywall-error").hidden = true;
     if (!sheet.open) { if (sheet.showModal) sheet.showModal(); else sheet.setAttribute("open", ""); }
     $("paywall-title").focus();
-    await loadOffer(); paintPaywall();
+    await findPrice();
   }
+  async function findPrice() { const wait = loadOffer(); paintPaywall(); await wait; paintPaywall(); }
   function closePaywall() { const sheet = $("paywall"); if (sheet.close) sheet.close(); else sheet.removeAttribute("open"); }
   async function pay(restoring) {
     const s = shop();
@@ -1574,7 +1586,7 @@
     $("delete-plan").hidden = !member;
     $("delete-plan").textContent = "Deleting your account does not cancel your subscription. Cancel that in your " + storeName() + " settings.";
   }
-  $("paywall-buy").onclick = () => pay(false);
+  $("paywall-buy").onclick = () => (offer || !shop() ? pay(false) : findPrice());
   $("paywall-restore").onclick = () => pay(true);
   $("plan-restore").onclick = () => pay(true);
   $("plan-open").onclick = () => openPaywall();
@@ -1626,8 +1638,12 @@
   async function startShop() {
     paintPlan();
     const s = shop(); if (!s) return;
-    try { await s.configure({ apiKey: RC_KEY }); setMember((await s.getCustomerInfo()).customerInfo); loadOffer(); } catch (e) {} // no connection: keep the last known answer
+    await checkMember(); loadOffer();
+    // Asked again when the connection or the reader comes back, so a plan that began or ended meanwhile is noticed.
+    addEventListener("online", checkMember);
+    document.addEventListener("visibilitychange", () => { if (!document.hidden) checkMember(); });
   }
+  async function checkMember() { if (paying) return; try { await shopReady(); setMember((await shop().getCustomerInfo()).customerInfo); } catch (e) {} } // no connection: keep the last known answer
 
   // ---------- music ----------
   // Off until asked for. The corner button turns a quiet track on while the feed is on screen, and the choice is remembered.
