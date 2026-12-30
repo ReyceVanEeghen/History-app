@@ -26,6 +26,8 @@ for (const t of T) {
     if (!FREE.test(p[5])) bad.push(at + ": photo licence is not free: " + p[5]);
     if (p[5].length > 40) bad.push(at + ": licence text looks broken: " + p[5].slice(0, 40)); if (/^(cc by|gfdl|fal|attribution)/i.test(p[5]) && !p[4]) bad.push(at + ": this licence needs the author's name");
     if (!(p[2] >= 250 && p[3] > 0)) bad.push(at + ": photo size");
+    if (/machine-readable|original uploader|derivative w|mailto:|@g?mail|не указан|\{\{|\.jpe?g:/i.test(p[4])) bad.push(at + ": the photo credit is not a clean name: " + p[4]);
+    if (/^(cc by|gfdl|fal|attribution)/i.test(p[5]) && /^(wikimedia commons|see )/i.test(p[4])) bad.push(at + ": this licence needs the photographer, not the website");
   });
 }
 // every case has a full file: timeline, people, evidence, labelled theories, an outcome and at least one source with a link

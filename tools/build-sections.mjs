@@ -76,12 +76,18 @@ for (const t of T) home.set(t.id, t.status || BROAD.has(t.era) ? themeHome.get(t
 for (const t of T) if (home.get(t.id) === "pirates" && !/pirat|corsair|buccaneer|privateer/i.test(t.title + t.intro + t.cards.map((c) => c.title + c.wiki).join(" "))) { home.set(t.id, themeHome.get(t.theme)); noPirates.add(t.id); }
 // Read by hand: these say "she" often, of a ship, an animal or a passing name, but are not about women.
 const NOT_WOMEN = new Set("ss-waratah dunkirk-boats cold-war-subs uss-cyclops ocean-liners russo-japanese-war falklands-war german-raiders ghost-ships enterprise-cv6 shipwrecks tirpitz hood-royal-navy monitor-merrimack yamato-musashi leningrad-siege animals-on-tour creatures-of-the-night medical-inventions precious-stones silk-secret whitehall-mystery deadly-beauty".split(" "));
+// Read by hand: the last samurai, the last emperors and the Native nations are people, so "Last of their kind" must not put
+// them under Animals. The Apollo in Delphi is the god, and the rockets of the 1970s wars never left the ground.
+const NOT_HERE = { animals: new Set("samurai holy-orders native-nations qing-dynasty appomattox sitting-bull-crazy-horse puyi-last-emperor".split(" ")), space: new Set(["delphi-oracle", "cold-war-battles"]) };
+// Living cities, rivers and islands carry the theme "Lost places" but nothing in them is lost: they belong with Cities and Countries.
+const LIVING = new Set("new-york extreme-places deserts-and-canyons sacred-places italian-places british-towns-more straits-and-seas islands-of-tales-two rivers-and-ranges undersea-wonders churches-and-palaces".split(" "));
 const CASES = new Set(["unsolved", "missing", "murder", "solved"]);
 for (const t of T) {
   const head = [t.title, t.intro].join(" . "), heads = head + " . " + t.cards.map((c) => c.title + " . " + (t.status ? "" : c.wiki)).join(" . "), all = t.cards.map((c) => c.top + " " + c.bottom).join(" ");
   const set = also.get(t.id);
   for (const [id, , , , , r] of S) {
     if (CASES.has(id) && !t.status) continue;
+    if (NOT_HERE[id] && NOT_HERE[id].has(t.id)) continue;
     if ((r.era || []).includes(t.era) && !(id === "pirates" && noPirates.has(t.id)) || (r.theme || []).includes(t.theme) || (r.also || []).includes(t.era)) set.add(id);
     if (r.words) { const g = new RegExp(r.words.source, "gi"), n = (heads.match(g) || []).length; strong.set(id + t.id, n); const k = t.cards.filter((c) => r.words.test(c.title + " . " + (t.status ? "" : c.wiki) + " . " + (r.tight ? "" : c.top))).length; // how many of the six cards are about it
       const deep = r.kin ? t.cards.filter((c) => r.words.test(c.title + " . " + (t.status ? "" : c.wiki) + " . " + c.top)).length : 0; if (r.kin) about.set(id + t.id, deep);
@@ -94,6 +100,7 @@ for (const t of T) {
   if (["daily-life", "strange", "heroes"].includes(home.get(t.id))) for (const id of ["food", "ships", "animals"]) if (set.has(id) && strong.get(id + t.id) >= 4) { set.add(home.get(t.id)); home.set(t.id, id); break; }
   // the same for sport, music, films, art, books, myths and places: the one it is most about
   if (["daily-life", "strange", "heroes", "disasters", "rulers"].includes(home.get(t.id))) { const top = S.filter(([id, , , , , r]) => r.kin && set.has(id)).map(([id]) => [about.get(id + t.id), id]).sort((x, y) => y[0] - x[0])[0]; if (top && top[0] >= 3) { set.add(home.get(t.id)); home.set(t.id, top[1]); } }
+  if (home.get(t.id) === "lost-places" && (LIVING.has(t.id) || about.get("travel" + t.id) >= 4 && set.has("travel"))) { home.set(t.id, "travel"); set.delete("lost-places"); }
   set.delete(home.get(t.id));
 }
 // Best first: topics home here before visitors, names most people know first, then the ones that read easiest.
