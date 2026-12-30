@@ -1,0 +1,443 @@
+Command line invocation:
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild -project App.xcodeproj -scheme App -configuration Debug -destination id=8AE78EEB-4FA1-45F8-B224-9DD122CDDA18 -resultBundlePath /Users/runner/work/_temp/restore63.xcresult -derivedDataPath /Users/runner/work/_temp/dd "-only-testing:AppUITests/RunThrough/testE_CancelAndRestore" test
+
+Resolve Package Graph
+
+
+Resolved source packages:
+  CapacitorHaptics: /Users/runner/work/History-app/History-app/native/node_modules/@capacitor/haptics @ local
+  Capacitor: /Users/runner/work/History-app/History-app/native/node_modules/@capacitor/ios @ local
+  CapacitorShare: /Users/runner/work/History-app/History-app/native/node_modules/@capacitor/share @ local
+  CapacitorSplashScreen: /Users/runner/work/History-app/History-app/native/node_modules/@capacitor/splash-screen @ local
+  PurchasesHybridCommon: https://github.com/RevenueCat/purchases-hybrid-common.git @ 21.3.0
+  CapacitorPreferences: /Users/runner/work/History-app/History-app/native/node_modules/@capacitor/preferences @ local
+  CapApp-SPM: /Users/runner/work/History-app/History-app/native/ios/App/CapApp-SPM @ local
+  CapacitorStatusBar: /Users/runner/work/History-app/History-app/native/node_modules/@capacitor/status-bar @ local
+  RevenuecatPurchasesCapacitor: /Users/runner/work/History-app/History-app/native/node_modules/@revenuecat/purchases-capacitor @ local
+  CapacitorLocalNotifications: /Users/runner/work/History-app/History-app/native/node_modules/@capacitor/local-notifications @ local
+  RevenueCat: https://github.com/RevenueCat/purchases-ios-spm @ 5.106.0
+
+Writing result bundle at path:
+	/Users/runner/work/_temp/restore63.xcresult
+
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:8AE78EEB-4FA1-45F8-B224-9DD122CDDA18, OS:26.2, name:iPhone 17 }
+{ platform:iOS Simulator, arch:x86_64, id:8AE78EEB-4FA1-45F8-B224-9DD122CDDA18, OS:26.2, name:iPhone 17 }
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (32 targets)
+    Target 'AppUITests' in project 'App'
+        ➜ Explicit dependency on target 'App' in project 'App'
+    Target 'App' in project 'App'
+        ➜ Explicit dependency on target 'HistoryLaneWidget' in project 'App'
+        ➜ Explicit dependency on target 'CapApp-SPM' in project 'CapApp-SPM'
+    Target 'CapApp-SPM' in project 'CapApp-SPM'
+        ➜ Explicit dependency on target 'CapApp-SPM' in project 'CapApp-SPM'
+        ➜ Explicit dependency on target 'Capacitor' in project 'Capacitor'
+        ➜ Explicit dependency on target 'CapacitorHaptics' in project 'CapacitorHaptics'
+        ➜ Explicit dependency on target 'CapacitorLocalNotifications' in project 'CapacitorLocalNotifications'
+        ➜ Explicit dependency on target 'CapacitorPreferences' in project 'CapacitorPreferences'
+        ➜ Explicit dependency on target 'CapacitorShare' in project 'CapacitorShare'
+        ➜ Explicit dependency on target 'CapacitorSplashScreen' in project 'CapacitorSplashScreen'
+        ➜ Explicit dependency on target 'CapacitorStatusBar' in project 'CapacitorStatusBar'
+        ➜ Explicit dependency on target 'RevenuecatPurchasesCapacitor' in project 'RevenuecatPurchasesCapacitor'
+    Target 'CapApp-SPM' in project 'CapApp-SPM'
+        ➜ Explicit dependency on target 'Capacitor' in project 'Capacitor'
+        ➜ Explicit dependency on target 'CapacitorHaptics' in project 'CapacitorHaptics'
+        ➜ Explicit dependency on target 'CapacitorLocalNotifications' in project 'CapacitorLocalNotifications'
+        ➜ Explicit dependency on target 'CapacitorPreferences' in project 'CapacitorPreferences'
+        ➜ Explicit dependency on target 'CapacitorShare' in project 'CapacitorShare'
+        ➜ Explicit dependency on target 'CapacitorSplashScreen' in project 'CapacitorSplashScreen'
+        ➜ Explicit dependency on target 'CapacitorStatusBar' in project 'CapacitorStatusBar'
+        ➜ Explicit dependency on target 'RevenuecatPurchasesCapacitor' in project 'RevenuecatPurchasesCapacitor'
+    Target 'RevenuecatPurchasesCapacitor' in project 'RevenuecatPurchasesCapacitor'
+        ➜ Explicit dependency on target 'RevenuecatPurchasesCapacitor' in project 'RevenuecatPurchasesCapacitor'
+        ➜ Explicit dependency on target 'Capacitor' in project 'Capacitor'
+        ➜ Explicit dependency on target 'Cordova' in project 'Capacitor'
+        ➜ Explicit dependency on target 'PurchasesHybridCommon' in project 'PurchasesHybridCommon'
+    Target 'RevenuecatPurchasesCapacitor' in project 'RevenuecatPurchasesCapacitor'
+        ➜ Explicit dependency on target 'Capacitor' in project 'Capacitor'
+        ➜ Explicit dependency on target 'Cordova' in project 'Capacitor'
+        ➜ Explicit dependency on target 'PurchasesHybridCommon' in project 'PurchasesHybridCommon'
+    Target 'PurchasesHybridCommon' in project 'PurchasesHybridCommon'
+        ➜ Explicit dependency on target 'PurchasesHybridCommon' in project 'PurchasesHybridCommon'
+        ➜ Explicit dependency on target 'RevenueCat' in project 'RevenueCat'
+    Target 'PurchasesHybridCommon' in project 'PurchasesHybridCommon'
+        ➜ Explicit dependency on target 'RevenueCat' in project 'RevenueCat'
+    Target 'RevenueCat' in project 'RevenueCat'
+        ➜ Explicit dependency on target 'RevenueCat' in project 'RevenueCat'
+        ➜ Explicit dependency on target 'RevenueCat_RevenueCat' in project 'RevenueCat'
+    Target 'RevenueCat' in project 'RevenueCat'
+        ➜ Explicit dependency on target 'RevenueCat_RevenueCat' in project 'RevenueCat'
+    Target 'RevenueCat_RevenueCat' in project 'RevenueCat' (no dependencies)
+    Target 'Cordova' in project 'Capacitor'
+        ➜ Explicit dependency on target 'Cordova' in project 'Capacitor'
+        ➜ Explicit dependency on target 'Capacitor_Cordova' in project 'Capacitor'
+    Target 'Cordova' in project 'Capacitor'
+        ➜ Explicit dependency on target 'Capacitor_Cordova' in project 'Capacitor'
+    Target 'Capacitor_Cordova' in project 'Capacitor' (no dependencies)
+    Target 'CapacitorStatusBar' in project 'CapacitorStatusBar'
+        ➜ Explicit dependency on target 'StatusBarPlugin' in project 'CapacitorStatusBar'
+        ➜ Explicit dependency on target 'Capacitor' in project 'Capacitor'
+    Target 'StatusBarPlugin' in project 'CapacitorStatusBar'
+        ➜ Explicit dependency on target 'Capacitor' in project 'Capacitor'
+    Target 'CapacitorSplashScreen' in project 'CapacitorSplashScreen'
+        ➜ Explicit dependency on target 'SplashScreenPlugin' in project 'CapacitorSplashScreen'
+        ➜ Explicit dependency on target 'Capacitor' in project 'Capacitor'
+    Target 'SplashScreenPlugin' in project 'CapacitorSplashScreen'
+        ➜ Explicit dependency on target 'Capacitor' in project 'Capacitor'
+    Target 'CapacitorShare' in project 'CapacitorShare'
+        ➜ Explicit dependency on target 'SharePlugin' in project 'CapacitorShare'
+        ➜ Explicit dependency on target 'Capacitor' in project 'Capacitor'
+    Target 'SharePlugin' in project 'CapacitorShare'
+        ➜ Explicit dependency on target 'Capacitor' in project 'Capacitor'
+    Target 'CapacitorPreferences' in project 'CapacitorPreferences'
+        ➜ Explicit dependency on target 'PreferencesPlugin' in project 'CapacitorPreferences'
+        ➜ Explicit dependency on target 'Capacitor' in project 'Capacitor'
+    Target 'PreferencesPlugin' in project 'CapacitorPreferences'
+        ➜ Explicit dependency on target 'Capacitor' in project 'Capacitor'
+    Target 'CapacitorLocalNotifications' in project 'CapacitorLocalNotifications'
+        ➜ Explicit dependency on target 'LocalNotificationsPlugin' in project 'CapacitorLocalNotifications'
+        ➜ Explicit dependency on target 'Capacitor' in project 'Capacitor'
+    Target 'LocalNotificationsPlugin' in project 'CapacitorLocalNotifications'
+        ➜ Explicit dependency on target 'Capacitor' in project 'Capacitor'
+    Target 'CapacitorHaptics' in project 'CapacitorHaptics'
+        ➜ Explicit dependency on target 'HapticsPlugin' in project 'CapacitorHaptics'
+        ➜ Explicit dependency on target 'Capacitor' in project 'Capacitor'
+    Target 'HapticsPlugin' in project 'CapacitorHaptics'
+        ➜ Explicit dependency on target 'Capacitor' in project 'Capacitor'
+    Target 'Capacitor' in project 'Capacitor'
+        ➜ Explicit dependency on target 'Capacitor' in project 'Capacitor'
+        ➜ Explicit dependency on target 'CapacitorObjC' in project 'Capacitor'
+        ➜ Explicit dependency on target 'CapacitorObjCShims' in project 'Capacitor'
+        ➜ Explicit dependency on target 'Capacitor_Capacitor' in project 'Capacitor'
+    Target 'CapacitorObjCShims' in project 'Capacitor'
+        ➜ Explicit dependency on target 'CapacitorObjC' in project 'Capacitor'
+        ➜ Explicit dependency on target 'Capacitor' in project 'Capacitor'
+    Target 'Capacitor' in project 'Capacitor'
+        ➜ Explicit dependency on target 'Capacitor_Capacitor' in project 'Capacitor'
+        ➜ Explicit dependency on target 'CapacitorObjC' in project 'Capacitor'
+    Target 'CapacitorObjC' in project 'Capacitor' (no dependencies)
+    Target 'Capacitor_Capacitor' in project 'Capacitor' (no dependencies)
+    Target 'HistoryLaneWidget' in project 'App' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ClangStatCache /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk /Users/runner/work/_temp/dd/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache
+    cd /Users/runner/work/History-app/History-app/native/ios/App/App.xcodeproj
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -o /Users/runner/work/_temp/dd/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache
+
+2026-12-30 21:59:51.588158+0000 AppUITests-Runner[77717:211280] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-30 21:59:53.359.
+Test Suite 'AppUITests.xctest' started at 2026-12-30 21:59:53.361.
+Test Suite 'RunThrough' started at 2026-12-30 21:59:53.361.
+Test Case '-[AppUITests.RunThrough testE_CancelAndRestore]' started.
+    t =     0.00s Start Test at 2026-12-30 21:59:53.364
+    t =     0.28s Set Up
+2026-12-30 21:59:56.767 xcodebuild[76334:207828] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-12-30 21:59:56.768 xcodebuild[76334:207828] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     0.51s Open co.vaneeghen.historylane
+    t =     0.51s     Launch co.vaneeghen.historylane
+    t =     8.64s         Setting up automation session
+    t =    10.91s         Wait for co.vaneeghen.historylane to idle
+    t =    14.27s Waiting 60.0s for Any (First Match) to exist
+    t =    15.30s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    15.30s         Checking existence of `Any (First Match)`
+    t =    17.05s         Capturing element debug description
+    t =    17.35s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    17.35s         Checking existence of `Any (First Match)`
+    t =    17.57s         Capturing element debug description
+    t =    18.31s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    18.31s         Checking existence of `Any (First Match)`
+    t =    18.48s         Capturing element debug description
+    t =    19.33s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    19.33s         Checking existence of `Any (First Match)`
+    t =    19.45s Waiting 15.0s for Any (First Match) to exist
+    t =    20.50s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    20.50s         Checking existence of `Any (First Match)`
+    t =    20.58s Find the Any (First Match)
+    t =    20.67s Find the Target Application 'co.vaneeghen.historylane'
+    t =    20.70s Find the "Skip, show me everything" Button
+    t =    21.13s Swipe up Target Application 'co.vaneeghen.historylane'
+    t =    21.13s     Wait for co.vaneeghen.historylane to idle
+    t =    21.13s     Find the Target Application 'co.vaneeghen.historylane'
+    t =    21.17s     Check for interrupting elements affecting "History Lane" Application
+    t =    22.30s     Synthesize event
+    t =    22.82s     Wait for co.vaneeghen.historylane to idle
+    t =    23.83s Find the "Skip, show me everything" Button
+    t =    23.97s Find the Target Application 'co.vaneeghen.historylane'
+    t =    24.01s Find the "Skip, show me everything" Button
+    t =    24.12s Swipe up Target Application 'co.vaneeghen.historylane'
+    t =    24.12s     Wait for co.vaneeghen.historylane to idle
+    t =    24.13s     Find the Target Application 'co.vaneeghen.historylane'
+    t =    24.16s     Check for interrupting elements affecting "History Lane" Application
+    t =    24.22s     Synthesize event
+    t =    24.72s     Wait for co.vaneeghen.historylane to idle
+    t =    25.73s Find the "Skip, show me everything" Button
+    t =    25.81s Find the Target Application 'co.vaneeghen.historylane'
+    t =    25.83s Find the "Skip, show me everything" Button
+    t =    25.91s Swipe up Target Application 'co.vaneeghen.historylane'
+    t =    25.91s     Wait for co.vaneeghen.historylane to idle
+    t =    25.92s     Find the Target Application 'co.vaneeghen.historylane'
+    t =    25.94s     Check for interrupting elements affecting "History Lane" Application
+    t =    25.98s     Synthesize event
+    t =    26.48s     Wait for co.vaneeghen.historylane to idle
+    t =    27.50s Find the "Skip, show me everything" Button
+    t =    27.58s Find the Target Application 'co.vaneeghen.historylane'
+    t =    27.62s Find the "Skip, show me everything" Button
+    t =    27.70s Swipe up Target Application 'co.vaneeghen.historylane'
+    t =    27.70s     Wait for co.vaneeghen.historylane to idle
+    t =    27.70s     Find the Target Application 'co.vaneeghen.historylane'
+    t =    27.73s     Check for interrupting elements affecting "History Lane" Application
+    t =    27.77s     Synthesize event
+    t =    28.27s     Wait for co.vaneeghen.historylane to idle
+    t =    29.28s Find the "Skip, show me everything" Button
+    t =    29.39s Find the Target Application 'co.vaneeghen.historylane'
+    t =    29.41s Find the "Skip, show me everything" Button
+    t =    29.49s Swipe up Target Application 'co.vaneeghen.historylane'
+    t =    29.49s     Wait for co.vaneeghen.historylane to idle
+    t =    29.49s     Find the Target Application 'co.vaneeghen.historylane'
+    t =    29.52s     Check for interrupting elements affecting "History Lane" Application
+    t =    29.56s     Synthesize event
+    t =    30.07s     Wait for co.vaneeghen.historylane to idle
+    t =    31.09s Find the "Skip, show me everything" Button
+    t =    31.17s Find the Target Application 'co.vaneeghen.historylane'
+    t =    31.21s Find the "Skip, show me everything" Button
+    t =    31.30s Swipe up Target Application 'co.vaneeghen.historylane'
+    t =    31.30s     Wait for co.vaneeghen.historylane to idle
+    t =    31.31s     Find the Target Application 'co.vaneeghen.historylane'
+    t =    31.35s     Check for interrupting elements affecting "History Lane" Application
+    t =    31.39s     Synthesize event
+    t =    31.89s     Wait for co.vaneeghen.historylane to idle
+    t =    32.91s Find the "Skip, show me everything" Button
+    t =    33.00s Find the Target Application 'co.vaneeghen.historylane'
+    t =    33.03s Find the "Skip, show me everything" Button
+    t =    33.10s Swipe up Target Application 'co.vaneeghen.historylane'
+    t =    33.10s     Wait for co.vaneeghen.historylane to idle
+    t =    33.11s     Find the Target Application 'co.vaneeghen.historylane'
+    t =    33.14s     Check for interrupting elements affecting "History Lane" Application
+    t =    33.18s     Synthesize event
+    t =    33.69s     Wait for co.vaneeghen.historylane to idle
+    t =    34.70s Find the "Skip, show me everything" Button
+    t =    34.82s Find the Target Application 'co.vaneeghen.historylane'
+    t =    34.84s Find the "Skip, show me everything" Button
+    t =    34.94s Swipe up Target Application 'co.vaneeghen.historylane'
+    t =    34.94s     Wait for co.vaneeghen.historylane to idle
+    t =    34.94s     Find the Target Application 'co.vaneeghen.historylane'
+    t =    34.99s     Check for interrupting elements affecting "History Lane" Application
+    t =    35.02s     Synthesize event
+    t =    35.52s     Wait for co.vaneeghen.historylane to idle
+    t =    36.54s Find the "Skip, show me everything" Button
+    t =    36.64s Tap "Skip, show me everything" Button
+    t =    36.64s     Wait for co.vaneeghen.historylane to idle
+    t =    36.64s     Find the "Skip, show me everything" Button
+    t =    36.71s     Check for interrupting elements affecting "Skip, show me everything" Button
+    t =    36.76s     Synthesize event
+    t =    37.07s     Wait for co.vaneeghen.historylane to idle
+    t =    42.13s Waiting 15.0s for Any (First Match) to exist
+    t =    43.14s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    43.15s         Checking existence of `Any (First Match)`
+    t =    43.40s Tap Any (First Match)
+    t =    43.40s     Wait for co.vaneeghen.historylane to idle
+    t =    43.40s     Find the Any (First Match)
+    t =    43.56s     Check for interrupting elements affecting "Profile" Link
+    t =    43.77s     Synthesize event
+    t =    44.15s     Wait for co.vaneeghen.historylane to idle
+    t =    46.19s Waiting 15.0s for Any (First Match) to exist
+    t =    47.25s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    47.25s         Checking existence of `Any (First Match)`
+    t =    47.48s Find the Any (First Match)
+    t =    47.67s Find the Target Application 'co.vaneeghen.historylane'
+    t =    47.76s Find the "See the subscription" Button
+    t =    48.10s Swipe up Target Application 'co.vaneeghen.historylane'
+    t =    48.11s     Wait for co.vaneeghen.historylane to idle
+    t =    48.11s     Find the Target Application 'co.vaneeghen.historylane'
+    t =    48.28s     Check for interrupting elements affecting "History Lane" Application
+    t =    48.41s     Synthesize event
+    t =    48.94s     Wait for co.vaneeghen.historylane to idle
+    t =    51.97s Find the "See the subscription" Button
+    t =    52.23s Find the Target Application 'co.vaneeghen.historylane'
+    t =    52.29s Find the "See the subscription" Button
+    t =    52.48s Swipe up Target Application 'co.vaneeghen.historylane'
+    t =    52.48s     Wait for co.vaneeghen.historylane to idle
+    t =    52.49s     Find the Target Application 'co.vaneeghen.historylane'
+    t =    52.55s     Check for interrupting elements affecting "History Lane" Application
+    t =    52.66s     Synthesize event
+    t =    53.19s     Wait for co.vaneeghen.historylane to idle
+    t =    56.17s Find the "See the subscription" Button
+    t =    56.33s Find the Target Application 'co.vaneeghen.historylane'
+    t =    56.39s Find the "See the subscription" Button
+    t =    56.54s Find the "See the subscription" Button
+    t =    56.69s Find the Target Application 'co.vaneeghen.historylane'
+    t =    56.75s Find the "See the subscription" Button
+    t =    56.91s Find the "See the subscription" Button
+    t =    57.07s Find the Target Application 'co.vaneeghen.historylane'
+    t =    57.12s Find the "See the subscription" Button
+    t =    57.27s Find the "See the subscription" Button
+    t =    57.41s Find the Target Application 'co.vaneeghen.historylane'
+    t =    57.47s Find the "See the subscription" Button
+    t =    57.63s Find the "See the subscription" Button
+    t =    57.78s Find the Target Application 'co.vaneeghen.historylane'
+    t =    57.86s Find the "See the subscription" Button
+    t =    58.20s Find the "See the subscription" Button
+    t =    59.15s Find the Target Application 'co.vaneeghen.historylane'
+    t =    59.52s Find the "See the subscription" Button
+    t =    59.94s Find the "See the subscription" Button
+    t =    60.15s Tap "See the subscription" Button
+    t =    60.15s     Wait for co.vaneeghen.historylane to idle
+    t =    60.16s     Find the "See the subscription" Button
+    t =    60.34s     Check for interrupting elements affecting "See the subscription" Button
+    t =    60.48s     Synthesize event
+    t =    60.81s     Wait for co.vaneeghen.historylane to idle
+    t =    68.84s Waiting 10.0s for Button (First Match) to exist
+    t =    69.85s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    69.85s         Checking existence of `Button (First Match)`
+    t =    69.94s Tap Button (First Match)
+    t =    69.94s     Wait for co.vaneeghen.historylane to idle
+    t =    69.94s     Find the Button (First Match)
+    t =    69.99s     Check for interrupting elements affecting "Try it free for 7 days" Button
+    t =    70.07s     Synthesize event
+    t =    70.41s     Wait for co.vaneeghen.historylane to idle
+    t =    75.72s Added attachment named '50-apple-sheet'
+    t =    75.77s Checking existence of `Button (First Match)`
+    t =    79.48s Tap Button (First Match)
+    t =    79.48s     Wait for com.apple.springboard to idle
+    t =    79.52s     Find the Button (First Match)
+    t =    80.32s     Check for interrupting elements affecting "dismiss" Button
+    t =    80.52s     Synthesize event
+    t =    80.88s     Wait for com.apple.springboard to idle
+    t =    86.06s Added attachment named '51-backed-out'
+    t =    86.06s Waiting 12.0s for Any (First Match) to exist
+    t =    87.07s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    87.07s         Checking existence of `Any (First Match)`
+    t =    87.94s Waiting 1.0s for Any (First Match) to exist
+    t =    88.95s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    88.95s         Checking existence of `Any (First Match)`
+    t =    89.20s         Capturing element debug description
+    t =    89.20s     Checking existence of `Any (First Match)`
+    t =    89.47s Collecting debug information to assist test failure triage
+    t =    89.47s     Requesting snapshot of accessibility hierarchy for app with pid 78185
+    t =    89.55s Waiting 15.0s for Any (First Match) to exist
+    t =    90.58s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    90.58s         Checking existence of `Any (First Match)`
+    t =    91.26s Find the Any (First Match)
+    t =    91.43s Find the Target Application 'co.vaneeghen.historylane'
+    t =    91.48s Find the "Restore purchases" Button
+    t =    91.84s Swipe up Target Application 'co.vaneeghen.historylane'
+    t =    91.84s     Wait for co.vaneeghen.historylane to idle
+    t =    91.92s     Find the Target Application 'co.vaneeghen.historylane'
+    t =    92.05s     Check for interrupting elements affecting "History Lane" Application
+    t =    92.18s     Synthesize event
+    t =    92.68s     Wait for co.vaneeghen.historylane to idle
+    t =    93.69s Find the "Restore purchases" Button
+    t =    94.23s Find the Target Application 'co.vaneeghen.historylane'
+    t =    94.29s Find the "Restore purchases" Button
+    t =    94.68s Swipe up Target Application 'co.vaneeghen.historylane'
+    t =    94.68s     Wait for co.vaneeghen.historylane to idle
+    t =    94.69s     Find the Target Application 'co.vaneeghen.historylane'
+    t =    94.77s     Check for interrupting elements affecting "History Lane" Application
+    t =    94.80s     Synthesize event
+    t =    95.31s     Wait for co.vaneeghen.historylane to idle
+    t =    96.32s Find the "Restore purchases" Button
+    t =    96.40s Find the Target Application 'co.vaneeghen.historylane'
+    t =    96.43s Find the "Restore purchases" Button
+    t =    96.54s Swipe up Target Application 'co.vaneeghen.historylane'
+    t =    96.54s     Wait for co.vaneeghen.historylane to idle
+    t =    96.58s     Find the Target Application 'co.vaneeghen.historylane'
+    t =    96.64s     Check for interrupting elements affecting "History Lane" Application
+    t =    96.67s     Synthesize event
+    t =    97.17s     Wait for co.vaneeghen.historylane to idle
+    t =    98.19s Find the "Restore purchases" Button
+    t =    98.31s Find the Target Application 'co.vaneeghen.historylane'
+    t =    98.36s Find the "Restore purchases" Button
+    t =    98.45s Swipe up Target Application 'co.vaneeghen.historylane'
+    t =    98.45s     Wait for co.vaneeghen.historylane to idle
+    t =    98.45s     Find the Target Application 'co.vaneeghen.historylane'
+    t =    98.49s     Check for interrupting elements affecting "History Lane" Application
+    t =    98.52s     Synthesize event
+    t =    99.04s     Wait for co.vaneeghen.historylane to idle
+    t =   100.06s Find the "Restore purchases" Button
+    t =   100.13s Find the Target Application 'co.vaneeghen.historylane'
+    t =   100.17s Find the "Restore purchases" Button
+    t =   100.27s Swipe up Target Application 'co.vaneeghen.historylane'
+    t =   100.27s     Wait for co.vaneeghen.historylane to idle
+    t =   100.27s     Find the Target Application 'co.vaneeghen.historylane'
+    t =   100.31s     Check for interrupting elements affecting "History Lane" Application
+    t =   100.35s     Synthesize event
+    t =   100.85s     Wait for co.vaneeghen.historylane to idle
+    t =   101.87s Find the "Restore purchases" Button
+    t =   101.98s Find the Target Application 'co.vaneeghen.historylane'
+    t =   102.02s Find the "Restore purchases" Button
+    t =   102.12s Swipe up Target Application 'co.vaneeghen.historylane'
+    t =   102.12s     Wait for co.vaneeghen.historylane to idle
+    t =   102.13s     Find the Target Application 'co.vaneeghen.historylane'
+    t =   102.17s     Check for interrupting elements affecting "History Lane" Application
+    t =   102.21s     Synthesize event
+    t =   102.72s     Wait for co.vaneeghen.historylane to idle
+    t =   103.73s Find the "Restore purchases" Button
+    t =   103.81s Find the Target Application 'co.vaneeghen.historylane'
+    t =   103.83s Find the "Restore purchases" Button
+    t =   103.92s Swipe up Target Application 'co.vaneeghen.historylane'
+    t =   103.92s     Wait for co.vaneeghen.historylane to idle
+    t =   103.92s     Find the Target Application 'co.vaneeghen.historylane'
+    t =   103.96s     Check for interrupting elements affecting "History Lane" Application
+    t =   103.99s     Synthesize event
+    t =   104.51s     Wait for co.vaneeghen.historylane to idle
+    t =   105.52s Find the "Restore purchases" Button
+    t =   105.60s Find the Target Application 'co.vaneeghen.historylane'
+    t =   105.63s Find the "Restore purchases" Button
+    t =   105.71s Swipe up Target Application 'co.vaneeghen.historylane'
+    t =   105.71s     Wait for co.vaneeghen.historylane to idle
+    t =   105.71s     Find the Target Application 'co.vaneeghen.historylane'
+    t =   105.74s     Check for interrupting elements affecting "History Lane" Application
+    t =   105.78s     Synthesize event
+    t =   106.27s     Wait for co.vaneeghen.historylane to idle
+    t =   107.28s Find the "Restore purchases" Button
+    t =   107.49s Tap "Restore purchases" Button
+    t =   107.49s     Wait for co.vaneeghen.historylane to idle
+    t =   107.50s     Find the "Restore purchases" Button
+    t =   107.62s     Check for interrupting elements affecting "Restore purchases" Button
+    t =   107.68s     Synthesize event
+    t =   108.00s     Wait for co.vaneeghen.historylane to idle
+    t =   110.02s Waiting 20.0s for Any (First Match) to exist
+    t =   111.07s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =   111.07s         Checking existence of `Any (First Match)`
+    t =   111.41s Added attachment named '52-nothing-to-restore'
+    t =   111.55s Waiting 40.0s for Any (First Match) to exist
+    t =   112.61s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =   112.61s         Checking existence of `Any (First Match)`
+    t =   112.70s         Capturing element debug description
+    t =   113.62s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =   113.62s         Checking existence of `Any (First Match)`
+    t =   114.04s Added attachment named '53-opened-by-itself'
+    t =   114.05s Tear Down
+Test Case '-[AppUITests.RunThrough testE_CancelAndRestore]' passed (114.484 seconds).
+Test Suite 'RunThrough' passed at 2026-12-30 22:01:47.849.
+	 Executed 1 test, with 0 failures (0 unexpected) in 114.484 (114.487) seconds
+Test Suite 'AppUITests.xctest' passed at 2026-12-30 22:01:47.849.
+	 Executed 1 test, with 0 failures (0 unexpected) in 114.484 (114.489) seconds
+Test Suite 'Selected tests' passed at 2026-12-30 22:01:47.850.
+	 Executed 1 test, with 0 failures (0 unexpected) in 114.484 (114.491) seconds
+2026-12-30 22:01:50.142 xcodebuild[76334:207828] [MT] IDETestOperationsObserverDebug: 130.955 elapsed -- Testing started completed.
+2026-12-30 22:01:50.143 xcodebuild[76334:207828] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-30 22:01:50.143 xcodebuild[76334:207828] [MT] IDETestOperationsObserverDebug: 130.955 sec, +130.955 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/_temp/restore63.xcresult
+
+** TEST SUCCEEDED **
+
+Testing started

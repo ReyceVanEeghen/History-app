@@ -1,0 +1,3 @@
+** TEST SUCCEEDED **
+Test Case '-[AppUITests.RunThrough testE_CancelAndRestore]' passed (102.464 seconds).
+Test Case '-[AppUITests.RunThrough testE_CancelAndRestore]' started.

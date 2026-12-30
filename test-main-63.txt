@@ -1,0 +1,8 @@
+** TEST FAILED **
+/Users/runner/work/History-app/History-app/native/ios/App/AppUITests/RunThrough.swift:44: error: -[AppUITests.RunThrough testB_Purchase] : failed - not found: See the subscription. There: Skip to the start page | Today’s story, free for everyone Element | See all 20 stories in Missing Persons | See all 20 stories in Murder Mysteries | Surprise me | See every section | Home | Scroll | Explore | Saved | Profile | Elements With a Story |  | Unsolved Cases 20 stories | Missing Persons 20 stories | Murder Mysteries 20 stories | Mysteries Solved 20 stories | The Rockefeller Who Vanished
+Test Case '-[AppUITests.RunThrough testA_RunThrough]' passed (208.204 seconds).
+Test Case '-[AppUITests.RunThrough testA_RunThrough]' started.
+Test Case '-[AppUITests.RunThrough testB_Purchase]' failed (96.967 seconds).
+Test Case '-[AppUITests.RunThrough testB_Purchase]' started.
+Test Case '-[AppUITests.RunThrough testD_Clock]' passed (102.099 seconds).
+Test Case '-[AppUITests.RunThrough testD_Clock]' started.
