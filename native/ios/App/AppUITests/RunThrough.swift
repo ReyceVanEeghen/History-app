@@ -169,38 +169,55 @@ final class RunThrough: XCTestCase {
         app.webViews.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS[c] %@", text)).firstMatch.waitForExistence(timeout: within)
     }
 
-    // Against Apple's pretend store: the buyer backs out, then restores a purchase made elsewhere, then the plan runs out.
+    // Apple's purchase sheet belongs to the system, not to the app, so it is looked for in the places it can live.
+    private func systemButton(_ names: [String], wait: TimeInterval) -> XCUIElement? {
+        let hosts = ["com.apple.springboard", "com.apple.ios.StoreKitUIService", "com.apple.PassbookUIService"].map { XCUIApplication(bundleIdentifier: $0) } + [app]
+        let end = Date().addingTimeInterval(wait)
+        while Date() < end {
+            for h in hosts where h.state != .notRunning && h.state != .unknown {
+                let b = h.buttons.matching(NSPredicate(format: "label IN[c] %@", names)).firstMatch
+                if b.exists { return b }
+            }
+            sleep(1)
+        }
+        for h in hosts where h.state != .notRunning && h.state != .unknown {
+            print("SYSTEM SHEET: " + h.label + " | " + h.buttons.allElementsBoundByIndex.prefix(30).map { $0.label }.joined(separator: " | "))
+        }
+        return nil
+    }
+
+    // Against Apple's pretend store: the buyer closes Apple's sheet, then restores a purchase made on another phone.
+    // A plan running out cannot be shown here: RevenueCat keeps its own clock. tools/tests/gate.mjs covers that part.
     @MainActor
-    func testE_CancelRestoreExpire() async throws {
+    func testE_CancelAndRestore() async throws {
         guard let store else { throw XCTSkip("no StoreKit test session") }
         app.launch()
         if item("Skip, show me everything").waitForExistence(timeout: 60) { tap("Skip, show me everything") }
         sleep(3)
 
-        try await store.setSimulatedError(.generic(.userCancelled), forAPI: .purchase)
+        store.disableDialogs = false
         let buy = openSheet()
         XCTAssertTrue(buy.waitForExistence(timeout: 10), "no buy button")
         buy.tap()
-        sleep(6)
-        shoot("50-backed-out")
-        XCTAssertTrue(buy.exists, "backing out should leave the sheet open")
-        XCTAssertFalse(says("did not go through", within: 1), "backing out is not an error")
-        XCTAssertTrue(store.allTransactions().isEmpty, "backing out bought something")
-        try await store.setSimulatedError(nil, forAPI: .purchase)
+        sleep(5)
+        shoot("50-apple-sheet")
+        if let close = systemButton(["Cancel", "Close", "xmark", "Not Now"], wait: 20) {
+            close.tap()
+            sleep(5)
+            shoot("51-backed-out")
+            XCTAssertTrue(says("Try it free for 7 days"), "backing out should leave the sheet as it was")
+            XCTAssertFalse(says("did not go through", within: 1), "backing out is not an error")
+            XCTAssertTrue(store.allTransactions().isEmpty, "backing out bought something")
+        } else {
+            XCTFail("Apple's sheet has no button to close it")
+        }
 
+        store.disableDialogs = true
         _ = try await store.buyProduct(identifier: "historylane_monthly")
+        XCTAssertFalse(says("You are subscribed", within: 2), "open before anything was restored")
         tap("Restore purchases")
         sleep(10)
-        shoot("51-restored")
+        shoot("52-restored")
         XCTAssertTrue(says("You are subscribed"), "restore did not open the app")
-
-        try store.expireSubscription(productIdentifier: "historylane_monthly")
-        app.terminate()
-        app.launch()
-        sleep(8)
-        bar("Profile")
-        sleep(6)
-        shoot("52-ran-out")
-        print("AFTER EXPIRY: " + (says("You are subscribed", within: 2) ? "still open" : "locked again"))
     }
 }

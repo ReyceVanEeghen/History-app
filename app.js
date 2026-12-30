@@ -1559,6 +1559,7 @@
       setMember(r && r.customerInfo);
       if (member) { closePaywall(); buzz(true); toast(restoring ? "Your subscription is back. Every story is open." : "You are subscribed. Every story is open."); }
       else if (restoring) problem = "No subscription was found for this " + storeName() + ".";
+      else problem = "Your purchase went through, but the stories have not opened yet. Wait a minute, then tap Restore purchases. If that does not help, write to us from the Help page.";
     } catch (e) {
       if (!(e && (e.userCancelled || (e.data && e.data.userCancelled)))) problem = restoring ? "Your purchases could not be checked. Try again." : "The purchase did not go through. You have not been charged. Try again.";
     }

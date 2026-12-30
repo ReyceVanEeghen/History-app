@@ -44,11 +44,11 @@ jobs:
             go() { # name of the run, then which tests
               r="$1"; shift; xcrun simctl uninstall "$id" co.vaneeghen.historylane || true # a clean phone each time: RevenueCat remembers the last buyer
               xcodebuild -project App.xcodeproj -scheme App -configuration Debug -destination "id=$id" -resultBundlePath $RUNNER_TEMP/$r$tag.xcresult -derivedDataPath $RUNNER_TEMP/dd "$@" test > $GITHUB_WORKSPACE/out/test-$r-$tag.log 2>&1 || true
-              grep -E "Test Case|PAYWALL|AFTER EXPIRY|error:|not found|TEST (SUCC|FAIL)|BUILD FAIL" $GITHUB_WORKSPACE/out/test-$r-$tag.log | sort -u | tail -30 | tee $GITHUB_WORKSPACE/out/test-$r-$tag.txt
+              grep -E "Test Case|PAYWALL|SYSTEM SHEET|error:|not found|TEST (SUCC|FAIL)|BUILD FAIL" $GITHUB_WORKSPACE/out/test-$r-$tag.log | sort -u | tail -30 | tee $GITHUB_WORKSPACE/out/test-$r-$tag.txt
             }
             T=AppUITests/RunThrough
             [ -n "$QUICK" ] || go main -only-testing:$T/testA_RunThrough -only-testing:$T/testB_Purchase -only-testing:$T/testD_Clock
-            go restore -only-testing:$T/testE_CancelRestoreExpire
+            go restore -only-testing:$T/testE_CancelAndRestore
             # The same app with the yearly plan switched on, which the shipped one does not have yet.
             (cd ../.. && HL_YEARLY=1 node scripts/copy.mjs && npx cap copy ios) > /dev/null
             go yearly -only-testing:$T/testC_Yearly
