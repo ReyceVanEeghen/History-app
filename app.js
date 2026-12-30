@@ -187,6 +187,8 @@
   const PHOTO_ROWS = window.PHOTO_DATA || {};
   // photos.js keeps one short row per article: [folder, file name, width, height, author, licence, real article title].
   // Wikimedia's address for any size of the picture follows from it, so nothing has to be asked for while reading.
+  // A small photograph that did not load is asked for twice more, a little later each time. After that the plain tile stays.
+  function again() { const img = this, n = (img.tries = (img.tries || 0) + 1), src = img.src; if (n > 2) return img.remove(); setTimeout(() => { img.removeAttribute("src"); img.src = src; }, n * n * 2500); }
   function photoRow(key) {
     const r = PHOTO_ROWS[key]; if (!r) return null;
     const [dir, file, w, h, by, lic, real] = r, name = encodeURIComponent(file).replace(/[!'()*]/g, (c) => "%" + c.charCodeAt(0).toString(16).toUpperCase());
@@ -235,7 +237,7 @@
   }
   function choice(name, set) {
     const s = SECTION.get(name), b = el("button", "choice"), look = s.pic, row = photoRow(look[0]); b.type = "button";
-    if (row) { const img = el("img"); img.alt = ""; img.loading = "lazy"; img.style.objectPosition = look[1] + "% " + look[2] + "%"; img.onerror = () => img.remove(); img.src = row.sm; b.append(img); }
+    if (row) { const img = el("img"); img.alt = ""; img.loading = "lazy"; img.style.objectPosition = look[1] + "% " + look[2] + "%"; img.onerror = again; img.src = row.sm; b.append(img); }
     const tick = document.createElementNS(NS, "svg"), p = document.createElementNS(NS, "path"); tick.setAttribute("viewBox", "0 0 16 16"); tick.setAttribute("aria-hidden", "true"); p.setAttribute("d", "M3 8.5l3.2 3.2L13 4.8"); tick.append(p);
     b.append(el("span", "", s.name), tick);
     b.setAttribute("aria-pressed", String(set.has(name)));
@@ -812,7 +814,7 @@
     box.append(el("b", "", initials(who.name)));
     if (src) {
       const img = el("img"), at = f[1] + "% " + f[2] + "%"; img.alt = ""; img.style.objectPosition = img.style.transformOrigin = at; img.style.transform = "scale(" + f[3] + ")";
-      img.onerror = () => img.remove(); img.src = f[3] > 1.5 ? src.src : src.sm; box.append(img);
+      img.onerror = again; img.src = f[3] > 1.5 ? src.src : src.sm; box.append(img);
     }
     return box;
   }
@@ -975,7 +977,7 @@
     b.href = "#t-" + t.id;
     body.append(tagLine(t, here), el("span", "row-title", t.title), el("span", "row-meta", meta || t.intro || ""));
     b.append(thumb, body); li.append(b);
-    summary(picOf(t.cards[0])).then((d) => { if (d.thumb) { const img = el("img"); img.alt = ""; img.loading = "lazy"; img.width = 72; img.height = 72; img.onerror = () => img.remove(); img.src = d.thumb; thumb.append(img); } }).catch(() => {});
+    summary(picOf(t.cards[0])).then((d) => { if (d.thumb) { const img = el("img"); img.alt = ""; img.loading = "lazy"; img.width = 72; img.height = 72; img.onerror = again; img.src = d.thumb; thumb.append(img); } }).catch(() => {});
     return li;
   }
   // ---------- search ----------
@@ -1090,7 +1092,7 @@
   function sectCard(s) {
     const li = el("li"), a = el("a", "sect"), pic = photoRow(s.pic[0]), words = el("span", "sect-text"), read = s.topics.filter((t) => done.has(t.id)).length;
     a.href = "#s-" + s.id;
-    if (pic) { const img = el("img"); img.alt = ""; img.loading = "lazy"; img.style.objectPosition = s.pic[1] + "% " + s.pic[2] + "%"; img.onerror = () => img.remove(); img.src = pic.sm; if (pic.src !== pic.sm) img.srcset = pic.sm + " " + Math.min(pic.w, 330) + "w, " + pic.src + " " + pic.w + "w"; img.sizes = "(min-width: 1000px) 260px, 45vw"; a.append(img); }
+    if (pic) { const img = el("img"); img.alt = ""; img.loading = "lazy"; img.style.objectPosition = s.pic[1] + "% " + s.pic[2] + "%"; img.onerror = again; img.src = pic.sm; if (pic.src !== pic.sm) img.srcset = pic.sm + " " + Math.min(pic.w, 330) + "w, " + pic.src + " " + pic.w + "w"; img.sizes = "(min-width: 1000px) 260px, 45vw"; a.append(img); }
     words.append(el("b", "", s.name), el("small", "", read ? read + " of " + s.topics.length + " read" : stories(s.topics.length)));
     a.append(words); li.append(a); return li;
   }
@@ -1124,7 +1126,7 @@
     shown = s;
     $("sect-name").textContent = s.name; $("sect-desc").textContent = s.desc;
     const photo = $("sect-photo"), pic = s.pic && photoRow(s.pic[0]); photo.replaceChildren();
-    if (pic) { const img = el("img"); img.alt = ""; img.style.objectPosition = s.pic[1] + "% " + s.pic[2] + "%"; img.onerror = () => img.remove(); img.src = pic.src; photo.append(img); }
+    if (pic) { const img = el("img"); img.alt = ""; img.style.objectPosition = s.pic[1] + "% " + s.pic[2] + "%"; img.onerror = again; img.src = pic.src; photo.append(img); }
     $("sect-search").value = ""; $("sect-unread").checked = false; $("section").scrollTop = 0;
     paintSection();
   }
@@ -1158,7 +1160,7 @@
     if (daily) {
       const a = el("a", "hero"), pic = photoRow(picOf(daily.cards[0])), words = el("span", "hero-text"), n = (seen[daily.id] || { n: 0 }).n, over = readToday() || done.has(daily.id);
       a.href = "#t-" + daily.id;
-      if (pic) { const img = el("img"); img.alt = ""; img.fetchPriority = "high"; img.onerror = () => img.remove(); img.src = pic.src; a.append(img); }
+      if (pic) { const img = el("img"); img.alt = ""; img.fetchPriority = "high"; img.onerror = again; img.src = pic.src; a.append(img); }
       words.append(el("span", "hero-day", over ? "Today\u2019s story, done" : "Today\u2019s story" + (subsOn && !member ? ", free for everyone" : "")), el("strong", "", daily.title), el("span", "hero-intro", daily.intro),
         el("span", "hint", over ? "Read it again" : n ? "Keep reading, card " + Math.min(6, n + 1) : "Read it, 2 minutes"));
       a.append(words); a.onclick = () => { if (lane) { lane = null; built = false; } cameFrom = { hash: "#home", name: "Home" }; }; box.append(a);
@@ -1203,7 +1205,7 @@
     a.href = "#t-" + t.id;
     body.append(el("span", "tile-title", t.title), el("br"), el("span", "tile-meta", done.has(t.id) ? "Read" : labelOf(t)));
     a.append(photo, body); li.append(a);
-    summary(picOf(t.cards[0])).then((d) => { if (d.thumb) { const img = el("img"); img.alt = ""; img.loading = "lazy"; img.onerror = () => img.remove(); img.src = d.thumb; photo.append(img); } }).catch(() => {});
+    summary(picOf(t.cards[0])).then((d) => { if (d.thumb) { const img = el("img"); img.alt = ""; img.loading = "lazy"; img.onerror = again; img.src = d.thumb; photo.append(img); } }).catch(() => {});
     return li;
   }
   function leafMark() {

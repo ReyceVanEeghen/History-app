@@ -59,10 +59,13 @@ final class RunThrough: XCTestCase {
         sleep(4)
         shoot("01-welcome")
         tap("Pick what I like")
-        for name in ["Ancient Rome", "Murder Mysteries", "Pirates"] { let e = item(name); if e.waitForExistence(timeout: 5) { e.tap() } }
+        for name in ["Missing Persons", "Murder Mysteries"] {
+            let e = app.webViews.descendants(matching: .any).matching(NSPredicate(format: "label BEGINSWITH %@", name)).firstMatch
+            if e.waitForExistence(timeout: 5) { e.tap(); sleep(1) } else { XCTFail("not found: \(name)") }
+        }
         shoot("02-pick")
         tap("Next")
-        sleep(2)
+        if item("Next").waitForExistence(timeout: 3) { tap("Next") } // a busy simulator can lose the first tap
         shoot("03-ready")
         for label in ["Start reading", "Start", "Go to", "Take me"] where item(label).exists { item(label).tap(); break }
         sleep(4)
