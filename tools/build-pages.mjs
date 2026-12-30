@@ -44,7 +44,7 @@ ${extra}<link rel="icon" type="image/png" href="/assets/icon-192.png">
 <header><a class="mark" href="/">History Lane</a><a href="/topics.html">All stories</a></header>
 `;
 // Who publishes History Lane. The same name is written in terms.html, privacy.html, support.html and index.html.
-const PUBLISHER = "Reyce Van Eeghen";
+const PUBLISHER = "Van Eeghen & Co LLC";
 const foot = `<footer><p>Words by History Lane. Photographs from Wikimedia Commons under free licences.</p><p><a href="/">Open History Lane</a><a href="/topics.html">All stories</a><a href="/app.html">iPhone app</a><a href="/support.html">Help</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a></p></footer>
 </body>
 </html>
