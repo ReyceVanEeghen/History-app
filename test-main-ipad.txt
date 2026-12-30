@@ -1,0 +1,6 @@
+** TEST SUCCEEDED **
+PAYWALL SAYS: after 7 days free / Read every story to the end / Today’s story is free for everyone. A subscription opens the other 1,593. / $3.99 a month / Free for 7 days, then $3.99 a month. It renews every month until you cancel, and you can cancel at any time in your Apple account settings. / Terms / Privacy / All 1,594 stories, every card / 80 case files, with timelines and sources / No adverts
+Test Case '-[AppUITests.RunThrough testA_RunThrough]' passed (272.485 seconds).
+Test Case '-[AppUITests.RunThrough testA_RunThrough]' started.
+Test Case '-[AppUITests.RunThrough testB_Purchase]' passed (105.800 seconds).
+Test Case '-[AppUITests.RunThrough testB_Purchase]' started.

@@ -1,0 +1,3 @@
+** TEST SUCCEEDED **
+Test Case '-[AppUITests.RunThrough testF_AskToBuy]' passed (69.676 seconds).
+Test Case '-[AppUITests.RunThrough testF_AskToBuy]' started.

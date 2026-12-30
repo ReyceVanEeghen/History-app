@@ -1,0 +1,734 @@
+Build/Intermediates.noindex/Capacitor.build/Debug-iphonesimulator/Capacitor_Cordova.build/empty-Capacitor_Cordova.plist (in target 'Capacitor_Cordova' from project 'Capacitor')
+    cd /Users/runner/work/History-app/History-app/native/node_modules/@capacitor/ios
+    builtin-infoPlistUtility /Users/runner/work/_temp/dd/Build/Intermediates.noindex/Capacitor.build/Debug-iphonesimulator/Capacitor_Cordova.build/empty-Capacitor_Cordova.plist -producttype com.apple.product-type.bundle -expandbuildsettings -format binary -platform iphonesimulator -o /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/Capacitor_Cordova.bundle/Info.plist
+
+ProcessInfoPlistFile /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/RevenueCat_RevenueCat.bundle/Info.plist /Users/runner/work/_temp/dd/Build/Intermediates.noindex/RevenueCat.build/Debug-iphonesimulator/RevenueCat_RevenueCat.build/empty-RevenueCat_RevenueCat.plist (in target 'RevenueCat_RevenueCat' from project 'RevenueCat')
+    cd /Users/runner/work/_temp/dd/SourcePackages/checkouts/purchases-ios-spm
+    builtin-infoPlistUtility /Users/runner/work/_temp/dd/Build/Intermediates.noindex/RevenueCat.build/Debug-iphonesimulator/RevenueCat_RevenueCat.build/empty-RevenueCat_RevenueCat.plist -producttype com.apple.product-type.bundle -expandbuildsettings -format binary -platform iphonesimulator -o /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/RevenueCat_RevenueCat.bundle/Info.plist
+
+ProcessInfoPlistFile /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/HistoryLaneWidget.appex/Info.plist /Users/runner/work/History-app/History-app/native/ios/App/HistoryLaneWidget/Info.plist (in target 'HistoryLaneWidget' from project 'App')
+    cd /Users/runner/work/History-app/History-app/native/ios/App
+    builtin-infoPlistUtility /Users/runner/work/History-app/History-app/native/ios/App/HistoryLaneWidget/Info.plist -producttype com.apple.product-type.app-extension -expandbuildsettings -format binary -platform iphonesimulator -o /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/HistoryLaneWidget.appex/Info.plist
+
+CompileAssetCatalogVariant thinned /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/App.app /Users/runner/work/History-app/History-app/native/ios/App/App/Assets.xcassets (in target 'App' from project 'App')
+    cd /Users/runner/work/History-app/History-app/native/ios/App
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool /Users/runner/work/History-app/History-app/native/ios/App/App/Assets.xcassets --compile /Users/runner/work/_temp/dd/Build/Intermediates.noindex/App.build/Debug-iphonesimulator/App.build/assetcatalog_output/thinned --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/work/_temp/dd/Build/Intermediates.noindex/App.build/Debug-iphonesimulator/App.build/assetcatalog_dependencies_thinned --output-partial-info-plist /Users/runner/work/_temp/dd/Build/Intermediates.noindex/App.build/Debug-iphonesimulator/App.build/assetcatalog_generated_info.plist_thinned --app-icon AppIcon --compress-pngs --enable-on-demand-resources YES --filter-for-thinning-device-configuration iPhone18,3 --filter-for-device-os-version 26.2 --development-region en --target-device iphone --minimum-deployment-target 16.0 --platform iphonesimulator
+/* com.apple.actool.compilation-results */
+/Users/runner/work/_temp/dd/Build/Intermediates.noindex/App.build/Debug-iphonesimulator/App.build/assetcatalog_generated_info.plist_thinned
+/Users/runner/work/_temp/dd/Build/Intermediates.noindex/App.build/Debug-iphonesimulator/App.build/assetcatalog_output/thinned/AppIcon60x60@2x.png
+/Users/runner/work/_temp/dd/Build/Intermediates.noindex/App.build/Debug-iphonesimulator/App.build/assetcatalog_output/thinned/AppIcon76x76@2x~ipad.png
+/Users/runner/work/_temp/dd/Build/Intermediates.noindex/App.build/Debug-iphonesimulator/App.build/assetcatalog_output/thinned/Assets.car
+
+
+LinkAssetCatalog /Users/runner/work/History-app/History-app/native/ios/App/App/Assets.xcassets (in target 'App' from project 'App')
+    cd /Users/runner/work/History-app/History-app/native/ios/App
+    builtin-linkAssetCatalog --thinned /Users/runner/work/_temp/dd/Build/Intermediates.noindex/App.build/Debug-iphonesimulator/App.build/assetcatalog_output/thinned --thinned-dependencies /Users/runner/work/_temp/dd/Build/Intermediates.noindex/App.build/Debug-iphonesimulator/App.build/assetcatalog_dependencies_thinned --thinned-info-plist-content /Users/runner/work/_temp/dd/Build/Intermediates.noindex/App.build/Debug-iphonesimulator/App.build/assetcatalog_generated_info.plist_thinned --unthinned /Users/runner/work/_temp/dd/Build/Intermediates.noindex/App.build/Debug-iphonesimulator/App.build/assetcatalog_output/unthinned --unthinned-dependencies /Users/runner/work/_temp/dd/Build/Intermediates.noindex/App.build/Debug-iphonesimulator/App.build/assetcatalog_dependencies_unthinned --unthinned-info-plist-content /Users/runner/work/_temp/dd/Build/Intermediates.noindex/App.build/Debug-iphonesimulator/App.build/assetcatalog_generated_info.plist_unthinned --output /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/App.app --plist-output /Users/runner/work/_temp/dd/Build/Intermediates.noindex/App.build/Debug-iphonesimulator/App.build/assetcatalog_generated_info.plist
+note: Emplaced /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/App.app/AppIcon76x76@2x~ipad.png (in target 'App' from project 'App')
+note: Emplaced /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/App.app/AppIcon60x60@2x.png (in target 'App' from project 'App')
+note: Emplaced /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/App.app/Assets.car (in target 'App' from project 'App')
+
+Copy /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/App.app/PlugIns/HistoryLaneWidget.appex /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/HistoryLaneWidget.appex (in target 'App' from project 'App')
+    cd /Users/runner/work/History-app/History-app/native/ios/App
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks -remove-static-executable /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/HistoryLaneWidget.appex /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/App.app/PlugIns
+
+Copy /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/App.app/Capacitor_Cordova.bundle /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/Capacitor_Cordova.bundle (in target 'App' from project 'App')
+    cd /Users/runner/work/History-app/History-app/native/ios/App
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/Capacitor_Cordova.bundle /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/App.app
+
+Copy /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/App.app/Capacitor_Capacitor.bundle /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/Capacitor_Capacitor.bundle (in target 'App' from project 'App')
+    cd /Users/runner/work/History-app/History-app/native/ios/App
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/Capacitor_Capacitor.bundle /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/App.app
+
+Copy /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/App.app/RevenueCat_RevenueCat.bundle /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/RevenueCat_RevenueCat.bundle (in target 'App' from project 'App')
+    cd /Users/runner/work/History-app/History-app/native/ios/App
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/RevenueCat_RevenueCat.bundle /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/App.app
+
+ProcessInfoPlistFile /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/App.app/Info.plist /Users/runner/work/History-app/History-app/native/ios/App/App/Info.plist (in target 'App' from project 'App')
+    cd /Users/runner/work/History-app/History-app/native/ios/App
+    builtin-infoPlistUtility /Users/runner/work/History-app/History-app/native/ios/App/App/Info.plist -producttype com.apple.product-type.application -genpkginfo /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/App.app/PkgInfo -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /Users/runner/work/_temp/dd/Build/Intermediates.noindex/App.build/Debug-iphonesimulator/App.build/Base.lproj/LaunchScreen-SBPartialInfo.plist -additionalcontentfile /Users/runner/work/_temp/dd/Build/Intermediates.noindex/App.build/Debug-iphonesimulator/App.build/assetcatalog_generated_info.plist -scanforprivacyfile /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/App.app/Capacitor_Capacitor.bundle -scanforprivacyfile /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/App.app/Capacitor_Cordova.bundle -scanforprivacyfile /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/App.app/PlugIns/HistoryLaneWidget.appex -scanforprivacyfile /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/App.app/RevenueCat_RevenueCat.bundle -o /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/App.app/Info.plist
+
+CopySwiftLibs /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/App.app (in target 'App' from project 'App')
+    cd /Users/runner/work/History-app/History-app/native/ios/App
+    builtin-swiftStdLibTool --copy --verbose --sign - --scan-executable /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/App.app/App.debug.dylib --scan-folder /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/App.app/Frameworks --scan-folder /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/App.app/PlugIns --scan-folder /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/App.app/SystemExtensions --scan-folder /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/App.app/Extensions --platform iphonesimulator --toolchain /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.6.109.0.hbFhJl/Metal.xctoolchain --toolchain /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/App.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/work/_temp/dd/Build/Intermediates.noindex/App.build/Debug-iphonesimulator/App.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+
+CodeSign /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/App.app/App.debug.dylib (in target 'App' from project 'App')
+    cd /Users/runner/work/History-app/History-app/native/ios/App
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/App.app/App.debug.dylib
+/Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/App.app/App.debug.dylib: replacing existing signature
+
+CodeSign /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/App.app/__preview.dylib (in target 'App' from project 'App')
+    cd /Users/runner/work/History-app/History-app/native/ios/App
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/App.app/__preview.dylib
+/Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/App.app/__preview.dylib: replacing existing signature
+
+CodeSign /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/App.app (in target 'App' from project 'App')
+    cd /Users/runner/work/History-app/History-app/native/ios/App
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/App.app
+/Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/App.app: replacing existing signature
+
+ValidateEmbeddedBinary /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/App.app/PlugIns/HistoryLaneWidget.appex (in target 'App' from project 'App')
+    cd /Users/runner/work/History-app/History-app/native/ios/App
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/embeddedBinaryValidationUtility /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/App.app/PlugIns/HistoryLaneWidget.appex -signing-cert - -info-plist-path /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/App.app/Info.plist
+
+Validate /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/App.app (in target 'App' from project 'App')
+    cd /Users/runner/work/History-app/History-app/native/ios/App
+    builtin-validationUtility /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/App.app -shallow-bundle -infoplist-subpath Info.plist
+
+ProcessInfoPlistFile /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/AppUITests-Runner.app/PlugIns/AppUITests.xctest/Info.plist /Users/runner/work/_temp/dd/Build/Intermediates.noindex/App.build/Debug-iphonesimulator/AppUITests.build/empty-AppUITests.plist (in target 'AppUITests' from project 'App')
+    cd /Users/runner/work/History-app/History-app/native/ios/App
+    builtin-infoPlistUtility /Users/runner/work/_temp/dd/Build/Intermediates.noindex/App.build/Debug-iphonesimulator/AppUITests.build/empty-AppUITests.plist -producttype com.apple.product-type.bundle.ui-testing -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /Users/runner/work/_temp/dd/Build/Intermediates.noindex/App.build/Debug-iphonesimulator/AppUITests.build/ProductTypeInfoPlistAdditions.plist -o /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/AppUITests-Runner.app/PlugIns/AppUITests.xctest/Info.plist
+
+CopySwiftLibs /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/AppUITests-Runner.app/PlugIns/AppUITests.xctest (in target 'AppUITests' from project 'App')
+    cd /Users/runner/work/History-app/History-app/native/ios/App
+    builtin-swiftStdLibTool --copy --verbose --sign - --scan-executable /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/AppUITests-Runner.app/PlugIns/AppUITests.xctest/AppUITests --scan-folder /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/AppUITests-Runner.app/PlugIns/AppUITests.xctest/Frameworks --scan-folder /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/AppUITests-Runner.app/PlugIns/AppUITests.xctest/PlugIns --scan-folder /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/AppUITests-Runner.app/PlugIns/AppUITests.xctest/SystemExtensions --scan-folder /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/AppUITests-Runner.app/PlugIns/AppUITests.xctest/Extensions --scan-folder /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/Foundation.framework --platform iphonesimulator --toolchain /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.6.109.0.hbFhJl/Metal.xctoolchain --toolchain /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/AppUITests-Runner.app/PlugIns/AppUITests.xctest/Frameworks --strip-bitcode --scan-executable /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib --strip-bitcode-tool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/work/_temp/dd/Build/Intermediates.noindex/App.build/Debug-iphonesimulator/AppUITests.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+
+2026-12-30 20:36:21.546246+0000 AppUITests-Runner[40134:116069] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-30 20:36:37.535.
+Test Suite 'AppUITests.xctest' started at 2026-12-30 20:36:37.537.
+Test Suite 'RunThrough' started at 2026-12-30 20:36:37.537.
+Test Case '-[AppUITests.RunThrough testA_RunThrough]' started.
+    t =     0.00s Start Test at 2026-12-30 20:36:37.538
+    t =     1.44s Set Up
+2026-12-30 20:37:31.005 xcodebuild[34047:100839] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-12-30 20:37:31.007 xcodebuild[34047:100839] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     2.32s Open co.vaneeghen.historylane
+    t =     2.33s     Launch co.vaneeghen.historylane
+    t =    61.86s         Setting up automation session
+    t =    64.14s         Wait for co.vaneeghen.historylane to idle
+    t =    66.93s Waiting 60.0s for Any (First Match) to exist
+    t =    67.94s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    67.95s         Checking existence of `Any (First Match)`
+    t =    72.10s         Capturing element debug description
+    t =    72.95s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    72.96s         Checking existence of `Any (First Match)`
+    t =    74.95s         Capturing element debug description
+    t =    75.94s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    75.94s         Checking existence of `Any (First Match)`
+    t =    80.72s Added attachment named '01-welcome'
+    t =    80.72s Waiting 15.0s for Any (First Match) to exist
+    t =    81.76s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    81.76s         Checking existence of `Any (First Match)`
+    t =    81.94s Find the Any (First Match)
+    t =    82.05s Find the Target Application 'co.vaneeghen.historylane'
+    t =    82.09s Find the "Pick what I like" Button
+    t =    82.18s Find the "Pick what I like" Button
+    t =    82.29s Find the Target Application 'co.vaneeghen.historylane'
+    t =    82.33s Find the "Pick what I like" Button
+    t =    82.48s Find the "Pick what I like" Button
+    t =    82.67s Find the Target Application 'co.vaneeghen.historylane'
+    t =    82.71s Find the "Pick what I like" Button
+    t =    82.89s Find the "Pick what I like" Button
+    t =    82.96s Find the Target Application 'co.vaneeghen.historylane'
+    t =    83.00s Find the "Pick what I like" Button
+    t =    83.11s Find the "Pick what I like" Button
+    t =    83.22s Find the Target Application 'co.vaneeghen.historylane'
+    t =    83.27s Find the "Pick what I like" Button
+    t =    83.36s Find the "Pick what I like" Button
+    t =    83.50s Find the Target Application 'co.vaneeghen.historylane'
+    t =    83.53s Find the "Pick what I like" Button
+    t =    83.71s Find the "Pick what I like" Button
+    t =    83.80s Find the Target Application 'co.vaneeghen.historylane'
+    t =    83.84s Find the "Pick what I like" Button
+    t =    83.95s Find the "Pick what I like" Button
+    t =    84.08s Find the Target Application 'co.vaneeghen.historylane'
+    t =    84.11s Find the "Pick what I like" Button
+    t =    84.21s Find the "Pick what I like" Button
+    t =    84.36s Tap "Pick what I like" Button
+    t =    84.36s     Wait for co.vaneeghen.historylane to idle
+    t =    84.38s     Find the "Pick what I like" Button
+    t =    84.47s     Check for interrupting elements affecting "Pick what I like" Button
+    t =    84.56s     Synthesize event
+    t =    85.02s     Wait for co.vaneeghen.historylane to idle
+    t =    87.17s Waiting 5.0s for Any (First Match) to exist
+    t =    88.24s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    88.24s         Checking existence of `Any (First Match)`
+    t =    88.34s Tap Any (First Match)
+    t =    88.34s     Wait for co.vaneeghen.historylane to idle
+    t =    88.34s     Find the Any (First Match)
+    t =    88.45s     Check for interrupting elements affecting "Missing Persons" Switch
+    t =    88.53s     Synthesize event
+    t =    88.83s     Wait for co.vaneeghen.historylane to idle
+    t =    89.84s Waiting 5.0s for Any (First Match) to exist
+    t =    90.89s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    90.89s         Checking existence of `Any (First Match)`
+    t =    91.00s Tap Any (First Match)
+    t =    91.00s     Wait for co.vaneeghen.historylane to idle
+    t =    91.00s     Find the Any (First Match)
+    t =    91.13s     Check for interrupting elements affecting "Murder Mysteries" Switch
+    t =    91.21s     Synthesize event
+    t =    91.51s     Wait for co.vaneeghen.historylane to idle
+    t =    92.73s Added attachment named '02-pick'
+    t =    92.74s Waiting 15.0s for Any (First Match) to exist
+    t =    93.79s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    93.79s         Checking existence of `Any (First Match)`
+    t =    93.93s Find the Any (First Match)
+    t =    94.10s Find the Target Application 'co.vaneeghen.historylane'
+    t =    94.15s Find the "Next (2 chosen)" Button
+    t =    94.32s Find the "Next (2 chosen)" Button
+    t =    94.53s Find the Target Application 'co.vaneeghen.historylane'
+    t =    94.61s Find the "Next (2 chosen)" Button
+    t =    94.75s Find the "Next (2 chosen)" Button
+    t =    94.90s Find the Target Application 'co.vaneeghen.historylane'
+    t =    94.94s Find the "Next (2 chosen)" Button
+    t =    95.12s Find the "Next (2 chosen)" Button
+    t =    95.30s Find the Target Application 'co.vaneeghen.historylane'
+    t =    95.38s Find the "Next (2 chosen)" Button
+    t =    95.57s Find the "Next (2 chosen)" Button
+    t =    95.70s Find the Target Application 'co.vaneeghen.historylane'
+    t =    95.75s Find the "Next (2 chosen)" Button
+    t =    95.89s Find the "Next (2 chosen)" Button
+    t =    96.01s Find the Target Application 'co.vaneeghen.historylane'
+    t =    96.05s Find the "Next (2 chosen)" Button
+    t =    96.21s Find the "Next (2 chosen)" Button
+    t =    96.37s Find the Target Application 'co.vaneeghen.historylane'
+    t =    96.42s Find the "Next (2 chosen)" Button
+    t =    96.55s Find the "Next (2 chosen)" Button
+    t =    96.68s Find the Target Application 'co.vaneeghen.historylane'
+    t =    96.75s Find the "Next (2 chosen)" Button
+    t =    96.95s Find the "Next (2 chosen)" Button
+    t =    97.11s Tap "Next (2 chosen)" Button
+    t =    97.11s     Wait for co.vaneeghen.historylane to idle
+    t =    97.12s     Find the "Next (2 chosen)" Button
+    t =    97.23s     Check for interrupting elements affecting "Next (2 chosen)" Button
+    t =    97.32s     Synthesize event
+    t =    97.63s     Wait for co.vaneeghen.historylane to idle
+    t =    99.64s Waiting 3.0s for Any (First Match) to exist
+    t =   100.70s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =   100.71s         Checking existence of `Any (First Match)`
+    t =   100.82s         Capturing element debug description
+    t =   101.65s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =   101.65s         Checking existence of `Any (First Match)`
+    t =   101.74s         Capturing element debug description
+    t =   102.65s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =   102.65s         Checking existence of `Any (First Match)`
+    t =   102.75s         Capturing element debug description
+    t =   102.75s     Checking existence of `Any (First Match)`
+    t =   102.82s Collecting debug information to assist test failure triage
+    t =   102.82s     Requesting snapshot of accessibility hierarchy for app with pid 41572
+    t =   103.09s Added attachment named '03-ready'
+    t =   103.09s Checking existence of `Any (First Match)`
+    t =   103.19s Tap Any (First Match)
+    t =   103.19s     Wait for co.vaneeghen.historylane to idle
+    t =   103.19s     Find the Any (First Match)
+    t =   103.28s     Check for interrupting elements affecting "Start reading" Button
+    t =   103.35s     Synthesize event
+    t =   103.66s     Wait for co.vaneeghen.historylane to idle
+    t =   107.94s Added attachment named '04-home'
+    t =   107.95s Waiting 15.0s for Any (First Match) to exist
+    t =   108.97s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =   108.97s         Checking existence of `Any (First Match)`
+    t =   109.20s Tap Any (First Match)
+    t =   109.20s     Wait for co.vaneeghen.historylane to idle
+    t =   109.21s     Find the Any (First Match)
+    t =   109.33s     Check for interrupting elements affecting "Explore" Link
+    t =   109.41s     Synthesize event
+    t =   109.74s     Wait for co.vaneeghen.historylane to idle
+    t =   115.97s Added attachment named '05-explore'
+    t =   115.97s Waiting 15.0s for Any (First Match) to exist
+    t =   117.03s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =   117.03s         Checking existence of `Any (First Match)`
+    t =   117.18s Find the Any (First Match)
+    t =   117.31s Find the Target Application 'co.vaneeghen.historylane'
+    t =   117.38s Find the "Ancient Rome 40 stories" Link
+    t =   117.53s Swipe up Target Application 'co.vaneeghen.historylane'
+    t =   117.53s     Wait for co.vaneeghen.historylane to idle
+    t =   117.54s     Find the Target Application 'co.vaneeghen.historylane'
+    t =   117.61s     Check for interrupting elements affecting "History Lane" Application
+    t =   117.69s     Synthesize event
+    t =   118.25s     Wait for co.vaneeghen.historylane to idle
+    t =   121.38s Find the "Ancient Rome 40 stories" Link
+    t =   121.61s Find the Target Application 'co.vaneeghen.historylane'
+    t =   121.71s Find the "Ancient Rome 40 stories" Link
+    t =   121.93s Find the "Ancient Rome 40 stories" Link
+    t =   122.12s Find the Target Application 'co.vaneeghen.historylane'
+    t =   122.20s Find the "Ancient Rome 40 stories" Link
+    t =   122.37s Find the "Ancient Rome 40 stories" Link
+    t =   122.59s Find the Target Application 'co.vaneeghen.historylane'
+    t =   122.66s Find the "Ancient Rome 40 stories" Link
+    t =   122.88s Find the "Ancient Rome 40 stories" Link
+    t =   123.07s Find the Target Application 'co.vaneeghen.historylane'
+    t =   123.14s Find the "Ancient Rome 40 stories" Link
+    t =   123.31s Find the "Ancient Rome 40 stories" Link
+    t =   123.47s Find the Target Application 'co.vaneeghen.historylane'
+    t =   123.53s Find the "Ancient Rome 40 stories" Link
+    t =   123.68s Find the "Ancient Rome 40 stories" Link
+    t =   123.85s Find the Target Application 'co.vaneeghen.historylane'
+    t =   123.91s Find the "Ancient Rome 40 stories" Link
+    t =   124.08s Find the "Ancient Rome 40 stories" Link
+    t =   124.24s Find the Target Application 'co.vaneeghen.historylane'
+    t =   124.30s Find the "Ancient Rome 40 stories" Link
+    t =   124.50s Find the "Ancient Rome 40 stories" Link
+    t =   124.70s Tap "Ancient Rome 40 stories" Link
+    t =   124.70s     Wait for co.vaneeghen.historylane to idle
+    t =   124.70s     Find the "Ancient Rome 40 stories" Link
+    t =   124.91s     Check for interrupting elements affecting "Ancient Rome 40 stories" Link
+    t =   125.01s     Synthesize event
+    t =   125.36s     Wait for co.vaneeghen.historylane to idle
+    t =   131.71s Added attachment named '06-section'
+    t =   131.72s Waiting 15.0s for Any (First Match) to exist
+    t =   132.74s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =   132.74s         Checking existence of `Any (First Match)`
+    t =   132.93s Find the Any (First Match)
+    t =   133.04s Find the Target Application 'co.vaneeghen.historylane'
+    t =   133.11s Find the "Start reading" Link
+    t =   133.23s Find the "Start reading" Link
+    t =   133.33s Find the Target Application 'co.vaneeghen.historylane'
+    t =   133.38s Find the "Start reading" Link
+    t =   133.48s Find the "Start reading" Link
+    t =   133.59s Find the Target Application 'co.vaneeghen.historylane'
+    t =   133.66s Find the "Start reading" Link
+    t =   133.75s Find the "Start reading" Link
+    t =   133.86s Find the Target Application 'co.vaneeghen.historylane'
+    t =   133.91s Find the "Start reading" Link
+    t =   134.05s Find the "Start reading" Link
+    t =   134.18s Find the Target Application 'co.vaneeghen.historylane'
+    t =   134.23s Find the "Start reading" Link
+    t =   134.38s Find the "Start reading" Link
+    t =   134.52s Find the Target Application 'co.vaneeghen.historylane'
+    t =   134.57s Find the "Start reading" Link
+    t =   134.71s Find the "Start reading" Link
+    t =   134.85s Find the Target Application 'co.vaneeghen.historylane'
+    t =   134.91s Find the "Start reading" Link
+    t =   135.05s Find the "Start reading" Link
+    t =   135.20s Find the Target Application 'co.vaneeghen.historylane'
+    t =   135.24s Find the "Start reading" Link
+    t =   135.36s Find the "Start reading" Link
+    t =   135.48s Tap "Start reading" Link
+    t =   135.48s     Wait for co.vaneeghen.historylane to idle
+    t =   135.49s     Find the "Start reading" Link
+    t =   135.59s     Check for interrupting elements affecting "Start reading" Link
+    t =   135.68s     Synthesize event
+    t =   135.99s     Wait for co.vaneeghen.historylane to idle
+    t =   144.45s Added attachment named '07-story'
+    t =   144.45s Swipe left Target Application 'co.vaneeghen.historylane'
+    t =   144.45s     Wait for co.vaneeghen.historylane to idle
+    t =   144.46s     Find the Target Application 'co.vaneeghen.historylane'
+    t =   144.93s     Check for interrupting elements affecting "History Lane" Application
+    t =   145.55s     Synthesize event
+    t =   146.14s     Wait for co.vaneeghen.historylane to idle
+    t =   151.74s Added attachment named '08-card'
+    t =   151.75s Swipe left Target Application 'co.vaneeghen.historylane'
+    t =   151.75s     Wait for co.vaneeghen.historylane to idle
+    t =   151.75s     Find the Target Application 'co.vaneeghen.historylane'
+    t =   152.18s     Check for interrupting elements affecting "History Lane" Application
+    t =   152.65s     Synthesize event
+    t =   153.34s     Wait for co.vaneeghen.historylane to idle
+    t =   157.47s Added attachment named '09-gate'
+    t =   157.47s Waiting 15.0s for Any (First Match) to exist
+    t =   158.52s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =   158.52s         Checking existence of `Any (First Match)`
+    t =   159.59s Find the Any (First Match)
+    t =   160.68s Tap "See the subscription" Button
+    t =   160.68s     Wait for co.vaneeghen.historylane to idle
+    t =   160.69s     Find the "See the subscription" Button
+    t =   161.73s     Check for interrupting elements affecting "See the subscription" Button
+    t =   162.20s     Synthesize event
+    t =   162.63s     Wait for co.vaneeghen.historylane to idle
+    t =   173.03s Added attachment named '10-paywall'
+    t =   173.03s Waiting 15.0s for Any (First Match) to exist
+    t =   174.07s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =   174.07s         Checking existence of `Any (First Match)`
+    t =   174.25s Find the Any (First Match)
+    t =   174.36s Find the Target Application 'co.vaneeghen.historylane'
+    t =   174.42s Find the "Not now" Button
+    t =   174.63s Find the "Not now" Button
+    t =   174.72s Find the Target Application 'co.vaneeghen.historylane'
+    t =   174.75s Find the "Not now" Button
+    t =   174.83s Find the "Not now" Button
+    t =   174.93s Find the Target Application 'co.vaneeghen.historylane'
+    t =   174.97s Find the "Not now" Button
+    t =   175.08s Find the "Not now" Button
+    t =   175.14s Find the Target Application 'co.vaneeghen.historylane'
+    t =   175.18s Find the "Not now" Button
+    t =   175.30s Find the "Not now" Button
+    t =   175.38s Find the Target Application 'co.vaneeghen.historylane'
+    t =   175.42s Find the "Not now" Button
+    t =   175.58s Find the "Not now" Button
+    t =   175.69s Find the Target Application 'co.vaneeghen.historylane'
+    t =   175.71s Find the "Not now" Button
+    t =   175.78s Find the "Not now" Button
+    t =   175.89s Find the Target Application 'co.vaneeghen.historylane'
+    t =   175.93s Find the "Not now" Button
+    t =   176.03s Find the "Not now" Button
+    t =   176.13s Find the Target Application 'co.vaneeghen.historylane'
+    t =   176.18s Find the "Not now" Button
+    t =   176.32s Find the "Not now" Button
+    t =   176.50s Tap "Not now" Button
+    t =   176.50s     Wait for co.vaneeghen.historylane to idle
+    t =   176.50s     Find the "Not now" Button
+    t =   176.56s     Check for interrupting elements affecting "Not now" Button
+    t =   176.62s     Synthesize event
+    t =   176.95s     Wait for co.vaneeghen.historylane to idle
+    t =   179.12s Waiting 15.0s for Any (First Match) to exist
+    t =   180.17s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =   180.17s         Checking existence of `Any (First Match)`
+    t =   181.34s Tap Any (First Match)
+    t =   181.34s     Wait for co.vaneeghen.historylane to idle
+    t =   181.35s     Find the Any (First Match)
+    t =   182.41s     Check for interrupting elements affecting "Home" Link
+    t =   182.88s     Synthesize event
+    t =   183.21s     Wait for co.vaneeghen.historylane to idle
+    t =   188.24s Waiting 5.0s for Link (First Match) to exist
+    t =   189.26s     Checking `Expect predicate `existsNoRetry == 1` for object Link (First Match)`
+    t =   189.26s         Checking existence of `Link (First Match)`
+    t =   189.38s Tap Link (First Match)
+    t =   189.38s     Wait for co.vaneeghen.historylane to idle
+    t =   189.38s     Find the Link (First Match)
+    t =   189.49s     Check for interrupting elements affecting "Today’s story, free for everyone Elements With a Story Six substances that made people rich, sick or silly. A metal that melts in your hand, a powder for impatient heirs, and a gas that made people laugh. Read it, 2 minutes" Link
+    t =   189.55s     Synthesize event
+    t =   189.88s     Wait for co.vaneeghen.historylane to idle
+    t =   196.26s Added attachment named '11-today'
+    t =   196.27s Swipe left Target Application 'co.vaneeghen.historylane'
+    t =   196.27s     Wait for co.vaneeghen.historylane to idle
+    t =   196.78s     Find the Target Application 'co.vaneeghen.historylane'
+    t =   197.55s     Check for interrupting elements affecting "History Lane" Application
+    t =   198.18s     Synthesize event
+    t =   198.78s     Wait for co.vaneeghen.historylane to idle
+    t =   203.18s Added attachment named '12-today-card-1'
+    t =   203.19s Swipe left Target Application 'co.vaneeghen.historylane'
+    t =   203.19s     Wait for co.vaneeghen.historylane to idle
+    t =   203.20s     Find the Target Application 'co.vaneeghen.historylane'
+    t =   204.42s     Check for interrupting elements affecting "History Lane" Application
+    t =   205.02s     Synthesize event
+    t =   205.58s     Wait for co.vaneeghen.historylane to idle
+    t =   209.80s Added attachment named '12-today-card-2'
+    t =   209.81s Swipe left Target Application 'co.vaneeghen.historylane'
+    t =   209.81s     Wait for co.vaneeghen.historylane to idle
+    t =   209.82s     Find the Target Application 'co.vaneeghen.historylane'
+    t =   210.44s     Check for interrupting elements affecting "History Lane" Application
+    t =   210.95s     Synthesize event
+    t =   211.51s     Wait for co.vaneeghen.historylane to idle
+    t =   215.61s Added attachment named '12-today-card-3'
+    t =   215.61s Waiting 15.0s for Any (First Match) to exist
+    t =   216.68s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =   216.68s         Checking existence of `Any (First Match)`
+    t =   218.20s Tap Any (First Match)
+    t =   218.20s     Wait for co.vaneeghen.historylane to idle
+    t =   218.21s     Find the Any (First Match)
+    t =   219.39s     Check for interrupting elements affecting "Saved" Link
+    t =   219.98s     Synthesize event
+    t =   220.47s     Wait for co.vaneeghen.historylane to idle
+    t =   222.73s Added attachment named '13-saved'
+    t =   222.73s Waiting 15.0s for Any (First Match) to exist
+    t =   223.76s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =   223.76s         Checking existence of `Any (First Match)`
+    t =   223.87s Tap Any (First Match)
+    t =   223.87s     Wait for co.vaneeghen.historylane to idle
+    t =   223.87s     Find the Any (First Match)
+    t =   223.96s     Check for interrupting elements affecting "Profile" Link
+    t =   224.02s     Synthesize event
+    t =   224.41s     Wait for co.vaneeghen.historylane to idle
+    t =   228.60s Added attachment named '14-profile'
+    t =   228.65s Tear Down
+Test Case '-[AppUITests.RunThrough testA_RunThrough]' passed (229.759 seconds).
+Test Case '-[AppUITests.RunThrough testB_Purchase]' started.
+    t =     0.00s Start Test at 2026-12-30 20:40:27.300
+    t =     0.13s Set Up
+    t =     0.26s Open co.vaneeghen.historylane
+    t =     0.26s     Launch co.vaneeghen.historylane
+    t =     0.26s         Terminate co.vaneeghen.historylane:41572
+2026-12-30 20:40:29.619 xcodebuild[34047:100839] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-12-30 20:40:29.620 xcodebuild[34047:100839] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     3.17s         Setting up automation session
+    t =     6.89s         Wait for co.vaneeghen.historylane to idle
+    t =    10.47s Waiting 60.0s for Any (First Match) to exist
+    t =    11.54s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    11.54s         Checking existence of `Any (First Match)`
+    t =    12.12s         Capturing element debug description
+    t =    12.54s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    12.54s         Checking existence of `Any (First Match)`
+    t =    12.92s         Capturing element debug description
+    t =    13.54s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    13.54s         Checking existence of `Any (First Match)`
+    t =    13.70s         Capturing element debug description
+    t =    14.53s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    14.53s         Checking existence of `Any (First Match)`
+    t =    14.67s         Capturing element debug description
+    t =    15.48s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    15.48s         Checking existence of `Any (First Match)`
+    t =    15.65s         Capturing element debug description
+    t =    16.48s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    16.48s         Checking existence of `Any (First Match)`
+    t =    16.63s         Capturing element debug description
+    t =    17.54s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    17.54s         Checking existence of `Any (First Match)`
+    t =    17.72s         Capturing element debug description
+    t =    18.48s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    18.48s         Checking existence of `Any (First Match)`
+    t =    18.61s         Capturing element debug description
+    t =    19.55s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    19.55s         Checking existence of `Any (First Match)`
+    t =    19.66s         Capturing element debug description
+    t =    20.48s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    20.48s         Checking existence of `Any (First Match)`
+    t =    20.63s         Capturing element debug description
+    t =    21.48s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    21.48s         Checking existence of `Any (First Match)`
+    t =    21.60s         Capturing element debug description
+    t =    22.48s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    22.48s         Checking existence of `Any (First Match)`
+    t =    22.64s         Capturing element debug description
+    t =    23.48s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    23.48s         Checking existence of `Any (First Match)`
+    t =    23.63s         Capturing element debug description
+    t =    24.56s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    24.56s         Checking existence of `Any (First Match)`
+    t =    24.77s         Capturing element debug description
+    t =    25.49s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    25.49s         Checking existence of `Any (First Match)`
+    t =    25.60s         Capturing element debug description
+    t =    26.55s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    26.55s         Checking existence of `Any (First Match)`
+    t =    26.70s         Capturing element debug description
+    t =    27.53s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    27.53s         Checking existence of `Any (First Match)`
+    t =    27.65s         Capturing element debug description
+    t =    28.48s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    28.48s         Checking existence of `Any (First Match)`
+    t =    28.62s         Capturing element debug description
+    t =    29.54s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    29.54s         Checking existence of `Any (First Match)`
+    t =    29.67s         Capturing element debug description
+    t =    30.51s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    30.51s         Checking existence of `Any (First Match)`
+    t =    30.62s         Capturing element debug description
+    t =    31.55s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    31.55s         Checking existence of `Any (First Match)`
+    t =    31.80s         Capturing element debug description
+    t =    32.53s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    32.53s         Checking existence of `Any (First Match)`
+    t =    32.65s         Capturing element debug description
+    t =    33.48s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    33.48s         Checking existence of `Any (First Match)`
+    t =    33.61s         Capturing element debug description
+    t =    34.55s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    34.55s         Checking existence of `Any (First Match)`
+    t =    34.67s         Capturing element debug description
+    t =    35.51s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    35.51s         Checking existence of `Any (First Match)`
+    t =    35.63s         Capturing element debug description
+    t =    36.48s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    36.48s         Checking existence of `Any (First Match)`
+    t =    36.64s         Capturing element debug description
+    t =    37.48s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    37.48s         Checking existence of `Any (First Match)`
+    t =    37.62s         Capturing element debug description
+    t =    38.47s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    38.48s         Checking existence of `Any (First Match)`
+    t =    38.67s         Capturing element debug description
+    t =    39.49s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    39.49s         Checking existence of `Any (First Match)`
+    t =    39.62s         Capturing element debug description
+    t =    40.54s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    40.54s         Checking existence of `Any (First Match)`
+    t =    40.69s         Capturing element debug description
+    t =    41.51s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    41.51s         Checking existence of `Any (First Match)`
+    t =    41.78s         Capturing element debug description
+    t =    42.47s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    42.48s         Checking existence of `Any (First Match)`
+    t =    42.68s         Capturing element debug description
+    t =    43.51s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    43.51s         Checking existence of `Any (First Match)`
+    t =    43.70s         Capturing element debug description
+    t =    44.53s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    44.53s         Checking existence of `Any (First Match)`
+    t =    44.74s         Capturing element debug description
+    t =    45.47s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    45.47s         Checking existence of `Any (First Match)`
+    t =    45.90s         Capturing element debug description
+    t =    46.51s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    46.51s         Checking existence of `Any (First Match)`
+    t =    46.69s         Capturing element debug description
+    t =    47.51s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    47.51s         Checking existence of `Any (First Match)`
+    t =    47.69s         Capturing element debug description
+    t =    48.51s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    48.51s         Checking existence of `Any (First Match)`
+    t =    48.77s         Capturing element debug description
+    t =    49.48s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    49.48s         Checking existence of `Any (First Match)`
+    t =    49.64s         Capturing element debug description
+    t =    50.52s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    50.52s         Checking existence of `Any (First Match)`
+    t =    50.77s         Capturing element debug description
+    t =    51.51s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    51.51s         Checking existence of `Any (First Match)`
+    t =    51.80s         Capturing element debug description
+    t =    52.53s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    52.53s         Checking existence of `Any (First Match)`
+    t =    52.71s         Capturing element debug description
+    t =    53.51s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    53.51s         Checking existence of `Any (First Match)`
+    t =    53.66s         Capturing element debug description
+    t =    54.48s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    54.48s         Checking existence of `Any (First Match)`
+    t =    54.59s         Capturing element debug description
+    t =    55.51s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    55.51s         Checking existence of `Any (First Match)`
+    t =    55.70s         Capturing element debug description
+    t =    56.53s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    56.53s         Checking existence of `Any (First Match)`
+    t =    56.67s         Capturing element debug description
+    t =    57.52s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    57.52s         Checking existence of `Any (First Match)`
+    t =    57.66s         Capturing element debug description
+    t =    58.48s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    58.48s         Checking existence of `Any (First Match)`
+    t =    58.62s         Capturing element debug description
+    t =    59.55s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    59.55s         Checking existence of `Any (First Match)`
+    t =    59.66s         Capturing element debug description
+    t =    60.48s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    60.48s         Checking existence of `Any (First Match)`
+    t =    60.58s         Capturing element debug description
+    t =    61.51s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    61.51s         Checking existence of `Any (First Match)`
+    t =    61.63s         Capturing element debug description
+    t =    62.48s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    62.48s         Checking existence of `Any (First Match)`
+    t =    62.66s         Capturing element debug description
+    t =    63.50s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    63.50s         Checking existence of `Any (First Match)`
+    t =    63.60s         Capturing element debug description
+    t =    64.53s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    64.53s         Checking existence of `Any (First Match)`
+    t =    64.63s         Capturing element debug description
+    t =    65.57s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    65.57s         Checking existence of `Any (First Match)`
+    t =    65.81s         Capturing element debug description
+    t =    66.53s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    66.53s         Checking existence of `Any (First Match)`
+    t =    66.74s         Capturing element debug description
+    t =    67.51s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    67.51s         Checking existence of `Any (First Match)`
+    t =    67.66s         Capturing element debug description
+    t =    68.51s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    68.51s         Checking existence of `Any (First Match)`
+    t =    68.73s         Capturing element debug description
+    t =    69.52s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    69.52s         Checking existence of `Any (First Match)`
+    t =    70.75s         Capturing element debug description
+    t =    70.75s     Checking existence of `Any (First Match)`
+    t =    73.24s Collecting debug information to assist test failure triage
+    t =    73.24s     Requesting snapshot of accessibility hierarchy for app with pid 48976
+    t =    76.42s Waiting 15.0s for Any (First Match) to exist
+    t =    77.46s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    77.46s         Checking existence of `Any (First Match)`
+    t =    77.56s Tap Any (First Match)
+    t =    77.56s     Wait for co.vaneeghen.historylane to idle
+    t =    77.57s     Find the Any (First Match)
+    t =    77.66s     Check for interrupting elements affecting "Profile" Link
+    t =    77.82s     Synthesize event
+    t =    78.21s     Wait for co.vaneeghen.historylane to idle
+    t =    80.32s Waiting 15.0s for Any (First Match) to exist
+    t =    81.41s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    81.41s         Checking existence of `Any (First Match)`
+    t =    81.58s Find the Any (First Match)
+    t =    81.74s Find the Target Application 'co.vaneeghen.historylane'
+    t =    81.79s Find the "See the subscription" Button
+    t =    81.93s Swipe up Target Application 'co.vaneeghen.historylane'
+    t =    81.93s     Wait for co.vaneeghen.historylane to idle
+    t =    81.94s     Find the Target Application 'co.vaneeghen.historylane'
+    t =    81.99s     Check for interrupting elements affecting "History Lane" Application
+    t =    82.07s     Synthesize event
+    t =    82.59s     Wait for co.vaneeghen.historylane to idle
+    t =    85.56s Find the "See the subscription" Button
+    t =    85.68s Find the Target Application 'co.vaneeghen.historylane'
+    t =    85.73s Find the "See the subscription" Button
+    t =    85.85s Swipe up Target Application 'co.vaneeghen.historylane'
+    t =    85.85s     Wait for co.vaneeghen.historylane to idle
+    t =    85.85s     Find the Target Application 'co.vaneeghen.historylane'
+    t =    85.90s     Check for interrupting elements affecting "History Lane" Application
+    t =    85.97s     Synthesize event
+    t =    86.47s     Wait for co.vaneeghen.historylane to idle
+    t =    89.43s Find the "See the subscription" Button
+    t =    89.58s Find the Target Application 'co.vaneeghen.historylane'
+    t =    89.63s Find the "See the subscription" Button
+    t =    89.75s Find the "See the subscription" Button
+    t =    89.88s Find the Target Application 'co.vaneeghen.historylane'
+    t =    89.95s Find the "See the subscription" Button
+    t =    90.11s Find the "See the subscription" Button
+    t =    90.22s Find the Target Application 'co.vaneeghen.historylane'
+    t =    90.28s Find the "See the subscription" Button
+    t =    90.39s Find the "See the subscription" Button
+    t =    90.53s Find the Target Application 'co.vaneeghen.historylane'
+    t =    90.57s Find the "See the subscription" Button
+    t =    90.69s Find the "See the subscription" Button
+    t =    90.79s Find the Target Application 'co.vaneeghen.historylane'
+    t =    90.83s Find the "See the subscription" Button
+    t =    90.93s Find the "See the subscription" Button
+    t =    91.02s Find the Target Application 'co.vaneeghen.historylane'
+    t =    91.06s Find the "See the subscription" Button
+    t =    91.17s Find the "See the subscription" Button
+    t =    91.28s Tap "See the subscription" Button
+    t =    91.28s     Wait for co.vaneeghen.historylane to idle
+    t =    91.29s     Find the "See the subscription" Button
+    t =    91.37s     Check for interrupting elements affecting "See the subscription" Button
+    t =    91.42s     Synthesize event
+    t =    91.72s     Wait for co.vaneeghen.historylane to idle
+    t =    93.75s Waiting 45.0s for Button (First Match) to exist
+    t =    94.80s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    94.80s         Checking existence of `Button (First Match)`
+    t =    94.89s Checking existence of `Any (First Match)`
+    t =    94.98s Checking existence of `Any (First Match)`
+    t =    95.07s Checking existence of `Any (First Match)`
+    t =    95.18s Checking existence of `Any (First Match)`
+    t =    95.47s Added attachment named '20-paywall'
+    t =    95.47s Get all elements bound by index for: Descendants matching type StaticText
+    t =    95.51s Find the StaticText (Element at index 0)
+    t =    95.54s Find the StaticText (Element at index 1)
+    t =    95.59s Find the StaticText (Element at index 2)
+    t =    95.64s Find the StaticText (Element at index 3)
+    t =    95.71s Find the StaticText (Element at index 4)
+    t =    95.76s Find the StaticText (Element at index 5)
+    t =    95.79s Find the StaticText (Element at index 6)
+    t =    95.84s Find the StaticText (Element at index 7)
+    t =    95.87s Find the StaticText (Element at index 8)
+    t =    95.91s Find the StaticText (Element at index 9)
+PAYWALL SAYS: after 7 days free / Read every story to the end / Today’s story is free for everyone. A subscription opens the other 1,593. / $3.99 a month / Free for 7 days, then $3.99 a month. It renews every month until you cancel, and you can cancel at any time in your Apple account settings. / Terms / Privacy / All 1,594 stories, every card / 80 case files, with timelines and sources / No adverts
+    t =    95.94s Waiting 10.0s for Button (First Match) to exist
+    t =    97.00s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    97.00s         Checking existence of `Button (First Match)`
+    t =    97.10s Find the Button (First Match)
+    t =    97.18s Tap "Try it free for 7 days" Button
+    t =    97.18s     Wait for co.vaneeghen.historylane to idle
+    t =    97.19s     Find the "Try it free for 7 days" Button
+    t =    97.29s     Check for interrupting elements affecting "Try it free for 7 days" Button
+    t =    97.39s     Synthesize event
+    t =    97.71s     Wait for co.vaneeghen.historylane to idle
+    t =    97.72s Waiting 40.0s for Any (First Match) to exist
+    t =    98.74s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    98.74s         Checking existence of `Any (First Match)`
+    t =    98.88s         Capturing element debug description
+    t =    99.73s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    99.73s         Checking existence of `Any (First Match)`
+    t =    99.97s Added attachment named '21-after-buying'
+    t =    99.97s Tear Down
+Test Case '-[AppUITests.RunThrough testB_Purchase]' passed (100.628 seconds).
+Test Suite 'RunThrough' passed at 2026-12-30 20:42:07.929.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 330.387 (330.393) seconds
+Test Suite 'AppUITests.xctest' passed at 2026-12-30 20:42:07.931.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 330.387 (330.394) seconds
+Test Suite 'Selected tests' passed at 2026-12-30 20:42:07.931.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 330.387 (330.396) seconds
+2026-12-30 20:42:10.322 xcodebuild[34047:100839] [MT] IDETestOperationsObserverDebug: 392.416 elapsed -- Testing started completed.
+2026-12-30 20:42:10.322 xcodebuild[34047:100839] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-30 20:42:10.322 xcodebuild[34047:100839] [MT] IDETestOperationsObserverDebug: 392.416 sec, +392.416 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/_temp/main63.xcresult
+
+** TEST SUCCEEDED **
+
+Testing started

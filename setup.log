@@ -1,0 +1,31 @@
+
+added 108 packages, and audited 109 packages in 2s
+
+11 packages are looking for funding
+  run `npm fund` for details
+
+2 vulnerabilities (1 moderate, 1 high)
+
+To address all issues, run:
+  npm audit fix
+
+Run `npm audit` for details.
+Copied the app to native/www and 1594 topics to the widget
+✔ Copying web assets from www to ios/App/App/public in 7.15ms
+✔ Creating capacitor.config.json in ios/App/App in 563.75μs
+✔ copy ios in 18.16ms
+✔ Updating iOS plugins in 609.71μs
+[info] All Capacitor plugins have a Package.swift file and will be included in Package.swift
+[warn] @revenuecat/purchases-capacitor is built for Capacitor 8, it might cause issues
+[info] Writing Package.swift
+[info] Found 7 Capacitor plugins for ios:
+       @capacitor/haptics@9.0.0
+       @capacitor/local-notifications@9.0.0
+       @capacitor/preferences@9.0.3
+       @capacitor/share@9.0.2
+       @capacitor/splash-screen@9.0.2
+       @capacitor/status-bar@9.0.2
+       @revenuecat/purchases-capacitor@15.1.0
+✔ update ios in 19.36ms
+[info] Sync finished in 0.053s
+App, HistoryLaneWidget, AppUITests
