@@ -191,7 +191,7 @@ a.btn { display: inline-flex; align-items: center; text-decoration: none; }
 .thumb img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 22%; display: block; }
 .row-title { font-size: 1.1875rem; line-height: 1.2; font-weight: 500; }
 .row > span:last-child { display: grid; gap: 3px; min-width: 0; }
-.row-era { font-size: 0.875rem; line-height: 1.2; color: var(--accent); }
+.row-era { font-size: 0.875rem; line-height: 1.2; color: var(--accent); display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; }
 .row-meta { font-size: 0.9375rem; line-height: 1.32; color: var(--muted); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 .rows li { content-visibility: auto; contain-intrinsic-size: auto 112px; }
 .count { flex: none; font-size: 0.9375rem; color: var(--muted); margin: -4px 0 -6px; }
@@ -471,7 +471,7 @@ button.badge { width: 100%; padding: 0; border: 0; background: none; font: inher
 .sect-words { display: grid; gap: 12px; justify-items: start; }
 .sect-words h1 { outline: none; text-wrap: balance; }
 .sect-words .lede { font-size: 1.1875rem; line-height: 1.4; color: var(--ink); max-width: 44ch; text-wrap: pretty; }
-.row-era:empty { display: none; } .row-era .tag:first-child { margin-left: 0; }
+.row-era:empty { display: none; } .row-era .tag { margin-left: 0; }
 .sect-far { color: var(--muted); }
 .meter { width: 100%; max-width: 420px; height: 5px; border-radius: 3px; background: var(--line); overflow: hidden; }
 .meter i { display: block; height: 100%; background: var(--accent); transform: scaleX(0); transform-origin: 0 50%; }

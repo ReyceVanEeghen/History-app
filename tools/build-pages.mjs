@@ -82,6 +82,7 @@ fs.writeFileSync(new URL("app.html", R), head("History Lane for iPhone", about, 
 <p class="intro">${esc(about)}</p>
 <p>${store ? `<a class="open" href="${esc(store)}">Get it on the App Store</a>` : `<span class="soon">Coming to the App Store</span> <a class="open" href="/">Read it on the web now</a>`}</p>
 ${shots.length ? `<div class="shots">${shots.map(([f, alt], i) => `<img src="/assets/app/${f}.jpg" width="660" height="1434" alt="${esc(alt)}"${i ? ' loading="lazy"' : ' fetchpriority="high"'} decoding="async">`).join("")}</div>
+<p class="src">Photographs in these pictures: gold crystals by Alchemist-hp, CC BY-SA 3.0 de. Racetrack Playa by Lgcharlot, CC BY-SA 4.0. The rest are in the public domain.</p>
 ` : ""}<section><h2>How it works</h2><p>Scroll down for a new story. Swipe sideways to read it. The last card asks one question, and a right answer counts towards a badge.</p></section>
 <section><h2>What is in it</h2><p>${w.SECTIONS.length} sections, from Ancient Rome to Codes and Spies, and ${cases} case files on real crimes and missing people, with timelines, evidence and sources. No adverts and no account.</p></section>
 <section><h2>What it costs</h2><p>Today\u2019s story is free for everyone, every day. In the iPhone app a subscription opens all the others. The price is shown before you buy, and you can cancel at any time in your Apple account settings.</p></section>

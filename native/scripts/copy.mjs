@@ -10,7 +10,7 @@ const files = ["index.html", "styles.css", "app.js", "music.js", "lib.js", "phot
 rmSync(out, { recursive: true, force: true });
 mkdirSync(out, { recursive: true });
 for (const f of files) cpSync(join(root, f), join(out, f));
-cpSync(join(root, "assets"), join(out, "assets"), { recursive: true });
+cpSync(join(root, "assets"), join(out, "assets"), { recursive: true, filter: (f) => !f.includes(join("assets", "app")) });
 // The phone app has settings of its own (native/app-config.json): the subscription is on, and stories come from the server.
 const set = JSON.parse(readFileSync(join(here, "..", "app-config.json"), "utf8"));
 writeFileSync(join(out, "config.js"), readFileSync(join(root, "config.js"), "utf8") + "Object.assign(window.HL_CONFIG, " + JSON.stringify(set) + ");\n");
