@@ -65,7 +65,7 @@
   const NS = "http://www.w3.org/2000/svg";
   // Each era has its own colours on a topic's cover: the wash over the photograph, and the accent for the rule and label.
   const TINTS = {
-    "The first civilisations": ["122,84,34", "#E8CB7A"], "Ancient Egypt": ["138,96,28", "#F0D27C"], "Ancient Greece": ["16,66,104", "#A9D6E8"],
+    "The first civilizations": ["122,84,34", "#E8CB7A"], "Ancient Egypt": ["138,96,28", "#F0D27C"], "Ancient Greece": ["16,66,104", "#A9D6E8"],
     "Ancient Rome": ["104,22,44", "#E0B95C"], "Imperial China": ["150,36,22", "#F0C766"], "The ancient Americas": ["14,88,74", "#F0B955"],
     "The Vikings": ["38,60,82", "#C7D6E2"], "The Crusades": ["88,24,30", "#D9C9A0"], "The Middle Ages": ["26,66,46", "#DCC57C"],
     "The Mongol Empire": ["104,66,24", "#EBD9A8"], "Samurai Japan": ["30,30,52", "#EE8468"], "Empires of the East": ["12,82,70", "#C4E6CF"],
@@ -210,7 +210,7 @@
   const uniq = (key) => [...new Set(TOPICS.map((t) => t[key]))];
   // The photograph on each choice: [the article it comes from, and which part of it to show, in percent].
   const LOOKS = {
-    "The first civilisations": ["Lamassu", 50, 40], "Ancient Egypt": ["Great Sphinx of Giza", 50, 40], "Ancient Greece": ["Alexander the Great", 50, 18],
+    "The first civilizations": ["Lamassu", 50, 40], "Ancient Egypt": ["Great Sphinx of Giza", 50, 40], "Ancient Greece": ["Alexander the Great", 50, 18],
     "Ancient Rome": ["Colosseum", 50, 45], "Imperial China": ["Terracotta Army", 50, 40], "The ancient Americas": ["Machu Picchu", 50, 40],
     "The Vikings": ["Oseberg Ship", 50, 40], "The Crusades": ["Krak des Chevaliers", 50, 40], "The Middle Ages": ["Bayeux Tapestry", 50, 40],
     "The Mongol Empire": ["Genghis Khan", 50, 42], "Samurai Japan": ["Himeji Castle", 50, 40], "Empires of the East": ["Angkor Wat", 50, 45],
