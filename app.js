@@ -1470,7 +1470,12 @@
   const samples = CFG.samples === true && !shop(); // the website once the subscription is on: today's story and first cards, and the way to the app
   const subsOn = !!shop() || payPreview || samples, gated = !payPreview && subsOn;
   let member = subsOn && !payPreview && store.get("member", false) === true; // last known answer, checked again with the store on every start
-  let offer = payPreview ? { price: "$3.99", every: "a month", trial: "" } : null, paying = false;
+  // The plans on the sheet, monthly first. Yearly joins it when RevenueCat's offering has a yearly package, or when
+  // yearlyPlan in the settings names one that is on sale. Leave yearlyPlan empty until that product is made at Apple AND
+  // attached to the entitlement in RevenueCat: before that, somebody could pay for a year and stay locked out.
+  const YEARLY = String(CFG.yearlyPlan || "");
+  let plans = payPreview ? [{ price: "$3.99", every: "a month", trial: "", amount: 3.99, money: "USD" }].concat(YEARLY ? [{ price: "$24.99", every: "a year", trial: "", amount: 24.99, money: "USD" }] : []) : [];
+  let offer = plans[0] || null, paying = false;
   function unlocked(t) { return !subsOn || member || t === daily; }
   const storeName = () => (window.Capacitor && Capacitor.getPlatform && Capacitor.getPlatform() === "android" ? "Google Play" : "Apple account");
   function relock() { // the answer changed: rebuild the feed where the reader is
@@ -1486,28 +1491,49 @@
     paintPlan();
   }
   const SPAN = { D: "day", W: "week", M: "month", Y: "year", DAY: "day", WEEK: "week", MONTH: "month", YEAR: "year" };
+  function planOf(p) { // price, period and free trial, always as the store gives them
+    const m = /^P(\d+)([DWMY])$/.exec(p.subscriptionPeriod || ""), intro = p.introPrice, span = intro && SPAN[intro.periodUnit], n = intro && intro.periodNumberOfUnits;
+    return { id: p.identifier, price: p.priceString, amount: p.price, money: p.currencyCode, every: m ? (m[1] === "1" ? "a " + SPAN[m[2]] : "every " + m[1] + " " + SPAN[m[2]] + "s") : "",
+      trial: intro && intro.price === 0 && span ? (span === "week" ? n * 7 + " days" : n + " " + span + (n === 1 ? "" : "s")) : "" };
+  }
   async function loadOffer() {
     const s = shop(); if (!s || offer) return;
     try {
       const all = await s.getOfferings(), cur = all && all.current, pack = cur && (cur.monthly || cur.annual || (cur.availablePackages || [])[0]);
       if (!pack || !pack.product) return;
-      const p = pack.product, m = /^P(\d+)([DWMY])$/.exec(p.subscriptionPeriod || ""), intro = p.introPrice;
-      offer = { pack, price: p.priceString, every: m ? (m[1] === "1" ? "a " + SPAN[m[2]] : "every " + m[1] + " " + SPAN[m[2]] + "s") : "",
-        trial: intro && intro.price === 0 && SPAN[intro.periodUnit] ? (SPAN[intro.periodUnit] === "week" ? intro.periodNumberOfUnits * 7 + " days" : intro.periodNumberOfUnits + " " + SPAN[intro.periodUnit] + (intro.periodNumberOfUnits === 1 ? "" : "s")) : "" };
+      const found = [{ ...planOf(pack.product), pack }];
+      if (cur.annual && cur.annual !== pack && cur.annual.product) found.push({ ...planOf(cur.annual.product), pack: cur.annual });
+      else if (YEARLY && pack.product.identifier !== YEARLY) try { const p = ((await s.getProducts({ productIdentifiers: [YEARLY] })).products || [])[0]; if (p) found.push({ ...planOf(p), product: p }); } catch (e) {}
       // Only offer the free trial to somebody the store would give it to: it is once per person.
-      if (offer.trial && s.checkTrialOrIntroductoryPriceEligibility) try { const e = (await s.checkTrialOrIntroductoryPriceEligibility({ productIdentifiers: [p.identifier] }))[p.identifier]; if (e && (e.status === 1 || e.status === 3)) offer.trial = ""; } catch (e) {}
+      if (s.checkTrialOrIntroductoryPriceEligibility) try { const r = await s.checkTrialOrIntroductoryPriceEligibility({ productIdentifiers: found.map((x) => x.id) }); found.forEach((x) => { const e = r[x.id]; if (e && (e.status === 1 || e.status === 3)) x.trial = ""; }); } catch (e) {}
+      plans = found; offer = plans[0];
     } catch (e) {}
+  }
+  // The yearly plan's line: what it comes to a month and how much less that is, worked out from the store's own prices.
+  function planNote(x) {
+    const m = plans[0], bits = []; if (x === m) return m.every === "a month" ? "Month by month" : ""; // the free trial is on the button and in the terms under it
+    if (x.every === "a year" && m.every === "a month" && x.amount > 0 && m.amount > 0 && x.money === m.money) {
+      const less = Math.floor((1 - x.amount / (m.amount * 12)) * 100); let a = ""; try { a = new Intl.NumberFormat(undefined, { style: "currency", currency: x.money }).format(x.amount / 12); } catch (e) {}
+      if (a) bits.push("about " + a + " a month" + (less > 0 ? ", " + less + "% less" : ""));
+    }
+    const t = bits.join(", "); return t ? t[0].toUpperCase() + t.slice(1) : "";
+  }
+  function paintPlans() {
+    const box = $("paywall-plans"); box.hidden = plans.length < 2; box.parentNode.classList.toggle("two", !box.hidden); $("paywall-price").hidden = !offer || plans.length > 1;
+    if (box.hidden || box.plans === plans) return box.querySelectorAll("input").forEach((i) => { i.disabled = paying; });
+    box.plans = plans;
+    box.replaceChildren(...plans.map((x) => { const l = el("label", "plan"), i = el("input"); i.type = "radio"; i.name = "plan"; i.checked = x === offer; i.onchange = () => { offer = x; paintPaywall(); }; l.append(i, el("strong", "", x.price + " " + x.every), el("span", "", planNote(x))); return l; }));
   }
   function paintPaywall(problem) {
     const n = TOPICS.length, buy = $("paywall-buy"), err = $("paywall-error");
-    $("paywall-lede").textContent = "Today\u2019s story is free for everyone. A subscription opens the other " + (n - 1).toLocaleString("en") + ", and each new one as it is added.";
+    $("paywall-lede").textContent = "Today\u2019s story is free for everyone. A subscription opens the other " + (n - 1).toLocaleString("en") + ".";
     $("paywall-all").textContent = "All " + n.toLocaleString("en") + " stories, every card";
     buy.disabled = !offer || paying;
     buy.textContent = paying ? "One moment\u2026" : !offer ? "Subscribe" : offer.trial ? "Try it free for " + offer.trial : "Subscribe for " + offer.price + (offer.every ? " " + offer.every : "");
     // Apple wants the amount charged to be the plainest thing on the sheet, plainer than the free trial.
-    $("paywall-price").replaceChildren(...(offer ? [el("strong", "", offer.price + (offer.every ? " " + offer.every : "")), el("span", "", offer.trial ? "after " + offer.trial + " free" : APP + " subscription")] : [])); $("paywall-price").hidden = !offer;
+    $("paywall-price").replaceChildren(...(offer ? [el("strong", "", offer.price + (offer.every ? " " + offer.every : "")), el("span", "", offer.trial ? "after " + offer.trial + " free" : APP + " subscription")] : [])); paintPlans();
     $("paywall-terms").textContent = offer
-      ? (offer.trial ? "Free for " + offer.trial + ", then " : "") + offer.price + (offer.every ? " " + offer.every : "") + ". It renews until you cancel, and you can cancel at any time in your " + storeName() + " settings."
+      ? (offer.trial ? "Free for " + offer.trial + ", then " : "") + offer.price + (offer.every ? " " + offer.every : "") + ". It renews " + (offer.every.startsWith("a ") ? "every " + offer.every.slice(2) + " " : "") + "until you cancel, and you can cancel at any time in your " + storeName() + " settings."
       : "";
     const text = problem || (!offer ? "The subscription could not be loaded. Check your connection and try again." : "");
     err.textContent = text; err.hidden = !text;
@@ -1529,7 +1555,7 @@
     paying = true; paintPaywall(); paintPlan();
     let problem = "";
     try {
-      const r = restoring ? await s.restorePurchases() : await s.purchasePackage({ aPackage: offer.pack });
+      const r = restoring ? await s.restorePurchases() : await (offer.pack ? s.purchasePackage({ aPackage: offer.pack }) : s.purchaseStoreProduct({ product: offer.product }));
       setMember(r && r.customerInfo);
       if (member) { closePaywall(); buzz(true); toast(restoring ? "Your subscription is back. Every story is open." : "You are subscribed. Every story is open."); }
       else if (restoring) problem = "No subscription was found for this " + storeName() + ".";

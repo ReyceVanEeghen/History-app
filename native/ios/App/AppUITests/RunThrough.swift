@@ -121,4 +121,86 @@ final class RunThrough: XCTestCase {
             shoot("21-after-buying")
         }
     }
+
+    // Only in the build made with HL_YEARLY=1: both plans on the sheet, then a pretend purchase of the yearly one.
+    func testC_Yearly() throws {
+        try XCTSkipIf(store == nil, "no StoreKit test session")
+        app.launch()
+        if item("Skip, show me everything").waitForExistence(timeout: 60) { tap("Skip, show me everything") }
+        sleep(3)
+        bar("Profile")
+        guard tap("See the subscription") else { return }
+        sleep(8)
+        shoot("30-plans")
+        let all = app.webViews.descendants(matching: .any)
+        let year = all.matching(NSPredicate(format: "label BEGINSWITH '$24.99 a year'")).firstMatch
+        guard year.waitForExistence(timeout: 10) else { return XCTFail("no yearly plan on the sheet") }
+        year.tap()
+        sleep(2)
+        shoot("31-yearly-chosen")
+        XCTAssertTrue(all.matching(NSPredicate(format: "label CONTAINS 'then $24.99 a year. It renews every year'")).firstMatch.exists, "the terms did not follow the plan")
+        let buy = app.webViews.buttons.matching(NSPredicate(format: "label BEGINSWITH[c] 'Try it free'")).firstMatch
+        if buy.waitForExistence(timeout: 10), buy.isEnabled { buy.tap(); sleep(12) }
+        shoot("32-after-yearly")
+        XCTAssertTrue(store?.allTransactions().contains { $0.productIdentifier == "historylane_yearly" } ?? false, "the pretend store has no yearly purchase")
+    }
+
+    // Scrolled right down, the strip behind the clock stays clear on every page that scrolls.
+    func testD_Clock() throws {
+        app.launch()
+        if item("Skip, show me everything").waitForExistence(timeout: 60) { tap("Skip, show me everything") }
+        sleep(3)
+        for name in ["Profile", "Explore", "Home"] {
+            bar(name)
+            app.swipeUp(velocity: .slow)
+            sleep(2)
+            shoot("40-clock-\(name.lowercased())")
+        }
+    }
+
+    private func openSheet() -> XCUIElement {
+        bar("Profile")
+        tap("See the subscription")
+        sleep(6)
+        return app.webViews.buttons.matching(NSPredicate(format: "label BEGINSWITH[c] 'Try it free' OR label BEGINSWITH[c] 'Subscribe for'")).firstMatch
+    }
+
+    private func says(_ text: String, within: TimeInterval = 12) -> Bool {
+        app.webViews.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS[c] %@", text)).firstMatch.waitForExistence(timeout: within)
+    }
+
+    // Against Apple's pretend store: the buyer backs out, then restores a purchase made elsewhere, then the plan runs out.
+    @MainActor
+    func testE_CancelRestoreExpire() async throws {
+        guard let store else { throw XCTSkip("no StoreKit test session") }
+        app.launch()
+        if item("Skip, show me everything").waitForExistence(timeout: 60) { tap("Skip, show me everything") }
+        sleep(3)
+
+        try await store.setSimulatedError(.generic(.userCancelled), forAPI: .purchase)
+        let buy = openSheet()
+        XCTAssertTrue(buy.waitForExistence(timeout: 10), "no buy button")
+        buy.tap()
+        sleep(6)
+        shoot("50-backed-out")
+        XCTAssertTrue(buy.exists, "backing out should leave the sheet open")
+        XCTAssertFalse(says("did not go through", within: 1), "backing out is not an error")
+        XCTAssertTrue(store.allTransactions().isEmpty, "backing out bought something")
+        try await store.setSimulatedError(nil, forAPI: .purchase)
+
+        _ = try await store.buyProduct(identifier: "historylane_monthly")
+        tap("Restore purchases")
+        sleep(10)
+        shoot("51-restored")
+        XCTAssertTrue(says("You are subscribed"), "restore did not open the app")
+
+        try store.expireSubscription(productIdentifier: "historylane_monthly")
+        app.terminate()
+        app.launch()
+        sleep(8)
+        bar("Profile")
+        sleep(6)
+        shoot("52-ran-out")
+        print("AFTER EXPIRY: " + (says("You are subscribed", within: 2) ? "still open" : "locked again"))
+    }
 }

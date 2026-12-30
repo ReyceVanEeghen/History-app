@@ -9409,7 +9409,7 @@ window.PHOTO_DATA = {
 "Venona project":["0f","Meredith_Gardner,_at_far_left,_working_with_cryptanalysts.jpg",500,317,"","Public domain"],
 "Eli Cohen":["93","Elie_Cohen_at_his_Damascus_residence_in_1963.jpg",500,349,"","Public domain"],
 "Microdot":["b5","German_microdots_World_War_II_Mexico_Spain.jpg",960,717,"","Public domain"],
-"Bulgarian umbrella":["05","Markov_umbrella.PNG",500,185,"","Copyrighted free use"],
+"Bulgarian umbrella":["ee","Waterloo_Bridge_bus_stop_with_e-ink_display_10.jpg",960,720,"Chris McKenna (Thryduulf)","CC BY-SA 4.0"],
 "Dead drop":["00","Aldrich_Ames_mailbox.jpg",960,780,"dbking","CC BY 2.0"],
 "Invisible ink":["86","ArnoldCipherLetter.jpeg",500,323,"Benedict Arnold and Peggy Shippen Arnold","Public domain"],
 "One-time pad":["19","NSA_DIANA_one_time_pad.tiff",500,443,"US National Security Agency","Public domain"],

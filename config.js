@@ -26,6 +26,9 @@ window.HL_CONFIG = {
   revenueCatKey: "",
   entitlement: "member",
   paywallPreview: false,
+  // yearlyPlan: the App Store product id of a yearly plan, "historylane_yearly". Leave it empty until that product is on
+  // sale at Apple and attached to the entitlement in RevenueCat. The phone app's own copy of this is in native/app-config.json.
+  yearlyPlan: "",
   // storyApi: where subscribers' stories come from (api/stories.mjs). Only used when there is a subscription.
   // samples: true turns the website into a sampler: today's story whole, and the first card of the others with a way to
   // the app. Turn it on, with tools/close-library.mjs, on the day the subscription goes on sale.

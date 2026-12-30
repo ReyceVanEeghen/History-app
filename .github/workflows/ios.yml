@@ -39,10 +39,18 @@ jobs:
             id=$(xcrun simctl list devices available | grep "    $name (" | head -1 | sed -E 's/.*\(([0-9A-F-]{36})\).*/\1/')
             xcrun simctl boot "$id" || true; xcrun simctl bootstatus "$id" -b > /dev/null
             xcrun simctl status_bar "$id" override --time 9:41 --batteryState charged --batteryLevel 100 --cellularBars 4 --wifiBars 3 || true
-            xcodebuild -project App.xcodeproj -scheme App -configuration Debug -destination "id=$id" -resultBundlePath $RUNNER_TEMP/r$tag.xcresult -derivedDataPath $RUNNER_TEMP/dd test > $GITHUB_WORKSPACE/out/test-$tag.log 2>&1 || true
-            grep -E "Test Case|PAYWALL|error:|not found|TEST (SUCC|FAIL)|BUILD FAIL" $GITHUB_WORKSPACE/out/test-$tag.log | sort -u | tail -30 | tee $GITHUB_WORKSPACE/out/test-$tag.txt
-            mkdir -p $GITHUB_WORKSPACE/out/shots-$tag && xcrun xcresulttool export attachments --path $RUNNER_TEMP/r$tag.xcresult --output-path $RUNNER_TEMP/at$tag > /dev/null || true
-            node -e 'const fs=require("fs"),[a,o]=process.argv.slice(1);for(const t of JSON.parse(fs.readFileSync(a+"/manifest.json")))for(const x of t.attachments||[])if(/\.png$/.test(x.exportedFileName))fs.copyFileSync(a+"/"+x.exportedFileName,o+"/"+x.suggestedHumanReadableName.replace(/_\d+_[0-9A-F-]{36}/,"").replace(/[^\w.-]/g,"-"))' $RUNNER_TEMP/at$tag $GITHUB_WORKSPACE/out/shots-$tag || true
+            xcodebuild -project App.xcodeproj -scheme App -configuration Debug -destination "id=$id" -resultBundlePath $RUNNER_TEMP/r$tag.xcresult -derivedDataPath $RUNNER_TEMP/dd -skip-testing:AppUITests/RunThrough/testC_Yearly test > $GITHUB_WORKSPACE/out/test-$tag.log 2>&1 || true
+            # The same app with the yearly plan switched on, which the shipped one does not have yet.
+            (cd ../.. && HL_YEARLY=1 node scripts/copy.mjs && npx cap copy ios) > /dev/null
+            xcodebuild -project App.xcodeproj -scheme App -configuration Debug -destination "id=$id" -resultBundlePath $RUNNER_TEMP/y$tag.xcresult -derivedDataPath $RUNNER_TEMP/dd -only-testing:AppUITests/RunThrough/testC_Yearly test > $GITHUB_WORKSPACE/out/test-yearly-$tag.log 2>&1 || true
+            (cd ../.. && node scripts/copy.mjs && npx cap copy ios) > /dev/null
+            grep -E "Test Case|error:|TEST (SUCC|FAIL)|BUILD FAIL" $GITHUB_WORKSPACE/out/test-yearly-$tag.log | sort -u | tail -20 | tee $GITHUB_WORKSPACE/out/test-yearly-$tag.txt
+            grep -E "Test Case|PAYWALL|AFTER EXPIRY|error:|not found|TEST (SUCC|FAIL)|BUILD FAIL" $GITHUB_WORKSPACE/out/test-$tag.log | sort -u | tail -30 | tee $GITHUB_WORKSPACE/out/test-$tag.txt
+            mkdir -p $GITHUB_WORKSPACE/out/shots-$tag
+            for r in r y; do
+              xcrun xcresulttool export attachments --path $RUNNER_TEMP/$r$tag.xcresult --output-path $RUNNER_TEMP/at$r$tag > /dev/null || true
+              node -e 'const fs=require("fs"),[a,o]=process.argv.slice(1);for(const t of JSON.parse(fs.readFileSync(a+"/manifest.json")))for(const x of t.attachments||[])if(/\.png$/.test(x.exportedFileName))fs.copyFileSync(a+"/"+x.exportedFileName,o+"/"+x.suggestedHumanReadableName.replace(/_\d+_[0-9A-F-]{36}/,"").replace(/[^\w.-]/g,"-"))' $RUNNER_TEMP/at$r$tag $GITHUB_WORKSPACE/out/shots-$tag || true
+            done
             xcrun simctl shutdown "$id" || true
           done
       - name: Keep the results on their own branch

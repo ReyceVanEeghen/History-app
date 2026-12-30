@@ -12,7 +12,7 @@ const TYPES = { ".html": "text/html", ".js": "text/javascript", ".css": "text/cs
 const www = path.join(R, "native/www");
 const server = http.createServer((q, s) => { const u = new URL(q.url, "http://x"); if (u.pathname === "/api/stories") return api(q, s);
   const f = path.join(www, u.pathname === "/" ? "index.html" : decodeURIComponent(u.pathname)); if (!f.startsWith(www) || !fs.existsSync(f)) { s.statusCode = 404; return s.end(); }
-  s.setHeader("Content-Type", TYPES[path.extname(f)] || "text/plain"); let b = fs.readFileSync(f); if (f.endsWith("config.js")) b = Buffer.from(b.toString().replace("https://historyapp-three.vercel.app/api/stories", "/api/stories")); s.end(b); }).listen(8770);
+  s.setHeader("Content-Type", TYPES[path.extname(f)] || "text/plain"); let b = fs.readFileSync(f); if (f.endsWith("config.js")) b = Buffer.from(b.toString().replace("https://historyapp-three.vercel.app/api/stories", "/api/stories")); if (f.endsWith("config.js") && /yearly/.test(q.headers.referer || "")) b = Buffer.concat([b, Buffer.from("\nwindow.HL_CONFIG.yearlyPlan = \"historylane_yearly\";")]); s.end(b); }).listen(8770);
 let pass = 0, fail = 0; const t = (n, ok, more = "") => { ok ? pass++ : fail++; console.log(ok ? "PASS" : "FAIL", n, ok ? "" : more); };
 const get = async (p, id) => { const r = await real("http://localhost:8770" + p, { headers: id ? { Authorization: "Bearer " + id } : {} }); const b = await r.text(); let j = {}; try { j = JSON.parse(b); } catch (e) {} return { s: r.status, j, n: b.length }; };
 const day = (n) => new Date(Date.now() + n * 864e5).toISOString().slice(0, 10), total = JSON.parse(fs.readFileSync(R + "words.json")).words;

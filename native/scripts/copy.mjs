@@ -13,6 +13,7 @@ for (const f of files) cpSync(join(root, f), join(out, f));
 cpSync(join(root, "assets"), join(out, "assets"), { recursive: true, filter: (f) => !f.includes(join("assets", "app")) });
 // The phone app has settings of its own (native/app-config.json): the subscription is on, and stories come from the server.
 const set = JSON.parse(readFileSync(join(here, "..", "app-config.json"), "utf8"));
+if (process.env.HL_YEARLY) set.yearlyPlan = "historylane_yearly"; // only for the test build that proves the yearly plan
 writeFileSync(join(out, "config.js"), readFileSync(join(root, "config.js"), "utf8") + "Object.assign(window.HL_CONFIG, " + JSON.stringify(set) + ");\n");
 
 // The app has no browser bar and is not "installed" from a web page, so the web-app manifest link is dropped.
