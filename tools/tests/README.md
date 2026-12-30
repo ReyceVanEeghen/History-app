@@ -15,4 +15,6 @@ They drive a real Chrome against the files in this repo. Photographs are stand-i
     python3 day.py                  # the daily topic changes at midnight and never repeats early
     python3 desktop.py              # pictures of the wide layout, in shots/
 
+`node tools/tests/pages.mjs` checks the plain web pages: links, addresses, sitemap and what the buttons say.
+
 `node tools/check.mjs` checks the library itself. After changing topics run `node tools/build-related.mjs`, `node tools/build-sections.mjs`, then `node tools/build-pages.mjs`.
