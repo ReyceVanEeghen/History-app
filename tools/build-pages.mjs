@@ -43,6 +43,8 @@ ${extra}<link rel="icon" type="image/png" href="/assets/icon-192.png">
 <body>
 <header><a class="mark" href="/">History Lane</a><a href="/topics.html">All stories</a></header>
 `;
+// Who publishes History Lane. The same name is written in terms.html, privacy.html, support.html and index.html.
+const PUBLISHER = "Reyce Van Eeghen";
 const foot = `<footer><p>Words by History Lane. Photographs from Wikimedia Commons under free licences.</p><p><a href="/">Open History Lane</a><a href="/topics.html">All stories</a><a href="/app.html">iPhone app</a><a href="/support.html">Help</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a></p></footer>
 </body>
 </html>
@@ -102,7 +104,7 @@ fs.writeFileSync(new URL("topics.html", R), head("All stories | History Lane", d
 ${banner("web-list")}`) + `<main class="list"><h1>All stories</h1><p class="intro">${esc(desc)}</p><nav class="jump" aria-label="Sections">${groups.map(([x]) => `<a href="#${x.id}">${esc(x.name)}</a>`).join("")}</nav>
 ${groups.map(([x, l]) => `<section id="${x.id}"><h2><a href="/s/${x.id}.html">${esc(x.name)}</a></h2><p>${esc(x.desc)}</p><ul>${l.length ? l.map((t) => `<li><a href="/t/${t.id}.html">${esc(t.title)}</a></li>`).join("") : `<li><a href="/s/${x.id}.html">See all ${x.ids.length} stories</a></li>`}</ul></section>`).join("\n")}
 </main>
-` + foot);
+` + foot.replace("Words by History Lane.", "© 2026 " + esc(PUBLISHER) + "."));
 // The page about the iPhone app. Until downloadUrl is set in config.js it says the app is coming and links to the website;
 // once it holds the App Store address the button goes there. Apple's own badge artwork can replace the button then.
 const count = T.length.toLocaleString("en"), cases = T.filter((t) => t.status).length;
@@ -122,7 +124,7 @@ ${shots.length ? `<div class="shots" role="group" aria-label="Pictures of the ap
 <section><h2>What is in it</h2><p>${w.SECTIONS.length} sections, from ${esc(S.get("rome").name)} to ${esc(S.get("spies").name)}, and ${cases} case files on real crimes and missing people, with timelines, evidence and sources. No adverts and no account.</p></section>
 <section><h2>What it costs</h2><p>Today\u2019s story is free for everyone, every day. In the iPhone app a subscription opens all the others. The price is shown before you buy, and you can cancel at any time in your Apple account settings.</p></section>
 </main>
-${store && provider ? '<script src="/store.js" defer></script>\n' : ""}` + foot.replace(/(support|privacy|terms)\.html/g, "$1.html?for=iphone"));
+${store && provider ? '<script src="/store.js" defer></script>\n' : ""}` + foot.replace("Words by History Lane.", "© 2026 " + esc(PUBLISHER) + ".").replace(/(support|privacy|terms)\.html/g, "$1.html?for=iphone"));
 fs.writeFileSync(new URL("sitemap.xml", R), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${["", "app.html", "topics.html", ...w.SECTIONS.map((x) => "s/" + x.id + ".html"), ...T.map((t) => "t/" + t.id + ".html"), "support.html", "privacy.html", "terms.html"].map((u) => `<url><loc>${SITE}${u}</loc></url>`).join("\n")}
