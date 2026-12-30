@@ -99,7 +99,7 @@ To switch it on:
 
 1. In App Store Connect, sign the Paid Apps agreement and add bank and tax details, then create an auto-renewable subscription (one group, one monthly product) with its price and, if you want one, a free trial.
 2. In RevenueCat, create a project, add the iOS app with its bundle id and App Store Connect key, create an entitlement called `member`, attach the product to it, and put the product in the default offering as the Monthly package.
-3. Put RevenueCat's public Apple key (starts `appl_`) in `native/app-config.json`. The website keeps its own, empty setting in `config.js`. Never put the secret key (`sk_`) in a file: it goes in Vercel as `RC_SECRET_KEY`, with `RC_ENTITLEMENT` set to `member`.
+3. Put RevenueCat's public Apple key (starts `appl_`) in `native/app-config.json`. The website keeps its own, empty setting in `config.js`. Never put the secret key (`sk_`) in a file: it goes in Vercel as `RC_SECRET_KEY`, with `RC_ENTITLEMENT` set to `member`, and the site must be deployed again before Vercel uses them. `api/stories.mjs` calls RevenueCat's REST API v1, so make a **V1** secret key. In RevenueCat, Project settings > General, leave sandbox testing access on Anybody: Apple's reviewer buys in the sandbox, and with it off the stories stay locked for them.
 4. `cd native && npm run sync`, then test a purchase on a real iPhone with a sandbox Apple account before submitting. Submit the subscription product for review together with the app version.
 
 5. On launch day, make the repository private, put the App Store address in `downloadUrl` in `config.js`, run `node tools/close-library.mjs`, check with `node tools/tests/pages.mjs` and push. Until then every story is free on the website.

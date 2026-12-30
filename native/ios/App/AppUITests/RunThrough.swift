@@ -39,10 +39,10 @@ final class RunThrough: XCTestCase {
     }
 
     @discardableResult
-    private func tap(_ label: String, wait: TimeInterval = 15) -> Bool {
+    private func tap(_ label: String, wait: TimeInterval = 15, scroll: Bool = true) -> Bool {
         let e = item(label)
         guard e.waitForExistence(timeout: wait) else { XCTFail("not found: \(label). There: \(labels())"); shoot("missing-\(label)"); return false }
-        for _ in 0..<8 where !onScreen(e) { app.swipeUp(velocity: .slow); sleep(1) }
+        for _ in 0..<(scroll ? 8 : 0) where !onScreen(e) { app.swipeUp(velocity: .slow); sleep(1) }
         if e.isHittable { e.tap() } else { e.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5)).tap() }
         sleep(2)
         return true
@@ -85,7 +85,7 @@ final class RunThrough: XCTestCase {
         app.swipeLeft()
         sleep(3)
         shoot("09-gate")
-        if tap("See the subscription") {
+        if tap("See the subscription", scroll: false) { // scrolling here would leave the story
             sleep(8)
             shoot("10-paywall")
             tap("Not now")
@@ -105,7 +105,7 @@ final class RunThrough: XCTestCase {
     }
 
     // A pretend purchase against the store file on the Mac. RevenueCat's own server also has to accept it, so this
-    // only records what the app shows; the real proof is the sandbox purchase in LAUNCH.md.
+    // is a rehearsal; the real proof is the sandbox purchase. The first price on a cold simulator can take a while.
     func testB_Purchase() throws {
         try XCTSkipIf(store == nil, "no StoreKit test session")
         app.launch()
@@ -113,11 +113,14 @@ final class RunThrough: XCTestCase {
         sleep(3)
         bar("Profile")
         if tap("See the subscription") {
-            sleep(8)
+            let ready = app.webViews.buttons.matching(NSPredicate(format: "label BEGINSWITH[c] 'Try it free' OR label BEGINSWITH[c] 'Subscribe for' OR label == 'Try again'")).firstMatch
+            XCTAssertTrue(ready.waitForExistence(timeout: 45), "the sheet neither found the price nor offered Try again")
+            for _ in 0..<4 where item("Try again").exists { shoot("19-try-again"); item("Try again").tap(); sleep(20) }
             shoot("20-paywall")
             print("PAYWALL SAYS: " + app.webViews.staticTexts.allElementsBoundByIndex.suffix(14).map { $0.label }.joined(separator: " / "))
             let buy = app.webViews.buttons.matching(NSPredicate(format: "label BEGINSWITH[c] 'Try it free' OR label BEGINSWITH[c] 'Subscribe'")).firstMatch
-            if buy.waitForExistence(timeout: 10), buy.isEnabled { buy.tap(); sleep(12) }
+            if buy.waitForExistence(timeout: 10), buy.isEnabled { buy.tap() }
+            XCTAssertTrue(says("You are subscribed", within: 40), "bought, but not open")
             shoot("21-after-buying")
         }
     }
@@ -186,7 +189,8 @@ final class RunThrough: XCTestCase {
         return nil
     }
 
-    // Against Apple's pretend store: the buyer closes Apple's sheet, then restores a purchase made on another phone.
+    // Against Apple's pretend store: the buyer closes Apple's sheet, restores with nothing to restore, and then a
+    // purchase made elsewhere arrives and opens the app by itself. Restoring after a reinstall needs a real phone.
     // A plan running out cannot be shown here: RevenueCat keeps its own clock. tools/tests/gate.mjs covers that part.
     @MainActor
     func testE_CancelAndRestore() async throws {
@@ -213,11 +217,29 @@ final class RunThrough: XCTestCase {
         }
 
         store.disableDialogs = true
-        _ = try await store.buyProduct(identifier: "historylane_monthly")
-        XCTAssertFalse(says("You are subscribed", within: 2), "open before anything was restored")
         tap("Restore purchases")
-        sleep(10)
-        shoot("52-restored")
-        XCTAssertTrue(says("You are subscribed"), "restore did not open the app")
+        XCTAssertTrue(says("No subscription was found", within: 20), "restoring with nothing bought should say so")
+        shoot("52-nothing-to-restore")
+        _ = try await store.buyProduct(identifier: "historylane_monthly")
+        XCTAssertTrue(says("You are subscribed", within: 40), "a purchase that arrived did not open the app")
+        shoot("53-opened-by-itself")
+    }
+
+    // Ask to Buy: the purchase waits for a parent, the sheet says so, and the stories open once it is approved.
+    func testF_AskToBuy() throws {
+        guard let store else { throw XCTSkip("no StoreKit test session") }
+        app.launch()
+        if item("Skip, show me everything").waitForExistence(timeout: 60) { tap("Skip, show me everything") }
+        sleep(3)
+        store.askToBuyEnabled = true
+        let buy = openSheet()
+        XCTAssertTrue(buy.waitForExistence(timeout: 10), "no buy button")
+        buy.tap()
+        XCTAssertTrue(says("waiting for approval", within: 30), "the sheet does not say that the purchase is waiting")
+        shoot("60-waiting-for-approval")
+        guard let waiting = store.allTransactions().first(where: { $0.pendingAskToBuyConfirmation }) else { return XCTFail("nothing is waiting in the pretend store") }
+        try store.approveAskToBuyTransaction(identifier: waiting.identifier)
+        XCTAssertTrue(says("You are subscribed", within: 40), "approved, but the stories did not open by themselves")
+        shoot("61-approved")
     }
 }
