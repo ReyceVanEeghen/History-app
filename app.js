@@ -1498,12 +1498,25 @@
   }
   // RevenueCat has to be set up before anything is asked of it. If that failed, for want of a connection, it is tried again.
   let set = null;
-  const shopReady = () => (set = set || Promise.resolve(shop().configure({ apiKey: RC_KEY })).catch((e) => { set = null; throw e; }));
+  // MANUAL_ONLY: RevenueCat would otherwise be sent this phone's vendor id. The privacy page says it is not, so keep this.
+  const shopReady = () => (set = set || Promise.resolve(shop().configure({ apiKey: RC_KEY, deviceIdentifierCollectionMode: "MANUAL_ONLY" })).then(listen).catch((e) => { set = null; throw e; }));
+  // The store can answer late: a parent or a bank approves, or Apple reports "cancelled" and the purchase lands a moment later.
+  let listening = false;
+  function listen() {
+    const s = shop(); if (listening || !s.addCustomerInfoUpdateListener) return;
+    listening = true;
+    Promise.resolve(s.addCustomerInfoUpdateListener((info) => {
+      if (paying || !info || !info.entitlements) return;
+      const was = member; setMember(info);
+      if (member && !was) { if ($("paywall").open) closePaywall(); toast("Your subscription is on. Every story is open."); }
+    })).catch(() => { listening = false; });
+  }
   // One search for the price at a time, three tries. Straight after a first install the store can need a moment.
   let looking = null;
   function loadOffer() {
     if (!shop() || offer) return Promise.resolve();
-    return (looking = looking || (async () => { for (const wait of [0, 1500, 4000]) { if (wait) await new Promise((r) => setTimeout(r, wait)); await askOffer(); if (offer) break; } looking = null; })());
+    return (looking = looking || (async () => { for (const wait of [0, 1500, 4000]) { if (wait) await new Promise((r) => setTimeout(r, wait)); if (await Promise.race([askOffer(), new Promise((r) => setTimeout(() => r("slow"), 10000))]) === "slow" || offer) break; } looking = null; })());
+    // "slow": the store may never answer, and then the sheet must offer Try again instead of waiting for ever. A late answer still counts, see askOffer.
   }
   async function askOffer() {
     const s = shop();
@@ -1516,7 +1529,8 @@
       else if (YEARLY && pack.product.identifier !== YEARLY) try { const p = ((await s.getProducts({ productIdentifiers: [YEARLY] })).products || [])[0]; if (p) found.push({ ...planOf(p), product: p }); } catch (e) {}
       // Only offer the free trial to somebody the store would give it to: it is once per person.
       if (s.checkTrialOrIntroductoryPriceEligibility) try { const r = await s.checkTrialOrIntroductoryPriceEligibility({ productIdentifiers: found.map((x) => x.id) }); found.forEach((x) => { const e = r[x.id]; if (e && (e.status === 1 || e.status === 3)) x.trial = ""; }); } catch (e) {}
-      plans = found; offer = plans[0];
+      if (offer) return; // a second try was quicker
+      plans = found; offer = plans[0]; if (!looking && !paying && $("paywall").open) paintPaywall();
     } catch (e) {}
   }
   // The yearly plan's line: what it comes to a month and how much less that is, worked out from the store's own prices.
@@ -1573,9 +1587,15 @@
       else if (restoring) problem = "No subscription was found for this " + storeName() + ".";
       else problem = "Your purchase went through, but the stories have not opened yet. Wait a minute, then tap Restore purchases. If that does not help, write to us from the Help page.";
     } catch (e) {
-      if (!(e && (e.userCancelled || (e.data && e.data.userCancelled)))) problem = restoring ? "Your purchases could not be checked. Try again." : "The purchase did not go through. You have not been charged. Try again.";
+      // The codes are RevenueCat's. Never say "you have not been charged": after a lost connection nobody here can know that.
+      const code = String((e && e.code) || "");
+      if (code === "1" || (e && (e.userCancelled || (e.data && e.data.userCancelled)))) problem = "";
+      else if (restoring) problem = "Your purchases could not be checked. Check your connection and try again.";
+      else if (code === "20") problem = "Your purchase is waiting for approval, from a parent or your bank. The stories open by themselves once it is approved.";
+      else if (code === "3") problem = "Purchases are switched off on this phone. A parent or your phone\u2019s settings can allow them.";
+      else problem = "The purchase did not finish. If you were charged, tap Restore purchases. If not, try again.";
     }
-    paying = false; paintPaywall(problem); paintPlan();
+    paying = false; paintPaywall(problem); paintPlan(); if (!member) checkMember();
     if (problem && !$("paywall").open) toast(problem);
   }
   function paintPlan() {
@@ -1596,7 +1616,8 @@
   // lib.js brings every title, photograph and headline and the first card of each story. The text of the other cards
   // comes after: from words.json on the open website, and from the server when there is a subscription. The server gives
   // everybody today's story, and the rest only to a subscriber (api/stories.mjs). What it gave is kept on the phone.
-  let asked = null, version = "";
+  let asked = null, version = "", tries = 0;
+  const LATE = "Your subscription is on, but this card has not arrived yet. It is asked for again by itself. If it stays like this, write to us from the Help page.";
   function cupboard(what, value) { // one small store in IndexedDB, because the library is too big for localStorage
     return new Promise((ok) => { try {
       const o = indexedDB.open("history-lane", 1); o.onupgradeneeded = () => o.result.createObjectStore("words"); o.onerror = () => ok(null);
@@ -1629,7 +1650,11 @@
         if (d.id === daily.id) store.set("dayWords", d);
       }
     })();
-    asked.catch(() => { asked = null; document.querySelectorAll(".slide.waiting .desc").forEach((p) => { p.textContent = OFFLINE; }); });
+    asked.then(() => { tries = 0; }, (e) => { // an answer that is not a story means our server or RevenueCat, not the reader's connection
+      asked = null; const late = member && e && e.status;
+      document.querySelectorAll(".slide.waiting .desc").forEach((p) => { p.textContent = late ? LATE : OFFLINE; });
+      if (late && tries < 4) setTimeout(() => { if (member && !version) getWords().catch(() => {}); }, [3000, 10000, 30000, 90000][tries++]);
+    });
     return asked;
   }
   addEventListener("online", () => getWords().catch(() => {}));

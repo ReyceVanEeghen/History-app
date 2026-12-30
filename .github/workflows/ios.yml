@@ -34,11 +34,11 @@ jobs:
         working-directory: native/ios/App
         env: { QUICK: "${{ contains(github.event.head_commit.message, '[quick]') && '1' || '' }}" }
         run: |
-          if [ -n "$QUICK" ]; then set -- "iPhone 17|63"; else set -- "iPhone 17 Pro Max|69" "iPhone 17|63"; fi
+          if [ -n "$QUICK" ]; then set -- "iPhone 17|63"; else set -- "iPhone 17 Pro Max|69" "iPhone 17|63" "iPad Air 11|ipad"; fi
           for want in "$@"; do
             name="${want%%|*}"; tag="${want##*|}"
-            xcrun simctl list devices available | grep -q "    $name (" || { echo "no $name"; continue; }
-            id=$(xcrun simctl list devices available | grep "    $name (" | head -1 | sed -E 's/.*\(([0-9A-F-]{36})\).*/\1/')
+            xcrun simctl list devices available | grep -q "    $name[ -]" || { echo "no $name"; continue; }
+            id=$(xcrun simctl list devices available | grep "    $name[ -]" | grep -v "$name Pro\|$name e" | head -1 | sed -E 's/.*\(([0-9A-F-]{36})\).*/\1/')
             xcrun simctl boot "$id" || true; xcrun simctl bootstatus "$id" -b > /dev/null
             xcrun simctl status_bar "$id" override --time 9:41 --batteryState charged --batteryLevel 100 --cellularBars 4 --wifiBars 3 || true
             go() { # name of the run, then which tests
@@ -46,15 +46,17 @@ jobs:
               xcodebuild -project App.xcodeproj -scheme App -configuration Debug -destination "id=$id" -resultBundlePath $RUNNER_TEMP/$r$tag.xcresult -derivedDataPath $RUNNER_TEMP/dd "$@" test > $GITHUB_WORKSPACE/out/test-$r-$tag.log 2>&1 || true
               grep -E "Test Case|PAYWALL|SYSTEM SHEET|error:|not found|TEST (SUCC|FAIL)|BUILD FAIL" $GITHUB_WORKSPACE/out/test-$r-$tag.log | sort -u | tail -30 | tee $GITHUB_WORKSPACE/out/test-$r-$tag.txt
             }
-            T=AppUITests/RunThrough
+            T=AppUITests/RunThrough; mkdir -p $GITHUB_WORKSPACE/out/shots-$tag
+            if [ "$tag" = ipad ]; then go main -only-testing:$T/testA_RunThrough -only-testing:$T/testB_Purchase; else
             [ -n "$QUICK" ] || go main -only-testing:$T/testA_RunThrough -only-testing:$T/testB_Purchase -only-testing:$T/testD_Clock
             go restore -only-testing:$T/testE_CancelAndRestore
+            go ask -only-testing:$T/testF_AskToBuy
             # The same app with the yearly plan switched on, which the shipped one does not have yet.
             (cd ../.. && HL_YEARLY=1 node scripts/copy.mjs && npx cap copy ios) > /dev/null
             go yearly -only-testing:$T/testC_Yearly
-            (cd ../.. && node scripts/copy.mjs && npx cap copy ios) > /dev/null
+            (cd ../.. && node scripts/copy.mjs && npx cap copy ios) > /dev/null; fi
             mkdir -p $GITHUB_WORKSPACE/out/shots-$tag
-            for r in main restore yearly; do
+            for r in main restore ask yearly; do
               xcrun xcresulttool export attachments --path $RUNNER_TEMP/$r$tag.xcresult --output-path $RUNNER_TEMP/at$r$tag > /dev/null || true
               node -e 'const fs=require("fs"),[a,o]=process.argv.slice(1);for(const t of JSON.parse(fs.readFileSync(a+"/manifest.json")))for(const x of t.attachments||[])if(/\.png$/.test(x.exportedFileName))fs.copyFileSync(a+"/"+x.exportedFileName,o+"/"+x.suggestedHumanReadableName.replace(/_\d+_[0-9A-F-]{36}/,"").replace(/[^\w.-]/g,"-"))' $RUNNER_TEMP/at$r$tag $GITHUB_WORKSPACE/out/shots-$tag || true
             done

@@ -4,7 +4,7 @@
 //   GET /api/stories                    the whole library, for subscribers. The app sends its RevenueCat id as
 //       Authorization: Bearer <id>      and the server asks RevenueCat whether that person's subscription is running.
 // It fails closed: with no secret set, no answer from RevenueCat, or no subscription, nothing paid for leaves here.
-// Set in Vercel, never in a file: RC_SECRET_KEY (RevenueCat secret key, read only), RC_ENTITLEMENT ("member").
+// Set in Vercel, never in a file: RC_SECRET_KEY (RevenueCat secret key, version V1: this asks its REST API v1), RC_ENTITLEMENT ("member").
 import { readFileSync } from "node:fs";
 import { gzipSync } from "node:zlib";
 
