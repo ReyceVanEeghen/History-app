@@ -1,0 +1,24 @@
+// Asks the real website, from outside. Only reads. Use it after a push, after the move to a new address and on launch day.
+//   node tools/tests/live.mjs                                   the address in config.js, compared with the files here
+//   node tools/tests/live.mjs --old https://the-old-address     also checks that the old address sends people on
+import fs from "node:fs"; import path from "node:path"; import { fileURLToPath } from "node:url";
+const R = fileURLToPath(new URL("../..", import.meta.url)), w = {}, args = process.argv.slice(2), read = (f) => fs.readFileSync(path.join(R, f), "utf8"); new Function("window", read("config.js"))(w);
+const C = w.HL_CONFIG, SITE = C.siteUrl.replace(/\/$/, ""), closed = C.samples === true, old = args.includes("--old") ? args[args.indexOf("--old") + 1].replace(/\/$/, "") : "", bad = [], lines = [];
+const ok = (what, yes, more = "") => { lines.push((yes ? "PASS " : "FAIL ") + what + (yes || more === "" ? "" : ": " + String(more).slice(0, 200))); console.log(lines.at(-1)); if (!yes) bad.push(what); };
+const get = async (u, o = {}) => { for (let i = 0; ; i++) try { const r = await fetch(u, { redirect: "manual", signal: AbortSignal.timeout(20000), ...o }); return { s: r.status, to: r.headers.get("location") || "", h: r.headers, t: await r.text() }; } catch (e) { if (i > 1) return { s: 0, to: "", h: new Headers(), t: String(e) }; } };
+const day = new Date().toISOString().slice(0, 10), at = async (p, s) => { const r = await get(SITE + p); ok(p + " answers " + s, r.s === s, r.s); return r; };
+
+for (const f of ["index.html", "app.js", "sw.js", "config.js", "legal.js", "app.html", "topics.html", "sitemap.xml", "s/women.html", "t/spartacus.html", "privacy.html"]) { const r = await get(SITE + "/" + (f === "index.html" ? "" : f)); ok("live " + f + " is the same file as here", r.s === 200 && r.t === read(f), r.s); }
+const home = await at("/", 200); ok("safety headers are on", ["content-security-policy", "strict-transport-security", "x-content-type-options"].every((k) => home.h.get(k)), [...home.h.keys()]); ok("search engines are not told to stay away", !/noindex/i.test(home.h.get("x-robots-tag") || ""), home.h.get("x-robots-tag"));
+for (const p of ["/support.html", "/terms.html", "/assets/og.jpg"]) await at(p, 200); await at("/no-such-page", 404);
+for (const [p, to] of [["/app", "/app.html"], ["/privacy", "/privacy.html"], ["/t/spartacus", "/t/spartacus.html"], ["/s/rome", "/s/rome.html"], ["/t/jack-the-ripper.html", "/t/whitechapel-1888.html"], ["/yt", "/app.html?utm_source=youtube&utm_medium=social&utm_campaign=shorts"]]) { const r = await get(SITE + p); ok(p + " leads to " + to, r.s > 299 && r.s < 400 && r.to.replace(SITE, "") === to, r.s + " " + r.to); }
+ok("robots.txt names this sitemap", (await get(SITE + "/robots.txt")).t.includes(SITE + "/sitemap.xml"));
+const today = await get(SITE + "/api/stories?day=" + day); let j = {}; try { j = JSON.parse(today.t); } catch (e) {} ok("today's story comes from the server", today.s === 200 && !!j.id && !!j.words[j.id], today.s);
+ok("the whole library is refused without a subscription", (await get(SITE + "/api/stories")).s === 401); const fake = await get(SITE + "/api/stories", { headers: { Authorization: "Bearer not-a-subscriber-0000" } }); ok("a made-up subscriber is refused", [402, 502, 503].includes(fake.s), fake.s);
+lines.push("INFO a made-up subscriber got " + fake.s + (fake.s === 503 ? ": the RevenueCat key is not in Vercel yet, so nobody who pays would get stories" : "")); console.log(lines.at(-1));
+ok("the server's own copy of the library cannot be opened", (await get(SITE + "/api/_data/words.json")).s === 404); for (const f of ["topics.js", "words.json", "cases.js"]) { const r = await get(SITE + "/" + f); ok("/" + f + (closed ? " is gone from the website" : " is served, the library is open"), r.s === (closed ? 404 : 200), r.s); }
+if (C.downloadUrl) { const r = await get(C.downloadUrl, { redirect: "follow" }); ok("the App Store page opens", r.s === 200, r.s); }
+if (old) { for (const p of ["/", "/t/spartacus.html", "/privacy.html?for=iphone"]) { const r = await get(old + p); ok("old " + p + " leads to the same page on the new address", r.s > 299 && r.s < 400 && r.to === SITE + p, r.s + " " + r.to); } ok("the old address still answers phones", (await get(old + "/api/stories?day=" + day)).s === 200 && (await get(old + "/api/stories")).s === 401); }
+const sum = (bad.length ? bad.length + " of " : "All ") + lines.filter((l) => !l.startsWith("INFO")).length + (bad.length ? " live checks failed at " : " live checks pass at ") + SITE; console.log(sum);
+if (process.env.GITHUB_ACTIONS) console.log((bad.length ? "::error::" : "::notice::") + [sum, ...lines.filter((l) => !l.startsWith("PASS"))].join(" | "));
+process.exitCode = bad.length ? 1 : 0;

@@ -1,0 +1,23 @@
+name: Website
+# Rehearses the address move and launch day on a copy, then reads the live website from outside. Changes nothing.
+on:
+  push: { branches: [held/launch-rehearsal] }
+  workflow_dispatch:
+permissions: { contents: read }
+concurrency: { group: website, cancel-in-progress: true }
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24 }
+      - name: Rehearse
+        shell: bash
+        run: |
+          set +e; node tools/tests/rehearse.mjs > r.txt 2>&1; s=$?; cat r.txt
+          if [ $s = 0 ]; then echo "::notice::$(tail -1 r.txt), $(grep -c ^PASS r.txt) steps"; else echo "::error::$(grep -v ^PASS r.txt | head -5 | tr '\n' '|')"; fi; exit $s
+      - name: Read the live website
+        if: always()
+        run: node tools/tests/live.mjs

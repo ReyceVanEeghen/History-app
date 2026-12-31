@@ -17,4 +17,8 @@ They drive a real Chrome against the files in this repo. Photographs are stand-i
 
 `node tools/tests/pages.mjs` checks the plain web pages: links, addresses, sitemap and what the buttons say.
 
+`node tools/tests/rehearse.mjs` rehearses the move to an own address and launch day on a copy. Run it after every merge.
+
+`node tools/tests/live.mjs` reads the real website from outside and compares it with these files. `.github/workflows/website.yml` runs both on GitHub.
+
 `node tools/check.mjs` checks the library itself. After changing topics run `node tools/build-related.mjs`, `node tools/build-sections.mjs`, then `node tools/build-pages.mjs`.

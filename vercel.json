@@ -1,6 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "git": { "deploymentEnabled": { "ios-proof": false, "ios-proof-results": false, "held/web-funnel": false, "held/legal-entity": false, "held/content-rights-audit": false } },
+  "git": { "deploymentEnabled": { "held/**": false, "held-*": false, "held/launch-rehearsal": false, "ios-proof": false, "ios-proof-results": false, "held/web-funnel": false, "held/legal-entity": false, "held/content-rights-audit": false } },
   "functions": { "api/stories.mjs": { "includeFiles": "api/_data/**" } },
   "redirects": [
     { "source": "/t/jack-the-ripper.html", "destination": "/t/whitechapel-1888.html", "permanent": true },
